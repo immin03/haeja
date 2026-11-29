@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129s_boardroom",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, ordinary present-day Korean setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: An empty corporate boardroom with a long dark wooden table and leather chairs, closed folders and glasses of water placed at each seat, a wall of windows with a city view at dawn, nobody present.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22521-9c8e-7edc-aed3-8e39400430bf",
+  "status_url": "https://api.higgsfield.ai/requests/01a22521-9c8e-7edc-aed3-8e39400430bf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22521-9c8e-7edc-aed3-8e39400430bf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22521-9c8e-7edc-aed3-8e39400430bf",
+  "status_url": "https://api.higgsfield.ai/requests/01a22521-9c8e-7edc-aed3-8e39400430bf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22521-9c8e-7edc-aed3-8e39400430bf/cancel",
+  "expires_at": "2026-12-06T02:28:16.908264+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22521-9c8e-7edc-aed3-8e39400430bf/0d1e05ab-5ccb-40d1-85b4-9f8a3670655c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129s_boardroom.png"
+}

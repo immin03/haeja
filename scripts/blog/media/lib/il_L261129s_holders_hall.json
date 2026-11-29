@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129s_holders_hall",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, ordinary present-day Korean setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: A large shareholders' meeting hall seen from the very back, rows of seated people seen only from behind in dark coats, a bright blank stage screen far away, soft haze of light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22522-5c34-744b-8669-ecffd6a58e08",
+  "status_url": "https://api.higgsfield.ai/requests/01a22522-5c34-744b-8669-ecffd6a58e08/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22522-5c34-744b-8669-ecffd6a58e08/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22522-5c34-744b-8669-ecffd6a58e08",
+  "status_url": "https://api.higgsfield.ai/requests/01a22522-5c34-744b-8669-ecffd6a58e08/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22522-5c34-744b-8669-ecffd6a58e08/cancel",
+  "expires_at": "2026-12-06T02:29:05.334923+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22522-5c34-744b-8669-ecffd6a58e08/1cff4069-ec59-472a-80ef-be5dcf3cf341.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129s_holders_hall.png"
+}

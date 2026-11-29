@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129s_fab_wafer",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, ordinary present-day Korean setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Inside a semiconductor cleanroom, a worker in a white full-body cleanroom suit seen from behind holding a shiny round silicon wafer that reflects rainbow light, long rows of machines blurred in the distance, clean bright cool light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22521-65c2-71e3-98b6-ff9564452484",
+  "status_url": "https://api.higgsfield.ai/requests/01a22521-65c2-71e3-98b6-ff9564452484/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22521-65c2-71e3-98b6-ff9564452484/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22521-65c2-71e3-98b6-ff9564452484",
+  "status_url": "https://api.higgsfield.ai/requests/01a22521-65c2-71e3-98b6-ff9564452484/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22521-65c2-71e3-98b6-ff9564452484/cancel",
+  "expires_at": "2026-12-06T02:28:02.807094+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22521-65c2-71e3-98b6-ff9564452484/7fda9192-7e4b-4d2d-9158-d08249beee8d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129s_fab_wafer.png"
+}

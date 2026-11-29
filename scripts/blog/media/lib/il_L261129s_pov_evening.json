@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129s_pov_evening",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, ordinary present-day Korean setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Evening in a quiet living room, first-person view looking down at one's own hand holding a smartphone while sitting on a sofa, a warm floor lamp blurred in the background, the phone screen glowing softly, calm thoughtful mood.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22521-6699-7aeb-9f8e-e50f4bc1e8ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a22521-6699-7aeb-9f8e-e50f4bc1e8ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22521-6699-7aeb-9f8e-e50f4bc1e8ad/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22521-6699-7aeb-9f8e-e50f4bc1e8ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a22521-6699-7aeb-9f8e-e50f4bc1e8ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22521-6699-7aeb-9f8e-e50f4bc1e8ad/cancel",
+  "expires_at": "2026-12-06T02:29:14.747275+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22521-6699-7aeb-9f8e-e50f4bc1e8ad/aa09f180-f2eb-4d12-9a66-363325d40c95.jpeg"
+   }
+  ]
+ },
+ "seconds": 81,
+ "file": "scripts/blog/media/lib/il_L261129s_pov_evening.jpeg"
+}
