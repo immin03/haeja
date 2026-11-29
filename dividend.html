@@ -388,15 +388,15 @@ body:not(.gold) .gold-only{display:none}
     <div><i>2</i><b>5년 동안 늘렸다</b><span>배당이 해마다 평균 10% 이상 증가</span></div>
     <div><i>3</i><b>배당률 3% 이상</b><span>1억 원을 넣으면 1년에 300만 원 이상</span></div>
     <div><i>4</i><b>이익도 늘었다</b><span>버는 돈이 늘어야 배당도 이어집니다</span></div>
-    <div style="grid-column:1/-1"><i>5</i><b>주가도 5년 동안 올랐다</b><span>배당을 많이 줘도 주가가 떨어지면 손해입니다</span></div>
+    <div style="grid-column:1/-1"><i>5</i><b>주가도 5년 동안 2배 넘게 올랐다</b><span>배당과 주가가 같이 오른 회사만 S등급입니다</span></div>
   </div>
   <div class="caveat"><b>배당률이란?</b> 지금 주가로 주식을 샀을 때 1년 동안 받는 배당의 비율입니다. 배당률 4%인 주식을 1,000만 원 사면 1년에 약 40만 원(세금 떼기 전)을 받습니다.</div>
 </section>
 
 <section>
   <div class="no">02</div>
-  <h2>한국 투자자는 잘 모르는<br>S등급 배당주 4개</h2>
-  <p>681개 회사 가운데 기준 5개를 모두 통과한 회사입니다. 일본 3개, 중국 1개입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
+  <h2>한국 투자자는 잘 모르는<br>일본 S등급 배당주 3개</h2>
+  <p>681개 회사 가운데 기준 5개를 모두 통과한 회사입니다. 3개 모두 일본 회사입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
   <div class="pk" id="pk"></div>
   <div class="note">회사를 누르면 사업 내용과 재무를 자세히 볼 수 있습니다.</div>
 </section>
@@ -484,11 +484,11 @@ function stk(){ var h = $('#hk').getBoundingClientRect(), e = $('.end').getBound
 addEventListener('scroll', stk, { passive:true }); stk();
 document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('[data-ev]'); if(a) hit(a.getAttribute('data-ev')); });
 var CN = {KR:'한국', JP:'일본', CN:'중국', HK:'홍콩', US:'미국'};
-var PICK = ['8306-t','8725-t','8750-t','000333-sz'];
+var PICK = ['8306-t','8725-t','8750-t'];
 var D = [], ST = { m:'ALL', p4:false, sort:'pass', n:30, open:null };
 function f1(v){ return v == null ? '–' : (Math.round(v*10)/10).toFixed(1); }
 function sg(v){ return v == null ? '–' : (v > 0 ? '+' : '') + Math.round(v) + '%'; }
-function okOf(r){ var o = [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0, r.px5 != null && r.px5 > 0 ? 1:0]; return (r.ok && r.ok.length === 5) ? r.ok : o; }
+function okOf(r){ var o = [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0, r.px5 != null && r.px5 >= 100 ? 1:0]; return (r.ok && r.ok.length === 5) ? r.ok : o; }
 function grOf(r){ return r.pass === 5 ? 'S' : r.pass === 4 ? 'A' : r.pass === 3 ? 'B' : ''; }
 function badge(r){ var g = grOf(r); return g ? '<i class="gr gr-' + g + '">' + g + '</i>' : '<i class="gr">–</i>'; }
 function dots(o){ return '<span class="dots">' + o.map(function(x){ return '<i class="' + (x ? 'on' : '') + '"></i>'; }).join('') + '</span>'; }
@@ -498,7 +498,7 @@ function pickHtml(r){ var o = okOf(r);
   return '<a href="/c/' + r.k + '" data-ev="pick">' +
     '<div class="top"><span class="nm">' + badge(r) + '<small class="c-' + r.m + '">' + CN[r.m] + '</small>' + esc(r.n) + '</span><span class="y num"><small>배당률</small>' + f1(r.yld) + '%</span></div>' +
     '<div class="kv"><span>5년 배당 <b>해마다 ' + sg(r.g5) + '</b></span><span>안 깎은 햇수 <b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></span><span>주가 5년 <b class="' + (r.px5 < 0 ? 'dn' : '') + '">' + sg(r.px5) + '</b></span></div>' + bars(r) + '</a>'; }
-function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다','주가도 5년 동안 올랐다'];
+function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다','주가도 5년 동안 2배 넘게 올랐다'];
   return '<div class="dd"><div class="grl">' + badge(r) + (grOf(r) ? ' 등급 · 기준 5개 가운데 ' + r.pass + '개 통과' : ' 기준 5개 가운데 ' + r.pass + '개 통과') + '</div>' + bars(r, 1) +
     '<div class="ok4">' + L.map(function(t, i){ return '<div><span>' + t + '</span><span class="' + (o[i] ? 'p' : 'f') + '">' + (o[i] ? '통과' : '미달') + '</span></div>'; }).join('') + '</div>' +
     '<div class="g"><div><span>안 깎은 햇수</span><b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></div><div><span>연속 증가</span><b>' + (r.up >= 10 ? '10년 이상' : r.up + '년') + '</b></div>' +

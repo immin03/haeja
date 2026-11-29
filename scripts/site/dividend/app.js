@@ -4,11 +4,11 @@ function stk(){ var h = $('#hk').getBoundingClientRect(), e = $('.end').getBound
 addEventListener('scroll', stk, { passive:true }); stk();
 document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('[data-ev]'); if(a) hit(a.getAttribute('data-ev')); });
 var CN = {KR:'한국', JP:'일본', CN:'중국', HK:'홍콩', US:'미국'};
-var PICK = ['8306-t','8725-t','8750-t','000333-sz'];
+var PICK = ['8306-t','8725-t','8750-t'];
 var D = [], ST = { m:'ALL', p4:false, sort:'pass', n:30, open:null };
 function f1(v){ return v == null ? '–' : (Math.round(v*10)/10).toFixed(1); }
 function sg(v){ return v == null ? '–' : (v > 0 ? '+' : '') + Math.round(v) + '%'; }
-function okOf(r){ var o = [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0, r.px5 != null && r.px5 > 0 ? 1:0]; return (r.ok && r.ok.length === 5) ? r.ok : o; }
+function okOf(r){ var o = [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0, r.px5 != null && r.px5 >= 100 ? 1:0]; return (r.ok && r.ok.length === 5) ? r.ok : o; }
 function grOf(r){ return r.pass === 5 ? 'S' : r.pass === 4 ? 'A' : r.pass === 3 ? 'B' : ''; }
 function badge(r){ var g = grOf(r); return g ? '<i class="gr gr-' + g + '">' + g + '</i>' : '<i class="gr">–</i>'; }
 function dots(o){ return '<span class="dots">' + o.map(function(x){ return '<i class="' + (x ? 'on' : '') + '"></i>'; }).join('') + '</span>'; }
@@ -18,7 +18,7 @@ function pickHtml(r){ var o = okOf(r);
   return '<a href="/c/' + r.k + '" data-ev="pick">' +
     '<div class="top"><span class="nm">' + badge(r) + '<small class="c-' + r.m + '">' + CN[r.m] + '</small>' + esc(r.n) + '</span><span class="y num"><small>배당률</small>' + f1(r.yld) + '%</span></div>' +
     '<div class="kv"><span>5년 배당 <b>해마다 ' + sg(r.g5) + '</b></span><span>안 깎은 햇수 <b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></span><span>주가 5년 <b class="' + (r.px5 < 0 ? 'dn' : '') + '">' + sg(r.px5) + '</b></span></div>' + bars(r) + '</a>'; }
-function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다','주가도 5년 동안 올랐다'];
+function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다','주가도 5년 동안 2배 넘게 올랐다'];
   return '<div class="dd"><div class="grl">' + badge(r) + (grOf(r) ? ' 등급 · 기준 5개 가운데 ' + r.pass + '개 통과' : ' 기준 5개 가운데 ' + r.pass + '개 통과') + '</div>' + bars(r, 1) +
     '<div class="ok4">' + L.map(function(t, i){ return '<div><span>' + t + '</span><span class="' + (o[i] ? 'p' : 'f') + '">' + (o[i] ? '통과' : '미달') + '</span></div>'; }).join('') + '</div>' +
     '<div class="g"><div><span>안 깎은 햇수</span><b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></div><div><span>연속 증가</span><b>' + (r.up >= 10 ? '10년 이상' : r.up + '년') + '</b></div>' +
