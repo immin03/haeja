@@ -809,6 +809,14 @@ def wrap_ko(text, fnt, maxw):
 
 
 CAP_SCALE = 1.0
+READ = None   # 11/29 낭독형 롱폼(spec "read": {blur, dim, size, width}): 배경은 흐리고 차분하게, 읽는 문장을 화면 가운데 큰 글자로
+
+
+def read_bg(img):
+    """낭독형 배경: 1/4 크기에서 흐린 뒤 키워 화려함을 없애고, 글자가 읽히도록 밝기만 살짝 낮춘다."""
+    sm = cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+    sm = cv2.GaussianBlur(sm, (0, 0), float(READ.get("blur", 14)) / 4)
+    return (cv2.resize(sm, (W, H), interpolation=cv2.INTER_LINEAR).astype(np.float32) * float(READ.get("dim", 0.6))).astype(np.uint8)
 
 
 def caption_layer(text, kind, cache):
@@ -820,6 +828,11 @@ def caption_layer(text, kind, cache):
     else:
         kk, sz, col = ("ko6", 46, (246, 238, 222)) if kind == "mono" else ("ui", 44, (255, 255, 255))
         sz = int(round(sz * CAP_SCALE))   # 11/10 대표: 40·50대 시청층 — 자막 살짝 크게 (spec "cap_scale")
+        if READ:   # 낭독형: 가운데 큰 글자, 줄 간격 넉넉히
+            kk, sz, col = "ui", int(READ.get("size", 60)), (255, 255, 255)
+            lines = wrap_ko(text, font(kk, sz), int(READ.get("width", 1480)))
+            lay = text_layer(lines, kk, sz, col, height=int(sz * 1.7 * len(lines)) + 40, line_gap=1.7)
+            cache[key] = lay; return lay
         lines = wrap_ko(text, font(kk, sz), 1500)
         lay = text_layer(lines, kk, sz, col, height=int(sz * 1.45 * len(lines)) + 30, line_gap=1.4)
     cache[key] = lay; return lay
@@ -844,13 +857,13 @@ def draw_captions(img, gt, events, cache):
             full = cv2.warpAffine(full, M, (W, H))
             img = (img.astype(np.float32) * (1 - 0.25 * al)).astype(np.uint8)
         else:
-            y = H - BAR - 40 - h; full[y:y + h] = lay
+            y = int(H * 0.5 - h / 2) if READ else H - BAR - 40 - h; full[y:y + h] = lay
         img = blend(img, full, al)
     return img
 
 
 def caption_events(S, plan, vfile):
-    global CAP_SCALE; CAP_SCALE = float(S.get("cap_scale", 1.0))
+    global CAP_SCALE, READ; CAP_SCALE = float(S.get("cap_scale", 1.0)); READ = S.get("read")
     subs = S.get("subs", {}); mono = set(S.get("monologue_voices", [])); ev = []
     for p in plan:
         if p["s"].get("nocap"): continue
@@ -958,6 +971,7 @@ def build(spec_path, t_from=0.0, t_to=None, preview=False, audio_only=False, chu
             elif s["type"] == "finale": img = finale_frame(s, tt, d, cache, P(S["intro"]["logo"]))
             elif s["type"] == "still": img = src.frame(prog)
             elif s["type"] == "video": img = src.frame(prog, tt, d)
+            if READ and s["type"] in ("still", "video"): img = read_bg(img)
             if s.get("flicker") and s["type"] in ("still", "video"):
                 fl = 1 + 0.035 * math.sin(tt * 7.1) + 0.025 * math.sin(tt * 13.7 + 1.3)
                 img = np.clip(img.astype(np.float32) * fl, 0, 255).astype(np.uint8)
