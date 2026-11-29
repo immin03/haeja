@@ -86,14 +86,17 @@ jobs:
           R=scripts/side/ed_long/longform.py; case "$SPEC" in */en/*) R=scripts/side/ed_long/en/longform_en.py;; esac
           python3 $R "$SPEC" --audio-only   # 화면 파일이 있으면 화면은 건너뛰고 소리만 섞어 완성본을 만든다
           ffprobe -v error -show_entries format=duration -of csv=p=0 "_long/${ID}.mp4"
-          ffmpeg -v error -y -i "_long/${ID}.mp4" -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 26 -c:a aac -b:a 128k -movflags +faststart "_long/${ID}_review720.mp4"
+          # 11/29: 검수본은 저장소 파일 한도(100MB) 안에 들어가야 한다 — 길이에 맞춰 화면 비트레이트 상한을 정한다(전체 약 88MB 이하)
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "_long/${ID}.mp4"); VB=$(awk -v d="$DUR" 'BEGIN{v=int(88*8000/d-96); if(v>1500)v=1500; print v}')
+          ffmpeg -v error -y -i "_long/${ID}.mp4" -vf scale=1280:-2 -c:v libx264 -preset veryfast -crf 26 -maxrate ${VB}k -bufsize $((VB*2))k -c:a aac -b:a 96k -movflags +faststart "_long/${ID}_review720.mp4"; ls -la "_long/${ID}_review720.mp4"
           echo "ID=$ID" >> $GITHUB_ENV
       - name: 완성본 → 릴리스, 검수본 → 저장소
         env: { GH_TOKEN: '${{ github.token }}' }
         run: |
           gh release view ed-long-renders >/dev/null 2>&1 || gh release create ed-long-renders --title "황제의 일기 롱폼 렌더" --notes "1080p 완성본 보관" --latest=false
           # 11/28: 릴리스 파일 한도 2GB — 넘으면 같은 화질에 가깝게(crf 18) 다시 압축해서 올린다. 실패해도 검수본 커밋은 계속
-          if [ $(stat -c %s "_long/${ID}.mp4") -gt 2000000000 ]; then ffmpeg -v error -y -i "_long/${ID}.mp4" -c:v libx264 -preset medium -crf 18 -c:a copy -movflags +faststart "_long/${ID}_c.mp4" && mv "_long/${ID}_c.mp4" "_long/${ID}.mp4"; ls -la "_long/${ID}.mp4"; fi
+          # 11/29: crf 18 로도 2GB 를 넘는 편(필름 입자가 많은 낭독형)이 있어, 길이에 맞춘 비트레이트 상한(전체 약 1.8GB)으로 다시 압축한다
+          if [ $(stat -c %s "_long/${ID}.mp4") -gt 2000000000 ]; then DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "_long/${ID}.mp4"); VB=$(awk -v d="$DUR" 'BEGIN{print int(1800*8000/d-200)}'); ffmpeg -v error -y -i "_long/${ID}.mp4" -c:v libx264 -preset medium -crf 18 -maxrate ${VB}k -bufsize $((VB*2))k -c:a copy -movflags +faststart "_long/${ID}_c.mp4" && mv "_long/${ID}_c.mp4" "_long/${ID}.mp4"; ls -la "_long/${ID}.mp4"; fi
           gh release upload ed-long-renders "_long/${ID}.mp4" --clobber || echo "경고: 1080p 릴리스 업로드 실패 — 검수본은 계속 올린다"
           git config user.name "valuenote-bot"; git config user.email "bot@valuenote.co.kr"
           mkdir -p /tmp/rv && cp "_long/${ID}_review720.mp4" /tmp/rv/
