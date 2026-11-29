@@ -109,7 +109,8 @@ CLOSE_BG = "libv_tent_stars"
 CLOSE = ["지금까지 들으신 글은 마르쿠스 아우렐리우스의 명상록에서 옮긴 것입니다.",
          "그는 로마의 황제였고, 이 글의 일부는 전쟁터에서 쓰였습니다. 누구에게 보이려고 쓴 글이 아니었습니다. 훗날 사람들은 이 글에, 자기 자신에게, 라는 제목을 붙였습니다.",
          "그래서 이 글에는 듣기 좋은 말이 없습니다. 한 사람이 자기 자신에게 한 냉정한 말이 있을 뿐입니다. 오늘 밤, 이 가운데 한 문장만 가져가시기 바랍니다."]
-RETAKE = {}
+RETAKE = {k: 2 for k in ("c03c", "c03d", "c04b", "c09b", "c12c", "c16c", "c16d", "c16e")}   # 11/29 음성 관문 1차 불통과(소리 끌림) → 새 테이크, 속도 0.97
+TEMPO_X = {k: 0.97 for k in RETAKE}
 TEMPO = 0.92
 
 
@@ -124,8 +125,8 @@ def lines():
 
 
 def gen():
-    V = [{"name": k, "id": G, "line": t, "emotion": "tonedown", "tempo": TEMPO, **({"take": RETAKE[k]} if k in RETAKE else {})} for k, t in lines()]
-    json.dump({"requested": "2026-11-29T19:00", "note": "lf02 낭독형 롱폼 「마르쿠스 아우렐리우스의 냉정한 조언」 — 건석 한 목소리, 속도 0.92", "tag": TAG, "keep": True,
+    V = [{"name": k, "id": G, "line": t, "emotion": "tonedown", "tempo": TEMPO_X.get(k, TEMPO), **({"take": RETAKE[k]} if k in RETAKE else {})} for k, t in lines()]
+    json.dump({"requested": "2026-11-29T19:10", "note": "lf02 낭독형 롱폼 「마르쿠스 아우렐리우스의 냉정한 조언」 — 건석 한 목소리, 속도 0.92", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"녹음 {len(V)}줄 · 글자 {sum(len(v['line']) for v in V)} · 가장 긴 줄 {max(len(v['line']) for v in V)}")
