@@ -1141,7 +1141,7 @@ def clip_source(pth, n_frames, seed, start=0.0):
             fb_, fi_ = st["fade"]; k_ = (st["i"] - fi_) / max(1, int(.6 * FPS))
             if k_ < 1 and fb_ is not None: im = Image.blend(Image.frombuffer("RGB", (W, H), fb_), im, max(0.0, k_))
             else: st["fade"] = None
-        t = min(1.0, u * FPS / dur); z = 1.0 if fixed else ((1.0 + .04 * t) if zin else (1.04 - .04 * t))
+        t = min(1.0, u * FPS / dur); z = 1.0 if (fixed or PHOTO_STILL[0]) else ((1.0 + .04 * t) if zin else (1.04 - .04 * t))   # 2026-11-29 대표: 영상·표 화면도 확대하지 않는다(photo_still)
         if z > 1.0005:
             cw, ch = W / z, H / z; im = im.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
         return im
@@ -1464,6 +1464,7 @@ def full_source(v, n_frames, seed):
 
     def get(u):
         t = min(1.0, u * FPS / dur); t = t * t * (3 - 2 * t); z = (1.0 + .06 * t) if zin else (1.06 - .06 * t)   # 2026-11-21: 부드러운 가감속
+        if PHOTO_STILL[0]: t = .5; z = 1.0   # 2026-11-29 대표: 사진을 줌인하지 말고 가만히
         # 2026-11-04 금 편: 16:9보다 넓은/좁은 사진에서 자를 칸이 사진 밖으로 나가 렌더가 멈춰, 짧은 변 기준으로 맞추고 안쪽으로 묶음
         sc = min(bw / W, bh / H) / (1.1 * z); cw = W * sc; ch = H * sc
         cx = (bw - cw) / 2 + dx * (bw - cw) / 2 * (t - .5); cy = (bh - ch) / 2 + dy * (bh - ch) / 2 * (t - .5)
