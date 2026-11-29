@@ -338,7 +338,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "트럼프가 뽑은 케빈 워시가 그리는 큰 그림 | 선거 끝나자 12월 9일 또 금리를 올린다"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True,
+ "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True, "qa_rev": 3,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 선거 6일 전 동결·선거 뒤 인상 → 누구 편인가",
  "hook_type": "인물 원음 + 말과 행동의 반전 + 날짜 대조",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
