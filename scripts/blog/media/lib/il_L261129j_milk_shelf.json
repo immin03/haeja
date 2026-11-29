@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129j_milk_shelf",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, present-day East Asian setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Refrigerated dairy aisle in a Chinese supermarket, shelves filled with plain white milk cartons and yogurt cups without labels, a shopper's hand reaching for one carton.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a225c0-713f-7078-b690-a9cc16ae4c3d",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-713f-7078-b690-a9cc16ae4c3d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-713f-7078-b690-a9cc16ae4c3d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a225c0-713f-7078-b690-a9cc16ae4c3d",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-713f-7078-b690-a9cc16ae4c3d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-713f-7078-b690-a9cc16ae4c3d/cancel",
+  "expires_at": "2026-12-06T05:21:45.923704+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a225c0-713f-7078-b690-a9cc16ae4c3d/75d8da46-9d6a-4654-9f32-62c9c937c42a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129j_milk_shelf.png"
+}

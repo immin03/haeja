@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129j_aircon_factory",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, present-day East Asian setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Long assembly line in a Chinese home appliance factory, rows of white air conditioner units moving on a conveyor, workers in blue uniforms seen from behind.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a225c0-3987-7a2d-b5e8-0c5cfadd2590",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-3987-7a2d-b5e8-0c5cfadd2590/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-3987-7a2d-b5e8-0c5cfadd2590/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a225c0-3987-7a2d-b5e8-0c5cfadd2590",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-3987-7a2d-b5e8-0c5cfadd2590/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-3987-7a2d-b5e8-0c5cfadd2590/cancel",
+  "expires_at": "2026-12-06T05:21:32.328867+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a225c0-3987-7a2d-b5e8-0c5cfadd2590/36e5e23e-33d6-47b4-97fc-1d7414f3e3bd.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129j_aircon_factory.png"
+}

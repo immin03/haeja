@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129j_port_cargo",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, present-day East Asian setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Wide view of a Japanese container port at dawn, a large cargo ship being loaded by gantry cranes, stacks of plain unmarked containers, calm grey sea.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a225c0-007e-7dd4-a206-3e84ef2d07b5",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-007e-7dd4-a206-3e84ef2d07b5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-007e-7dd4-a206-3e84ef2d07b5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a225c0-007e-7dd4-a206-3e84ef2d07b5",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-007e-7dd4-a206-3e84ef2d07b5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-007e-7dd4-a206-3e84ef2d07b5/cancel",
+  "expires_at": "2026-12-06T05:21:17.076735+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a225c0-007e-7dd4-a206-3e84ef2d07b5/5b8166e1-3900-4ed0-be68-440c5ecc8d28.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129j_port_cargo.png"
+}

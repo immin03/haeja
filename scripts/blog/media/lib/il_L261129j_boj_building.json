@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129j_boj_building",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, present-day East Asian setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: A solemn neoclassical stone central bank building in Tokyo on an overcast day, wide steps and columns, a few pedestrians with umbrellas seen from behind.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a225c0-e1b8-71dd-bff7-25c8a6bed2a1",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-e1b8-71dd-bff7-25c8a6bed2a1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-e1b8-71dd-bff7-25c8a6bed2a1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a225c0-e1b8-71dd-bff7-25c8a6bed2a1",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-e1b8-71dd-bff7-25c8a6bed2a1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-e1b8-71dd-bff7-25c8a6bed2a1/cancel",
+  "expires_at": "2026-12-06T05:22:14.835928+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a225c0-e1b8-71dd-bff7-25c8a6bed2a1/02c0dc64-3e0f-4a07-bfbf-c0b4235b60ec.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129j_boj_building.png"
+}

@@ -1,0 +1,28 @@
+{
+ "id": "il_L261129j_yen_hands",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, present-day East Asian setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Close-up of hands of an older person in a wool cardigan holding a small stack of paper banknotes over a wooden desk, banknotes strongly out of focus, a bank passbook and a calculator beside them.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a225bf-fed5-70fd-9ceb-55d925068e41",
+  "status_url": "https://api.higgsfield.ai/requests/01a225bf-fed5-70fd-9ceb-55d925068e41/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225bf-fed5-70fd-9ceb-55d925068e41/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "nsfw",
+ "result": {
+  "status": "nsfw",
+  "error": "The generated result was blocked by content safety checks. Try a different prompt or reference media.",
+  "request_id": "01a225bf-fed5-70fd-9ceb-55d925068e41",
+  "status_url": "https://api.higgsfield.ai/requests/01a225bf-fed5-70fd-9ceb-55d925068e41/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225bf-fed5-70fd-9ceb-55d925068e41/cancel",
+  "expires_at": "2026-12-06T05:21:14.203602+00:00"
+ },
+ "seconds": 7
+}

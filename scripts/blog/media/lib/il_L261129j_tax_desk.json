@@ -1,0 +1,33 @@
+{
+ "id": "il_L261129j_tax_desk",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, moody charcoal and deep blue-grey color grade with soft cool window light, slightly lifted shadows so details stay visible, shallow depth of field, fine film grain, rich realistic detail, present-day East Asian setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no signage, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Top-down view of a wooden desk in a Korean home with a calculator, a pen, several plain printed sheets turned face down, reading glasses and a cup of barley tea, soft window light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a225c0-a973-7459-b2f4-5be077c01694",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-a973-7459-b2f4-5be077c01694/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-a973-7459-b2f4-5be077c01694/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a225c0-a973-7459-b2f4-5be077c01694",
+  "status_url": "https://api.higgsfield.ai/requests/01a225c0-a973-7459-b2f4-5be077c01694/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a225c0-a973-7459-b2f4-5be077c01694/cancel",
+  "expires_at": "2026-12-06T05:22:00.560729+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a225c0-a973-7459-b2f4-5be077c01694/0afecee4-eb56-4bb4-a93a-4cddc6177eb9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261129j_tax_desk.png"
+}
