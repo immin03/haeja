@@ -51,7 +51,7 @@ def SOT(key, clip, start, dur, lines, name, sub, src, note):
     if not os.path.exists(LIB + clip): PENDING.add(clip)
     s = {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip, "start": start}], "wash_amt": 0.85, "cine": True, "doc_cine": True, "news_scale": 0.66},
          "sketch_add": [], "asof": False, "src": src,
-         "sketch": [{"kind": "lower", "text": name, "sub": sub, "line": 0, "at": 0.3}],
+         "sketch": [{"kind": "lower", "text": name, "sub": sub, "line": c.get("lower_line", 0), "at": 0.3}],
          "lines": lines, "note": note, "news": True,
          "sot": {"clip": clip, "start": start, "dur": dur, "rms": 0.085}}
     if c.get('at'): s["sot"]["at"] = c['at']
@@ -85,7 +85,7 @@ def FX(name, mode, cfg, lines, src="", note="", hl=None, at=None, sketch=None):
     return {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip}], "wash_amt": 0.85, "cine": True, "doc_cine": True},
             "sketch_add": [], "asof": False, "src": src, "sketch": sketch or [], "lines": lines, "note": note}
 
-W16 = "ws_fomc0916_a"; W29 = "ws_fomc0729_a"; W28 = "ws_fomc1028_a"; SW = "ws_swear_a"; TRS = "ws_swear_tr"; JHF = "ws_jh_fox"; TRF = "ws_tr0916_full"
+W16 = "ws_fomc0916_a"; W29 = "ws_fomc0729_a"; W28 = "ws_fomc1028_a"; SW = "ws_swear_a"; TRS = "ws_swear_tr"; JHF = "ws_jh_fox"; TRF = "ws_tr0916_fullc"
 sc = []
 # ───────── 훅 ─────────
 sc.append(SOT("nbc", "ws_nbc_trump.mp4", 62.0, 11.6, [],
@@ -93,7 +93,7 @@ sc.append(SOT("nbc", "ws_nbc_trump.mp4", 62.0, 11.6, [],
 sc.append(S([V(SW, 20, 8), V(W16, 20, 9)],
     ["방금 들으신 건 트럼프 대통령의 말입니다. 그렇게 뽑힌 남자가, 연준 의장 케빈 워시입니다.",
      "그런데 이상하지 않습니까. 그 남자가 9월에 금리를 올렸습니다. 그리고 12월 9일, 또 올릴 가능성이 99%입니다."],
-    [lower("케빈 워시", "미국 연준 의장 · 2026년 5월 취임", line=0, at=0.55)],
+    [],
     "백악관 2026-05-22 · 연준 2026-09-16 · CME 페드워치 2026-11-27(99.2%, 찰스 슈왑)", "[훅] 이 남자 · 반전", v={"cut_by_line": True}))
 sc.append(FX("hook_cal", "timeline", {"kicker": "날짜를 보면", "title": "선거 전엔 멈추고, 선거 뒤엔 올린다", "fs": 1.1,
     "points": [{"date": "9월 16일", "v": 2, "big": "9.16 인상", "sub": "선거 7주 전", "up": True},
@@ -311,7 +311,7 @@ sc.append(FX("watch3", "docs", {"kicker": "12월 10일 새벽, 한국 시간", "
     "애드미럴 마켓 2026-11(연준 일정)", "[볼 것] 12월 9일"))
 
 # ───────── 마무리 ─────────
-sc.append(S([V("ws_nbc_trump", 20, 8), V(SW, 30, 8)],
+sc.append(S([V("ws_nbc_trumpc", 20, 8), V(SW, 30, 8)],
     ["트럼프는 금리를 올릴 사람은 뽑지 않았을 거라고 했습니다. 그리고 워시를 뽑았습니다.",
      "지금 그 남자는, 트럼프가 가장 싫어하는 일을 하려 합니다."],
     [], "", "[마무리] [콜백] 수미상관", v={"cut_by_line": True}))
