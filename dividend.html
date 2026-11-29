@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>배당주 한눈에 비교 · 한국·일본·중국·미국 · 밸류노트</title>
+<meta name="description" content="배당률만 보면 놓치는 것을 같이 봅니다. 10년 무삭감, 5년 배당 증가, 배당률, 이익 증가 4개 기준으로 한국·일본·중국·미국 배당주를 한 화면에서 비교하고, 해외 배당 세금까지 계산합니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="밸류노트 ValueNote">
+<meta property="og:title" content="배당주 한눈에 비교 — 기준 4개를 통과한 회사는 몇 곳일까">
+<meta property="og:description" content="한국·일본·중국·미국 배당주의 10년 배당 기록과 이익을 같은 기준으로 비교합니다. 해외 배당 세금 계산 포함.">
+<meta property="og:image" content="https://www.valuenote.co.kr/og.png">
+<meta property="og:url" content="https://www.valuenote.co.kr/dividend">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.valuenote.co.kr/dividend">
+<link rel="icon" type="image/png" href="/favicon-64.png?v=6">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+<meta name="theme-color" content="#161616">
+<link rel="preload" href="/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+@font-face{font-family:"SUIT Variable";src:url(/fonts/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"VN Arrow";src:url(/fonts/vn-arrow-400.woff2) format("woff2");font-weight:100 599;unicode-range:U+2190-21FF,U+27F6;font-display:swap}
+@font-face{font-family:"VN Arrow";src:url(/fonts/vn-arrow-700.woff2) format("woff2");font-weight:600 1000;unicode-range:U+2190-21FF,U+27F6;font-display:swap}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/montserrat-800.woff2) format("woff2")}
+:root{
+  --navy:#161616; --navy2:#212121; --gold:#E9E9E9; --gold2:#FF4D6D;
+  --ivory:#F2F2F2; --paper:#F8F8F8; --ink:#202020; --muted:#666666; --line:#DFDFDF;
+  --good:#1F8A5B; --bad:#DB4B63; --warn:#C98A12;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"VN Arrow","SUIT Variable","SUIT",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:break-word;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+
+/* 로고 */
+.wm{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1;color:#fff;text-decoration:none;font-size:20px;display:inline-flex;flex-direction:column;align-items:center}
+.wm .e{display:block;padding-bottom:.2em;border-bottom:1px solid var(--gold)}
+.wm i{font-style:normal;color:var(--gold)}
+.wm small{display:block;margin-top:.32em;font-family:"SUIT Variable",sans-serif;font-weight:700;font-size:.5em;letter-spacing:.22em;padding-left:.22em;color:var(--gold)}
+
+/* 첫 화면 */
+.hero{background:radial-gradient(120% 80% at 90% 0%,rgba(233,233,233,.2) 0,rgba(233,233,233,0) 55%),linear-gradient(170deg,var(--navy2) 0%,var(--navy) 75%);color:var(--ivory);padding:18px 0 40px}
+.hero .wm{margin-bottom:34px}
+.eyebrow{font-size:12.5px;font-weight:800;letter-spacing:.08em;color:var(--gold)}
+.hero h1{margin:10px 0 14px;font-size:31px;line-height:1.3;font-weight:850;letter-spacing:-.02em;color:#fff}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{margin:0;font-size:16px;color:rgba(242,242,242,.84)}
+.hero p b{color:#fff}
+.stat{display:flex;gap:10px;margin-top:22px}
+.stat div{flex:1;background:rgba(255,255,255,.06);border:1px solid rgba(233,233,233,.22);border-radius:14px;padding:12px 14px}
+.stat small{display:block;font-size:12px;color:rgba(242,242,242,.6);font-weight:700}
+.stat b{display:block;font-size:22px;font-weight:850;color:#fff;letter-spacing:-.01em}
+.stat b.gd{color:var(--gold)}
+
+/* 본문 */
+section{padding:40px 0 8px}
+.no{font-family:"Montserrat",sans-serif;font-size:13px;color:var(--gold2);letter-spacing:.06em}
+h2{margin:6px 0 12px;font-size:23px;line-height:1.38;font-weight:850;letter-spacing:-.015em}
+section p{margin:0 0 14px;font-size:16px;color:#353535}
+section p b{color:var(--ink)}
+.shr{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:58px;margin-top:16px;border-radius:14px;border:2px solid #FF4D6D;background:rgba(255,77,109,.07);color:#FF4D6D;font-size:18px;font-weight:850}
+.shr:active{background:rgba(255,77,109,.16)}.shr-msg{font-size:15px;color:var(--muted);text-align:center;margin-top:8px;min-height:0}
+.from-share{display:inline-block;background:rgba(255,77,109,.16);border:1px solid rgba(255,77,109,.5);color:#fff;font-size:14.5px;font-weight:700;line-height:1.5;border-radius:12px;padding:8px 12px;margin:0 0 14px}
+.from-share[hidden]{display:none}
+.note{font-size:13px;color:var(--muted);margin-top:4px}
+.caveat{margin-top:14px;padding:14px 16px;border-radius:12px;background:#f4f4f5;color:#3f3f46;font-size:14px;line-height:1.6;word-break:keep-all}
+.caveat b{color:#18181b}
+
+/* 종목 표 */
+.tbl{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:6px}
+.tbl .hd,.tbl a{display:grid;grid-template-columns:1fr 58px 104px;align-items:center;gap:8px;padding:12px 16px}
+.tbl .hd{background:#EFEFEF;font-size:12px;font-weight:800;color:var(--muted)}
+.tbl .hd span:nth-child(n+2){text-align:right}
+.tbl a{text-decoration:none;border-top:1px solid var(--line)}
+.tbl a:active{background:#F6F6F6}
+.tbl .nm b{display:block;font-size:15.5px;font-weight:800}
+.tbl .nm small{display:block;font-size:12px;color:var(--muted)}
+.tbl .sc{text-align:right;font-size:19px;font-weight:850}
+.tbl .sc i{font-style:normal;font-size:12px;font-weight:700;color:var(--muted)}
+.tbl .gp{text-align:right;font-size:13px;font-weight:800}
+.tbl .gp small{display:block;font-size:11.5px;font-weight:600;color:var(--muted)}
+.up{color:var(--bad)} .ok{color:var(--good)}
+.tbl .more{display:block;text-align:center;padding:13px;font-size:14px;font-weight:800;color:var(--navy);background:#F8F8F8;border-top:1px solid var(--line)}
+.sum{margin-top:14px;background:var(--navy);color:var(--ivory);border-radius:16px;padding:16px 18px;font-size:15px}
+.sum b{color:var(--gold)}
+
+/* 점검 목록 */
+.chk{list-style:none;margin:6px 0 0;padding:0;counter-reset:c}
+.chk li{position:relative;padding:16px 16px 16px 58px;background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;counter-increment:c}
+.chk li::before{content:counter(c);position:absolute;left:16px;top:16px;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#FFFFFF;font-family:"Montserrat",sans-serif;font-size:14px;display:flex;align-items:center;justify-content:center}
+.chk b{display:block;font-size:16px;font-weight:850;margin-bottom:4px}
+.chk span{font-size:14.5px;color:#454545}
+
+/* 영상 */
+.yt{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none}
+.yt img{width:128px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;flex:none;background:#ddd}
+.yt b{display:block;font-size:14.5px;line-height:1.45}
+.yt small{font-size:12.5px;color:var(--muted)}
+
+/* 세 가지 질문 · 백테스트 */
+.q3{list-style:none;margin:4px 0 16px;padding:0;counter-reset:q;display:grid;gap:8px}
+.q3 li{counter-increment:q;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px 12px 52px;position:relative}
+.q3 li::before{content:counter(q);position:absolute;left:14px;top:13px;width:26px;height:26px;border-radius:50%;background:var(--gold2);color:#FFFFFF;font-family:"Montserrat",sans-serif;font-size:13px;display:flex;align-items:center;justify-content:center}
+.q3 b{display:block;font-size:15.5px;font-weight:850}
+.q3 span{font-size:13.5px;color:var(--muted)}
+.bt{background:var(--navy);border-radius:16px;padding:6px 16px;margin:4px 0 16px}
+.bt div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-top:1px solid rgba(233,233,233,.16)}
+.bt div:first-child{border-top:0}
+.bt span{color:var(--ivory);font-weight:800;font-size:15px}
+.bt span small{display:block;font-size:12px;font-weight:600;color:rgba(242,242,242,.6)}
+.bt b{color:var(--gold);font-size:16px;font-weight:850;white-space:nowrap}
+.bt div:first-child b{font-size:18px}
+
+/* 가입 유도 */
+.btn.kakao{background:#FEE500;color:#191600;gap:6px}
+.btn.kakao svg{flex:none}
+.btn.hk{margin-top:18px}
+.btn.big{margin-top:6px}
+.ft{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:6px 0 16px}
+.ft div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px}
+.ft i{font-style:normal;font-size:22px;display:block;margin-bottom:6px}
+.ft b{display:block;font-size:15px;font-weight:850;margin-bottom:4px}
+.ft span{display:block;font-size:13px;line-height:1.55;color:#454545}
+.kok{text-align:center;margin-top:10px;font-size:16px;line-height:1.5;opacity:.88;word-break:keep-all}
+.alt{text-align:center;margin-top:10px;font-size:13px;color:var(--muted)}
+.alt a{color:var(--muted)}
+.hero .hk-alt,.hero .hk-alt a{color:rgba(242,242,242,.72)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(248,248,248,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .3s ease}
+.sticky.on{transform:none}
+.sticky .in{max-width:640px;margin:0 auto;display:flex;gap:8px;align-items:center}
+.sticky .t{flex:1;min-width:0;font-size:12.5px;font-weight:700;line-height:1.35;color:var(--muted)}
+.sticky .t b{display:block;color:var(--ink);font-size:14px}
+.sticky .btn{height:46px;padding:0 16px;font-size:15px;white-space:nowrap}
+body{padding-bottom:76px}
+@media (max-width:380px){.ft{grid-template-columns:1fr}}
+
+.end{margin:40px 0 0;background:linear-gradient(170deg,var(--navy2),var(--navy));color:var(--ivory);padding:36px 0 44px}
+.end h2{color:#fff}
+.end p{color:rgba(242,242,242,.84);font-size:15.5px;margin:0 0 20px}
+.btn{display:flex;align-items:center;justify-content:center;height:54px;border-radius:14px;font-weight:850;font-size:16px;text-decoration:none;background:linear-gradient(90deg,var(--gold2),var(--gold));color:var(--navy)}
+.end small{display:block;margin-top:14px;font-size:12px;color:rgba(242,242,242,.55)}
+@media (max-width:380px){.hero h1{font-size:27px}.tbl .hd,.tbl a{grid-template-columns:1fr 48px 92px;padding:12px}}
+/* 물타기 계산기 */
+.calc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:8px 16px 16px;margin:6px 0 16px}
+.calc label{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.calc label span{flex:1;font-size:14.5px;font-weight:700;color:#454545}
+.calc input{width:110px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:inherit;font-size:16px;font-weight:800;text-align:right;padding:0 10px;color:var(--ink)}
+.calc input:focus{outline:none;border-color:var(--gold2)}
+.calc em{font-style:normal;width:34px;font-size:13px;color:var(--muted)}
+.out{margin-top:14px;background:var(--navy);border-radius:14px;padding:14px 16px;color:var(--ivory)}
+.out div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:6px 0}
+.out span{font-size:13.5px;color:rgba(242,242,242,.7)}
+.out b{font-size:17px;font-weight:850;color:#fff;white-space:nowrap}
+.out b.gd{color:var(--gold);font-size:20px}
+.out s{color:rgba(242,242,242,.45);font-size:14px;font-weight:700;margin-right:6px}
+/* 3배 감소 예시 */
+.dc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 16px;margin:6px 0 16px}
+.dc div{display:grid;grid-template-columns:96px 1fr auto;gap:8px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}
+.dc div:first-child{border-top:0}
+.dc span{font-size:13.5px;font-weight:700;color:var(--muted)}
+.dc b{font-size:15px;font-weight:800;font-variant-numeric:tabular-nums}
+.dc em{font-style:normal;font-weight:850;font-size:16px}
+/* 블라인드 순위 */
+.rk{background:var(--navy);border-radius:18px;padding:6px 16px;margin:6px 0 12px}
+.rk a{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;padding:13px 0;border-top:1px solid rgba(233,233,233,.16);text-decoration:none;color:var(--ivory)}
+.rk a:first-child{border-top:0}
+.rk .n{font-family:"Montserrat",sans-serif;color:var(--gold);font-size:16px}
+.rk .ph{display:block;height:15px;width:var(--w,64%);border-radius:5px;background:linear-gradient(90deg,rgba(255,255,255,.3),rgba(255,255,255,.12));filter:blur(.6px)}
+.rk small{display:block;font-size:12px;color:rgba(242,242,242,.6);margin-top:5px}
+.rk .r{text-align:right}
+.rk .r b{display:block;font-size:20px;font-weight:850;color:#fff}
+.rk .r b i{font-style:normal;font-size:12px;color:rgba(242,242,242,.6)}
+.rk .r span{font-size:12px;color:var(--gold)}
+.rk .lock{text-align:center;font-size:12.5px;color:rgba(242,242,242,.6);padding:12px 0;border-top:1px solid rgba(233,233,233,.16)}
+
+
+/* 계기판 (semi) */
+.hero h1 em{color:var(--gold2)}
+.lamps{display:flex;gap:8px;margin-top:22px}
+.lamps span{flex:1;height:44px;border-radius:12px;border:1px solid rgba(233,233,233,.22);background:rgba(255,255,255,.05);display:flex;align-items:center;justify-content:center;font-family:"Montserrat",sans-serif;font-size:15px;color:rgba(242,242,242,.45)}
+.lamps span.on{background:var(--gold2);border-color:var(--gold2);color:#fff;box-shadow:0 0 18px rgba(255,77,109,.45)}
+.sig{display:grid;gap:10px;margin-top:6px}
+.sg{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.sg .tp{display:flex;align-items:center;gap:10px}
+.sg .dot{width:12px;height:12px;border-radius:50%;background:#CFCFCF;flex:none}
+.sg.on .dot{background:var(--gold2);box-shadow:0 0 0 4px rgba(255,77,109,.18)}
+.sg .nm{flex:1;font-size:16px;font-weight:850}
+.sg .st{font-size:12.5px;font-weight:850;padding:3px 9px;border-radius:999px;background:#EFEFEF;color:var(--muted)}
+.sg.on .st{background:rgba(255,77,109,.12);color:var(--gold2)}
+.sg .bar{height:8px;border-radius:6px;background:#EFEFEF;margin:12px 0 8px;overflow:hidden}
+.sg .bar i{display:block;height:100%;border-radius:6px;background:#9A9A9A}
+.sg.on .bar i{background:var(--gold2)}
+.sg .vl{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;color:#454545}
+.sg .vl b{color:var(--ink)}
+.sg small{display:block;margin-top:4px;font-size:12px;color:var(--muted)}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cmp div{background:var(--navy);border-radius:16px;padding:14px 16px;color:var(--ivory)}
+.cmp small{display:block;font-size:12.5px;color:rgba(242,242,242,.6);font-weight:700}
+.cmp b{display:block;font-size:24px;font-weight:850;margin-top:2px;color:#fff}
+.cmp span{display:block;font-size:12.5px;color:rgba(242,242,242,.7);margin-top:4px}
+.tbl.et .hd,.tbl.et .rw{display:grid;grid-template-columns:1fr 86px 84px;align-items:center;gap:8px;padding:12px 16px}
+.tbl.et .rw{border-top:1px solid var(--line)}
+.tbl.et .rw b{font-size:15.5px;font-weight:850}
+.tbl.et .rw small{display:block;font-size:12px;color:var(--muted)}
+.tbl.et .rw span{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.chart{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 12px 10px;margin-top:10px}
+.chart svg{width:100%;height:140px;display:block}
+.chart .cap{font-size:12px;color:var(--muted);margin-top:6px}
+/* 큰 글씨판 (대표 11/23: 나이 드신 분이 많이 봄 — 글씨 크게, 직관적으로) */
+body{font-size:18px}
+.hero h1{font-size:36px}.hero p{font-size:19px;line-height:1.6}
+.eyebrow{font-size:15px}
+.stat small{font-size:15px}.stat b{font-size:26px}
+.lamps span{height:56px;font-size:22px}
+h2{font-size:28px}
+section p{font-size:19px;line-height:1.65}
+.note{font-size:15px}
+.sg .nm{font-size:21px}
+.sg .st{font-size:16px;padding:5px 13px}
+.sg .bar{height:12px}
+.sg .vl{font-size:18px;flex-wrap:wrap}
+.sg .vl b{font-size:20px}
+.ft i{font-size:30px}.ft b{font-size:19px}.ft span{font-size:16px}
+.alt{font-size:16px}
+.cmp small{font-size:16px}.cmp b{font-size:32px}.cmp span{font-size:16px}
+.tbl .hd{font-size:15px}
+.tbl.et .rw b{font-size:20px}.tbl.et .rw small{font-size:14px}.tbl.et .rw span{font-size:19px}
+.chart .cap{font-size:14px}
+.calc label span{font-size:18px}.calc input{height:52px;font-size:20px;width:130px}.calc em{font-size:16px}
+.out span{font-size:16px}.out b{font-size:20px}.out b.gd{font-size:24px}
+.yt b{font-size:18px}.yt small{font-size:15px}
+.btn{height:62px;font-size:20px}
+.sticky .t{font-size:15px}.sticky .t b{font-size:17px}.sticky .btn{height:54px;font-size:18px}
+.end h2{font-size:28px}.end p{font-size:19px}.end small{font-size:14px}
+@media (max-width:380px){.hero h1{font-size:31px}h2{font-size:25px}.lamps span{height:50px}.ft{grid-template-columns:1fr 1fr}}
+.chbox{display:block;margin-top:16px;padding:18px;border-radius:16px;border:1.5px solid #FEE500;background:rgba(254,229,0,.08);text-decoration:none;color:inherit}
+.chbox b{display:block;font-size:19px;font-weight:850}
+.chbox span{display:block;margin-top:6px;font-size:16px;line-height:1.55;opacity:.85}
+.chbox em{display:inline-block;margin-top:10px;font-style:normal;font-weight:850;font-size:17px;background:#FEE500;color:#0E0E0E;padding:10px 16px;border-radius:12px}
+.end .chbox{color:#F2F2F2;text-align:left}
+/* 계기판 탭: 반도체 / 금 (2026-11-24 금값 3편) */
+.tabs{display:flex;gap:8px;margin:0 0 22px}
+.tabs a{flex:1;display:flex;align-items:center;justify-content:center;height:52px;border-radius:14px;border:1px solid rgba(233,233,233,.25);color:rgba(242,242,242,.7);text-decoration:none;font-weight:850;font-size:19px}
+.tabs a.on{background:#fff;color:var(--navy);border-color:#fff}
+body.gold .semi-only{display:none}
+body:not(.gold) .gold-only{display:none}
+.gsp{background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px 16px;margin:6px 0 12px}
+.gsp div{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-top:1px solid var(--line);font-size:18px}
+.gsp div:first-child{border-top:0}
+.gsp b{font-weight:850}
+.gsp div.now{color:var(--gold2)}
+
+/* 백테스트 카드 (금 탭) */
+.btx{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:8px 0 10px}
+.btx>div{min-width:0;word-break:keep-all;background:linear-gradient(180deg,#232326,#18181a);border:1px solid rgba(233,233,233,.14);border-radius:18px;padding:14px 14px 12px;color:#F2F2F2}
+.btx b{display:block;font-size:24px;font-weight:850;color:#fff}
+.btx small{display:block;font-size:13.5px;color:rgba(242,242,242,.6);margin-bottom:8px}
+.btx span{display:block;font-size:14.5px;color:rgba(242,242,242,.75);margin-top:8px}
+.btx .d{display:flex;gap:5px;margin-top:5px;align-items:center}
+.btx .d i{width:14px;height:14px;border-radius:50%;border:2px solid rgba(242,242,242,.4)}
+.btx .d i.on{background:var(--gold2);border-color:var(--gold2);box-shadow:0 0 8px rgba(255,77,109,.6)}
+.btx .d i.na{border-style:dashed;opacity:.6}
+.btx .d em{font-style:normal;font-weight:850;font-size:17px;margin-left:6px;color:#fff}
+.btx .r{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;padding:8px 10px;border-radius:12px;background:rgba(255,77,109,.12);font-size:14px;color:rgba(242,242,242,.8)}
+.btx .r b{display:inline;font-size:22px;color:var(--gold2)}
+/* ★ 계기판 v2 (2026-11-24 대표 "영상 계기판처럼 예쁘게, 디자인 강화" — 금값 3편 화면과 같은 언어: 원형 게이지·켜지면 핑크 테두리)
+   휴대폰 세로 화면이라 영상처럼 카드 5개를 옆으로 세우면 너무 좁다 → 위(히어로)는 작은 원 5개를 가로로, 아래 상세는 '가로형 카드'를 세로로 쌓는다 */
+.lamps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:22px}
+.lamps span{height:auto!important;display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 2px 9px;border-radius:14px;border:1px solid rgba(233,233,233,.16);background:rgba(255,255,255,.04);font-family:inherit;font-size:13px!important;font-weight:800;color:rgba(242,242,242,.62);text-align:center;line-height:1.2;word-break:keep-all}
+.lamps span.on{background:rgba(255,77,109,.12);border:1.5px solid var(--gold2);color:#fff;box-shadow:0 0 18px rgba(255,77,109,.35)}
+.lamps svg{width:42px;height:42px;display:block}
+.gbadge{display:inline-flex;align-items:baseline;gap:8px;margin-top:18px;padding:9px 20px 10px;border-radius:999px;border:2px solid var(--gold2);background:rgba(255,77,109,.14);box-shadow:0 0 24px rgba(255,77,109,.3);color:#fff;font-weight:850;font-size:18px}
+.gbadge b{color:var(--gold2);font-size:30px;line-height:1;letter-spacing:-.01em}
+.sig{display:grid;gap:12px;margin-top:10px}
+.sg{position:relative;display:grid!important;grid-template-columns:104px 1fr;gap:16px;align-items:center;background:linear-gradient(180deg,#232326,#18181a)!important;border:1px solid rgba(233,233,233,.14)!important;border-radius:20px!important;padding:18px 18px 18px 14px!important;color:#F2F2F2;overflow:hidden}
+.sg.on{border:2px solid var(--gold2)!important;box-shadow:0 0 26px rgba(255,77,109,.28)}
+.sg.on::before{content:"";position:absolute;left:18px;right:18px;top:0;height:4px;border-radius:0 0 4px 4px;background:var(--gold2)}
+.sg .rg{position:relative;width:104px;height:104px}
+.sg .rg svg{width:104px;height:104px;display:block}
+.sg .rg em{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:850;font-size:19px;color:rgba(242,242,242,.55)}
+.sg.on .rg em{color:#fff}
+.sg .no2{font-family:"Montserrat",sans-serif;font-size:14px;color:rgba(242,242,242,.5);letter-spacing:.04em}
+.sg.on .no2{color:var(--gold2)}
+.sg .nm{display:block;font-size:22px!important;font-weight:850;color:#fff;margin:2px 0 6px}
+.sg .nw{display:block;font-size:24px;font-weight:850;color:#fff;font-variant-numeric:tabular-nums;line-height:1.25;word-break:keep-all}
+.sg .gl{display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(233,233,233,.12);font-size:16px;color:rgba(242,242,242,.75);word-break:keep-all}
+.sg .gl i{font-style:normal;color:var(--gold2);font-weight:850;margin-right:6px}
+@media (max-width:380px){.sg{grid-template-columns:88px 1fr;gap:12px}.sg .rg,.sg .rg svg{width:88px;height:88px}.sg .nw{font-size:21px}.lamps span{font-size:12px!important}.lamps svg{width:36px;height:36px}}
+
+/* ===== 배당 비교 ===== */
+.num{font-variant-numeric:tabular-nums}
+.crit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.crit div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.crit b{display:block;font-size:15.5px;font-weight:850}
+.crit span{font-size:14.5px;color:var(--muted)}
+.crit i{font-style:normal;font-family:"Montserrat",sans-serif;font-size:12px;color:var(--gold2)}
+.pk{display:grid;gap:10px;margin-top:8px}
+.pk a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none}
+.pk .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pk .nm{font-size:17px;font-weight:850}
+.pk .nm small{font-size:12px;font-weight:800;margin-right:6px}
+.c-JP{color:#DB4B63}.c-CN,.c-HK{color:#3D62C4}.c-KR{color:#1F8A5B}.c-US{color:#666}
+.pk .y{font-size:21px;font-weight:850;white-space:nowrap}.pk .y small{font-size:12px;color:var(--muted);font-weight:700;margin-right:5px}
+.pk .kv{display:flex;gap:14px;margin-top:6px;font-size:14.5px;color:#454545;flex-wrap:wrap}
+.pk .kv b{font-weight:850;color:var(--ink)}
+.dn{color:#3D62C4!important}
+.bars{display:flex;align-items:flex-end;gap:3px;height:44px;margin-top:10px}
+.bars i{flex:1;background:#D9D9D9;border-radius:3px 3px 0 0;min-height:2px}
+.bars i:last-child{background:var(--gold2)}
+.bars.lg{height:64px}
+.bx{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:3px}
+.flt{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 8px}
+.flt button,.tg{all:unset;box-sizing:border-box;cursor:pointer;height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:#fff;font-size:14.5px;font-weight:800;color:#454545;display:inline-flex;align-items:center}
+.flt button.on,.tg.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.ctl{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.ctl select{height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px;font:inherit;font-size:14.5px;font-weight:700}
+.dt{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.dt .hd,.dt .r{display:grid;grid-template-columns:minmax(0,1fr) 62px 66px 58px;align-items:center;gap:6px;padding:11px 14px}
+.dt .hd{background:#EFEFEF;font-size:13px;font-weight:800;color:var(--muted)}
+.dt .hd span:nth-child(n+2),.dt .r>span:nth-child(n+2){text-align:right}
+.dt .r{border-top:1px solid var(--line);cursor:pointer}
+.dt .r:active{background:#F6F6F6}
+.dt .nm b{display:block;font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dt .nm small{font-size:13px;font-weight:700}
+.dt .v{font-size:15.5px;font-weight:850}
+.dots{display:inline-flex;gap:3px;justify-content:flex-end}
+.dots i{width:9px;height:9px;border-radius:50%;background:#DADADA}
+.dots i.on{background:var(--gold2)}
+.dd{border-top:1px dashed var(--line);padding:12px 14px 16px;background:#FBFBFB}
+.dd .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:14px;margin-top:10px}
+.dd .g span{color:var(--muted)}.dd .g b{float:right;font-weight:850}
+.dd .ok4{display:grid;gap:4px;margin-top:10px;font-size:13.5px}
+.dd .ok4 div{display:flex;justify-content:space-between}
+.dd .ok4 .p{color:var(--gold2);font-weight:850}.dd .ok4 .f{color:var(--muted);font-weight:700}
+.dd .sc{margin-top:12px;font-size:13px;color:var(--muted)}
+.dd .sc button{all:unset;cursor:pointer;text-decoration:underline}
+.dd .sc p{margin:6px 0 0;font-size:13px;color:#454545;line-height:1.6}
+.dd .go{display:inline-block;margin-top:12px;font-size:14px;font-weight:850;color:var(--navy)}
+.more{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;text-align:center;padding:13px;font-size:14.5px;font-weight:800;background:#F8F8F8;border-top:1px solid var(--line)}
+.tax{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:8px}
+.tax div{display:grid;grid-template-columns:76px 1fr 84px;gap:8px;padding:11px 14px;border-top:1px solid var(--line);font-size:14.5px;align-items:center}
+.tax div:first-child{border-top:0;background:#EFEFEF;font-size:12px;font-weight:800;color:var(--muted)}
+.tax b{font-weight:850}.tax span:last-child{text-align:right;font-weight:850}
+.calc{background:var(--navy);border-radius:16px;padding:16px;margin-top:12px;color:var(--ivory)}
+.calc label{display:block;font-size:13px;font-weight:700;color:rgba(242,242,242,.7)}
+.calc .in{display:flex;align-items:center;gap:8px;margin-top:6px}
+.calc input{flex:1;min-width:0;height:48px;border-radius:12px;border:1px solid rgba(233,233,233,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:20px;font-weight:850;padding:0 14px;text-align:right}
+.calc .o{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(233,233,233,.16);font-size:15px;font-weight:700}
+.calc .o:first-of-type{margin-top:12px}
+.calc .o b{font-size:17px;font-weight:850;color:#fff}.calc .o small{font-size:12px;color:rgba(242,242,242,.6);margin-left:6px}
+.lnk{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:850;font-size:15.5px;margin-top:8px}
+.lnk small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
+
+.note{font-size:14px}.stat b{white-space:nowrap}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="wm" href="/start?utm_source=dividend"><span class="e">Value<i>Note</i></span><small>밸류노트</small></a>
+    <div class="eyebrow">한국 · 일본 · 중국 · 미국 배당주</div>
+    <h1>배당주 한눈에 비교,<br>기준 4개를 다 통과한 곳은 <em id="h-n">–</em>곳</h1>
+    <p>배당률이 높다고 좋은 배당주는 아닙니다.<br><b>배당을 깎은 적이 있는지, 이익이 늘고 있는지</b>를 같이 봅니다.</p>
+    <div class="stat">
+      <div><small>비교한 회사</small><b id="h-all">–</b></div>
+      <div><small>4개 통과</small><b class="gd" id="h-p4">–</b></div>
+      <div><small>기준일</small><b id="h-asof">–</b></div>
+    </div>
+    <a class="btn kakao hk" id="hk" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-hero" data-ev="cta-hero" data-out><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#000" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.86c.5.06 1 .1 1.51.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카카오로 가입하고 관심 회사 담아 두기</a>
+    <div class="kok">비밀번호 없이 카카오로 1초 가입 · 동의 화면에서 <b>‘동의하고 계속하기’</b>만 누르시면 됩니다</div>
+  </div>
+</header>
+
+<main class="wrap">
+<section>
+  <div class="no">01</div>
+  <h2>좋은 배당주를 고르는<br>기준 4개</h2>
+  <p>모두 누구나 확인할 수 있는 숫자입니다. 4개를 다 통과하면 점 4개가 켜집니다.</p>
+  <div class="crit">
+    <div><i>1</i><b>10년 동안 안 깎았다</b><span>배당을 한 번도 줄이지 않은 회사</span></div>
+    <div><i>2</i><b>5년 동안 늘렸다</b><span>배당이 해마다 평균 10% 이상 증가</span></div>
+    <div><i>3</i><b>배당률 3% 이상</b><span>1억 원을 넣으면 1년에 300만 원 이상</span></div>
+    <div><i>4</i><b>이익도 늘었다</b><span>버는 돈이 늘어야 배당도 이어집니다</span></div>
+  </div>
+  <div class="caveat"><b>배당률이란?</b> 지금 주가로 주식을 샀을 때 1년 동안 받는 배당의 비율입니다. 배당률 4%인 주식을 1,000만 원 사면 1년에 약 40만 원(세금 떼기 전)을 받습니다.</div>
+</section>
+
+<section>
+  <div class="no">02</div>
+  <h2>한국 투자자는 잘 모르는<br>일본·중국 배당주 7곳</h2>
+  <p>일본 106곳, 중국·홍콩 170곳 가운데 기준 4개를 통과한 회사입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
+  <div class="pk" id="pk"></div>
+  <div class="note">회사를 누르면 사업 내용과 재무를 자세히 볼 수 있습니다.</div>
+</section>
+
+<section>
+  <div class="no">03</div>
+  <h2>다른 회사도<br>같은 기준으로 비교하기</h2>
+  <div class="flt" id="flt"><button data-m="ALL" class="on">전체</button><button data-m="KR">한국</button><button data-m="JP">일본</button><button data-m="CN">중국·홍콩</button><button data-m="US">미국</button></div>
+  <div class="ctl"><button class="tg" id="tg4" type="button">기준 4개 통과만</button>
+    <select id="sort" aria-label="정렬"><option value="pass">기준 많이 통과한 순</option><option value="yld">배당률 높은 순</option><option value="g5">배당 많이 늘린 순</option><option value="keep">오래 안 깎은 순</option><option value="eps">이익 많이 늘린 순</option></select></div>
+  <div class="dt" id="dt"></div>
+  <div class="note" id="dt-note"></div>
+</section>
+
+<section>
+  <div class="no">04</div>
+  <h2>해외 배당,<br>세금은 얼마나 뗄까요?</h2>
+  <p>결론부터 말씀드리면 <b>나라가 달라도 배당 세금은 거의 같습니다.</b> 증권사가 알아서 떼고 넣어 주기 때문에 따로 신고할 일도 없습니다.</p>
+  <div class="tax">
+    <div><span>나라</span><span>세금 떼는 방식</span><span>합계</span></div>
+    <div><b>한국</b><span>한국에서 15.4%</span><span>15.4%</span></div>
+    <div><b>미국</b><span>미국에서 15%, 한국 추가 없음</span><span>15%</span></div>
+    <div><b>일본</b><span>일본에서 15.315%, 한국 추가 없음</span><span>15.3%</span></div>
+    <div><b>중국</b><span>중국에서 10% + 한국에서 4.4%</span><span>14.4%</span></div>
+    <div><b>홍콩</b><span>홍콩 0% + 한국에서 15.4%<br><small style="color:var(--muted)">중국 본토 기업 주식은 10% + 4.4%</small></span><span>15.4%</span></div>
+  </div>
+  <div class="calc">
+    <label for="amt">1년에 받는 배당 (세금 떼기 전, 만 원)</label>
+    <div class="in"><input id="amt" type="number" inputmode="numeric" value="100" min="0"><span style="font-weight:800">만 원</span></div>
+    <div id="calc-o"></div>
+  </div>
+  <ul class="chk" style="margin-top:14px">
+    <li><b>이자와 배당이 1년에 2,000만 원을 넘으면</b><span>국내외 합계가 2,000만 원을 넘으면 다른 소득과 합쳐 세금을 다시 계산합니다(금융소득종합과세). 다음 해 5월에 신고합니다.</span></li>
+    <li><b>주식을 팔아서 번 돈은 따로 계산</b><span>해외 주식을 팔아 번 돈은 1년에 250만 원까지 세금이 없고, 넘는 금액에 22%를 냅니다. 손해 본 주식과 합쳐서 계산합니다.</span></li>
+    <li><b>일본·중국 주식은 100주씩</b><span>일본과 중국 본토 주식은 보통 100주 단위로 삽니다. 주가가 3,000엔이면 한 번에 30만 엔이 필요합니다.</span></li>
+    <li><b>환율에 따라 받는 돈이 달라집니다</b><span>배당은 엔화·위안화·달러로 들어옵니다. 그 나라 돈의 가치가 오르면 원화로 바꾼 금액이 늘고, 내리면 줄어듭니다.</span></li>
+  </ul>
+  <a class="lnk" href="/?tab=fx&amp;from=dividend" data-ev="go-fx"><span>엔화가 지금 얼마나 싼지 보기<small>밸류노트 환율 화면 · 엔화가 평균으로 돌아올 때의 효과</small></span><span>›</span></a>
+  <div class="caveat">세율은 2026년 11월 기준 일반적인 경우입니다. 개인 사정에 따라 달라질 수 있으니 정확한 금액은 증권사나 세무사에게 확인하시기 바랍니다.</div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <h2>배당 기록은 해마다 바뀝니다.<br>관심 회사를 담아 두세요</h2>
+    <p>가입하시면 관심 회사의 점검 결과와 재무를 한곳에서 보실 수 있습니다.</p>
+    <a class="btn kakao big" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-end" data-ev="cta-end" data-out><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#000" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.86c.5.06 1 .1 1.51.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카카오로 가입하고 관심 회사 담아 두기</a>
+    <div class="kok">비밀번호 없이 카카오로 1초 가입 · 동의 화면에서 <b>‘동의하고 계속하기’</b>만 누르시면 됩니다</div>
+    <small>이 페이지는 공개된 배당 기록과 재무 자료를 정리한 참고 자료이며, 특정 주식의 매수·매도를 권하는 것이 아닙니다. 과거의 배당이 앞으로의 배당을 보장하지 않습니다. 배당 기록은 배당락일 기준 달력 연도 합계여서 회사가 발표하는 회계연도 기준 숫자와 조금 다를 수 있습니다.</small>
+  <div class="biz-info" style="margin-top:8px;font-size:12.5px;line-height:1.6;color:inherit;opacity:.6;word-break:keep-all">주식회사 더트러스티스 · 밸류노트(ValueNote)<br>문의 value.note.korea@gmail.com</div></div>
+</footer>
+
+<div class="sticky" id="sticky"><div class="in"><div class="t"><b>배당주 한눈에 비교</b><span>관심 회사를 담아 두세요</span></div><a class="btn kakao" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-sticky" data-ev="cta-sticky" data-out><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#000" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.86c.5.06 1 .1 1.51.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>가입하기</a></div></div>
+
+<script>
+(function(){
+var $ = function(s){ return document.querySelector(s); };
+var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+var EV_URL = 'https://msjbrwyzkiueqnzjeicm.supabase.co/rest/v1/events', once = {};
+var EV_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1zamJyd3l6a2l1ZXFuemplaWNtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4NTk0NTcsImV4cCI6MjEwNzQzNTQ1N30.RIq2MRW8bwHQUO_dPeIarujjWcYD_dXn06icr1Mpmuw';
+function sid(){ try{ var v = localStorage.getItem('vn-sid'); if(!v){ v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g,'').slice(0,32); localStorage.setItem('vn-sid', v); } return v; }catch(_){ return 'nosid'; } }
+function device(){ var u = navigator.userAgent; var os = /iPhone|iPad|iPod/.test(u) ? 'iOS' : /Android/.test(u) ? 'Android' : /Mac/.test(u) ? 'Mac' : /Windows/.test(u) ? 'Windows' : '기타'; return (/Mobi|iPhone|Android/.test(u) ? '모바일' : 'PC') + ' · ' + os; }
+var SKIP = (function(){ try{ if(localStorage.getItem('vn-staff') === '1') return true; }catch(_){} return /^(localhost|127\.|192\.168\.)/.test(location.hostname) || location.protocol === 'file:' || navigator.webdriver || /bot|crawl|spider|headless|preview|facebookexternalhit/i.test(navigator.userAgent); })();
+var REF = (function(){ var q = new URLSearchParams(location.search); var rh = ''; try{ rh = new URL(document.referrer).hostname; }catch(_){} /* 11/23 대표: 유튜브 고정 댓글로 들어온 사람 따로 집계 */ var r = q.get('utm_source') || q.get('ref') || (/youtube\.com|youtu\.be/.test(rh) ? 'youtube' : /google\./.test(rh) ? 'google' : /naver\./.test(rh) ? 'naver' : /instagram|threads/.test(rh) ? 'insta' : /kakao/.test(rh) ? 'kakao' : rh ? rh : /YouTube|com\.google\.ios\.youtube/.test(navigator.userAgent) ? 'youtube' : 'semi'); try{ if(!localStorage.getItem('vn-ref')) localStorage.setItem('vn-ref', r); }catch(_){} return r; })();
+function send(kind, path){ if(SKIP) return; try{ fetch(EV_URL, { method:'POST', keepalive:true, headers:{ 'apikey':EV_KEY, 'Authorization':'Bearer ' + EV_KEY, 'Content-Type':'application/json', 'Prefer':'return=minimal' }, body: JSON.stringify({ kind:kind, sid:sid(), path:path, ref:REF, device:device() }) }).catch(function(){}); }catch(_){} }
+function hit(k){ if(once[k]) return; once[k] = 1; send('engage', '/dividend:' + k); }
+var UA = navigator.userAgent, INAPP = /Instagram|FBAN|FBAV|Barcelona|Threads|KAKAOTALK|NAVER\(|Line\//.test(UA);
+function outUrl(href){ var u = new URL(href, location.href); u.searchParams.set('vsid', sid()); try{ var r = localStorage.getItem('vn-ref') || REF; if(r) u.searchParams.set('vref', r); }catch(_){} return u.href; }
+document.addEventListener('click', function(e){
+  var a = e.target.closest && e.target.closest('a[data-out]'); if(!a || !INAPP) return;
+  var url = outUrl(a.getAttribute('href')); e.preventDefault(); hit('go-ext');
+  if(/KAKAOTALK/.test(UA)){ location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(url); return; }
+  if(/Android/.test(UA)){ location.href = 'intent://' + url.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(url) + ';end'; return; }
+  var gone = false, onh = function(){ if(document.hidden) gone = true; }; document.addEventListener('visibilitychange', onh);
+  location.href = 'x-safari-' + url;
+  setTimeout(function(){ document.removeEventListener('visibilitychange', onh); if(!gone){ hit('go-ext-fail'); location.href = url; } }, 1500);
+}, false);
+setTimeout(function(){ if(!document.hidden) hit('t15'); }, 15000);
+/* 2026-11-26 성장 분석: 가입 버튼을 누르지 않은 방문자가 어디까지 보는지 측정 (화면 변화 없음) */
+setTimeout(function(){ if(!document.hidden) hit('t60'); }, 60000);
+addEventListener('scroll', function(){ var d = document.documentElement, r = (scrollY + innerHeight) / Math.max(1, d.scrollHeight); if(r >= .5) hit('s50'); if(r >= .9) hit('s90'); }, { passive:true });
+/* ---------- 배당 비교 ---------- */
+var sticky = $('#sticky');
+function stk(){ var h = $('#hk').getBoundingClientRect(), e = $('.end').getBoundingClientRect().top; sticky.classList.toggle('on', h.bottom < 0 && e > innerHeight * .85); }
+addEventListener('scroll', stk, { passive:true }); stk();
+document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('[data-ev]'); if(a) hit(a.getAttribute('data-ev')); });
+var CN = {KR:'한국', JP:'일본', CN:'중국', HK:'홍콩', US:'미국'};
+var PICK = ['8306-t','8725-t','8750-t','6902-t','600036-ss','000333-sz','600887-ss'];
+var D = [], ST = { m:'ALL', p4:false, sort:'pass', n:30, open:null };
+function f1(v){ return v == null ? '–' : (Math.round(v*10)/10).toFixed(1); }
+function sg(v){ return v == null ? '–' : (v > 0 ? '+' : '') + Math.round(v) + '%'; }
+function okOf(r){ return r.ok || [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0]; }
+function dots(o){ return '<span class="dots">' + o.map(function(x){ return '<i class="' + (x ? 'on' : '') + '"></i>'; }).join('') + '</span>'; }
+function bars(r, lg){ var y = r.yrs || [], mx = Math.max.apply(null, y.map(function(p){ return p[1]; }).concat([0.0001]));
+  return '<div class="bars' + (lg ? ' lg' : '') + '">' + y.map(function(p){ return '<i style="height:' + Math.max(3, p[1]/mx*100) + '%"></i>'; }).join('') + '</div><div class="bx"><span>' + (y[0] ? y[0][0] + '년' : '') + '</span><span>' + (y.length ? y[y.length-1][0] + '년' : '') + '</span></div>'; }
+function pickHtml(r){ var o = okOf(r);
+  return '<a href="/c/' + r.k + '" data-ev="pick">' +
+    '<div class="top"><span class="nm"><small class="c-' + r.m + '">' + CN[r.m] + '</small>' + esc(r.n) + '</span><span class="y num"><small>배당률</small>' + f1(r.yld) + '%</span></div>' +
+    '<div class="kv"><span>5년 배당 <b>해마다 ' + sg(r.g5) + '</b></span><span>안 깎은 햇수 <b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></span><span>주가 5년 <b class="' + (r.px5 < 0 ? 'dn' : '') + '">' + sg(r.px5) + '</b></span></div>' + bars(r) + '</a>'; }
+function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다'];
+  return '<div class="dd">' + bars(r, 1) +
+    '<div class="ok4">' + L.map(function(t, i){ return '<div><span>' + t + '</span><span class="' + (o[i] ? 'p' : 'f') + '">' + (o[i] ? '통과' : '미달') + '</span></div>'; }).join('') + '</div>' +
+    '<div class="g"><div><span>안 깎은 햇수</span><b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></div><div><span>연속 증가</span><b>' + (r.up >= 10 ? '10년 이상' : r.up + '년') + '</b></div>' +
+    '<div><span>이익 증가(연)</span><b class="' + (r.eps < 0 ? 'dn' : '') + '">' + (r.eps == null ? '자료 없음' : sg(r.eps)) + '</b></div><div><span>주가 5년</span><b class="' + (r.px5 < 0 ? 'dn' : '') + '">' + sg(r.px5) + '</b></div></div>' +
+    (r.sc != null ? '<div class="sc">참고: 밸류노트 점수 <b>' + r.sc + '</b> · <button type="button" data-sc>이 점수는 무엇인가요?</button><p hidden>회사의 체력(품질)과 주가 수준을 합쳐 0~100으로 매긴 밸류노트의 참고 점수입니다. 위의 배당 기준 4개와는 따로 계산하며, 점수가 높다고 주가가 오른다는 뜻은 아닙니다.</p></div>' : '') +
+    '<a class="go" href="/c/' + r.k + '" data-ev="row-go">' + esc(r.n) + ' 자세히 보기 →</a></div>'; }
+function list(){ var a = D.filter(function(r){ return (ST.m === 'ALL' || r.m === ST.m || (ST.m === 'CN' && r.m === 'HK')) && (!ST.p4 || r.pass === 4); });
+  var k = ST.sort; a.sort(function(x, y){ if(k === 'pass' && y.pass !== x.pass) return y.pass - x.pass; if(k === 'pass') return (y.yld||0) - (x.yld||0); return (y[k] == null ? -1e9 : y[k]) - (x[k] == null ? -1e9 : x[k]); }); return a; }
+function draw(){ var a = list(), h = '<div class="hd"><span>회사</span><span>배당률</span><span>5년 배당</span><span>기준</span></div>';
+  a.slice(0, ST.n).forEach(function(r){ h += '<div class="r" data-k="' + r.k + '"><span class="nm"><b>' + esc(r.n) + '</b><small class="c-' + r.m + '">' + CN[r.m] + '</small></span><span class="v num">' + f1(r.yld) + '%</span><span class="v num ' + (r.g5 < 0 ? 'dn' : '') + '">' + sg(r.g5) + '</span><span>' + dots(okOf(r)) + '</span></div>' + (ST.open === r.k ? detail(r) : ''); });
+  if(!a.length) h += '<div class="r" style="display:block;color:var(--muted);cursor:default">조건에 맞는 회사가 없습니다.</div>';
+  if(a.length > ST.n) h += '<button class="more" type="button" id="more">더 보기 (' + (a.length - ST.n) + '곳 남음)</button>';
+  $('#dt').innerHTML = h; $('#dt-note').textContent = '배당을 주는 회사 ' + a.length + '곳 · 5년 배당은 해마다 평균 증가율 · 점 4개는 기준 4개 통과 여부 · 회사를 누르면 10년 배당 기록이 펼쳐집니다'; }
+function calc(){ var v = Math.max(0, parseFloat($('#amt').value) || 0) * 1e4; var T = [['한국',.154],['미국',.15],['일본',.15315],['중국',.144],['홍콩',.154]];
+  $('#calc-o').innerHTML = T.map(function(t){ return '<div class="o"><span>' + t[0] + ' 주식<small>세금 ' + Math.round(v*t[1]).toLocaleString('ko-KR') + '원</small></span><b class="num">' + Math.round(v*(1-t[1])).toLocaleString('ko-KR') + '원</b></div>'; }).join(''); }
+$('#amt').addEventListener('input', function(){ calc(); hit('calc'); }); calc();
+$('#flt').addEventListener('click', function(e){ var b = e.target.closest('button'); if(!b) return; ST.m = b.getAttribute('data-m'); ST.n = 30; ST.open = null; [].forEach.call(this.children, function(c){ c.classList.toggle('on', c === b); }); draw(); hit('flt-' + ST.m); });
+$('#tg4').addEventListener('click', function(){ ST.p4 = !ST.p4; ST.n = 30; this.classList.toggle('on', ST.p4); draw(); hit('p4'); });
+$('#sort').addEventListener('change', function(){ ST.sort = this.value; ST.n = 30; draw(); hit('sort-' + ST.sort); });
+$('#dt').addEventListener('click', function(e){ if(e.target.closest('#more')){ ST.n += 30; draw(); hit('more'); return; }
+  var s = e.target.closest('[data-sc]'); if(s){ var p = s.parentNode.querySelector('p'); p.hidden = !p.hidden; hit('score-q'); return; }
+  if(e.target.closest('.dd')) return; var r = e.target.closest('.r[data-k]'); if(!r) return; var k = r.getAttribute('data-k'); ST.open = ST.open === k ? null : k; draw(); hit('row-open'); });
+fetch('/c/div-screen.json').then(function(r){ return r.json(); }).then(function(j){
+  var all = 0; Object.keys(j.c).forEach(function(k){ var r = j.c[k]; if(r.err) return; all++; r.k = k; r.pass = okOf(r).reduce(function(a, b){ return a + b; }, 0); if(r.yld > 0 && r.yld < 25 && r.ttm > 0) D.push(r); });
+  var p4 = D.filter(function(r){ return r.pass === 4; }).length;
+  $('#h-n').textContent = p4; $('#h-all').textContent = all + '곳'; $('#h-p4').textContent = p4 + '곳'; $('#h-asof').textContent = String(j.built || '').slice(5).replace('-', '/');
+  var by = {}; D.forEach(function(r){ by[r.k] = r; }); $('#pk').innerHTML = PICK.filter(function(k){ return by[k]; }).map(function(k){ return pickHtml(by[k]); }).join('');
+  draw();
+}).catch(function(){ $('#dt').innerHTML = '<div class="r" style="display:block;color:var(--muted)">자료를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</div>'; });
+
+})();
+</script>
+</body>
+</html>
