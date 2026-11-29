@@ -6414,7 +6414,8 @@ function viewGauge(){
   return `<div class="gz-wrap">
     <div class="gz-hero"><div class="gz-h1">${M.nm} 바닥 계기판</div><div class="gz-n"><b>${g.on}</b> / ${total} <small>켜짐</small></div>
       <div class="gz-lamps">${g.signals.map(x => `<span class="${x.on ? 'on' : ''}"><i></i>${esc(short(x.name))}</span>`).join('')}</div>
-      <div class="gz-meta">${s ? `${M.idx} 고점 대비 <b>${gzSg(s.dd)}</b> · ` : ''}미국 ${gzMd(g.asof)} 마감 기준 · 매일 아침 7시 갱신</div></div>
+      <div class="gz-meta">${s ? `${M.idx} 고점 대비 <b>${gzSg(s.dd)}</b> · ` : ''}미국 ${gzMd(g.asof)} 마감 기준 · 매일 아침 7시 갱신</div>
+      <button type="button" class="gz-share" data-gz-share="${k}">오늘 계기판 이미지로 저장·공유</button></div>
     ${alertOn ? '' : `<div class="gz-al"><div><b>신호가 바뀌면 바로 알려 드릴까요?</b><span>${M.nm} 계기판 신호가 켜지거나 꺼지는 날에만 보냅니다.</span></div><button type="button" class="btn primary" data-gz-alert="${k}">알림 받기</button></div>`}
     <h3 class="eyebrow" style="margin:24px 0 8px">신호 5개</h3>
     <div class="card gz-sigs">${g.signals.map(x => `<div class="gz-sig${x.on ? ' on' : ''}"><span class="gz-st">${x.on ? '켜짐' : '대기'}</span>
@@ -6423,6 +6424,39 @@ function viewGauge(){
     <p class="small muted" style="margin:18px 0 0">계기판은 과거 바닥의 공통점을 정리한 참고 자료이며, 매수·매도를 권하는 신호가 아닙니다. <a href="/semi${k === 'gold' ? '?tab=gold' : ''}" style="color:inherit;text-decoration:underline">계기판 자세한 설명</a></p>
   </div>`;
 }
+/* 2026-11-29 대표: 뜬 금융 서비스 벤치마킹(공포·탐욕 지수처럼 캡처해 퍼뜨리기 좋은 화면) → 오늘 계기판을 카드 이미지로 저장·공유 */
+function drawGaugeCard(k){
+  const M = GZ_META[k], g = S.gz[k].live, total = g.total || g.signals.length, s = k === 'gold' ? g.gold : g.sox;
+  const cv = document.createElement('canvas'); cv.width = CARD_W; cv.height = CARD_H; const ctx = cv.getContext('2d');
+  cardBase(ctx);
+  ctx.font = '800 64px "SUIT Variable", sans-serif'; ctx.fillStyle = '#FFFFFF'; ctx.fillText(M.nm + ' 바닥 계기판', 80, 310);
+  ctx.font = '500 30px "SUIT Variable", sans-serif'; ctx.fillStyle = 'rgba(238,238,238,.7)';
+  ctx.fillText(`미국 ${gzMd(g.asof)} 마감 기준${s ? ` · ${M.idx} 고점 대비 ${gzSg(s.dd)}` : ''}`, 80, 366);
+  ctx.font = '800 230px Montserrat, "SUIT Variable", sans-serif'; ctx.fillStyle = g.on >= 2 ? '#FF4D6D' : '#FFFFFF'; ctx.fillText(String(g.on), 80, 610);
+  const nw = ctx.measureText(String(g.on)).width;
+  ctx.font = '800 80px Montserrat, "SUIT Variable", sans-serif'; ctx.fillStyle = 'rgba(238,238,238,.55)'; ctx.fillText('/ ' + total, 80 + nw + 28, 610);
+  const tw = ctx.measureText('/ ' + total).width;
+  ctx.font = '700 40px "SUIT Variable", sans-serif'; ctx.fillStyle = '#EEEEEE'; ctx.fillText('켜짐', 80 + nw + 28 + tw + 24, 606);
+  let y = 730;
+  g.signals.forEach(x => {
+    ctx.fillStyle = 'rgba(233,233,233,.08)'; cardRound(ctx, 80, y - 52, CARD_W - 160, 76, 18); ctx.fill();
+    ctx.beginPath(); ctx.arc(126, y - 14, 15, 0, Math.PI * 2);
+    if(x.on){ ctx.fillStyle = '#FF4D6D'; ctx.fill(); } else { ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(238,238,238,.45)'; ctx.stroke(); }
+    ctx.font = '700 34px "SUIT Variable", sans-serif'; ctx.fillStyle = x.on ? '#FFFFFF' : 'rgba(238,238,238,.75)';
+    cardWrap(ctx, String(x.name || '').replace(/^[①-⑩]\s*/, '').replace(/\(.*?\)/g, '').trim(), 164, y - 2, CARD_W - 164 - 230, 40, 1);
+    ctx.textAlign = 'right'; ctx.font = '800 30px "SUIT Variable", sans-serif'; ctx.fillStyle = x.on ? '#FF4D6D' : 'rgba(238,238,238,.5)'; ctx.fillText(x.on ? '켜짐' : '대기', CARD_W - 112, y - 3); ctx.textAlign = 'left';
+    y += 88;
+  });
+  ctx.font = '500 24px "SUIT Variable", sans-serif'; ctx.fillStyle = 'rgba(238,238,238,.5)';
+  ctx.fillText('과거 바닥의 공통점을 정리한 참고 자료이며, 매수·매도를 권하는 신호가 아닙니다.', 80, CARD_H - 196);
+  cardFoot(ctx, `${M.nm} 바닥 신호 ${total}개를 매일 아침 확인합니다`);
+  return cv;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-gz-share]'); if(!b) return;
+  const k = b.dataset.gzShare, g = S.gz?.[k]?.live; if(!g) return;
+  shareCard(() => drawGaugeCard(k), `${GZ_META[k].nm} 바닥 계기판 ${g.on}/${g.total || g.signals.length} 켜짐 (미국 ${gzMd(g.asof)} 마감 기준)`, location.origin + '/semi' + (k === 'gold' ? '?tab=gold' : ''), 'gauge-' + k);
+});
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-gz-alert]'); if(!b) return;
   const k = b.dataset.gzAlert;
@@ -8598,7 +8632,7 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .gz-lamps span{border:1.5px solid #3a3a3a;background:#1a1a1a;border-radius:12px;padding:11px 2px 9px;text-align:center;font-size:12.5px;font-weight:700;color:#8a8a8a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gz-lamps span i{display:block;width:11px;height:11px;border-radius:6px;background:#4a4a4a;margin:0 auto 7px}
 .gz-lamps span.on{border-color:#FF4D6D;background:#2a1418;color:#fff}.gz-lamps span.on i{background:#FF4D6D;box-shadow:0 0 8px rgba(255,77,109,.8)}
-.gz-meta{font-size:13px;color:#8a8a8a;margin-top:12px;line-height:1.5}.gz-meta b{color:#fff}
+.gz-meta{font-size:13px;color:#8a8a8a;margin-top:12px;line-height:1.5}.gz-share{margin-top:14px;background:transparent;border:1px solid #5a5a5a;color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer}.gz-share:active{background:#2a2a2a}.gz-meta b{color:#fff}
 .gz-al{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-top:12px;border:1.5px solid #FF4D6D;border-radius:16px;padding:14px 16px;background:rgba(255,77,109,.06)}
 .gz-al b{display:block;font-size:15.5px;color:var(--ink)}.gz-al span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.5}
 .gz-al .btn{flex:0 0 auto;white-space:nowrap}
