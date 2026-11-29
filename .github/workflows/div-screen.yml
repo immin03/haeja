@@ -1,0 +1,32 @@
+# 배당 한눈에 비교 자료: 밸류노트 기업 목록 전체의 배당 기록을 계산해 c/div-screen.json 에 남긴다. (2026-11-29, 손으로 실행)
+name: div-screen
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency: div-screen
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /c/scores.json
+            /scripts/research/
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/research/div_screen.mjs
+      - name: 커밋
+        run: |
+          git config user.name "valuenote-bot"
+          git config user.email "bot@valuenote.co.kr"
+          git add c/div-screen.json
+          git diff --cached --quiet && exit 0
+          git commit -m "배당 비교 자료 $(TZ=Asia/Seoul date +%F) [skip ci]"
+          git pull --rebase origin main
+          git push

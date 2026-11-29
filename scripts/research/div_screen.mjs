@@ -1,0 +1,46 @@
+// 배당 한눈에 비교용 자료 (2026-11-29 대표 요청: 밸류노트에 배당주 비교 페이지 + 일본·중국 배당주 조사)
+// 밸류노트 기업 목록(c/scores.json) 전체의 배당 기록을 야후에서 받아, 해마다 준 1주당 배당과 연속 기록을 계산한다.
+// 결과: c/div-screen.json  (사용: node scripts/research/div_screen.mjs)
+// 주의: 연도는 배당락일 기준 달력 연도. 중간배당을 새로 시작한 회사는 한 해에 두 번 잡혀 증가율이 부풀 수 있다 — 소개 전 회사 공시로 다시 확인한다.
+import fs from 'node:fs';
+import path from 'node:path';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
+const S = JSON.parse(fs.readFileSync(path.join(ROOT, 'c', 'scores.json'), 'utf8'));
+const NOW = new Date(); const Y = NOW.getUTCFullYear(); const LAST = Y - 1; // 마지막으로 다 지난 해
+const sym = (k, m) => { if (m === 'US') return k.toUpperCase(); const i = k.lastIndexOf('-'); return k.slice(0, i).toUpperCase() + '.' + k.slice(i + 1).toUpperCase(); };
+async function yahoo(s) {
+  const p1 = Math.floor(Date.UTC(Y - 12, 0, 1) / 1000), p2 = Math.floor(Date.now() / 1000) + 86400;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?period1=${p1}&period2=${p2}&interval=1mo&events=div`;
+  for (let a = 0; a < 3; a++) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (valuenote)' } });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const res = (await r.json())?.chart?.result?.[0]; if (!res) throw new Error('no result');
+      const off = (res.meta?.gmtoffset ?? 0) * 1000; const day = (t) => new Date(t * 1000 + off).toISOString().slice(0, 10);
+      const q = res.indicators?.quote?.[0]?.close || []; const px = [];
+      (res.timestamp || []).forEach((t, i) => { if (typeof q[i] === 'number' && isFinite(q[i]) && q[i] > 0) px.push([day(t), q[i]]); });
+      const dv = Object.values(res.events?.dividends || {}).map((e) => [day(e.date), e.amount]).filter((e) => e[1] > 0).sort((x, y) => (x[0] < y[0] ? -1 : 1));
+      return { px, dv, cur: res.meta?.currency, last: res.meta?.regularMarketPrice };
+    } catch (e) { if (a === 2) return { err: e.message }; await new Promise((r) => setTimeout(r, 1200 * (a + 1))); }
+  }
+}
+const r2 = (x) => (x == null || !isFinite(x) ? null : Math.round(x * 100) / 100);
+function calc(d) {
+  const by = {}; for (const [dt, a] of d.dv) { const y = +dt.slice(0, 4); by[y] = (by[y] || 0) + a; }
+  const yrs = []; for (let y = LAST - 10; y <= LAST; y++) yrs.push([y, r2(by[y] || 0)]);
+  const g = (y) => by[y] || 0;
+  let keep = 0; for (let y = LAST; y > LAST - 10; y--) { if (g(y) > 0 && g(y - 1) > 0 && g(y) >= g(y - 1) * 0.97) keep++; else break; }   // 깎지 않고 이어 온 햇수
+  let up = 0; for (let y = LAST; y > LAST - 10; y--) { if (g(y - 1) > 0 && g(y) > g(y - 1) * 1.005) up++; else break; }                     // 해마다 늘린 햇수
+  let cuts = 0; for (let y = LAST; y > LAST - 10; y--) if (g(y - 1) > 0 && g(y) < g(y - 1) * 0.97) cuts++;
+  const cagr = (n) => (g(LAST) > 0 && g(LAST - n) > 0 ? (Math.pow(g(LAST) / g(LAST - n), 1 / n) - 1) * 100 : null);
+  const cut12 = new Date(Date.now() - 365 * 86400e3).toISOString().slice(0, 10);
+  const ttm = d.dv.filter((e) => e[0] > cut12).reduce((s, e) => s + e[1], 0);
+  const px = d.last || d.px.at(-1)?.[1]; const p5d = `${Y - 5}${NOW.toISOString().slice(4, 10)}`;
+  let p5 = null; for (const [dt, v] of d.px) { if (dt <= p5d) p5 = v; else break; }
+  return { px: r2(px), cur: d.cur, ttm: r2(ttm), yld: r2(px ? (ttm / px) * 100 : null), keep, up, cuts, g5: r2(cagr(5)), g10: r2(cagr(10)), px5: r2(p5 ? (px / p5 - 1) * 100 : null), yrs };
+}
+const keys = Object.keys(S.c); const out = {}; let i = 0, fail = 0;
+async function worker() { while (i < keys.length) { const k = keys[i++]; const v = S.c[k]; const s = sym(k, v[4]); const d = await yahoo(s); if (!d || d.err || !d.px?.length) { fail++; out[k] = { n: v[0], m: v[4], t: s, err: d?.err || 'no data' }; continue; } out[k] = { n: v[0], m: v[4], t: s, sc: v[1], q: v[2], ind: v[6], ...calc(d) }; await new Promise((r) => setTimeout(r, 120)); } }
+await Promise.all(Array.from({ length: 5 }, worker));
+fs.writeFileSync(path.join(ROOT, 'c', 'div-screen.json'), JSON.stringify({ built: NOW.toISOString().slice(0, 10), last: LAST, note: '배당락일 기준 달력 연도 합계 · 야후 파이낸스 · 분할 반영', c: out }));
+console.log('종목', keys.length, '실패', fail);
