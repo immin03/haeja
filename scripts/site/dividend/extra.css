@@ -1,0 +1,66 @@
+
+/* ===== 배당 비교 ===== */
+.num{font-variant-numeric:tabular-nums}
+.crit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.crit div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.crit b{display:block;font-size:15.5px;font-weight:850}
+.crit span{font-size:14.5px;color:var(--muted)}
+.crit i{font-style:normal;font-family:"Montserrat",sans-serif;font-size:12px;color:var(--gold2)}
+.pk{display:grid;gap:10px;margin-top:8px}
+.pk a{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;text-decoration:none}
+.pk .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.pk .nm{font-size:17px;font-weight:850}
+.pk .nm small{font-size:12px;font-weight:800;margin-right:6px}
+.c-JP{color:#DB4B63}.c-CN,.c-HK{color:#3D62C4}.c-KR{color:#1F8A5B}.c-US{color:#666}
+.pk .y{font-size:21px;font-weight:850;white-space:nowrap}.pk .y small{font-size:12px;color:var(--muted);font-weight:700;margin-right:5px}
+.pk .kv{display:flex;gap:14px;margin-top:6px;font-size:14.5px;color:#454545;flex-wrap:wrap}
+.pk .kv b{font-weight:850;color:var(--ink)}
+.dn{color:#3D62C4!important}
+.bars{display:flex;align-items:flex-end;gap:3px;height:44px;margin-top:10px}
+.bars i{flex:1;background:#D9D9D9;border-radius:3px 3px 0 0;min-height:2px}
+.bars i:last-child{background:var(--gold2)}
+.bars.lg{height:64px}
+.bx{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:3px}
+.flt{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 8px}
+.flt button,.tg{all:unset;box-sizing:border-box;cursor:pointer;height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:#fff;font-size:14.5px;font-weight:800;color:#454545;display:inline-flex;align-items:center}
+.flt button.on,.tg.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.ctl{display:flex;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.ctl select{height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;padding:0 10px;font:inherit;font-size:14.5px;font-weight:700}
+.dt{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.dt .hd,.dt .r{display:grid;grid-template-columns:minmax(0,1fr) 62px 66px 58px;align-items:center;gap:6px;padding:11px 14px}
+.dt .hd{background:#EFEFEF;font-size:13px;font-weight:800;color:var(--muted)}
+.dt .hd span:nth-child(n+2),.dt .r>span:nth-child(n+2){text-align:right}
+.dt .r{border-top:1px solid var(--line);cursor:pointer}
+.dt .r:active{background:#F6F6F6}
+.dt .nm b{display:block;font-size:15px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dt .nm small{font-size:13px;font-weight:700}
+.dt .v{font-size:15.5px;font-weight:850}
+.dots{display:inline-flex;gap:3px;justify-content:flex-end}
+.dots i{width:9px;height:9px;border-radius:50%;background:#DADADA}
+.dots i.on{background:var(--gold2)}
+.dd{border-top:1px dashed var(--line);padding:12px 14px 16px;background:#FBFBFB}
+.dd .g{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:14px;margin-top:10px}
+.dd .g span{color:var(--muted)}.dd .g b{float:right;font-weight:850}
+.dd .ok4{display:grid;gap:4px;margin-top:10px;font-size:13.5px}
+.dd .ok4 div{display:flex;justify-content:space-between}
+.dd .ok4 .p{color:var(--gold2);font-weight:850}.dd .ok4 .f{color:var(--muted);font-weight:700}
+.dd .sc{margin-top:12px;font-size:13px;color:var(--muted)}
+.dd .sc button{all:unset;cursor:pointer;text-decoration:underline}
+.dd .sc p{margin:6px 0 0;font-size:13px;color:#454545;line-height:1.6}
+.dd .go{display:inline-block;margin-top:12px;font-size:14px;font-weight:850;color:var(--navy)}
+.more{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;text-align:center;padding:13px;font-size:14.5px;font-weight:800;background:#F8F8F8;border-top:1px solid var(--line)}
+.tax{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:8px}
+.tax div{display:grid;grid-template-columns:76px 1fr 84px;gap:8px;padding:11px 14px;border-top:1px solid var(--line);font-size:14.5px;align-items:center}
+.tax div:first-child{border-top:0;background:#EFEFEF;font-size:12px;font-weight:800;color:var(--muted)}
+.tax b{font-weight:850}.tax span:last-child{text-align:right;font-weight:850}
+.calc{background:var(--navy);border-radius:16px;padding:16px;margin-top:12px;color:var(--ivory)}
+.calc label{display:block;font-size:13px;font-weight:700;color:rgba(242,242,242,.7)}
+.calc .in{display:flex;align-items:center;gap:8px;margin-top:6px}
+.calc input{flex:1;min-width:0;height:48px;border-radius:12px;border:1px solid rgba(233,233,233,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:20px;font-weight:850;padding:0 14px;text-align:right}
+.calc .o{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid rgba(233,233,233,.16);font-size:15px;font-weight:700}
+.calc .o:first-of-type{margin-top:12px}
+.calc .o b{font-size:17px;font-weight:850;color:#fff}.calc .o small{font-size:12px;color:rgba(242,242,242,.6);margin-left:6px}
+.lnk{display:flex;justify-content:space-between;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;font-weight:850;font-size:15.5px;margin-top:8px}
+.lnk small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
+
+.note{font-size:14px}.stat b{white-space:nowrap}
