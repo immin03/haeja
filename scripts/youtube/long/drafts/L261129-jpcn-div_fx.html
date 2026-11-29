@@ -45,7 +45,7 @@ html,body{width:1280px;height:720px;background:#000;overflow:hidden;font-family:
 .row .v{font-size:44px;font-weight:800}
 .ttl{position:absolute;font-size:38px;font-weight:800;letter-spacing:-.5px;padding-left:22px}
 .ttl:before{content:"";position:absolute;left:0;top:7px;bottom:7px;width:7px;border-radius:4px;background:#FF4D6D;box-shadow:0 0 14px rgba(255,77,109,.7)}
-</style></head><body><div id="st"><div id="in"></div><div id="dof"></div><div id="vig"></div><div id="grain"></div><div id="day"></div><div id="recon">재구성 화면</div></div>
+</style></head><body><div id="st"><div id="bgp" style="position:absolute;inset:0;overflow:hidden;display:none"><img id="bgi" style="position:absolute;left:-4%;top:-4%;width:108%;height:108%;object-fit:cover"><div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,6,9,.84) 0%,rgba(5,6,9,.6) 50%,rgba(5,6,9,.3) 100%)"></div><div style="position:absolute;inset:0;background:radial-gradient(ellipse 90% 80% at 50% 45%,transparent 45%,rgba(0,0,0,.4) 100%)"></div></div><div id="in"></div><div id="dof"></div><div id="vig"></div><div id="grain"></div><div id="day"></div><div id="recon">재구성 화면</div></div>
 <script>
 const $=id=>document.getElementById(id);
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
@@ -322,7 +322,7 @@ K.board=(p,t)=>{const R=p.rows,H=p.head,open=p.open||[],fresh=p.fresh==null?[]:[
  return h};
 
 let CLIPS={};
-function render(name,t){const p=CLIPS[name];p.id=name;$('in').innerHTML=K[p.k](p,t);
+function render(name,t){const p=CLIPS[name];p.id=name;let H_=K[p.k](p,t);if(p.bg){H_=H_.split(BGV).join('');$('bgp').style.display='block';const im_=$('bgi');const u_=LIB+p.bg;if(im_.dataset.u!==u_){im_.dataset.u=u_;im_.src=u_}im_.style.filter='brightness(.95) saturate(.9) blur(.8px)';im_.style.transform=`scale(${1+t*.006}) translateX(${-t*1.2}px)`}else{$('bgp').style.display='none'}$('in').innerHTML=H_;
   const pov=!!p.day;const vnk=['table','bars','path','tline','gauge','duo','dots','cards','shrink','vs','cal','board'].includes(p.k);const im=pov||p.recon;$('in').style.transformOrigin=vnk?'50% 0':'50% 45%';$('in').style.transform=vnk?'translateY(14px) scale(1.08)':'';$('day').style.display=pov?'flex':'none';$('recon').style.display=im?'block':'none';$('vig').style.display=im?'block':'none';$('dof').style.display=im?'block':'none';
   const gs=Math.floor(t*30);$('grain').style.backgroundPosition=`${(gs*73)%256}px ${(gs*151)%256}px`;$('grain').style.opacity=im?.085:.05;
   $('in').style.filter=im&&t<.5?`blur(${(1-eo(t/.45))*7}px) brightness(${.7+.3*eo(t/.45)})`:'';   /* 2026-11-28 대표 "내가 1인칭으로 하는 듯한 생동감": 새 화면을 볼 때 초점이 맞춰진다 */
@@ -340,5 +340,5 @@ function render(name,t){const p=CLIPS[name];p.id=name;$('in').innerHTML=K[p.k](p
   if(p.wake&&t<1.3){const o=eio(t/1.1);$('in').insertAdjacentHTML('beforeend',`<div class="abs" style="left:-20px;right:-20px;top:-20px;height:${380*(1-o)+20}px;background:#000;filter:blur(14px)"></div><div class="abs" style="left:-20px;right:-20px;bottom:-20px;height:${380*(1-o)+20}px;background:#000;filter:blur(14px)"></div>`)}
   if(pov&&p.today){$('day').innerHTML=`<i></i><span style="font-size:22px;font-weight:700;color:#ffb3c0;padding-right:10px;margin-right:6px;border-right:1px solid rgba(255,255,255,.18)">당신의 시점</span>${p.day}${p.clock?`<small>${p.clock}</small>`:''}`}else if(pov)$('day').innerHTML=`<i style="opacity:${Math.sin(t*4)>-.3?1:.3}"></i><span style="font-size:22px;font-weight:700;color:#ffb3c0;padding-right:10px;margin-right:6px;border-right:1px solid rgba(255,255,255,.18)">당신의 시점</span>${DM(t)}${p.day}${p.clock?`<small>${p.clock}</small>`:''}`}
 (()=>{const c=document.createElement('canvas');c.width=c.height=256;const x=c.getContext('2d'),d=x.createImageData(256,256);let q=12345;for(let i=0;i<d.data.length;i+=4){q=(q*1664525+1013904223)%4294967296;const v=q/4294967296*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}x.putImageData(d,0,0);$('grain').style.backgroundImage=`url(${c.toDataURL()})`})();
-window.render=render;window.setClips=c=>{CLIPS=c};
+const LIB='file:///home/claude/haeja/scripts/blog/media/lib/';window.preBg=n=>{const p=CLIPS[n];if(!p||!p.bg)return Promise.resolve(0);const im_=$('bgi');const u_=LIB+p.bg;im_.dataset.u=u_;im_.src=u_;return im_.decode().then(()=>1,()=>-1)};window.render=render;window.setClips=c=>{CLIPS=c};
 </script></body></html>

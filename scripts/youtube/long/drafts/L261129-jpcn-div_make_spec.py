@@ -139,7 +139,7 @@ sc.append(S(['il_L261111h_tokyo_contract.jpeg',
 sc.append(S(['il_L261105g_cin_omaha.jpeg',
      ph('port_cargo'),
      c('bf1', k='big', **V, pre='버크셔 해서웨이 · 2026년 3월', l1='도쿄해상 지분 2.5%', l2='약 [18억 달러]', s2=104),
-     'il_L261129j_insurance_office.png',
+     'il_L261129s_boardroom.png',
      c('bf3', k='big', **V, pre='버크셔 해서웨이가 산 회사', l1='도쿄해상', l2='MS&AD는 [아님]', s2=96)],
     ["이 업종을 고른 유명한 투자자가 있습니다. 워렌 버핏입니다.", "버크셔 해서웨이는 2019년부터 일본 5대 종합상사 주식을 사 모았습니다.",
      "버크셔 해서웨이는 올해 3월, 일본 손해보험 1위 도쿄해상 지분도 샀습니다.", "MS&AD는 도쿄해상과 같은 업종의 경쟁 회사입니다.",
@@ -148,7 +148,7 @@ sc.append(S(['il_L261105g_cin_omaha.jpeg',
 # ───────── 4장: 다이이치 라이프 · 덴소 ─────────
 d1, d2 = divs('dl', '다이이치 라이프', 15.5, 54.5, 72)
 sc.append(CH(S([c('board3', **BD, open=[0, 1], fresh=2, ft=1.0, dimOpen=1),
-     'il_L261129j_salarymen_cross.png', d1, d2, ph('yen_hands'),
+     'il_L261129j_salarymen_cross.png', d1, d2, 'il_base_won_wallet.jpeg',
      'il_L261114s_japan_office_2012.jpeg',
      c('dl4', k='big', **V, pre='다이이치 라이프 · 2026년 3월 결산', l1='약점', l2='순이익 [-5%]', s2=110)],
     ["세 번째 회사는 일본의 대형 생명보험 회사, 다이이치 라이프입니다.", "회사 이름은 올해 4월에 다이이치생명에서 다이이치 라이프로 바뀌었습니다.", "한 주에 주는 배당은 5년 전 약 16엔에서 약 55엔으로 늘었습니다.",
@@ -162,7 +162,7 @@ sc.append(S([c('board4', **BD, open=[0, 1, 2], fresh=3, ft=1.0, dimOpen=1), e1, 
      "덴소 주가는 5년 전보다 7% 낮고, 올해 순이익도 14% 줄 전망입니다."], SRC_DIV, "[4장] [R3] 덴소 — 약점이 보이는 회사"))
 
 # ───────── 5장: 일본 전망과 엔화 ─────────
-sc.append(CH(S([ph('tokyo_towers'),
+sc.append(CH(S(['il_L261129s_holders_hall.png',
      c('j23', k='big', **V, pre='일본 상장사 · 올해 배당 예상', l1='약 23조 엔', l2='우리 돈 약 [190조 원]', s2=92),
      'il_L261113a_cash_count.jpeg',
      ph('boj_building'),
@@ -184,7 +184,7 @@ sc.append(S([ph('exchange_counter'),
      "밸류노트 환율 화면에 엔화가 평균으로 돌아올 때의 계산을 정리해 두었습니다."], SRC_FX, "[5장] [R4] 엔화 환율"))
 
 # ───────── 6장: 중국 3곳 ─────────
-sc.append(CH(S([c('boardall', **BD, open=[0, 1, 2, 3], fresh=[4, 5, 6], ft=.8, gap=1.3), ph('cn_bank_hall'),
+sc.append(CH(S([c('boardall', **BD, open=[0, 1, 2, 3], fresh=[4, 5, 6], ft=.8, gap=1.3), 'il_L261113g_beijing_dusk.jpeg',
      c('cmb', k='table', title='초상은행의 약점', rows=[['버는 돈 증가', '해마다 3% 미만'], ['주가 5년', '-14%']], gap=1.6, hi=[1]),
      ph('aircon_factory'),
      c('md', k='table', title='메이디그룹 · 5년', rows=[['한 주 배당', '1.6위안 → 4.3위안'], ['주가', '+37%']], gap=1.6, hi=[0]),
@@ -237,7 +237,7 @@ fw = lambda i, **k: c('fw%d' % i, k='cards', title='앞으로 볼 3가지', item
 sc.append(CH(S([ph('laptop_night'),
      fw(0, ft=.6),
      c('fwp', k='big', **V, pre='시장이 보는 가능성 · 11월 27일', l1='일본은행 12월 금리 인상', l2='약 [75%]', s2=110),
-     'il_L261129j_bank_hall.png'],
+     'il_L261129s_dealing_room.png'],
     ["지금까지 본 숫자는 지난 5년의 기록입니다. 앞으로는 3가지를 보면 됩니다.", "첫째는 금리입니다. 일본은행의 다음 회의는 12월 17일과 18일입니다.",
      "시장은 일본은행이 이 회의에서 금리를 올릴 가능성을 75% 정도로 봅니다.", "금리가 오르는 동안에는 일본 은행과 보험사가 돈을 벌기 좋습니다."],
     '일본은행 회의 일정 · 금리 스와프 시장 2026-11-27', "[8장] 앞으로 — 금리"), "앞으로 볼 3가지"))
@@ -245,7 +245,7 @@ sc.append(S([fw(1),
      c('fwu', k='big', **V, pre='미국도 12월 금리 인상 가능성', l1='엔화 약세', l2='더 [이어질 수 있음]', s2=92),
      fw(2),
      c('view', k='big', **V, pre='밸류노트의 판단', l1='3가지 조건이 유리한 업종', l2='일본 [은행 · 보험]', s2=96),
-     'il_L261129j_boj_building.png'],
+     c('sig', k='big', **V, pre='조건이 바뀌는 신호', l1='일본은행이 인상을 멈추면', l2='계산이 [달라진다]', s2=96)],
     ["둘째는 환율입니다. 일본 금리가 오르면 엔화가 강해질 힘이 생깁니다.", "다만 미국도 12월에 금리를 올릴 가능성이 커서, 엔화 약세가 이어질 수 있습니다.",
      "셋째는 일본 회사들의 배당 확대 흐름입니다. 거래소의 요구에서 시작됐습니다.", "밸류노트는 이 3가지 조건이 일본 은행과 보험 업종에 유리하다고 봅니다.",
      "일본은행이 금리 인상을 멈추면, 이 계산은 달라집니다."], '일본은행 · 도쿄증권거래소 · 금리 스와프 시장 2026-11-27', "[8장] 앞으로 — 환율과 흐름"))
@@ -254,7 +254,7 @@ sc.append(S([fw(1),
 sc.append(CH(S([SO('pov_morning.jpeg'),
      c('duo1', k='duo', dark=1, a=['5년 전 배당', 167, '월 167만 원'], b=['지금 배당', 510, '월 510만 원'], ta=-9, tb=-9, tr=9),
      c('b4', k='big', **V, pre='5년 전 미쓰비시UFJ', l1='배당률', l2='약 [4%]', s2=110),
-     'il_base_won_wallet.jpeg'],
+     'il_L261129s_pov_evening.jpeg'],
     ["처음에 본 5억 원 이야기로 돌아가겠습니다.", "월 167만 원이 510만 원이 된 이유는 높은 배당률이 아니었습니다.",
      "5년 전 미쓰비시UFJ의 배당률은 4% 정도였습니다.", "차이를 만든 것은 해마다 늘어난 이익과, 이익을 따라 늘어난 배당이었습니다."], SRC_5, "[북엔드] [콜백] 처음의 5억 원"), "마무리"))
 sc.append(S([c('boardend', **BD, open=[0, 1, 2, 3, 4, 5, 6]),
@@ -269,6 +269,21 @@ sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:거시적", "0:거시�
            "lines": ["거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."],
            "sketch_add": [], "asof": False, "src": "", "note": "[북엔드] 끝 화면"})
 
+
+# 표·그래프 뒤에 실사 사진을 깐다 (2026-11-29 대표: 숫자·표가 많아도 사진을 배경으로 써서 딱딱하지 않게)
+J = lambda n: IL + n + ('.jpeg' if n in ('tokyo_towers', 'shanghai_river') else '.png')
+BGMAP = [(r'acct|duo0|duo1|b4', 'il_L261129s_older_hands.png'), (r'who|n681|cnt|prom|board0|boardend|weak|pg1|pg2', J('tokyo_towers')),
+         (r'cr\d|y3|kr0', 'il_base_dividend_envelope.jpeg'), (r'board1|mua|mub|mueps|why2|h1|myld|mucum', J('bank_hall')),
+         (r'board2|msa|msb|msw2', J('insurance_office')), (r'bf1|bf3', J('port_cargo')),
+         (r'board3|dla|dlb|dl4', 'il_L261114s_japan_office_2012.jpeg'), (r'board4|dna|dnb|dn3', J('parts_factory')),
+         (r'j23|boj|fw\d|fwp|fwu|view|sig', J('boj_building')), (r'yen\d', J('exchange_counter')),
+         (r'boardall|cmb', 'il_L261113g_beijing_dusk.jpeg'), (r'md', J('aircon_factory')), (r'yl', J('milk_shelf')), (r'cnr|cmp\d', J('shanghai_river')),
+         (r'fk0|wl\d', J('liquor_shelf')), (r'tx\d|net|t\d', J('tax_desk'))]
+for k, q in CL.items():
+    n = k[len(PRE):]
+    for pat, photo in BGMAP:
+        if re.fullmatch(pat, n): q['bg'] = photo; q.pop('dark', None); break
+    else: print('배경 없음:', n)
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261126-son.json', encoding='utf-8'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
 spec.update({

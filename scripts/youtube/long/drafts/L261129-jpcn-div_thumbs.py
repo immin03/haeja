@@ -8,7 +8,7 @@ sp = importlib.util.spec_from_file_location("soxl_pov_thumbs", os.path.join(HERE
 SETS = [
     dict(file="thumb_a.jpg", photo="il_L261129j_tokyo_towers.jpeg", face=(.5, .45), zoom=1.0, dark=.45, lit=1.2,
          top="미쓰비시UFJ · MS&AD · 덴소", top_hi="미쓰비시UFJ", l1=[("한국인은 모르는", "w")], l2=[("일본 배당주 ", "w"), ("4곳", "pink")]),
-    dict(file="thumb_b.jpg", photo="il_L261129j_yen_hands.png", face=(.5, .45), zoom=1.0, dark=.45, lit=1.2,
+    dict(file="thumb_b.jpg", photo="il_L261129s_older_hands.png", face=(.5, .45), zoom=1.0, dark=.45, lit=1.2,
          top="미쓰비시UFJ에 5억 원을 넣었다면", top_hi="미쓰비시UFJ", l1=[("배당 월 ", "w"), ("167만", "pink")], l2=[("5년 뒤 ", "w"), ("510만", "pink")]),
     dict(file="thumb_c.jpg", photo="il_L261129j_bank_hall.png", face=(.5, .45), zoom=1.0, dark=.45, lit=1.2,
          top="일본 배당주 · 미쓰비시UFJ", top_hi="일본 배당주", l1=[("681곳 중 ", "w"), ("7곳", "pink")], l2=[("한국은 ", "w"), ("0곳", "pink")]),
