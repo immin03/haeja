@@ -329,13 +329,14 @@ var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, fun
 var num = function(v){ return typeof v === 'number' && isFinite(v); };
 
 /* ---------- 방문 기록 (/start와 같은 events 표) ---------- */
+(function(){try{var q=new URLSearchParams(location.search),y=q.get('yv')||'',u=q.get('utm_source')||'';if(!y&&/^yt-L\d{6}/.test(u))y=u.slice(3).replace(/^L\d{6}[a-z]?-/,'');if(/^[A-Za-z0-9_-]{2,40}$/.test(y))localStorage.setItem('vn-vid',y);}catch(_){}})();
 var EV_URL = 'https://msjbrwyzkiueqnzjeicm.supabase.co/rest/v1/events', once = {}, T0 = Date.now();
 var EV_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1zamJyd3l6a2l1ZXFuemplaWNtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4NTk0NTcsImV4cCI6MjEwNzQzNTQ1N30.RIq2MRW8bwHQUO_dPeIarujjWcYD_dXn06icr1Mpmuw';
 function sid(){ try{ var v = localStorage.getItem('vn-sid'); if(!v){ v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g,'').slice(0,32); localStorage.setItem('vn-sid', v); } return v; }catch(_){ return 'nosid'; } }
 function device(){ var u = navigator.userAgent; var os = /iPhone|iPad|iPod/.test(u) ? 'iOS' : /Android/.test(u) ? 'Android' : /Mac/.test(u) ? 'Mac' : /Windows/.test(u) ? 'Windows' : '기타'; return (/Mobi|iPhone|Android/.test(u) ? '모바일' : 'PC') + ' · ' + os; }
 var SKIP = (function(){ try{ if(localStorage.getItem('vn-staff') === '1') return true; }catch(_){} return /^(localhost|127\.|192\.168\.)/.test(location.hostname) || navigator.webdriver || /bot|crawl|spider|headless|preview|facebookexternalhit/i.test(navigator.userAgent); })();
 var REF = (function(){ var q = new URLSearchParams(location.search); var r = q.get('utm_source') || q.get('ref') || 'soxl'; try{ if(!localStorage.getItem('vn-ref')) localStorage.setItem('vn-ref', r); }catch(_){} return r; })();
-function send(kind, path){ if(SKIP) return; try{ fetch(EV_URL, { method:'POST', keepalive:true, headers:{ 'apikey':EV_KEY, 'Authorization':'Bearer ' + EV_KEY, 'Content-Type':'application/json', 'Prefer':'return=minimal' }, body: JSON.stringify({ kind:kind, sid:sid(), path:path, ref:REF, device:device() }) }).catch(function(){}); }catch(_){} }
+function send(kind, path){ if(SKIP) return; try{ fetch(EV_URL, { method:'POST', keepalive:true, headers:{ 'apikey':EV_KEY, 'Authorization':'Bearer ' + EV_KEY, 'Content-Type':'application/json', 'Prefer':'return=minimal' }, body: JSON.stringify({ kind:kind, sid:sid(), path:path, ref:REF, device:device(), vid:(function(){try{return localStorage.getItem('vn-vid')||null;}catch(_){return null;}})() }) }).catch(function(){}); }catch(_){} }
 function hit(k){ if(once[k]) return; once[k] = 1; send('engage', '/soxl:' + k); }
 send('visit', '/soxl');
 /* 아래 가입 바: 첫 화면 버튼이 지나가면 띄우고, 마지막 가입 영역에서는 숨긴다 */
