@@ -22,4 +22,4 @@ desc = """로마 황제 마르쿠스 아우렐리우스가 전쟁터에서 자�
 
 #명상록 #마르쿠스아우렐리우스 #스토아철학"""
 tags = ['명상록', '마르쿠스 아우렐리우스', '냉정한 조언', '스토아 철학', '인생 조언', '인간관계', '오디오북', '철학', '잠들기 전', '명언', '황제의 일기']
-print(json.dumps({"title": "무례한 사람에게 흔들리지 마라 | 마르쿠스 아우렐리우스의 냉정한 조언", "description": desc, "tags": tags}, ensure_ascii=False, indent=1))
+print(json.dumps({"title": "마르쿠스 아우렐리우스의 냉정한 조언 | 명상록", "description": desc, "tags": tags}, ensure_ascii=False, indent=1))
