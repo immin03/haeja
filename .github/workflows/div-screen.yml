@@ -16,6 +16,7 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /c/scores.json
+            /config.js
             /scripts/research/
       - uses: actions/setup-node@v4
         with:

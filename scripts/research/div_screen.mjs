@@ -42,5 +42,15 @@ function calc(d) {
 const keys = Object.keys(S.c); const out = {}; let i = 0, fail = 0;
 async function worker() { while (i < keys.length) { const k = keys[i++]; const v = S.c[k]; const s = sym(k, v[4]); const d = await yahoo(s); if (!d || d.err || !d.px?.length) { fail++; out[k] = { n: v[0], m: v[4], t: s, err: d?.err || 'no data' }; continue; } out[k] = { n: v[0], m: v[4], t: s, sc: v[1], q: v[2], ind: v[6], ...calc(d) }; await new Promise((r) => setTimeout(r, 120)); } }
 await Promise.all(Array.from({ length: 5 }, worker));
+// 이익 증가(1주당 순이익 5년 연평균)와 자기자본이익률을 밸류노트 스크리너 자료에서 붙인다. 실패해도 배당 자료는 남긴다.
+try {
+  const cfg = fs.readFileSync(path.join(ROOT, 'config.js'), 'utf8');
+  const U = cfg.match(/SUPABASE_URL:\s*'([^']+)'/)[1], K = cfg.match(/SUPABASE_ANON_KEY:\s*'([^']+)'/)[1];
+  const docs = await (await fetch(`${U}/rest/v1/docs?collection=eq.screen&select=id,data`, { headers: { apikey: K, Authorization: 'Bearer ' + K } })).json();
+  const fin = {}; for (const d of docs) if (String(d.id).startsWith('chunk-')) for (const r of d.data?.rows || []) fin[String(r.t).toUpperCase()] = r.fin || {};
+  let hit = 0; for (const k of Object.keys(out)) { const f = fin[String(out[k].t).toUpperCase()]; if (!f) continue; hit++; out[k].eps = r2(f.epsCagr); out[k].roe = r2(f.roeAvg); }
+  console.log('이익 자료 붙임', hit);
+} catch (e) { console.log('이익 자료 실패', e.message); }
+for (const v of Object.values(out)) { if (v.err) continue; v.ok = [v.keep >= 10 ? 1 : 0, v.g5 != null && v.g5 >= 10 ? 1 : 0, v.yld != null && v.yld >= 3 ? 1 : 0, v.eps != null && v.eps > 0 ? 1 : 0]; v.pass = v.ok.reduce((x, y) => x + y, 0); }
 fs.writeFileSync(path.join(ROOT, 'c', 'div-screen.json'), JSON.stringify({ built: NOW.toISOString().slice(0, 10), last: LAST, note: '배당락일 기준 달력 연도 합계 · 야후 파이낸스 · 분할 반영', c: out }));
 console.log('종목', keys.length, '실패', fail);
