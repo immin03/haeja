@@ -1024,6 +1024,7 @@ def draw_phone(img, d, v, u, lines, V, theme):
         d.text((838 + 30 * (1 - p), y + 26), fill(s, V), font=fitF(d, fill(s, V), "ExtraBold", 46, 1720 - 838 - 36), fill=A(t["ink"], p))
 
 
+PHOTO_STILL = [False]   # 2026-11-29 대표 17:18 "사진을 줌인하지 말고 가만히 둬" — 스펙 "photo_still": true 면 사진을 움직이지 않는다
 PHOTO_LIFT = [1.0]   # 2026-11-22 대표 22:42 "사진을 너무 어둡게 하지 말고 약간 밝게" — 스펙 "photo_lift"(1.0~1.4): 어두운 곳을 끌어올리는 감마 + 밝기
 
 
@@ -1048,6 +1049,7 @@ class LazyPhoto:
     def __getitem__(self, i):
         # 2026-11-21 대표 "사진만으로 움직이니 버벅인다": 끝에서 멈칫하던 이동(1.6배 후 가장자리에 걸림)을 없애고, 부드러운 가감속으로 천천히 한 방향만
         im = self.im; t0 = i / max(1, self.n - 1); t = t0 * t0 * (3 - 2 * t0); z = (1.0 + .06 * t) if self.zin else (1.06 - .06 * t)
+        if PHOTO_STILL[0]: t = .5; z = 1.0
         w, h = W * self.kk / z, H * self.kk / z
         cx = im.width / 2 + self.dx * (im.width - w) / 2 * (t - .5) * .9; cy = im.height / 2 + self.dy * (im.height - h) / 2 * (t - .5) * .9
         l = min(max(cx - w / 2, 0), im.width - w); tp = min(max(cy - h / 2, 0), im.height - h)
@@ -2437,6 +2439,7 @@ def main():
         if _sc.get("news") and "news_scale" not in _v and any(str(c.get("lib") if isinstance(c, dict) else c).startswith("sot_") for c in (_v.get("cuts") or [])): _v["news_scale"] = 0.66
     VOICE_SPEED[0] = min(1.15, max(.95, float(spec.get("voice_speed", 1.07))))
     PHOTO_LIFT[0] = min(1.4, max(1.0, float(spec.get("photo_lift", 1.0))))
+    PHOTO_STILL[0] = bool(spec.get("photo_still"))
     preflight(spec); global DOC_OVERLAY, DOCFX; DOC_OVERLAY = spec.get("overlay") == "doc"; D2[0] = spec.get("design") == "v2"; HOOK_STYLE[0] = (spec.get("hook") or {}).get("style", "drive"); MUSIC.clear(); MUSIC.update(spec.get("music") or {}); IDENT_FX[0] = bool((spec.get("hook") or {}).get("ident_fx"))
     import docfx as DOCFX; DOCFX.set_design2(D2[0]); data = json.load(open(spec_path.replace(".json", ".data.json"), encoding="utf-8")); V = data["vars"]; CV.update(V)
     set_look(spec.get("look"))
