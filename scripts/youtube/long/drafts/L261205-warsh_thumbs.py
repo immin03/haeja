@@ -11,11 +11,11 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [
-    dict(file="thumb_a.jpg", photo="ws_thumb_trump_warsh.png", face=(.53, .30), zoom=1.05, fx=.5, side="right",
-         top="트럼프가 뽑은 연준 의장", l1=[("내가 뽑았는데", "w")], l2=[("금리를 올린다", "pink")]),
-    dict(file="thumb_b.jpg", photo="ws_thumb_warsh_smile.png", face=(.47, .36), zoom=1.45, fx=.5, side="right",
-         top="연준 의장 케빈 워시", l1=[("트럼프를", "w")], l2=[("배신했나?", "pink")]),
+SETS = [   # 2026-11-29 23:12 대표 "트럼프가 뽑은 케빈이 그리고 있는 큰 그림 — 음모론 쪽으로"
+    dict(file="thumb_a.jpg", photo="ws_thumb_warsh_smile.png", face=(.47, .36), zoom=1.45, fx=.5, fpos=.80, side="right",
+         top="연준 의장 케빈 워시", l1=[("트럼프가 뽑은 남자의", "w")], l2=[("진짜 큰 그림", "pink")]),
+    dict(file="thumb_b.jpg", photo="ws_thumb_trump_warsh.png", face=(.53, .30), zoom=1.05, fx=.5, side="right",
+         top="트럼프도 몰랐다", l1=[("케빈 워시가", "w")], l2=[("그리는 큰 그림", "pink")]),
     dict(file="thumb_c.jpg", photo="ws_thumb_trump_warsh.png", face=(.53, .30), zoom=1.05, fx=.5, side="right",
          top="트럼프가 대놓고 한 말", l1=[("“올리겠다 했으면", "w")], l2=[("안 뽑았다”", "pink")]),
 ]
