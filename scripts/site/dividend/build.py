@@ -21,7 +21,7 @@ head='''<!doctype html>
 <meta name="description" content="배당률만 보면 놓치는 것을 같이 봅니다. 10년 무삭감, 5년 배당 증가, 배당률, 이익 증가 4개 기준으로 한국·일본·중국·미국 배당주를 한 화면에서 비교하고, 해외 배당 세금까지 계산합니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="밸류노트 ValueNote">
-<meta property="og:title" content="배당주 한눈에 비교 — 기준 4개를 통과한 회사는 몇 곳일까">
+<meta property="og:title" content="배당주 한눈에 비교 — 기준 5개를 모두 통과한 S등급 회사는 몇 개일까">
 <meta property="og:description" content="한국·일본·중국·미국 배당주의 10년 배당 기록과 이익을 같은 기준으로 비교합니다. 해외 배당 세금 계산 포함.">
 <meta property="og:image" content="https://www.valuenote.co.kr/og.png">
 <meta property="og:url" content="https://www.valuenote.co.kr/dividend">
