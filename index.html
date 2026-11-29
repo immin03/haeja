@@ -6327,6 +6327,20 @@ function gzLoad(k){
   });
 }
 /* 이 계기판 알림이 켜져 있는가: 계기판 알림 종류(semi/gold)가 켜져 있고, 받을 곳(카톡 채널 또는 이 기기 알림)이 있을 때 */
+/* 2026-11-29 대표: 앱 알림을 최대한 켜게, 과하지 않게 → 카톡 채널만 고른 회원에게 계기판 화면에서 한 줄로만 권한다.
+   버튼 한 번으로 켤 수 있는 기기(꺼짐 상태)에만 보이고, ×를 누르면 다시 안 보인다. 팝업은 띄우지 않는다. */
+function gzPushAsk(){
+  try{ if(localStorage.getItem('vn-gz-push-x')) return false; }catch(_){}
+  return !!S.pushChecked && pushState === 'off' && !(typeof inApp === 'function' && inApp());
+}
+document.addEventListener('click', async e => {
+  const b = e.target.closest('[data-gz-push]'); if(!b) return;
+  if(b.dataset.gzPush === 'x'){ try{ localStorage.setItem('vn-gz-push-x', String(Date.now())); }catch(_){} store.track('view', 'gz-push-x'); render(); return; }
+  store.track('view', 'gz-push'); b.disabled = true;
+  try{ await enablePush(); }catch(_){}
+  if(pushState === 'on') toastMsg('이 기기 알림을 켰어요.');
+  render();
+});
 function gzAlertOn(k){ const P = pushPrefs(); return !!P[k] && (!!P.ch || pushGuess() === 'on'); }
 const gzMd = d => { const p = String(d || '').split('-'); return p.length === 3 ? `${+p[1]}월 ${+p[2]}일` : ''; };
 const gzSg = v => (v > 0 ? '+' : '') + (Math.round(v * 10) / 10) + '%';
@@ -6417,6 +6431,7 @@ function viewGauge(){
       <div class="gz-meta">${s ? `${M.idx} 고점 대비 <b>${gzSg(s.dd)}</b> · ` : ''}미국 ${gzMd(g.asof)} 마감 기준 · 매일 아침 7시 갱신</div>
       <button type="button" class="gz-share" data-gz-share="${k}">오늘 계기판 이미지로 저장·공유</button></div>
     ${alertOn ? '' : `<div class="gz-al"><div><b>신호가 바뀌면 바로 알려 드릴까요?</b><span>${M.nm} 계기판 신호가 켜지거나 꺼지는 날에만 보냅니다.</span></div><button type="button" class="btn primary" data-gz-alert="${k}">알림 받기</button></div>`}
+    ${alertOn && gzPushAsk() ? `<div class="gz-pu"><span>이 기기 알림도 켜 두면 관심 기업 소식까지 바로 받아요.</span><button type="button" class="btn" data-gz-push="on">켜기</button><button type="button" class="gz-pu-x" data-gz-push="x" aria-label="닫기">×</button></div>` : ''}
     <h3 class="eyebrow" style="margin:24px 0 8px">신호 5개</h3>
     <div class="card gz-sigs">${g.signals.map(x => `<div class="gz-sig${x.on ? ' on' : ''}"><span class="gz-st">${x.on ? '켜짐' : '대기'}</span>
       <div><b>${esc(String(x.name).replace(/^[①-⑩]\s*/, ''))}</b><span class="small">지금 ${esc(x.now || '')}</span><span class="small muted">기준 ${esc(x.target || '')}</span></div></div>`).join('')}</div>
@@ -8633,6 +8648,7 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .gz-lamps span i{display:block;width:11px;height:11px;border-radius:6px;background:#4a4a4a;margin:0 auto 7px}
 .gz-lamps span.on{border-color:#FF4D6D;background:#2a1418;color:#fff}.gz-lamps span.on i{background:#FF4D6D;box-shadow:0 0 8px rgba(255,77,109,.8)}
 .gz-meta{font-size:13px;color:#8a8a8a;margin-top:12px;line-height:1.5}.gz-share{margin-top:14px;background:transparent;border:1px solid #5a5a5a;color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer}.gz-share:active{background:#2a2a2a}.gz-meta b{color:#fff}
+.gz-pu{display:flex;align-items:center;gap:10px;margin-top:12px;border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.45;word-break:keep-all}.gz-pu span{flex:1}.gz-pu .btn{font-size:14px;padding:6px 14px;white-space:nowrap}.gz-pu-x{background:none;border:0;color:inherit;opacity:.55;font-size:20px;line-height:1;padding:4px 6px;cursor:pointer}
 .gz-al{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-top:12px;border:1.5px solid #FF4D6D;border-radius:16px;padding:14px 16px;background:rgba(255,77,109,.06)}
 .gz-al b{display:block;font-size:15.5px;color:var(--ink)}.gz-al span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.5}
 .gz-al .btn{flex:0 0 auto;white-space:nowrap}
