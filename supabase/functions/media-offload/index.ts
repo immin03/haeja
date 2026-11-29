@@ -15,9 +15,10 @@ const KEY = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 const sb = createClient(URL_, KEY);
 const REPO = 'immin03/haeja';
 const RAW = `https://raw.githubusercontent.com/${REPO}/main/`;
-const OK_PATH = /^(social\/reels\/[A-Za-z0-9_-]+\/reel\.mp4|docs\/emperor\/ep\/[A-Za-z0-9_.-]+\.mp4|social\/side\/gen\/[A-Za-z0-9_.-]+\.mp4)$/;
+const OK_PATH = /^(social\/reels\/[A-Za-z0-9_-]+\/reel\.mp4|docs\/emperor\/(ep|en)\/[A-Za-z0-9_.-]+\.mp4|social\/side\/gen\/[A-Za-z0-9_.-]+\.mp4)$/;
 const MIRROR_PATH = /^(docs\/emperor\/ep\/[A-Za-z0-9_.-]+\.mp4|social\/side\/gen\/[A-Za-z0-9_.-]+\.mp4)$/;
 const EMPEROR_CLIP = /^social\/side\/gen\/(ed|edv|ev\d*|libv)[_0-9]/;
+const EMPEROR_FILE = /^docs\/emperor\/(ep|en)\/([A-Za-z0-9_.-]+?)_(reels|shorts)(_ig)?\.mp4$/;
 const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { 'content-type': 'application/json' } });
 
 async function storedSize(path: string): Promise<number | null> {
@@ -40,18 +41,38 @@ async function copy(path: string): Promise<void> {
   if (!up.ok) throw new Error(`업로드 ${up.status} ${(await up.text()).slice(0, 120)}`);
 }
 
+// 2026-11-29: 황제 영상은 한 편에 파일이 여러 개(_reels · _reels_ig · _shorts · 옛 수정본)인데 게시 기록(ed_posts.video_path)에는 하나만 적혀
+// 나머지가 전부 '게시 기록 없음'으로 남아 저장소가 계속 불어났다. 편 이름 앞부분으로 기록을 찾는다. 영어 쇼츠(en)는 유튜브 업로드 뒤 3일 지나면 정리(기준 영상 en05b 보관).
+async function busyEmperor(path: string): Promise<string | null> {
+  if (path === 'docs/emperor/en/en05b_reels.mp4') return '영어 기준 영상 — 보관';
+  const m = path.match(EMPEROR_FILE);
+  if (!m) return '황제 게시 기록 없음 — 보관';
+  const since = new Date(Date.now() - 3 * 864e5).toISOString();
+  const { data, error } = await sb.from('ed_posts').select('id,ig_status,tt_status,yt_video_id,scheduled_at')
+    .like('video_path', `/docs/emperor/${m[1]}/${m[2]}%`);
+  if (error) return 'DB 조회 실패';
+  if (!(data ?? []).length) return '황제 게시 기록 없음 — 보관';
+  for (const r of data ?? []) {
+    if (r.ig_status === 'pending' || r.ig_status === 'processing') return `황제 ${r.id} 게시 전`;
+    if (r.tt_status === 'pending') return `황제 ${r.id} 틱톡 대기`;
+    if (!r.yt_video_id) return `황제 ${r.id} 유튜브 업로드 전`;
+    if (r.scheduled_at > since) return `황제 ${r.id} 3일 안`;
+  }
+  return null;
+}
+
 // 아직 쓰일 수 있는 영상인지 (게시 전·검수 중·3일 안·기록 없는 황제 영상·황제 클립 라이브러리)
 async function busy(path: string): Promise<string | null> {
   if (EMPEROR_CLIP.test(path)) return '황제 클립 라이브러리 — 보관';
   if (path.startsWith('social/side/gen/')) return null;   // 생성 클립: 게시 기록과 무관 (최근 7일·기록 파일 조건은 워크플로가 본다)
+  if (path.startsWith('docs/emperor/')) return await busyEmperor(path);
   const p = '/' + path;
   const since = new Date(Date.now() - 3 * 864e5).toISOString();
-  const [a, b, c] = await Promise.all([
+  const [a, b] = await Promise.all([
     sb.from('social_posts').select('id,ig_status,scheduled_at').eq('video', p),
     sb.from('youtube_posts').select('id,status,scheduled_at').eq('video_url', p),
-    sb.from('ed_posts').select('id,ig_status,scheduled_at').eq('video_path', p),
   ]);
-  if (a.error || b.error || c.error) return 'DB 조회 실패';
+  if (a.error || b.error) return 'DB 조회 실패';
   for (const r of a.data ?? []) {
     if (r.ig_status === 'pending' || r.ig_status === 'processing') return `릴스 ${r.id} 게시 전`;
     if (r.scheduled_at > since) return `릴스 ${r.id} 3일 안`;
@@ -60,11 +81,6 @@ async function busy(path: string): Promise<string | null> {
     if (!['uploaded', 'hold', 'stale', 'deleted'].includes(r.status)) return `유튜브 ${r.id} ${r.status}`;
     if (r.scheduled_at > since) return `유튜브 ${r.id} 3일 안`;
   }
-  for (const r of c.data ?? []) {
-    if (r.ig_status === 'pending' || r.ig_status === 'processing') return `황제 ${r.id} 게시 전`;
-    if (r.scheduled_at > since) return `황제 ${r.id} 3일 안`;
-  }
-  if (path.startsWith('docs/emperor/') && !(c.data ?? []).length) return '황제 게시 기록 없음 — 보관';
   return null;
 }
 

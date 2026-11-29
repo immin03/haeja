@@ -37,8 +37,16 @@ jobs:
           python3 - <<'PY'
           import json, os, re, subprocess, urllib.request, datetime as dt
           repo = os.environ['GITHUB_REPOSITORY']; mx = int(os.environ['MAX'])
-          tree = json.loads(subprocess.check_output(['gh', 'api', f'repos/{repo}/git/trees/HEAD?recursive=1']))['tree']
-          pat = re.compile(r'^(social/reels/([A-Za-z0-9_-]+)/reel\.mp4|docs/emperor/ep/[A-Za-z0-9_.-]+\.mp4|social/side/gen/([A-Za-z0-9_.-]+)\.mp4)$')
+          # 2026-11-29: 전체 목록 요청이 가끔 실패해 정리가 며칠씩 건너뛰어졌다 → 5번까지 다시 시도
+          import time
+          tree = None
+          for attempt in range(5):
+              try:
+                  tree = json.loads(subprocess.check_output(['gh', 'api', f'repos/{repo}/git/trees/HEAD?recursive=1']))['tree']; break
+              except Exception as ex:
+                  print('  목록 실패, 다시 시도', attempt + 1, ex); time.sleep(20 * (attempt + 1))
+          if tree is None: raise SystemExit('저장소 목록을 읽지 못함')
+          pat = re.compile(r'^(social/reels/([A-Za-z0-9_-]+)/reel\.mp4|docs/emperor/(?:ep|en)/[A-Za-z0-9_.-]+\.mp4|social/side/gen/([A-Za-z0-9_.-]+)\.mp4)$')   # 2026-11-29: 영어 쇼츠(en)도 유튜브 업로드 뒤 3일 지나면 정리 (판단은 함수가 함)
           paths = {e['path'] for e in tree}
           recent = set(open('/tmp/recent.txt').read().split()) if os.path.exists('/tmp/recent.txt') else set()
           # 황제 클립 라이브러리: CLIPS.json·황제 스크립트가 쓰는 클립과 ed·edv·ev·libv 이름은 새벽 제작 세션이 저장소에서 직접 읽으므로 옮기지 않는다
