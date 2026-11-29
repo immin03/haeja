@@ -163,7 +163,7 @@ def spec():
            for j, f in enumerate(["sad_3.mp3", "cinematic_0.mp3", "sad_1.mp3", "cinematic_5.mp3"])]
     S = {"root": "../../..", "gen_dir": "social/side/gen", "sfx_dir": "social/side/ed_long/sfx", "music_dir": "social/side/ed_long/music", "out_dir": "_long",
          "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,aecho=0.9:0.35:35|70:0.09|0.04,", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 0.85},
-         "cap_scale": 1.3, "corner_logo": "scripts/side/ed_long/corner_logo.png", "read": {"blur": 16, "dim": 0.62, "size": 60, "width": 1480},
+         "cap_scale": 1.3, "corner_logo": "scripts/side/ed_long/corner_logo.png", "read": {"blur": 16, "dim": 0.62, "size": 68, "width": 1540},
          "id": "edl_lf02", "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
          "monologue_voices": ["m_x1"], "music": mus, "shots": shots, "cast_voices": []}
     json.dump(S, open(os.path.join(HERE, "spec_lf02.json"), "w"), ensure_ascii=False, indent=1)
