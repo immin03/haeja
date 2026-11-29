@@ -500,6 +500,7 @@ var MK = {KR:'한국', US:'미국', JP:'일본', HK:'홍콩', CN:'중국'};
 var jo = function(w, a, b){ var c = String(w).charCodeAt(String(w).length - 1); if(c < 0xAC00 || c > 0xD7A3) return w + b; return w + ((c - 0xAC00) % 28 ? a : b); };
 
 /* ---------- 방문 기록: 앱과 같은 방문자 번호(vn-sid)·유입 경로(vn-ref)를 써서 소개 → 앱 → 가입을 이어서 본다 ---------- */
+(function(){try{var q=new URLSearchParams(location.search),y=q.get('yv')||'',u=q.get('utm_source')||'';if(!y&&/^yt-L\d{6}/.test(u))y=u.slice(3).replace(/^L\d{6}[a-z]?-/,'');if(/^[A-Za-z0-9_-]{2,40}$/.test(y))localStorage.setItem('vn-vid',y);}catch(_){}})();
 var EV_URL = 'https://msjbrwyzkiueqnzjeicm.supabase.co/rest/v1/events', once = {}, T0 = Date.now();
 var EV_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1zamJyd3l6a2l1ZXFuemplaWNtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4NTk0NTcsImV4cCI6MjEwNzQzNTQ1N30.RIq2MRW8bwHQUO_dPeIarujjWcYD_dXn06icr1Mpmuw'; /* 공개 키(anon): 방문 기록 추가만 가능 */
 function sid(){ try{ var v = localStorage.getItem('vn-sid'); if(!v){ v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g,'').slice(0,32); localStorage.setItem('vn-sid', v); } return v; }catch(_){ return 'nosid'; } }
@@ -520,7 +521,7 @@ var REF = refOf(), SKIP = skip();
 try{ if(/youtube/i.test(REF || '')){ var _eb = document.getElementById('eb'); if(_eb) _eb.textContent = '유튜브 밸류노트에서 오셨군요 · 영상 속 계산을 내 종목으로'; } }catch(_){}
 function send(kind, path){
   if(SKIP) return;
-  var row = { kind: kind, sid: sid(), path: path.slice(0, 200), ref: (kind === 'visit' ? REF : (function(){ try{ return localStorage.getItem('vn-ref') || REF; }catch(_){ return REF; } })()).slice(0, 300), device: device() };
+  var row = { kind: kind, sid: sid(), path: path.slice(0, 200), ref: (kind === 'visit' ? REF : (function(){ try{ return localStorage.getItem('vn-ref') || REF; }catch(_){ return REF; } })()).slice(0, 300), device: device(), vid: (function(){try{return localStorage.getItem('vn-vid')||null;}catch(_){return null;}})() };
   /* 페이지를 여는 순간 바로 저장한다. 예전에는 Supabase 라이브러리가 다 받아진 뒤에야 저장해서, 그 전에 나간 사람은 집계되지 않았다 */
   try{ fetch(EV_URL, { method: 'POST', keepalive: true, headers: { 'apikey': EV_KEY, 'Authorization': 'Bearer ' + EV_KEY, 'Content-Type': 'application/json', 'Prefer': 'return=minimal' }, body: JSON.stringify(row) }).catch(function(){}); }catch(_){}
 }

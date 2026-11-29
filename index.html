@@ -32,7 +32,7 @@
 <script>window.supabase||document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"><\/script>')</script>
 <script src="config.js"></script>
 <script>/* 소개 페이지에서 크롬·Safari로 넘어오면 같은 방문자로 이어서 센다 (?vsid=…&vref=…) */
-(function(){try{var p=new URLSearchParams(location.search),v=p.get('vsid'),r=p.get('vref');if(v&&/^[0-9a-z]{8,40}$/i.test(v))localStorage.setItem('vn-sid',v);if(r&&!localStorage.getItem('vn-ref'))localStorage.setItem('vn-ref',r.slice(0,100));if(v||r){p.delete('vsid');p.delete('vref');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:'')+location.hash);}}catch(e){}})();</script>
+/* 영상별 가입 추적 (2026-11-29): 링크의 ?yv=<영상 번호>를 기억해 방문·가입 기록에 남긴다 */(function(){try{var q=new URLSearchParams(location.search),y=q.get('yv')||'',u=q.get('utm_source')||'';if(!y&&/^yt-L\d{6}/.test(u))y=u.slice(3).replace(/^L\d{6}[a-z]?-/,'');if(/^[A-Za-z0-9_-]{2,40}$/.test(y))localStorage.setItem('vn-vid',y);}catch(_){}})();(function(){try{var p=new URLSearchParams(location.search),v=p.get('vsid'),r=p.get('vref');if(v&&/^[0-9a-z]{8,40}$/i.test(v))localStorage.setItem('vn-sid',v);if(r&&!localStorage.getItem('vn-ref'))localStorage.setItem('vn-ref',r.slice(0,100));if(v||r){p.delete('vsid');p.delete('vref');history.replaceState(null,'',location.pathname+(p.toString()?'?'+p:'')+location.hash);}}catch(e){}})();</script>
 <script>/* 처음 들어온 비회원은 소개 페이지(/start)부터. 로그인 기록·이전 방문 기록이 있거나, 특정 화면 링크·홈 화면 앱·로봇이면 그대로 앱 */
 (function(){try{var q=location.search,u=navigator.userAgent;if(!/^\/(index\.html)?$/.test(location.pathname)||location.hash)return;
 if(/[?&](login|signup|tab|co|test|import|staff|from|nostart|kakao)\b/.test(q))return;
@@ -1104,7 +1104,7 @@ const store = (() => {
         let ref = q.get('utm_source') || q.get('ref') || app || refHost();
         if(/kakao\.com$/.test(ref)) ref = '';
         try{ if(ref && !localStorage.getItem('vn-ref')) localStorage.setItem('vn-ref', ref); if(kind !== 'visit') ref = localStorage.getItem('vn-ref') || ref; }catch(_){}
-        await sb.from('events').insert({ kind, sid: sid(), path: (page ? '/' + page : location.pathname).slice(0, 200), ref: ref.slice(0, 300), device: device() }); }catch(_){}
+        await sb.from('events').insert({ kind, sid: sid(), path: (page ? '/' + page : location.pathname).slice(0, 200), ref: ref.slice(0, 300), device: device(), vid: (function(){try{return localStorage.getItem('vn-vid')||null;}catch(_){return null;}})() }); }catch(_){}
     },
     /* 소개 페이지(/start)에서 버튼으로 넘어오면 이미 방문으로 셌으므로 '소개→앱' 이동으로만 남긴다 */
     entry(){ try{ const u = new URLSearchParams(location.search); if(u.get('from') === 'start'){ u.delete('from'); history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u.toString().replace(/=(&|$)/g, '$1') : '') + location.hash); return ['view', 'start-enter']; } }catch(_){} return ['visit']; },

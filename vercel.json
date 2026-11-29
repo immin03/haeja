@@ -62,6 +62,41 @@
   ],
   "redirects": [
     {
+      "source": "/yt/:v",
+      "destination": "/start?utm_source=youtube&yv=:v",
+      "permanent": false
+    },
+    {
+      "source": "/semi/:v",
+      "destination": "/semi?yv=:v",
+      "permanent": false
+    },
+    {
+      "source": "/gold/:v",
+      "destination": "/gold?yv=:v",
+      "permanent": false
+    },
+    {
+      "source": "/dividend/:v",
+      "destination": "/dividend?yv=:v",
+      "permanent": false
+    },
+    {
+      "source": "/lev/:v",
+      "destination": "/lev?yv=:v",
+      "permanent": false
+    },
+    {
+      "source": "/soxl/:v",
+      "destination": "/lev?p=soxl&yv=:v",
+      "permanent": false
+    },
+    {
+      "source": "/rate/:v",
+      "destination": "/?tab=rates&utm_source=yt-rate&yv=:v",
+      "permanent": false
+    },
+    {
       "source": "/rate",
       "destination": "/?tab=rates&utm_source=yt-rate",
       "permanent": false

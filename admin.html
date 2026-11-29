@@ -1213,7 +1213,7 @@ const surveyDone = u => !!(u.style || u.size || (u.expect||[]).length || (u.goal
 const CRM = { data: undefined, err: '', f: 'all', k: '', sort: 'recent', sel: new Set(), open: null, det: {}, busy: false };
 async function crmLoad(force){
   if(CRM.busy) return; if(CRM.data !== undefined && !force) return;
-  CRM.busy = true; const [{ data, error }, ins] = await Promise.all([sb.rpc('admin_crm'), sb.rpc('admin_crm_insights')]); CRM.busy = false;
+  CRM.busy = true; const [{ data, error }, ins, vsg] = await Promise.all([sb.rpc('admin_crm'), sb.rpc('admin_crm_insights'), sb.rpc('admin_video_signups')]); CRM.busy = false; CRM.vids = vsg.error ? [] : (vsg.data || []);
   CRM.err = error ? error.message : ''; CRM.data = error ? null : data;
   /* (2026-11-25) 회원 분석 보강: 의견·가입 주차별 재방문·뉴스레터 — 회원 행에 붙여 둔다 */
   CRM.ins = ins.error ? { error: ins.error.message, feedback: [], cohorts: [], newsletter: [] } : (ins.data || {});
@@ -1362,6 +1362,8 @@ function crmInsights(L){
     <div class="card"><div class="chart-t"><b style="color:var(--ink)">만족도</b><span>최근 30일 ${n0(F30.length)}명 응답 · 3번째 방문일에 팝업으로 묻습니다</span></div>
       <div style="display:flex;gap:16px;align-items:center"><div style="font-size:34px;font-weight:800;min-width:70px">${avg}<span class="muted" style="font-size:14px"> / 5</span></div><div style="flex:1">${dist}</div></div></div>
   </div>
+  <div class="card" style="margin-top:12px"><div class="chart-t"><b style="color:var(--ink)">영상별 가입</b><span>영상 설명·고정 댓글의 밸류노트 링크(예: valuenote.co.kr/yt/son)로 들어온 방문자와 가입 · 2026-11-29부터 집계</span></div>
+    ${(CRM.vids || []).length ? `<table class="ct"><thead><tr><th>영상</th><th class="r">조회수</th><th class="r">방문자</th><th class="r">가입</th><th class="r">방문→가입</th><th class="r">조회 1만당 가입</th></tr></thead><tbody>${CRM.vids.map(v => `<tr><td>${v.youtube_id ? `<a href="https://www.youtube.com/watch?v=${esc(v.youtube_id)}" target="_blank" rel="noopener">${esc(v.title || v.vid)}</a>` : esc(v.title || v.vid)}</td><td class="r">${v.views ? n0(v.views) : '–'}</td><td class="r">${n0(v.visitors)}</td><td class="r"><b>${n0(v.signups)}</b></td><td class="r">${pct(v.signups, v.visitors)}</td><td class="r">${v.views ? (v.signups / v.views * 1e4).toFixed(1) : '–'}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">아직 영상 표시가 붙은 링크로 들어온 기록이 없습니다. 새로 올리는 영상부터 링크 끝에 영상 이름이 붙습니다.</div>'}</div>
   <h2>회원 의견 <span class="muted sm" style="font-weight:500">답을 쓰고 상태를 누르면 그 회원 알림함(중요)과 휴대폰으로 갑니다</span></h2>
   <div class="card" id="fblist">${F.length ? (open.length ? open : F.slice(0, 5)).map(fbCard).join('') + (open.length && F.length > open.length ? `<div class="note">처리한 의견 ${n0(F.length - open.length)}건은 회원을 누르면 볼 수 있습니다.</div>` : '') : '<div class="empty">아직 들어온 의견이 없습니다. 3번째 방문한 회원에게 만족도 팝업이 뜹니다.</div>'}</div>`;
 }
