@@ -355,6 +355,10 @@ body:not(.gold) .gold-only{display:none}
 .lnk small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
 
 .note{font-size:14px}.stat b{white-space:nowrap}
+
+.gr{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:#E6E6E6;color:#777;font-style:normal;font-family:"Montserrat",sans-serif;font-size:14px;font-weight:800;vertical-align:1px}
+.gr-S{background:var(--gold2);color:#FFFFFF}.gr-A{background:var(--navy);color:#FFFFFF}.gr-B{background:#BDBDBD;color:#FFFFFF}
+.pk .nm .gr{margin-right:8px}.grl{font-size:14.5px;font-weight:800;margin-bottom:10px}.grl .gr{margin-right:6px}
 </style>
 </head>
 <body>
@@ -362,11 +366,11 @@ body:not(.gold) .gold-only{display:none}
   <div class="wrap">
     <a class="wm" href="/start?utm_source=dividend"><span class="e">Value<i>Note</i></span><small>밸류노트</small></a>
     <div class="eyebrow">한국 · 일본 · 중국 · 미국 배당주</div>
-    <h1>배당주 한눈에 비교,<br>기준 4개를 다 통과한 곳은 <em id="h-n">–</em>곳</h1>
+    <h1>배당주 한눈에 비교,<br>S등급은 <span id="h-all2">–</span>개 가운데 <em id="h-n">–</em>개</h1>
     <p>배당률이 높다고 좋은 배당주는 아닙니다.<br><b>배당을 깎은 적이 있는지, 이익이 늘고 있는지</b>를 같이 봅니다.</p>
     <div class="stat">
       <div><small>비교한 회사</small><b id="h-all">–</b></div>
-      <div><small>4개 통과</small><b class="gd" id="h-p4">–</b></div>
+      <div><small>S등급</small><b class="gd" id="h-p4">–</b></div>
       <div><small>기준일</small><b id="h-asof">–</b></div>
     </div>
     <a class="btn kakao hk" id="hk" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-hero" data-ev="cta-hero" data-out><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#000" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.86c.5.06 1 .1 1.51.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카카오로 가입하고 관심 회사 담아 두기</a>
@@ -377,21 +381,22 @@ body:not(.gold) .gold-only{display:none}
 <main class="wrap">
 <section>
   <div class="no">01</div>
-  <h2>좋은 배당주를 고르는<br>기준 4개</h2>
-  <p>모두 누구나 확인할 수 있는 숫자입니다. 4개를 다 통과하면 점 4개가 켜집니다.</p>
+  <h2>좋은 배당주를 고르는<br>기준 5개와 등급</h2>
+  <p>모두 누구나 확인할 수 있는 숫자입니다. <b>5개를 다 통과하면 S등급</b>, 4개는 A등급, 3개는 B등급입니다.</p>
   <div class="crit">
     <div><i>1</i><b>10년 동안 안 깎았다</b><span>배당을 한 번도 줄이지 않은 회사</span></div>
     <div><i>2</i><b>5년 동안 늘렸다</b><span>배당이 해마다 평균 10% 이상 증가</span></div>
     <div><i>3</i><b>배당률 3% 이상</b><span>1억 원을 넣으면 1년에 300만 원 이상</span></div>
     <div><i>4</i><b>이익도 늘었다</b><span>버는 돈이 늘어야 배당도 이어집니다</span></div>
+    <div style="grid-column:1/-1"><i>5</i><b>주가도 5년 동안 올랐다</b><span>배당을 많이 줘도 주가가 떨어지면 손해입니다</span></div>
   </div>
   <div class="caveat"><b>배당률이란?</b> 지금 주가로 주식을 샀을 때 1년 동안 받는 배당의 비율입니다. 배당률 4%인 주식을 1,000만 원 사면 1년에 약 40만 원(세금 떼기 전)을 받습니다.</div>
 </section>
 
 <section>
   <div class="no">02</div>
-  <h2>한국 투자자는 잘 모르는<br>일본·중국 배당주 7곳</h2>
-  <p>일본 106곳, 중국·홍콩 170곳 가운데 기준 4개를 통과한 회사입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
+  <h2>한국 투자자는 잘 모르는<br>S등급 배당주 4개</h2>
+  <p>681개 회사 가운데 기준 5개를 모두 통과한 회사입니다. 일본 3개, 중국 1개입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
   <div class="pk" id="pk"></div>
   <div class="note">회사를 누르면 사업 내용과 재무를 자세히 볼 수 있습니다.</div>
 </section>
@@ -400,8 +405,8 @@ body:not(.gold) .gold-only{display:none}
   <div class="no">03</div>
   <h2>다른 회사도<br>같은 기준으로 비교하기</h2>
   <div class="flt" id="flt"><button data-m="ALL" class="on">전체</button><button data-m="KR">한국</button><button data-m="JP">일본</button><button data-m="CN">중국·홍콩</button><button data-m="US">미국</button></div>
-  <div class="ctl"><button class="tg" id="tg4" type="button">기준 4개 통과만</button>
-    <select id="sort" aria-label="정렬"><option value="pass">기준 많이 통과한 순</option><option value="yld">배당률 높은 순</option><option value="g5">배당 많이 늘린 순</option><option value="keep">오래 안 깎은 순</option><option value="eps">이익 많이 늘린 순</option></select></div>
+  <div class="ctl"><button class="tg" id="tg4" type="button">S·A등급만</button>
+    <select id="sort" aria-label="정렬"><option value="pass">등급 높은 순</option><option value="yld">배당률 높은 순</option><option value="g5">배당 많이 늘린 순</option><option value="keep">오래 안 깎은 순</option><option value="eps">이익 많이 늘린 순</option></select></div>
   <div class="dt" id="dt"></div>
   <div class="note" id="dt-note"></div>
 </section>
@@ -440,7 +445,7 @@ body:not(.gold) .gold-only{display:none}
     <p>가입하시면 관심 회사의 점검 결과와 재무를 한곳에서 보실 수 있습니다.</p>
     <a class="btn kakao big" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-end" data-ev="cta-end" data-out><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#000" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.86c.5.06 1 .1 1.51.1 5.52 0 10-3.58 10-8S17.52 3 12 3z"/></svg>카카오로 가입하고 관심 회사 담아 두기</a>
     <div class="kok">비밀번호 없이 카카오로 1초 가입 · 동의 화면에서 <b>‘동의하고 계속하기’</b>만 누르시면 됩니다</div>
-    <small>이 페이지는 공개된 배당 기록과 재무 자료를 정리한 참고 자료이며, 특정 주식의 매수·매도를 권하는 것이 아닙니다. 과거의 배당이 앞으로의 배당을 보장하지 않습니다. 배당 기록은 배당락일 기준 달력 연도 합계여서 회사가 발표하는 회계연도 기준 숫자와 조금 다를 수 있습니다.</small>
+    <small>S·A·B 등급은 공개된 배당 기록과 주가로 매긴 밸류노트의 분류이며 매수 추천이 아닙니다. 이 페이지는 공개된 배당 기록과 재무 자료를 정리한 참고 자료이며, 특정 주식의 매수·매도를 권하는 것이 아닙니다. 과거의 배당이 앞으로의 배당을 보장하지 않습니다. 배당 기록은 배당락일 기준 달력 연도 합계여서 회사가 발표하는 회계연도 기준 숫자와 조금 다를 수 있습니다.</small>
   <div class="biz-info" style="margin-top:8px;font-size:12.5px;line-height:1.6;color:inherit;opacity:.6;word-break:keep-all">주식회사 더트러스티스 · 밸류노트(ValueNote)<br>문의 value.note.korea@gmail.com</div></div>
 </footer>
 
@@ -479,32 +484,34 @@ function stk(){ var h = $('#hk').getBoundingClientRect(), e = $('.end').getBound
 addEventListener('scroll', stk, { passive:true }); stk();
 document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('[data-ev]'); if(a) hit(a.getAttribute('data-ev')); });
 var CN = {KR:'한국', JP:'일본', CN:'중국', HK:'홍콩', US:'미국'};
-var PICK = ['8306-t','8725-t','8750-t','6902-t','600036-ss','000333-sz','600887-ss'];
+var PICK = ['8306-t','8725-t','8750-t','000333-sz'];
 var D = [], ST = { m:'ALL', p4:false, sort:'pass', n:30, open:null };
 function f1(v){ return v == null ? '–' : (Math.round(v*10)/10).toFixed(1); }
 function sg(v){ return v == null ? '–' : (v > 0 ? '+' : '') + Math.round(v) + '%'; }
-function okOf(r){ return r.ok || [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0]; }
+function okOf(r){ var o = [r.keep >= 10 ? 1:0, r.g5 != null && r.g5 >= 10 ? 1:0, r.yld != null && r.yld >= 3 ? 1:0, r.eps != null && r.eps > 0 ? 1:0, r.px5 != null && r.px5 > 0 ? 1:0]; return (r.ok && r.ok.length === 5) ? r.ok : o; }
+function grOf(r){ return r.pass === 5 ? 'S' : r.pass === 4 ? 'A' : r.pass === 3 ? 'B' : ''; }
+function badge(r){ var g = grOf(r); return g ? '<i class="gr gr-' + g + '">' + g + '</i>' : '<i class="gr">–</i>'; }
 function dots(o){ return '<span class="dots">' + o.map(function(x){ return '<i class="' + (x ? 'on' : '') + '"></i>'; }).join('') + '</span>'; }
 function bars(r, lg){ var y = r.yrs || [], mx = Math.max.apply(null, y.map(function(p){ return p[1]; }).concat([0.0001]));
   return '<div class="bars' + (lg ? ' lg' : '') + '">' + y.map(function(p){ return '<i style="height:' + Math.max(3, p[1]/mx*100) + '%"></i>'; }).join('') + '</div><div class="bx"><span>' + (y[0] ? y[0][0] + '년' : '') + '</span><span>' + (y.length ? y[y.length-1][0] + '년' : '') + '</span></div>'; }
 function pickHtml(r){ var o = okOf(r);
   return '<a href="/c/' + r.k + '" data-ev="pick">' +
-    '<div class="top"><span class="nm"><small class="c-' + r.m + '">' + CN[r.m] + '</small>' + esc(r.n) + '</span><span class="y num"><small>배당률</small>' + f1(r.yld) + '%</span></div>' +
+    '<div class="top"><span class="nm">' + badge(r) + '<small class="c-' + r.m + '">' + CN[r.m] + '</small>' + esc(r.n) + '</span><span class="y num"><small>배당률</small>' + f1(r.yld) + '%</span></div>' +
     '<div class="kv"><span>5년 배당 <b>해마다 ' + sg(r.g5) + '</b></span><span>안 깎은 햇수 <b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></span><span>주가 5년 <b class="' + (r.px5 < 0 ? 'dn' : '') + '">' + sg(r.px5) + '</b></span></div>' + bars(r) + '</a>'; }
-function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다'];
-  return '<div class="dd">' + bars(r, 1) +
+function detail(r){ var o = okOf(r), L = ['10년 동안 안 깎았다','5년 배당 해마다 10% 이상','배당률 3% 이상','이익도 늘었다','주가도 5년 동안 올랐다'];
+  return '<div class="dd"><div class="grl">' + badge(r) + (grOf(r) ? ' 등급 · 기준 5개 가운데 ' + r.pass + '개 통과' : ' 기준 5개 가운데 ' + r.pass + '개 통과') + '</div>' + bars(r, 1) +
     '<div class="ok4">' + L.map(function(t, i){ return '<div><span>' + t + '</span><span class="' + (o[i] ? 'p' : 'f') + '">' + (o[i] ? '통과' : '미달') + '</span></div>'; }).join('') + '</div>' +
     '<div class="g"><div><span>안 깎은 햇수</span><b>' + (r.keep >= 10 ? '10년 이상' : r.keep + '년') + '</b></div><div><span>연속 증가</span><b>' + (r.up >= 10 ? '10년 이상' : r.up + '년') + '</b></div>' +
     '<div><span>이익 증가(연)</span><b class="' + (r.eps < 0 ? 'dn' : '') + '">' + (r.eps == null ? '자료 없음' : sg(r.eps)) + '</b></div><div><span>주가 5년</span><b class="' + (r.px5 < 0 ? 'dn' : '') + '">' + sg(r.px5) + '</b></div></div>' +
-    (r.sc != null ? '<div class="sc">참고: 밸류노트 점수 <b>' + r.sc + '</b> · <button type="button" data-sc>이 점수는 무엇인가요?</button><p hidden>회사의 체력(품질)과 주가 수준을 합쳐 0~100으로 매긴 밸류노트의 참고 점수입니다. 위의 배당 기준 4개와는 따로 계산하며, 점수가 높다고 주가가 오른다는 뜻은 아닙니다.</p></div>' : '') +
+    (r.sc != null ? '<div class="sc">참고: 밸류노트 점수 <b>' + r.sc + '</b> · <button type="button" data-sc>이 점수는 무엇인가요?</button><p hidden>회사의 체력(품질)과 주가 수준을 합쳐 0~100으로 매긴 밸류노트의 참고 점수입니다. 위의 배당 등급(S·A·B)과는 따로 계산하며, 점수가 높다고 주가가 오른다는 뜻은 아닙니다.</p></div>' : '') +
     '<a class="go" href="/c/' + r.k + '" data-ev="row-go">' + esc(r.n) + ' 자세히 보기 →</a></div>'; }
-function list(){ var a = D.filter(function(r){ return (ST.m === 'ALL' || r.m === ST.m || (ST.m === 'CN' && r.m === 'HK')) && (!ST.p4 || r.pass === 4); });
+function list(){ var a = D.filter(function(r){ return (ST.m === 'ALL' || r.m === ST.m || (ST.m === 'CN' && r.m === 'HK')) && (!ST.p4 || r.pass >= 4); });
   var k = ST.sort; a.sort(function(x, y){ if(k === 'pass' && y.pass !== x.pass) return y.pass - x.pass; if(k === 'pass') return (y.yld||0) - (x.yld||0); return (y[k] == null ? -1e9 : y[k]) - (x[k] == null ? -1e9 : x[k]); }); return a; }
-function draw(){ var a = list(), h = '<div class="hd"><span>회사</span><span>배당률</span><span>5년 배당</span><span>기준</span></div>';
-  a.slice(0, ST.n).forEach(function(r){ h += '<div class="r" data-k="' + r.k + '"><span class="nm"><b>' + esc(r.n) + '</b><small class="c-' + r.m + '">' + CN[r.m] + '</small></span><span class="v num">' + f1(r.yld) + '%</span><span class="v num ' + (r.g5 < 0 ? 'dn' : '') + '">' + sg(r.g5) + '</span><span>' + dots(okOf(r)) + '</span></div>' + (ST.open === r.k ? detail(r) : ''); });
+function draw(){ var a = list(), h = '<div class="hd"><span>회사</span><span>배당률</span><span>5년 배당</span><span>등급</span></div>';
+  a.slice(0, ST.n).forEach(function(r){ h += '<div class="r" data-k="' + r.k + '"><span class="nm"><b>' + esc(r.n) + '</b><small class="c-' + r.m + '">' + CN[r.m] + '</small></span><span class="v num">' + f1(r.yld) + '%</span><span class="v num ' + (r.g5 < 0 ? 'dn' : '') + '">' + sg(r.g5) + '</span><span>' + badge(r) + '</span></div>' + (ST.open === r.k ? detail(r) : ''); });
   if(!a.length) h += '<div class="r" style="display:block;color:var(--muted);cursor:default">조건에 맞는 회사가 없습니다.</div>';
-  if(a.length > ST.n) h += '<button class="more" type="button" id="more">더 보기 (' + (a.length - ST.n) + '곳 남음)</button>';
-  $('#dt').innerHTML = h; $('#dt-note').textContent = '배당을 주는 회사 ' + a.length + '곳 · 5년 배당은 해마다 평균 증가율 · 점 4개는 기준 4개 통과 여부 · 회사를 누르면 10년 배당 기록이 펼쳐집니다'; }
+  if(a.length > ST.n) h += '<button class="more" type="button" id="more">더 보기 (' + (a.length - ST.n) + '개 남음)</button>';
+  $('#dt').innerHTML = h; $('#dt-note').textContent = '배당을 주는 회사 ' + a.length + '개 · 5년 배당은 해마다 평균 증가율 · 등급은 기준 5개 가운데 통과한 개수(S 5개 · A 4개 · B 3개) · 회사를 누르면 10년 배당 기록이 펼쳐집니다'; }
 function calc(){ var v = Math.max(0, parseFloat($('#amt').value) || 0) * 1e4; var T = [['한국',.154],['미국',.15],['일본',.15315],['중국',.144],['홍콩',.154]];
   $('#calc-o').innerHTML = T.map(function(t){ return '<div class="o"><span>' + t[0] + ' 주식<small>세금 ' + Math.round(v*t[1]).toLocaleString('ko-KR') + '원</small></span><b class="num">' + Math.round(v*(1-t[1])).toLocaleString('ko-KR') + '원</b></div>'; }).join(''); }
 $('#amt').addEventListener('input', function(){ calc(); hit('calc'); }); calc();
@@ -516,8 +523,8 @@ $('#dt').addEventListener('click', function(e){ if(e.target.closest('#more')){ S
   if(e.target.closest('.dd')) return; var r = e.target.closest('.r[data-k]'); if(!r) return; var k = r.getAttribute('data-k'); ST.open = ST.open === k ? null : k; draw(); hit('row-open'); });
 fetch('/c/div-screen.json').then(function(r){ return r.json(); }).then(function(j){
   var all = 0; Object.keys(j.c).forEach(function(k){ var r = j.c[k]; if(r.err) return; all++; r.k = k; r.pass = okOf(r).reduce(function(a, b){ return a + b; }, 0); if(r.yld > 0 && r.yld < 25 && r.ttm > 0) D.push(r); });
-  var p4 = D.filter(function(r){ return r.pass === 4; }).length;
-  $('#h-n').textContent = p4; $('#h-all').textContent = all + '곳'; $('#h-p4').textContent = p4 + '곳'; $('#h-asof').textContent = String(j.built || '').slice(5).replace('-', '/');
+  var p4 = D.filter(function(r){ return r.pass === 5; }).length;
+  $('#h-n').textContent = p4; $('#h-all2').textContent = all; $('#h-all').textContent = all + '개'; $('#h-p4').textContent = p4 + '개'; $('#h-asof').textContent = String(j.built || '').slice(5).replace('-', '/');
   var by = {}; D.forEach(function(r){ by[r.k] = r; }); $('#pk').innerHTML = PICK.filter(function(k){ return by[k]; }).map(function(k){ return pickHtml(by[k]); }).join('');
   draw();
 }).catch(function(){ $('#dt').innerHTML = '<div class="r" style="display:block;color:var(--muted)">자료를 불러오지 못했습니다. 잠시 뒤 다시 열어 주세요.</div>'; });

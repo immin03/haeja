@@ -3,11 +3,11 @@
   <div class="wrap">
     <a class="wm" href="/start?utm_source=dividend"><span class="e">Value<i>Note</i></span><small>밸류노트</small></a>
     <div class="eyebrow">한국 · 일본 · 중국 · 미국 배당주</div>
-    <h1>배당주 한눈에 비교,<br>기준 4개를 다 통과한 곳은 <em id="h-n">–</em>곳</h1>
+    <h1>배당주 한눈에 비교,<br>S등급은 <span id="h-all2">–</span>개 가운데 <em id="h-n">–</em>개</h1>
     <p>배당률이 높다고 좋은 배당주는 아닙니다.<br><b>배당을 깎은 적이 있는지, 이익이 늘고 있는지</b>를 같이 봅니다.</p>
     <div class="stat">
       <div><small>비교한 회사</small><b id="h-all">–</b></div>
-      <div><small>4개 통과</small><b class="gd" id="h-p4">–</b></div>
+      <div><small>S등급</small><b class="gd" id="h-p4">–</b></div>
       <div><small>기준일</small><b id="h-asof">–</b></div>
     </div>
     <a class="btn kakao hk" id="hk" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-hero" data-ev="cta-hero" data-out>{{KAKAO}}카카오로 가입하고 관심 회사 담아 두기</a>
@@ -18,21 +18,22 @@
 <main class="wrap">
 <section>
   <div class="no">01</div>
-  <h2>좋은 배당주를 고르는<br>기준 4개</h2>
-  <p>모두 누구나 확인할 수 있는 숫자입니다. 4개를 다 통과하면 점 4개가 켜집니다.</p>
+  <h2>좋은 배당주를 고르는<br>기준 5개와 등급</h2>
+  <p>모두 누구나 확인할 수 있는 숫자입니다. <b>5개를 다 통과하면 S등급</b>, 4개는 A등급, 3개는 B등급입니다.</p>
   <div class="crit">
     <div><i>1</i><b>10년 동안 안 깎았다</b><span>배당을 한 번도 줄이지 않은 회사</span></div>
     <div><i>2</i><b>5년 동안 늘렸다</b><span>배당이 해마다 평균 10% 이상 증가</span></div>
     <div><i>3</i><b>배당률 3% 이상</b><span>1억 원을 넣으면 1년에 300만 원 이상</span></div>
     <div><i>4</i><b>이익도 늘었다</b><span>버는 돈이 늘어야 배당도 이어집니다</span></div>
+    <div style="grid-column:1/-1"><i>5</i><b>주가도 5년 동안 올랐다</b><span>배당을 많이 줘도 주가가 떨어지면 손해입니다</span></div>
   </div>
   <div class="caveat"><b>배당률이란?</b> 지금 주가로 주식을 샀을 때 1년 동안 받는 배당의 비율입니다. 배당률 4%인 주식을 1,000만 원 사면 1년에 약 40만 원(세금 떼기 전)을 받습니다.</div>
 </section>
 
 <section>
   <div class="no">02</div>
-  <h2>한국 투자자는 잘 모르는<br>일본·중국 배당주 7곳</h2>
-  <p>일본 106곳, 중국·홍콩 170곳 가운데 기준 4개를 통과한 회사입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
+  <h2>한국 투자자는 잘 모르는<br>S등급 배당주 4개</h2>
+  <p>681개 회사 가운데 기준 5개를 모두 통과한 회사입니다. 일본 3개, 중국 1개입니다. 막대는 최근 11년 동안 해마다 준 배당입니다.</p>
   <div class="pk" id="pk"></div>
   <div class="note">회사를 누르면 사업 내용과 재무를 자세히 볼 수 있습니다.</div>
 </section>
@@ -41,8 +42,8 @@
   <div class="no">03</div>
   <h2>다른 회사도<br>같은 기준으로 비교하기</h2>
   <div class="flt" id="flt"><button data-m="ALL" class="on">전체</button><button data-m="KR">한국</button><button data-m="JP">일본</button><button data-m="CN">중국·홍콩</button><button data-m="US">미국</button></div>
-  <div class="ctl"><button class="tg" id="tg4" type="button">기준 4개 통과만</button>
-    <select id="sort" aria-label="정렬"><option value="pass">기준 많이 통과한 순</option><option value="yld">배당률 높은 순</option><option value="g5">배당 많이 늘린 순</option><option value="keep">오래 안 깎은 순</option><option value="eps">이익 많이 늘린 순</option></select></div>
+  <div class="ctl"><button class="tg" id="tg4" type="button">S·A등급만</button>
+    <select id="sort" aria-label="정렬"><option value="pass">등급 높은 순</option><option value="yld">배당률 높은 순</option><option value="g5">배당 많이 늘린 순</option><option value="keep">오래 안 깎은 순</option><option value="eps">이익 많이 늘린 순</option></select></div>
   <div class="dt" id="dt"></div>
   <div class="note" id="dt-note"></div>
 </section>
@@ -81,7 +82,7 @@
     <p>가입하시면 관심 회사의 점검 결과와 재무를 한곳에서 보실 수 있습니다.</p>
     <a class="btn kakao big" href="/?kakao=1&amp;from=dividend&amp;utm_source=dividend-end" data-ev="cta-end" data-out>{{KAKAO}}카카오로 가입하고 관심 회사 담아 두기</a>
     <div class="kok">비밀번호 없이 카카오로 1초 가입 · 동의 화면에서 <b>‘동의하고 계속하기’</b>만 누르시면 됩니다</div>
-    <small>이 페이지는 공개된 배당 기록과 재무 자료를 정리한 참고 자료이며, 특정 주식의 매수·매도를 권하는 것이 아닙니다. 과거의 배당이 앞으로의 배당을 보장하지 않습니다. 배당 기록은 배당락일 기준 달력 연도 합계여서 회사가 발표하는 회계연도 기준 숫자와 조금 다를 수 있습니다.</small>
+    <small>S·A·B 등급은 공개된 배당 기록과 주가로 매긴 밸류노트의 분류이며 매수 추천이 아닙니다. 이 페이지는 공개된 배당 기록과 재무 자료를 정리한 참고 자료이며, 특정 주식의 매수·매도를 권하는 것이 아닙니다. 과거의 배당이 앞으로의 배당을 보장하지 않습니다. 배당 기록은 배당락일 기준 달력 연도 합계여서 회사가 발표하는 회계연도 기준 숫자와 조금 다를 수 있습니다.</small>
   <div class="biz-info" style="margin-top:8px;font-size:12.5px;line-height:1.6;color:inherit;opacity:.6;word-break:keep-all">주식회사 더트러스티스 · 밸류노트(ValueNote)<br>문의 value.note.korea@gmail.com</div></div>
 </footer>
 

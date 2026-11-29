@@ -64,3 +64,7 @@
 .lnk small{display:block;font-size:13px;font-weight:600;color:var(--muted)}
 
 .note{font-size:14px}.stat b{white-space:nowrap}
+
+.gr{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:#E6E6E6;color:#777;font-style:normal;font-family:"Montserrat",sans-serif;font-size:14px;font-weight:800;vertical-align:1px}
+.gr-S{background:var(--gold2);color:#FFFFFF}.gr-A{background:var(--navy);color:#FFFFFF}.gr-B{background:#BDBDBD;color:#FFFFFF}
+.pk .nm .gr{margin-right:8px}.grl{font-size:14.5px;font-weight:800;margin-bottom:10px}.grl .gr{margin-right:6px}
