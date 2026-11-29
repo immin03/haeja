@@ -335,7 +335,7 @@ for _i, _s in enumerate(sc):
 
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261126-son.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
-TITLE = "트럼프가 뽑은 케빈 워시가 그리는 큰 그림 | 선거가 끝나자 금리를 올린다"
+TITLE = "트럼프가 뽑은 케빈 워시가 그리는 큰 그림 | 선거 끝나자 12월 9일 또 금리를 올린다"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
  "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True,
