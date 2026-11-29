@@ -7,7 +7,7 @@
  "intro": {
   "logo": "docs/emperor/profile_final.png"
  },
- "monologue_fx": "highpass=f=70,aecho=0.9:0.35:35|70:0.09|0.04,",
+ "monologue_fx": "highpass=f=70,",
  "voice_gain": {
   "mono": 3.8,
   "narr": 1.2,
@@ -16,104 +16,104 @@
  "cap_scale": 1.3,
  "corner_logo": "scripts/side/ed_long/corner_logo.png",
  "read": {
-  "blur": 16,
-  "dim": 0.62,
+  "blur": 0,
+  "dim": 0.5,
   "size": 68,
   "width": 1540
  },
  "id": "edl_lf02",
- "voice_dir": "social/side/voice_samples/lf02",
+ "voice_dir": "social/side/voice_samples/lf02m",
  "voice_files": {
-  "t01": "voice_lf02_01_t01.mp3",
-  "c01a": "voice_lf02_02_c01a.mp3",
-  "c01b": "voice_lf02_03_c01b.mp3",
-  "c01c": "voice_lf02_04_c01c.mp3",
-  "c01d": "voice_lf02_05_c01d.mp3",
-  "t02": "voice_lf02_06_t02.mp3",
-  "c02a": "voice_lf02_07_c02a.mp3",
-  "c02b": "voice_lf02_08_c02b.mp3",
-  "c02c": "voice_lf02_09_c02c.mp3",
-  "c02d": "voice_lf02_10_c02d.mp3",
-  "t03": "voice_lf02_11_t03.mp3",
-  "c03a": "voice_lf02_12_c03a.mp3",
-  "c03b": "voice_lf02_13_c03b.mp3",
-  "c03c": "voice_lf02_14_c03c.mp3",
-  "c03d": "voice_lf02_15_c03d.mp3",
-  "t04": "voice_lf02_16_t04.mp3",
-  "c04a": "voice_lf02_17_c04a.mp3",
-  "c04b": "voice_lf02_18_c04b.mp3",
-  "c04c": "voice_lf02_19_c04c.mp3",
-  "c04d": "voice_lf02_20_c04d.mp3",
-  "t05": "voice_lf02_21_t05.mp3",
-  "c05a": "voice_lf02_22_c05a.mp3",
-  "c05b": "voice_lf02_23_c05b.mp3",
-  "c05c": "voice_lf02_24_c05c.mp3",
-  "c05d": "voice_lf02_25_c05d.mp3",
-  "t06": "voice_lf02_26_t06.mp3",
-  "c06a": "voice_lf02_27_c06a.mp3",
-  "c06b": "voice_lf02_28_c06b.mp3",
-  "c06c": "voice_lf02_29_c06c.mp3",
-  "c06d": "voice_lf02_30_c06d.mp3",
-  "t07": "voice_lf02_31_t07.mp3",
-  "c07a": "voice_lf02_32_c07a.mp3",
-  "c07b": "voice_lf02_33_c07b.mp3",
-  "c07c": "voice_lf02_34_c07c.mp3",
-  "c07d": "voice_lf02_35_c07d.mp3",
-  "t08": "voice_lf02_36_t08.mp3",
-  "c08a": "voice_lf02_37_c08a.mp3",
-  "c08b": "voice_lf02_38_c08b.mp3",
-  "c08c": "voice_lf02_39_c08c.mp3",
-  "c08d": "voice_lf02_40_c08d.mp3",
-  "t09": "voice_lf02_41_t09.mp3",
-  "c09a": "voice_lf02_42_c09a.mp3",
-  "c09b": "voice_lf02_43_c09b.mp3",
-  "c09c": "voice_lf02_44_c09c.mp3",
-  "c09d": "voice_lf02_45_c09d.mp3",
-  "t10": "voice_lf02_46_t10.mp3",
-  "c10a": "voice_lf02_47_c10a.mp3",
-  "c10b": "voice_lf02_48_c10b.mp3",
-  "c10c": "voice_lf02_49_c10c.mp3",
-  "c10d": "voice_lf02_50_c10d.mp3",
-  "t11": "voice_lf02_51_t11.mp3",
-  "c11a": "voice_lf02_52_c11a.mp3",
-  "c11b": "voice_lf02_53_c11b.mp3",
-  "c11c": "voice_lf02_54_c11c.mp3",
-  "c11d": "voice_lf02_55_c11d.mp3",
-  "t12": "voice_lf02_56_t12.mp3",
-  "c12a": "voice_lf02_57_c12a.mp3",
-  "c12b": "voice_lf02_58_c12b.mp3",
-  "c12c": "voice_lf02_59_c12c.mp3",
-  "c12d": "voice_lf02_60_c12d.mp3",
-  "t13": "voice_lf02_61_t13.mp3",
-  "c13a": "voice_lf02_62_c13a.mp3",
-  "c13b": "voice_lf02_63_c13b.mp3",
-  "c13c": "voice_lf02_64_c13c.mp3",
-  "c13d": "voice_lf02_65_c13d.mp3",
-  "t14": "voice_lf02_66_t14.mp3",
-  "c14a": "voice_lf02_67_c14a.mp3",
-  "c14b": "voice_lf02_68_c14b.mp3",
-  "c14c": "voice_lf02_69_c14c.mp3",
-  "c14d": "voice_lf02_70_c14d.mp3",
-  "t15": "voice_lf02_71_t15.mp3",
-  "c15a": "voice_lf02_72_c15a.mp3",
-  "c15b": "voice_lf02_73_c15b.mp3",
-  "c15c": "voice_lf02_74_c15c.mp3",
-  "c15d": "voice_lf02_75_c15d.mp3",
-  "t16": "voice_lf02_76_t16.mp3",
-  "c16a": "voice_lf02_77_c16a.mp3",
-  "c16b": "voice_lf02_78_c16b.mp3",
-  "c16c": "voice_lf02_79_c16c.mp3",
-  "c16d": "voice_lf02_80_c16d.mp3",
-  "c16e": "voice_lf02_81_c16e.mp3",
-  "t17": "voice_lf02_82_t17.mp3",
-  "c17a": "voice_lf02_83_c17a.mp3",
-  "c17b": "voice_lf02_84_c17b.mp3",
-  "c17c": "voice_lf02_85_c17c.mp3",
-  "c17d": "voice_lf02_86_c17d.mp3",
-  "c17e": "voice_lf02_87_c17e.mp3",
-  "z1": "voice_lf02_88_z1.mp3",
-  "z2": "voice_lf02_89_z2.mp3",
-  "z3": "voice_lf02_90_z3.mp3",
+  "t01": "voice_lf02m_01_t01.mp3",
+  "c01a": "voice_lf02m_02_c01a.mp3",
+  "c01b": "voice_lf02m_03_c01b.mp3",
+  "c01c": "voice_lf02m_04_c01c.mp3",
+  "c01d": "voice_lf02m_05_c01d.mp3",
+  "t02": "voice_lf02m_06_t02.mp3",
+  "c02a": "voice_lf02m_07_c02a.mp3",
+  "c02b": "voice_lf02m_08_c02b.mp3",
+  "c02c": "voice_lf02m_09_c02c.mp3",
+  "c02d": "voice_lf02m_10_c02d.mp3",
+  "t03": "voice_lf02m_11_t03.mp3",
+  "c03a": "voice_lf02m_12_c03a.mp3",
+  "c03b": "voice_lf02m_13_c03b.mp3",
+  "c03c": "voice_lf02m_14_c03c.mp3",
+  "c03d": "voice_lf02m_15_c03d.mp3",
+  "t04": "voice_lf02m_16_t04.mp3",
+  "c04a": "voice_lf02m_17_c04a.mp3",
+  "c04b": "voice_lf02m_18_c04b.mp3",
+  "c04c": "voice_lf02m_19_c04c.mp3",
+  "c04d": "voice_lf02m_20_c04d.mp3",
+  "t05": "voice_lf02m_21_t05.mp3",
+  "c05a": "voice_lf02m_22_c05a.mp3",
+  "c05b": "voice_lf02m_23_c05b.mp3",
+  "c05c": "voice_lf02m_24_c05c.mp3",
+  "c05d": "voice_lf02m_25_c05d.mp3",
+  "t06": "voice_lf02m_26_t06.mp3",
+  "c06a": "voice_lf02m_27_c06a.mp3",
+  "c06b": "voice_lf02m_28_c06b.mp3",
+  "c06c": "voice_lf02m_29_c06c.mp3",
+  "c06d": "voice_lf02m_30_c06d.mp3",
+  "t07": "voice_lf02m_31_t07.mp3",
+  "c07a": "voice_lf02m_32_c07a.mp3",
+  "c07b": "voice_lf02m_33_c07b.mp3",
+  "c07c": "voice_lf02m_34_c07c.mp3",
+  "c07d": "voice_lf02m_35_c07d.mp3",
+  "t08": "voice_lf02m_36_t08.mp3",
+  "c08a": "voice_lf02m_37_c08a.mp3",
+  "c08b": "voice_lf02m_38_c08b.mp3",
+  "c08c": "voice_lf02m_39_c08c.mp3",
+  "c08d": "voice_lf02m_40_c08d.mp3",
+  "t09": "voice_lf02m_41_t09.mp3",
+  "c09a": "voice_lf02m_42_c09a.mp3",
+  "c09b": "voice_lf02m_43_c09b.mp3",
+  "c09c": "voice_lf02m_44_c09c.mp3",
+  "c09d": "voice_lf02m_45_c09d.mp3",
+  "t10": "voice_lf02m_46_t10.mp3",
+  "c10a": "voice_lf02m_47_c10a.mp3",
+  "c10b": "voice_lf02m_48_c10b.mp3",
+  "c10c": "voice_lf02m_49_c10c.mp3",
+  "c10d": "voice_lf02m_50_c10d.mp3",
+  "t11": "voice_lf02m_51_t11.mp3",
+  "c11a": "voice_lf02m_52_c11a.mp3",
+  "c11b": "voice_lf02m_53_c11b.mp3",
+  "c11c": "voice_lf02m_54_c11c.mp3",
+  "c11d": "voice_lf02m_55_c11d.mp3",
+  "t12": "voice_lf02m_56_t12.mp3",
+  "c12a": "voice_lf02m_57_c12a.mp3",
+  "c12b": "voice_lf02m_58_c12b.mp3",
+  "c12c": "voice_lf02m_59_c12c.mp3",
+  "c12d": "voice_lf02m_60_c12d.mp3",
+  "t13": "voice_lf02m_61_t13.mp3",
+  "c13a": "voice_lf02m_62_c13a.mp3",
+  "c13b": "voice_lf02m_63_c13b.mp3",
+  "c13c": "voice_lf02m_64_c13c.mp3",
+  "c13d": "voice_lf02m_65_c13d.mp3",
+  "t14": "voice_lf02m_66_t14.mp3",
+  "c14a": "voice_lf02m_67_c14a.mp3",
+  "c14b": "voice_lf02m_68_c14b.mp3",
+  "c14c": "voice_lf02m_69_c14c.mp3",
+  "c14d": "voice_lf02m_70_c14d.mp3",
+  "t15": "voice_lf02m_71_t15.mp3",
+  "c15a": "voice_lf02m_72_c15a.mp3",
+  "c15b": "voice_lf02m_73_c15b.mp3",
+  "c15c": "voice_lf02m_74_c15c.mp3",
+  "c15d": "voice_lf02m_75_c15d.mp3",
+  "t16": "voice_lf02m_76_t16.mp3",
+  "c16a": "voice_lf02m_77_c16a.mp3",
+  "c16b": "voice_lf02m_78_c16b.mp3",
+  "c16c": "voice_lf02m_79_c16c.mp3",
+  "c16d": "voice_lf02m_80_c16d.mp3",
+  "c16e": "voice_lf02m_81_c16e.mp3",
+  "t17": "voice_lf02m_82_t17.mp3",
+  "c17a": "voice_lf02m_83_c17a.mp3",
+  "c17b": "voice_lf02m_84_c17b.mp3",
+  "c17c": "voice_lf02m_85_c17c.mp3",
+  "c17d": "voice_lf02m_86_c17d.mp3",
+  "c17e": "voice_lf02m_87_c17e.mp3",
+  "z1": "voice_lf02m_88_z1.mp3",
+  "z2": "voice_lf02m_89_z2.mp3",
+  "z3": "voice_lf02m_90_z3.mp3",
   "m_x1": "../lp3/voice_lp3_07_m_x1.mp3",
   "e_x2": "../ep01x/voice_ep01x_01_e_x2.mp3",
   "o1": "../lf01/voice_lf01_105_o1.mp3",
@@ -482,7 +482,97 @@
   ]
  },
  "monologue_voices": [
-  "m_x1"
+  "m_x1",
+  "t01",
+  "c01a",
+  "c01b",
+  "c01c",
+  "c01d",
+  "t02",
+  "c02a",
+  "c02b",
+  "c02c",
+  "c02d",
+  "t03",
+  "c03a",
+  "c03b",
+  "c03c",
+  "c03d",
+  "t04",
+  "c04a",
+  "c04b",
+  "c04c",
+  "c04d",
+  "t05",
+  "c05a",
+  "c05b",
+  "c05c",
+  "c05d",
+  "t06",
+  "c06a",
+  "c06b",
+  "c06c",
+  "c06d",
+  "t07",
+  "c07a",
+  "c07b",
+  "c07c",
+  "c07d",
+  "t08",
+  "c08a",
+  "c08b",
+  "c08c",
+  "c08d",
+  "t09",
+  "c09a",
+  "c09b",
+  "c09c",
+  "c09d",
+  "t10",
+  "c10a",
+  "c10b",
+  "c10c",
+  "c10d",
+  "t11",
+  "c11a",
+  "c11b",
+  "c11c",
+  "c11d",
+  "t12",
+  "c12a",
+  "c12b",
+  "c12c",
+  "c12d",
+  "t13",
+  "c13a",
+  "c13b",
+  "c13c",
+  "c13d",
+  "t14",
+  "c14a",
+  "c14b",
+  "c14c",
+  "c14d",
+  "t15",
+  "c15a",
+  "c15b",
+  "c15c",
+  "c15d",
+  "t16",
+  "c16a",
+  "c16b",
+  "c16c",
+  "c16d",
+  "c16e",
+  "t17",
+  "c17a",
+  "c17b",
+  "c17c",
+  "c17d",
+  "c17e",
+  "z1",
+  "z2",
+  "z3"
  ],
  "music": [
   {
@@ -490,37 +580,37 @@
    "at_shot": 1,
    "offset": 0.3,
    "start": 0,
-   "until_shot": 11,
+   "until_shot": 26,
    "vol": 0.11,
    "fin": 4,
    "fout": 4
   },
   {
    "file": "cinematic_0.mp3",
-   "at_shot": 11,
+   "at_shot": 26,
    "offset": 0.3,
    "start": 0,
-   "until_shot": 21,
+   "until_shot": 51,
    "vol": 0.11,
    "fin": 4,
    "fout": 4
   },
   {
    "file": "sad_1.mp3",
-   "at_shot": 21,
+   "at_shot": 51,
    "offset": 0.3,
    "start": 0,
-   "until_shot": 29,
+   "until_shot": 71,
    "vol": 0.11,
    "fin": 4,
    "fout": 4
   },
   {
    "file": "cinematic_5.mp3",
-   "at_shot": 29,
+   "at_shot": 71,
    "offset": 0.3,
    "start": 0,
-   "until_shot": 37,
+   "until_shot": 92,
    "vol": 0.11,
    "fin": 4,
    "fout": 4
@@ -549,20 +639,16 @@
    "type": "video",
    "src": "libv_sunrise_hills",
    "voice": [
-    "c01a",
-    "c01b",
-    "c01c",
-    "c01d"
+    "c01a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -571,9 +657,64 @@
      "kind": "caption",
      "text": "명상록 2권 1절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_forum_noon_wide",
+   "voice": [
+    "c01b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_senate_whisper_wide",
+   "voice": [
+    "c01c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_elder_wide",
+   "voice": [
+    "c01d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -592,20 +733,16 @@
    "type": "video",
    "src": "libv_market_crowd",
    "voice": [
-    "c02a",
-    "c02b",
-    "c02c",
-    "c02d"
+    "c02a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -614,9 +751,64 @@
      "kind": "caption",
      "text": "명상록 9권 42절 · 5권 17절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_colosseum_crowd",
+   "voice": [
+    "c02b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_market_bargain",
+   "voice": [
+    "c02c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_alone_stand",
+   "voice": [
+    "c02d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -633,22 +825,18 @@
   },
   {
    "type": "video",
-   "src": "libv_river_night",
+   "src": "hfr_corridor_walk",
    "voice": [
-    "c03a",
-    "c03b",
-    "c03c",
-    "c03d"
+    "c03a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -657,9 +845,64 @@
      "kind": "caption",
      "text": "명상록 6권 6절 · 11권 18절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_elder_mid",
+   "voice": [
+    "c03b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_petition_listen",
+   "voice": [
+    "c03c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_tent_face_dark",
+   "voice": [
+    "c03d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -678,20 +921,16 @@
    "type": "video",
    "src": "libv_two_walk",
    "voice": [
-    "c04a",
-    "c04b",
-    "c04c",
-    "c04d"
+    "c04a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -700,9 +939,64 @@
      "kind": "caption",
      "text": "명상록 3권 4절 · 4권 18절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_corridor_whisper",
+   "voice": [
+    "c04b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_senate_hush_wide",
+   "voice": [
+    "c04c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_aqueduct_road",
+   "voice": [
+    "c04d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -721,20 +1015,16 @@
    "type": "video",
    "src": "libv_window_moon",
    "voice": [
-    "c05a",
-    "c05b",
-    "c05c",
-    "c05d"
+    "c05a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -743,9 +1033,64 @@
      "kind": "caption",
      "text": "명상록 12권 4절 · 4권 19절 · 4권 20절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_banquet_profile",
+   "voice": [
+    "c05b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_pyre_far",
+   "voice": [
+    "c05c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_olive_tree",
+   "voice": [
+    "c05d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -762,22 +1107,18 @@
   },
   {
    "type": "video",
-   "src": "libv_family_table",
+   "src": "hfr_garden_read",
    "voice": [
-    "c06a",
-    "c06b",
-    "c06c",
-    "c06d"
+    "c06a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -786,9 +1127,64 @@
      "kind": "caption",
      "text": "명상록 8권 59절 · 10권 4절 · 7권 22절 · 6권 54절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_garden_smile",
+   "voice": [
+    "c06b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_family_table",
+   "voice": [
+    "c06c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_mktfamily_wide",
+   "voice": [
+    "c06d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -805,22 +1201,18 @@
   },
   {
    "type": "video",
-   "src": "libv_olive_tree",
+   "src": "hfr_market_bread",
    "voice": [
-    "c07a",
-    "c07b",
-    "c07c",
-    "c07d"
+    "c07a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -829,9 +1221,64 @@
      "kind": "caption",
      "text": "명상록 5권 6절 · 7권 73절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "libv_farmer_field",
+   "voice": [
+    "c07b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_aqueduct_cart",
+   "voice": [
+    "c07c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_mktfamily_mid",
+   "voice": [
+    "c07d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -850,20 +1297,16 @@
    "type": "video",
    "src": "libv_rain_window",
    "voice": [
-    "c08a",
-    "c08b",
-    "c08c",
-    "c08d"
+    "c08a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -872,9 +1315,64 @@
      "kind": "caption",
      "text": "명상록 8권 47절 · 4권 7절 · 12권 22절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_tent_lookup_blue",
+   "voice": [
+    "c08b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_alone_breath",
+   "voice": [
+    "c08c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_river_night",
+   "voice": [
+    "c08d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -891,22 +1389,18 @@
   },
   {
    "type": "video",
-   "src": "libv_farmer_field",
+   "src": "hfr_market_stalls",
    "voice": [
-    "c09a",
-    "c09b",
-    "c09c",
-    "c09d"
+    "c09a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -915,9 +1409,64 @@
      "kind": "caption",
      "text": "명상록 8권 50절 · 10권 3절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "libv_blacksmith",
+   "voice": [
+    "c09b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_rainforest_column",
+   "voice": [
+    "c09c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_riverford_wide",
+   "voice": [
+    "c09d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -934,22 +1483,18 @@
   },
   {
    "type": "video",
-   "src": "libv_sea_waves",
+   "src": "hfr_legion_forest_wide",
    "voice": [
-    "c10a",
-    "c10b",
-    "c10c",
-    "c10d"
+    "c10a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -958,9 +1503,64 @@
      "kind": "caption",
      "text": "명상록 5권 20절 · 4권 49절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "cep1_march",
+   "voice": [
+    "c10b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_sea_waves",
+   "voice": [
+    "c10c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_storm_ship",
+   "voice": [
+    "c10d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -979,20 +1579,16 @@
    "type": "video",
    "src": "libv_quill",
    "voice": [
-    "c11a",
-    "c11b",
-    "c11c",
-    "c11d"
+    "c11a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1001,9 +1597,64 @@
      "kind": "caption",
      "text": "명상록 4권 24절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "libv_quill2",
+   "voice": [
+    "c11b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_tent_write_dark",
+   "voice": [
+    "c11c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_lamp_out",
+   "voice": [
+    "c11d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -1020,22 +1671,18 @@
   },
   {
    "type": "video",
-   "src": "hfr_mountain_mist",
+   "src": "hfr_mountain_ridge",
    "voice": [
-    "c12a",
-    "c12b",
-    "c12c",
-    "c12d"
+    "c12a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1044,9 +1691,64 @@
      "kind": "caption",
      "text": "명상록 4권 3절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_mountain_mist",
+   "voice": [
+    "c12b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_old_bench",
+   "voice": [
+    "c12c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_mountain_peak",
+   "voice": [
+    "c12d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -1065,20 +1767,16 @@
    "type": "video",
    "src": "libv_dawn_camp",
    "voice": [
-    "c13a",
-    "c13b",
-    "c13c",
-    "c13d"
+    "c13a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1087,9 +1785,64 @@
      "kind": "caption",
      "text": "명상록 5권 1절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "cep1_sick",
+   "voice": [
+    "c13b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_aqueduct_arch",
+   "voice": [
+    "c13c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_snow_camp",
+   "voice": [
+    "c13d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -1108,20 +1861,16 @@
    "type": "video",
    "src": "libv_dust_light",
    "voice": [
-    "c14a",
-    "c14b",
-    "c14c",
-    "c14d"
+    "c14a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1130,9 +1879,64 @@
      "kind": "caption",
      "text": "명상록 10권 16절 · 7권 15절 · 3권 5절 · 12권 17절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "hfr_senate_emp_silent",
+   "voice": [
+    "c14b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_emp_ridge",
+   "voice": [
+    "c14c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_empty_chair",
+   "voice": [
+    "c14d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -1151,20 +1955,16 @@
    "type": "video",
    "src": "libv_hourglass",
    "voice": [
-    "c15a",
-    "c15b",
-    "c15c",
-    "c15d"
+    "c15a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1173,9 +1973,64 @@
      "kind": "caption",
      "text": "명상록 2권 14절 · 3권 10절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "libv_river_flow",
+   "voice": [
+    "c15b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_milkyway_camp_back",
+   "voice": [
+    "c15c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_stars_ruins",
+   "voice": [
+    "c15d"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -1194,21 +2049,16 @@
    "type": "video",
    "src": "libv_candle_diary",
    "voice": [
-    "c16a",
-    "c16b",
-    "c16c",
-    "c16d",
-    "c16e"
+    "c16a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1217,9 +2067,82 @@
      "kind": "caption",
      "text": "명상록 4권 17절 · 2권 11절 · 2권 5절 · 7권 69절 · 2권 4절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
+  },
+  {
+   "type": "video",
+   "src": "cep1_diary",
+   "voice": [
+    "c16b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_tent_write_blue",
+   "voice": [
+    "c16c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_candle_face",
+   "voice": [
+    "c16d"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_close_diary",
+   "voice": [
+    "c16e"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
   },
   {
    "type": "card",
@@ -1238,21 +2161,16 @@
    "type": "video",
    "src": "libv_autumn_leaves",
    "voice": [
-    "c17a",
-    "c17b",
-    "c17c",
-    "c17d",
-    "c17e"
+    "c17a"
    ],
-   "pre": 0.7,
-   "gap": 0.75,
-   "post": 1.3,
+   "pre": 0.8,
+   "post": 0.55,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
    "tin": "black",
    "fin": 0.9,
@@ -1261,29 +2179,135 @@
      "kind": "caption",
      "text": "명상록 4권 48절 · 12권 36절",
      "at": 0.6,
-     "pos": "top"
+     "pos": "top",
+     "left": 150
     }
    ]
   },
   {
    "type": "video",
+   "src": "cep1_alone",
+   "voice": [
+    "c17b"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_torchcrowd_wide",
+   "voice": [
+    "c17c"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_emp_corridor",
+   "voice": [
+    "c17d"
+   ],
+   "pre": 0.45,
+   "post": 0.55,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "hfr_milkyway_camp_wide",
+   "voice": [
+    "c17e"
+   ],
+   "pre": 0.45,
+   "post": 1.3,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
    "src": "libv_tent_stars",
    "voice": [
-    "z1",
-    "z2",
-    "z3"
+    "z1"
    ],
    "pre": 1.0,
-   "gap": 0.9,
+   "post": 0.6,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "black",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "cep1_stop",
+   "voice": [
+    "z2"
+   ],
+   "pre": 0.5,
+   "post": 0.6,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ],
+    "stretch": true
+   },
+   "tin": "dissolve",
+   "fin": 0.9
+  },
+  {
+   "type": "video",
+   "src": "libv_candle_diary_ink",
+   "voice": [
+    "z3"
+   ],
+   "pre": 0.5,
    "post": 1.6,
    "move": {
     "zoom": [
      1.0,
      1.05
     ],
-    "pingpong": true
+    "stretch": true
    },
-   "tin": "black",
+   "tin": "dissolve",
    "fin": 0.9
   },
   {

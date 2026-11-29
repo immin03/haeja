@@ -11,8 +11,8 @@
 import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
-TAG = "lf02"
-G = "tc_6731b2e0855f351b98d30c48"   # 건석 (해설) — 낭독 전부
+TAG = "lf02m"   # 11/29 21:31 대표: 황제 목소리로 → 새 녹음 묶음
+G = "tc_62d66c2d1523be99355fda02"   # 명일 (황제) — 낭독 전부 (11/29 21:31 대표: "목소리는 황제 목소리가 더 나을 것 같아")
 TITLE = "마르쿠스 아우렐리우스의 냉정한 조언"
 
 # (로마 숫자, 챕터 제목(화면·낭독), 출처, 배경 영상, [본문 줄…])
@@ -109,9 +109,28 @@ CLOSE_BG = "libv_tent_stars"
 CLOSE = ["지금까지 들으신 글은 마르쿠스 아우렐리우스의 명상록에서 옮긴 것입니다.",
          "그는 로마의 황제였고, 이 글의 일부는 전쟁터에서 쓰였습니다. 누구에게 보이려고 쓴 글이 아니었습니다. 훗날 사람들은 이 글에, 자기 자신에게, 라는 제목을 붙였습니다.",
          "그래서 이 글에는 듣기 좋은 말이 없습니다. 한 사람이 자기 자신에게 한 냉정한 말이 있을 뿐입니다. 오늘 밤, 이 가운데 한 문장만 가져가시기 바랍니다."]
-RETAKE = {k: 2 for k in ("c03c", "c03d", "c04b", "c09b", "c12c", "c16c", "c16d", "c16e")}   # 11/29 음성 관문 1차 불통과(소리 끌림) → 새 테이크, 속도 0.97
-TEMPO_X = {k: 0.97 for k in RETAKE}
-RETAKE["c16e"] = 3   # 2차: 첫 어절 끌기 → 문장 첫머리 고침
+RETAKE = {}
+TEMPO_X = {}
+# 11/29 21:31 대표: "블러 처리하지 말자, 화면이 보이는 게 자연스럽다" / "영상을 왔다 갔다 하게 하지 말고 자연스럽게"
+# → 본문 한 줄에 영상 하나(되감기 없이 장면 길이에 맞춰 한 번만 천천히), 줄이 바뀔 때 부드럽게 겹쳐 넘김. 영상은 한 번씩만 쓴다.
+BG = {1: ["libv_sunrise_hills", "hfr_forum_noon_wide", "hfr_senate_whisper_wide", "hfr_elder_wide"],
+      2: ["libv_market_crowd", "hfr_colosseum_crowd", "hfr_market_bargain", "hfr_alone_stand"],
+      3: ["hfr_corridor_walk", "hfr_elder_mid", "hfr_petition_listen", "hfr_tent_face_dark"],
+      4: ["libv_two_walk", "hfr_corridor_whisper", "hfr_senate_hush_wide", "hfr_aqueduct_road"],
+      5: ["libv_window_moon", "hfr_banquet_profile", "libv_pyre_far", "libv_olive_tree"],
+      6: ["hfr_garden_read", "hfr_garden_smile", "libv_family_table", "hfr_mktfamily_wide"],
+      7: ["hfr_market_bread", "libv_farmer_field", "hfr_aqueduct_cart", "hfr_mktfamily_mid"],
+      8: ["libv_rain_window", "hfr_tent_lookup_blue", "hfr_alone_breath", "libv_river_night"],
+      9: ["hfr_market_stalls", "libv_blacksmith", "hfr_rainforest_column", "hfr_riverford_wide"],
+      10: ["hfr_legion_forest_wide", "cep1_march", "libv_sea_waves", "libv_storm_ship"],
+      11: ["libv_quill", "libv_quill2", "hfr_tent_write_dark", "libv_lamp_out"],
+      12: ["hfr_mountain_ridge", "hfr_mountain_mist", "libv_old_bench", "hfr_mountain_peak"],
+      13: ["libv_dawn_camp", "cep1_sick", "hfr_aqueduct_arch", "libv_snow_camp"],
+      14: ["libv_dust_light", "hfr_senate_emp_silent", "libv_emp_ridge", "libv_empty_chair"],
+      15: ["libv_hourglass", "libv_river_flow", "hfr_milkyway_camp_back", "libv_stars_ruins"],
+      16: ["libv_candle_diary", "cep1_diary", "hfr_tent_write_blue", "libv_candle_face", "libv_close_diary"],
+      17: ["libv_autumn_leaves", "cep1_alone", "hfr_torchcrowd_wide", "libv_emp_corridor", "hfr_milkyway_camp_wide"]}
+CLOSE_BGS = ["libv_tent_stars", "cep1_stop", "libv_candle_diary_ink"]
 TEMPO = 0.92
 
 
@@ -127,7 +146,7 @@ def lines():
 
 def gen():
     V = [{"name": k, "id": G, "line": t, "emotion": "tonedown", "tempo": TEMPO_X.get(k, TEMPO), **({"take": RETAKE[k]} if k in RETAKE else {})} for k, t in lines()]
-    json.dump({"requested": "2026-11-29T19:25", "note": "lf02 낭독형 롱폼 「마르쿠스 아우렐리우스의 냉정한 조언」 — 건석 한 목소리, 속도 0.92", "tag": TAG, "keep": True,
+    json.dump({"requested": "2026-11-29T21:50", "note": "lf02 낭독형 롱폼 「마르쿠스 아우렐리우스의 냉정한 조언」 — 황제(명일) 한 목소리, 속도 0.92", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"녹음 {len(V)}줄 · 글자 {sum(len(v['line']) for v in V)} · 가장 긴 줄 {max(len(v['line']) for v in V)}")
@@ -152,11 +171,15 @@ def spec():
     for i, (num, ttl, src, bg, body) in enumerate(CH, 1):
         first[i] = len(shots)
         shots.append({"type": "card", "num": num, "title": ttl, "en": "", "voice": [f"t{i:02d}"], "pre": 0.9, "post": 0.9, "dur": 3.6, "nocap": True})
-        shots.append({"type": "video", "src": bg, "voice": [f"c{i:02d}{'abcdef'[j]}" for j in range(len(body))], "pre": 0.7, "gap": 0.75, "post": 1.3,
-                      "move": {"zoom": [1.0, 1.05] if i % 2 else [1.05, 1.0], "pingpong": True}, "tin": "black", "fin": 0.9,
-                      "overlays": [{"kind": "caption", "text": f"명상록 {src}", "at": 0.6, "pos": "top"}]})
-    i_close = len(shots)
-    shots.append({"type": "video", "src": CLOSE_BG, "voice": ["z1", "z2", "z3"], "pre": 1.0, "gap": 0.9, "post": 1.6, "move": {"zoom": [1.0, 1.05], "pingpong": True}, "tin": "black", "fin": 0.9})
+        assert len(BG[i]) == len(body), i
+        for j, clip in enumerate(BG[i]):
+            sh = {"type": "video", "src": clip, "voice": [f"c{i:02d}{'abcdef'[j]}"], "pre": 0.8 if j == 0 else 0.45, "post": 1.3 if j == len(body) - 1 else 0.55,
+                  "move": {"zoom": [1.0, 1.05] if j % 2 == 0 else [1.05, 1.0], "stretch": True}, "tin": "black" if j == 0 else "dissolve", "fin": 0.9}
+            if j == 0: sh["overlays"] = [{"kind": "caption", "text": f"명상록 {src}", "at": 0.6, "pos": "top", "left": 150}]
+            shots.append(sh)
+    for j, clip in enumerate(CLOSE_BGS):
+        shots.append({"type": "video", "src": clip, "voice": [f"z{j + 1}"], "pre": 1.0 if j == 0 else 0.5, "post": 1.6 if j == 2 else 0.6,
+                      "move": {"zoom": [1.0, 1.05], "stretch": True}, "tin": "black" if j == 0 else "dissolve", "fin": 0.9})
     shots.append({"type": "finale", "dur": 18.0, "voice": ["m_x1", "e_x2", "o1", "o2"], "pre": 0.8, "gap": 0.8, "post": 1.0, "nocap": True, "tin": "black",
                   "slogan": "매일 밤, 황제처럼 생각하라", "prev_kicker": "다른 이야기  ·  황제의 일기", "amb": ["wind_2.mp3", 0.15], "sfx": []})
     n = len(shots)
@@ -164,10 +187,10 @@ def spec():
     mus = [{"file": f, "at_shot": cut[j], "offset": 0.3, "start": 0, "until_shot": cut[j + 1], "vol": 0.11, "fin": 4, "fout": 4}
            for j, f in enumerate(["sad_3.mp3", "cinematic_0.mp3", "sad_1.mp3", "cinematic_5.mp3"])]
     S = {"root": "../../..", "gen_dir": "social/side/gen", "sfx_dir": "social/side/ed_long/sfx", "music_dir": "social/side/ed_long/music", "out_dir": "_long",
-         "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,aecho=0.9:0.35:35|70:0.09|0.04,", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 0.85},
-         "cap_scale": 1.3, "corner_logo": "scripts/side/ed_long/corner_logo.png", "read": {"blur": 16, "dim": 0.62, "size": 68, "width": 1540},
+         "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 0.85},
+         "cap_scale": 1.3, "corner_logo": "scripts/side/ed_long/corner_logo.png", "read": {"blur": 0, "dim": 0.5, "size": 68, "width": 1540},
          "id": "edl_lf02", "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
-         "monologue_voices": ["m_x1"], "music": mus, "shots": shots, "cast_voices": []}
+         "monologue_voices": ["m_x1"] + [k for k, _ in L], "music": mus, "shots": shots, "cast_voices": []}
     json.dump(S, open(os.path.join(HERE, "spec_lf02.json"), "w"), ensure_ascii=False, indent=1)
     print(f"장면 {n}개 · 챕터 {len(CH)}개 · 화면 글 가장 긴 것 {max(len(x) for v in subs.values() for x in v)}자")
 

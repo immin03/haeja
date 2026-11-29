@@ -161,6 +161,7 @@ class Clip:
     def frame(self, p, t, dur):
         n = len(self.fr); length = n / self.src_fps
         rate = max(min(length / dur, 1.0), 0.45)         # 장면이 길면 느리게 (최대 0.45배속)
+        if self.move.get("stretch"): rate = min(length / dur, 1.0)   # 11/29 낭독형: 되감기·멈춤 없이, 장면 길이에 맞춰 한 번만 천천히 재생
         fi = min(t * rate * self.src_fps, n - 1); idx = int(fi)
         if self.move.get("loop"):                         # 11/4 대표: 말하는 동안 입 움직임을 말 끝날 때까지 반복(앞뒤로 오가며 이어 붙임)
             k = int(t * self.src_fps) % max(2 * n - 2, 1); idx = k if k < n else 2 * n - 2 - k; fi = idx
@@ -696,6 +697,9 @@ def overlay(img, ov, t, dur, cache, key):
         # 왼쪽 정렬처럼 보이게 가운데 정렬 레이어를 옮긴다
         if ov.get("pos") == "top": lay[BAR + 34:BAR + 94] = tl   # 대사 자막과 겹치지 않게 위쪽에
         else: lay[H - BAR - 120:H - BAR - 60] = tl
+        if ov.get("left") is not None:   # 11/29: 긴 글도 잘리지 않게 실제 글자 왼쪽 끝을 화면 왼쪽 여백(left px)에 맞춘다
+            if key + "x" not in cache: xs = np.where(tl[..., 3].max(axis=0) > 0)[0]; cache[key + "x"] = int(xs[0]) if len(xs) else 0
+            return blend(img, lay, a, dx=int(ov["left"]) - cache[key + "x"])
         return blend(img, lay, a, dx=-W // 2 + 380)
     if k == "verse":     # 명상록 구절 (템플릿): 가운데 정렬, 두 줄 + 빈 줄 + '- 명상록 n권 n절 -', 화면을 살짝 어둡게
         if key not in cache:
@@ -814,9 +818,11 @@ READ = None   # 11/29 낭독형 롱폼(spec "read": {blur, dim, size, width}): �
 
 def read_bg(img):
     """낭독형 배경: 1/4 크기에서 흐린 뒤 키워 화려함을 없애고, 글자가 읽히도록 밝기만 살짝 낮춘다."""
-    sm = cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
-    sm = cv2.GaussianBlur(sm, (0, 0), float(READ.get("blur", 14)) / 4)
-    return (cv2.resize(sm, (W, H), interpolation=cv2.INTER_LINEAR).astype(np.float32) * float(READ.get("dim", 0.6))).astype(np.uint8)
+    if float(READ.get("blur", 14)) > 0:
+        sm = cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA)
+        sm = cv2.GaussianBlur(sm, (0, 0), float(READ.get("blur", 14)) / 4)
+        img = cv2.resize(sm, (W, H), interpolation=cv2.INTER_LINEAR)
+    return cv2.convertScaleAbs(img, alpha=float(READ.get("dim", 0.6)), beta=0)   # 11/29 대표: 흐림 없이 화면이 보이게(blur 0) — 밝기만 낮춘다
 
 
 def caption_layer(text, kind, cache):
