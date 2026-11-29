@@ -65,7 +65,7 @@
  "plan": "P261205-warsh",
  "scheduled_at": "2026-12-05T18:30:00+09:00",
  "manual": true,
- "qa_rev": 5,
+ "qa_rev": 6,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 선거 6일 전 동결·선거 뒤 인상 → 누구 편인가",
  "hook_type": "인물 원음 + 말과 행동의 반전 + 날짜 대조",
  "endscreen_target": "L261126-son",
@@ -141,8 +141,8 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ws_nbc_trumpc.mp4",
-      "start": 62.0
+      "lib": "ws_nbc_trump_sot.mp4",
+      "start": 0.0
      }
     ],
     "wash_amt": 0.85,
@@ -170,8 +170,8 @@
    "note": "[훅] 원음① 올리겠다고 했다면",
    "news": true,
    "sot": {
-    "clip": "ws_nbc_trumpc.mp4",
-    "start": 62.0,
+    "clip": "ws_nbc_trump_sot.mp4",
+    "start": 0.0,
     "dur": 11.0,
     "rms": 0.085,
     "at": [
