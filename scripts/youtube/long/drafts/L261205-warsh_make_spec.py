@@ -51,7 +51,7 @@ def SOT(key, clip, start, dur, lines, name, sub, src, note):
     if not os.path.exists(LIB + clip): PENDING.add(clip)
     s = {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip, "start": start}], "wash_amt": 0.85, "cine": True, "doc_cine": True, "news_scale": 0.66},
          "sketch_add": [], "asof": False, "src": src,
-         "sketch": [{"kind": "lower", "text": name, "sub": sub, "line": c.get("lower_line", 0), "at": c.get("lower_at", 0.3)}],
+         "sketch": [dict({"kind": "lower", "text": name, "sub": sub, "line": 0, "at": 0.3}, **({"t0": c["lower_t0"]} if "lower_t0" in c else {}))],
          "lines": lines, "note": note, "news": True,
          "sot": {"clip": clip, "start": start, "dur": dur, "rms": 0.085}}
     if c.get('at'): s["sot"]["at"] = c['at']
@@ -338,7 +338,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "트럼프가 뽑은 케빈 워시가 그리는 큰 그림 | 선거 끝나자 12월 9일 또 금리를 올린다"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True, "qa_rev": 4,
+ "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True, "qa_rev": 5,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 선거 6일 전 동결·선거 뒤 인상 → 누구 편인가",
  "hook_type": "인물 원음 + 말과 행동의 반전 + 날짜 대조",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
