@@ -1,0 +1,37 @@
+# 사진 생성 작업(yt-illust)의 커밋 단계가 오래 걸릴 때, 백업해 둔 사진만 먼저 꺼내 올린다. (2026-11-29, 손으로 실행)
+name: illust-rescue
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: { description: 'yt-illust 실행 번호', required: true }
+permissions:
+  contents: write
+  actions: read
+jobs:
+  rescue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+      - uses: actions/download-artifact@v4
+        with:
+          name: illust-${{ inputs.run_id }}
+          path: /tmp/il
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: 커밋
+        run: |
+          ls /tmp/il | head -50
+          mkdir -p scripts/blog/media/lib
+          git ls-tree -r --name-only HEAD scripts/blog/media/lib/ | sed 's#.*/##' | sort > /tmp/have.txt
+          for f in /tmp/il/il_*; do b=$(basename "$f"); grep -qxF "$b" /tmp/have.txt || cp "$f" scripts/blog/media/lib/; done
+          git config user.name "valuenote-bot"; git config user.email "bot@valuenote.co.kr"
+          git add --sparse scripts/blog/media/lib
+          git diff --cached --quiet && exit 0
+          git commit -qm "롱폼 일러스트(백업에서 복구) $(TZ=Asia/Seoul date '+%F %H:%M') [skip ci]"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && exit 0; sleep 5; done; exit 1
