@@ -137,8 +137,8 @@ def render2(t, out):
     y2 = TH - 56 - z2; y1 = y2 - 6 - z1
     # 왼쪽 위 배너 — 2026-11-28 대표 "더 세련되게": BANNER 환경변수로 모양 선택 (pill: 검은 유리 + 핑크 점 / bar: 핑크 세로선 / chip: 핑크 칩 + 유리 띠)
     import os as _os; BS = _os.environ.get("BANNER", "bar"); top = t["top"]; hi = t.get("top_hi", "")
-    fz = 66 if BS == "bar" else 50   # 11/28 10:09 대표: "12월 9일 전 필수 시청", 대제목 바로 위, 글씨 조금 더 크게
-    while D.textlength(top, font=F("Bold", fz)) > TW * .64: fz -= 2
+    fz = t.get("top_fz", 66 if BS == "bar" else 50)   # 11/28 10:09 대표: "12월 9일 전 필수 시청", 대제목 바로 위, 글씨 조금 더 크게
+    while D.textlength(top, font=F("Bold", fz)) > TW * t.get("top_w", .64): fz -= 2
     fB = F("Bold", fz); fw = D.textlength(top, font=fB); by = y1 - fz - 30   # 대제목 바로 위
     lay = Image.new("RGBA", th.size, (0, 0, 0, 0)); L = ImageDraw.Draw(lay)
     def words(x0, y0, col_hi):
