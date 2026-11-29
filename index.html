@@ -3921,7 +3921,9 @@ function colFresh(L){
   const live = (L || []).filter(c => c && c.title && !c.hidden);
   const cut = new Date(Date.now() + 9 * 3600e3 - 14 * 864e5).toISOString().slice(0, 10);
   const fresh = live.filter(c => colRealDate(c) >= cut && String(c.id || '').slice(4, 14) >= cut);
-  return fresh.length >= 6 ? fresh : [...live].sort((a, b) => colRealDate(b).localeCompare(colRealDate(a))).slice(0, 6);
+  /* 2026-11-29 대표: 칼럼 글이 너무 많다 → 최근 10편까지만 보인다 */
+  const byNew = l => [...l].sort((a, b) => colRealDate(b).localeCompare(colRealDate(a)) || String(b.id).localeCompare(String(a.id)));
+  return fresh.length >= 6 ? byNew(fresh).slice(0, 10) : byNew(live).slice(0, 6);
 }
 function viewColumn(){
   colStatsLoad();
