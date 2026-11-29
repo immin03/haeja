@@ -16,7 +16,7 @@ def G(stem):
         if os.path.exists(LIB + stem + ext): return stem + ext
     PENDING.add(stem); return stem + '.png'
 
-CROP = {"ws_swear_a": "crop=iw:ih*0.76:0:0,split[a][b];[a]scale=1280:720,boxblur=24[bg];[b]scale=1280:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,", "ws_swear_tr": "crop=iw:ih*0.76:0:0,split[a][b];[a]scale=1280:720,boxblur=24[bg];[b]scale=1280:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"}   # RSBN 아래 뉴스 띠·로고 빼고 위아래는 흐린 배경
+CROP = {"ws_swear_a": "crop=iw:ih*0.64:0:ih*0.12,split[a][b];[a]scale=1280:720,boxblur=24[bg];[b]scale=1280:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,", "ws_swear_tr": "crop=iw:ih*0.76:0:0,split[a][b];[a]scale=1280:720,boxblur=24[bg];[b]scale=1280:-2[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,"}   # RSBN 아래 뉴스 띠·로고 빼고 위아래는 흐린 배경
 def V(name, start, dur):   # 실제 영상(소리 없이)에서 구간만 — 같은 원본도 구간마다 다른 파일
     out = f"{name}__{int(start)}_{int(dur)}{'c' if name in CROP else ''}.mp4"
     if not os.path.exists(LIB + out):
@@ -51,7 +51,7 @@ def SOT(key, clip, start, dur, lines, name, sub, src, note):
     if not os.path.exists(LIB + clip): PENDING.add(clip)
     s = {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip, "start": start}], "wash_amt": 0.85, "cine": True, "doc_cine": True, "news_scale": 0.66},
          "sketch_add": [], "asof": False, "src": src,
-         "sketch": [{"kind": "lower", "text": name, "sub": sub, "line": c.get("lower_line", 0), "at": 0.3}],
+         "sketch": [{"kind": "lower", "text": name, "sub": sub, "line": c.get("lower_line", 0), "at": c.get("lower_at", 0.3)}],
          "lines": lines, "note": note, "news": True,
          "sot": {"clip": clip, "start": start, "dur": dur, "rms": 0.085}}
     if c.get('at'): s["sot"]["at"] = c['at']
@@ -90,7 +90,7 @@ sc = []
 # ───────── 훅 ─────────
 sc.append(SOT("nbc", "ws_nbc_trump.mp4", 62.0, 11.6, [],
     "도널드 트럼프", "미국 대통령 · NBC 인터뷰 2026.2", "NBC 뉴스 톰 라마스 인터뷰 2026-02", "[훅] 원음① 올리겠다고 했다면"))
-sc.append(S([V(SW, 20, 8), V(W16, 20, 9)],
+sc.append(S([V(SW, 20, 8), V(W16, 110, 9)],
     ["방금 들으신 건 트럼프 대통령의 말입니다. 그렇게 뽑힌 남자가, 연준 의장 케빈 워시입니다.",
      "그런데 이상하지 않습니까. 그 남자가 9월에 금리를 올렸습니다. 그리고 12월 9일, 또 올릴 가능성이 99%입니다."],
     [],
@@ -338,7 +338,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "트럼프가 뽑은 케빈 워시가 그리는 큰 그림 | 선거 끝나자 12월 9일 또 금리를 올린다"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True, "qa_rev": 3,
+ "scheduled_at": "2026-12-05T18:30:00+09:00", "manual": True, "qa_rev": 4,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 선거 6일 전 동결·선거 뒤 인상 → 누구 편인가",
  "hook_type": "인물 원음 + 말과 행동의 반전 + 날짜 대조",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
