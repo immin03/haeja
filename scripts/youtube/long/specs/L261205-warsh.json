@@ -1,0 +1,1923 @@
+{
+ "format": 2,
+ "world": "notebook",
+ "notebook": {
+  "cold_open": 0,
+  "stamps": {},
+  "desk": "walnut"
+ },
+ "overlay": "doc",
+ "look": {
+  "paper": "grain",
+  "dark": "charcoal",
+  "accent": "red"
+ },
+ "roadmap": true,
+ "hook": {
+  "bpm": 75.0,
+  "style": "basstaiko",
+  "cut": "bar",
+  "pulse": false,
+  "ident_fx": false
+ },
+ "music": {
+  "intro": "social/music/samples3/I3_full.mp3",
+  "intro_offset": 0.0,
+  "end_on_logo": true,
+  "bed": [
+   "social/music/samples5/M4_full.mp3@0",
+   "social/music/samples5/M5_full.mp3@0"
+  ],
+  "hits": [
+   0.57,
+   4.05,
+   7.55,
+   15.43,
+   18.85,
+   22.98,
+   26.57,
+   29.82,
+   33.05,
+   36.7,
+   40.3,
+   43.55,
+   46.98,
+   50.4,
+   54.27,
+   60.85,
+   64.12,
+   67.3,
+   70.9,
+   75.7,
+   83.72,
+   88.65
+  ],
+  "bed_gain_db": 1,
+  "bed_hp": 120,
+  "note": "r176 인트로 I3 ✓인트로 기존 곡 · 본편 M4·M5(클레임 없음) · r181 원음 구간 -19dB"
+ },
+ "design": "v2",
+ "synthetic_media": true,
+ "id": "L261205-warsh",
+ "company": "FED",
+ "no_data": true,
+ "series": "",
+ "plan": "P261205-warsh",
+ "scheduled_at": "2026-12-05T18:30:00+09:00",
+ "manual": true,
+ "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 선거 6일 전 동결·선거 뒤 인상 → 누구 편인가",
+ "hook_type": "인물 원음 + 말과 행동의 반전 + 날짜 대조",
+ "endscreen_target": "L261126-son",
+ "endscreen_also": "L261204-rate",
+ "title": "트럼프가 뽑은 남자는 왜 트럼프를 배신했나 | 케빈 워시, 12월 9일 또 금리를 올린다",
+ "doc_title": "케빈 워시는 누구 편인가",
+ "title_en": "Trump picked him to cut rates. Why is Fed Chair Kevin Warsh raising them?",
+ "description_head": "금리를 내려야 한다던 케빈 워시. 트럼프는 그 말을 믿고 그를 연준 의장에 앉혔습니다. 그런데 워시는 9월에 금리를 올렸고, 선거 6일 전엔 멈췄다가, 트럼프가 선거에서 지자 12월 9일 다시 올리려 합니다.\n워시 본인의 말과 트럼프의 말을 날짜순으로 따라가며 '워시는 누구 편인가'를 묻습니다. 12월 9일 연준 결정에서 무엇을 보면 되는지도 정리합니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate",
+ "description_en": "Kevin Warsh argued for lower rates, and Donald Trump made him Fed chair. Then the Fed raised rates in September, paused six days before the midterms, and is expected to hike again on December 9. Using Warsh's and Trump's own words in order, we ask whose side Warsh is on. Interpretation is labeled as ours. Not investment advice.",
+ "pinned_comment": "트럼프가 속은 걸까요, 워시가 변한 걸까요?\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 원음: 연준 FOMC 기자회견 2026.7·9·10, 잭슨홀 2026, 상원 인준 청문회 2026.4, CNBC 2025.7, NBC 2026.2, 백악관 2026.5. 숫자 기준 2026년 11월 27일. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
+ "hook_promises": [
+  "워시가 트럼프를 거스른 과정",
+  "선거 전 멈춤·선거 뒤 인상의 이유",
+  "12월 9일에 볼 것 세 가지"
+ ],
+ "viewer_question": "워시는 누구 편인가",
+ "tags": [
+  "케빈 워시",
+  "워시",
+  "연준",
+  "금리 인상",
+  "트럼프",
+  "12월 9일",
+  "FOMC",
+  "연준 의장",
+  "미국 금리",
+  "중간선거",
+  "파월"
+ ],
+ "search_keywords": [
+  "케빈 워시",
+  "연준 금리 인상",
+  "12월 FOMC",
+  "트럼프 연준",
+  "미국 금리"
+ ],
+ "sources": [
+  "연준 FOMC 기자회견 2026-07-29·09-16·10-28",
+  "캔자스시티 연준 잭슨홀 2026-08-28",
+  "상원 은행위 2026-04-21",
+  "CNBC 2025-07-17",
+  "NBC 2026-02",
+  "백악관 2026-05-22",
+  "백악관 풀 기자단 2026-09-16",
+  "포춘 2026-01-30·01-31·09-17",
+  "로이터 2026-02-01",
+  "블룸버그 2026-09-16·10-01·11-04",
+  "NPR 2026-11-03",
+  "아메리칸 뱅커 2026-11-04",
+  "로이터 칼럼 2026-11-16",
+  "찰스 슈왑 2026-11-27",
+  "워싱턴 이그재미너 2026-07-10",
+  "24/7 월스트리트 2026-10-16"
+ ],
+ "format_note": "2026-11-29 대표 — 인물(워시) 한 질문으로 끝까지, Just In Time식 스토리텔링, 원음 자막만, 진행자 컷 2회, 해석 분리",
+ "orig_mode": "sot_test",
+ "orig_mode_note": "원음+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
+ "voice_speed": 1.03,
+ "photo_lift": 1.25,
+ "thumb_fixed": "2026-11-29 — 썸네일은 drafts/L261205-warsh_thumbs.py에서 따로 만든다",
+ "thumb": {
+  "photo": "ws_thumb_trump_warsh.png",
+  "focus_x": 0.6,
+  "l1": "내가 뽑았는데",
+  "l2": "금리를 올린다",
+  "pos": "left"
+ },
+ "scenes": [
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_nbc_trump.mp4",
+      "start": 62.0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "NBC 뉴스 톰 라마스 인터뷰 2026-02",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "도널드 트럼프",
+     "sub": "미국 대통령 · NBC 인터뷰 2026.2",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "새 의장 후보는 당신이 금리를 내리길 원한다는 걸 압니까?",
+    "알 겁니다. 본인도 내리고 싶어 하고요. 올리겠다고 했다면,",
+    "그 자리를 얻지 못했을 겁니다."
+   ],
+   "note": "[훅] 원음① 올리겠다고 했다면",
+   "news": true,
+   "sot": {
+    "clip": "ws_nbc_trump.mp4",
+    "start": 62.0,
+    "dur": 11.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      3.9
+     ],
+     [
+      4.0,
+      8.0
+     ],
+     [
+      8.0,
+      11.4
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_swear_a__20_8c.mp4"
+     },
+     {
+      "lib": "ws_fomc0916_a__20_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "백악관 2026-05-22 · 연준 2026-09-16 · CME 페드워치 2026-11-27(99.2%, 찰스 슈왑)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "미국 연준 의장 · 2026년 5월 취임",
+     "line": 0,
+     "at": 0.55
+    }
+   ],
+   "lines": [
+    "방금 들으신 건 트럼프 대통령의 말입니다. 그렇게 뽑힌 남자가, 연준 의장 케빈 워시입니다.",
+    "그런데 이상하지 않습니까. 그 남자가 9월에 금리를 올렸습니다. 그리고 12월 9일, 또 올릴 가능성이 99%입니다."
+   ],
+   "note": "[훅] 이 남자 · 반전"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261205w_fx_hook_cal.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 2026-10-28 · NPR 2026-11-03 · CME 페드워치",
+   "sketch": [],
+   "lines": [
+    "더 이상한 건 날짜입니다. 선거 6일 전에는 금리를 올리지 않았습니다. 그리고 트럼프가 선거에서 지자, 다시 올리려 합니다.",
+    "왜 하필 지금일까요. 이 남자는 누구 편일까요."
+   ],
+   "note": "[훅] 왜 하필 지금 · 질문"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0916_a__4_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "오늘은 워시 본인의 말과 트럼프의 말을 날짜순으로 따라가며, 그 답을 찾아보겠습니다."
+   ],
+   "note": "[약속] 날짜순으로 따라간다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_wallst_red.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "ident": true
+   },
+   "lines": [
+    "현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "dur": 6.0,
+   "note": "[로고 인트로] 시그니처"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "pres7_calm.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": false
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "먼저, 케빈 워시가 어떤 사람인지부터 보겠습니다."
+   ],
+   "note": "[진행자①] 이야기 시작"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_swear_tr__0_6c.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "백악관 2026-05-22",
+   "sketch": [],
+   "lines": [
+    "취임식 날, 트럼프는 워시를 이렇게 소개했습니다."
+   ],
+   "note": "[약력] 소개",
+   "chapter": "가장 젊었던 남자"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_swear_tr.mp4",
+      "start": 45.6
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "백악관 워시 의장 취임식 2026-05-22",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "도널드 트럼프",
+     "sub": "미국 대통령 · 워시 취임식 2026.5.22",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "서른다섯 살에 역대 최연소 연준 이사가 됐습니다."
+   ],
+   "note": "[약력] 원음② 서른다섯 살",
+   "news": true,
+   "sot": {
+    "clip": "ws_swear_tr.mp4",
+    "start": 45.6,
+    "dur": 4.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      4.4
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_bank_boardroom.png"
+     },
+     {
+      "lib": "il_L261121j_storm_skyline.png"
+     },
+     {
+      "lib": "il_L261117n_empty_desks.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "야후 파이낸스 2026-01 · 로이터 2026-02-01",
+   "sketch": [],
+   "lines": [
+    "2006년, 서른다섯 살. 연준 역사상 가장 젊은 이사였습니다. 그 전엔 부시 대통령의 경제 보좌관이었죠.",
+    "2년 뒤 금융위기가 터집니다. 그런데 그때 워시는 돈을 푸는 쪽이 아니었습니다. 돈을 너무 많이 풀면 탈이 난다고 경고하는 쪽이었습니다.",
+    "2011년, 그는 연준을 떠납니다. 돈 풀기에 대한 항의의 뜻도 있었다고 로이터는 전했습니다."
+   ],
+   "note": "[약력] 2006~2011"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261105h_handshake.jpeg"
+     },
+     {
+      "lib": "il_L261118a_seven_chairs.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "포춘 2026-01-30 · AP 2026-01-30",
+   "sketch": [],
+   "lines": [
+    "워시의 아내는 제인 로더. 화장품 회사 에스티 로더 집안의 딸입니다.",
+    "장인 로널드 로더는 트럼프의 대학 동창이고, 수십 년 된 친구이자 후원자입니다."
+   ],
+   "note": "[약력] 장인"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261105h_chess.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "여기까지 보면 워시는 타고난 트럼프 사람처럼 보입니다.",
+    "그런데 트럼프는 이 남자를 한 번 버린 적이 있습니다."
+   ],
+   "note": "[R1] 한 번 버렸다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261110a_empty_chair.jpeg"
+     },
+     {
+      "lib": "il_L261118a_deadline_clock.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "AOL·뉴욕포스트 2026-01-30",
+   "sketch": [],
+   "lines": [
+    "2017년, 트럼프의 첫 임기. 연준 의장 후보에 워시가 올랐습니다.",
+    "트럼프가 고른 사람은 제롬 파월이었습니다. 워시가 떨어진 이유 가운데 하나는, 그 자리에 앉기엔 너무 어려 보인다는 것이었습니다."
+   ],
+   "note": "[2017] 탈락",
+   "chapter": "한 번 떨어진 남자"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261105g_cin_capitol.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "그런데 트럼프는 자기가 뽑은 파월과 곧 틀어졌습니다. 금리를 내리라는 요구를 파월이 듣지 않았기 때문입니다.",
+    "그리고 8년 동안, 워시는 밖에서 기다렸습니다."
+   ],
+   "note": "[2017] 8년"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261118a_revolving_door.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNBC 「스쿼크 박스」 2025-07-17",
+   "sketch": [],
+   "lines": [
+    "2025년 여름, 워시는 방송에 나와 지금의 연준을 정면으로 비판합니다."
+   ],
+   "note": "[변신] 비판"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_cnbc25_b.mp4",
+      "start": 69.0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNBC 「스쿼크 박스」 2025-07-17",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "전 연준 이사 · CNBC 스쿼크 박스 2025.7.17",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "'연속성이 필요하다'는 말을 들었는데,",
+    "세상에, 그게 가장 필요 없는 겁니다.",
+    "통화 정책은 꽤 오랫동안 고장 나 있었습니다.",
+    "지금 연준은 제가 2006년에 들어갔던 연준과 완전히 다릅니다."
+   ],
+   "note": "[변신] 원음③ 연준은 고장 났다",
+   "news": true,
+   "sot": {
+    "clip": "ws_cnbc25_b.mp4",
+    "start": 69.0,
+    "dur": 20.0,
+    "rms": 0.085,
+    "at": [
+     [
+      0.0,
+      5.0
+     ],
+     [
+      5.0,
+      8.4
+     ],
+     [
+      8.6,
+      13.0
+     ],
+     [
+      13.0,
+      19.6
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261114t_capitol_night.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "내셔널 모기지 뉴스 2025 · 포춘 2026-01-31",
+   "sketch": [],
+   "lines": [
+    "같은 해 워시는 금리를 내려야 한다는 말도 하기 시작합니다. 평생 물가를 걱정하던 사람이었는데요.",
+    "민주당의 엘리자베스 워런 상원의원은 이렇게 봤습니다. 워시가 자리를 얻으려고 생각을 바꿨다는 겁니다.",
+    "진심이 바뀐 걸까요, 면접용 답안이었을까요. 이 질문을 기억해 두시기 바랍니다."
+   ],
+   "note": "[변신] 의심 · [R2]"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_swear_tr__10_8c.mp4"
+     },
+     {
+      "lib": "ws_swear_tr__60_8c.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "AP·포춘 2026-01-30",
+   "sketch": [
+    {
+     "kind": "quote",
+     "rows": [
+      "가장 위대한 연준 의장 중 한 명,",
+      "어쩌면 최고"
+     ],
+     "by": "트럼프 · 2026.1.30 소셜미디어",
+     "line": 1,
+     "at": 0.15
+    }
+   ],
+   "lines": [
+    "2026년 1월 30일, 트럼프가 워시를 지명합니다.",
+    "트럼프는 워시가 역대 가장 위대한 연준 의장 중 한 명이 될 거라고 썼습니다. 9년 전엔 어려 보여서 떨어뜨렸던 그 얼굴입니다."
+   ],
+   "note": "[지명] 1월 30일 · [콜백] 2017 탈락",
+   "chapter": "합격"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261105g_cin_tv1971.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "보스턴 글로브 2026-01-30 · 상원 은행위 2026-04-21",
+   "sketch": [],
+   "lines": [
+    "민주당은 반발했습니다. 워런 의원은 이 지명이 트럼프가 연준을 손에 넣으려는 계획의 한 단계라고 했습니다.",
+    "4월 인준 청문회에서, 워시는 이렇게 답했습니다."
+   ],
+   "note": "[지명] 반대편"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_hearing_never.mp4",
+      "start": 5.0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "상원 은행위원회 인준 청문회 2026-04-21",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "연준 의장 후보 · 상원 인준 청문회 2026.4.21",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "그렇게 물어봐 주셔서 다행입니다.",
+    "대통령은 어떤 금리 결정도 미리 약속하라고 한 적이 없습니다.",
+    "저도 그런 약속은 하지 않을 겁니다."
+   ],
+   "note": "[지명] 원음④ 약속한 적 없다",
+   "news": true,
+   "sot": {
+    "clip": "ws_hearing_never.mp4",
+    "start": 5.0,
+    "dur": 15.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.0,
+      2.0
+     ],
+     [
+      2.0,
+      12.6
+     ],
+     [
+      13.6,
+      15.5
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_swear_a__0_10c.mp4"
+     },
+     {
+      "lib": "ws_swear_a__90_9c.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "백악관 2026-05-22",
+   "sketch": [],
+   "lines": [
+    "5월 22일, 백악관. 트럼프 옆에서 워시가 취임 선서를 합니다.",
+    "트럼프가 8년을 기다려 앉힌 연준 의장. 그렇게 보였습니다. 첫 기자회견 전까지는요."
+   ],
+   "note": "[R3] 첫 기자회견 전까지는"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0729_a__0_9.mp4"
+     },
+     {
+      "lib": "il_L261107m_hourglass.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "AP 2026-06(WTOP 게재)",
+   "sketch": [],
+   "lines": [
+    "6월, 첫 기자회견. 워시는 금리 얘기보다 먼저 연준의 말을 줄였습니다.",
+    "회의 뒤에 내는 발표문을 크게 줄이고, 다음에 금리를 어떻게 할지 미리 알려 주던 문장을 없앴습니다."
+   ],
+   "note": "[침묵] 첫 기자회견",
+   "chapter": "입을 닫은 의장"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261110a_red_screens.jpeg"
+     },
+     {
+      "lib": "il_L261118a_storm_city.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "시장은 그동안 연준의 힌트를 보고 움직였습니다. 그 힌트가 사라진 겁니다.",
+    "워시가 무슨 생각을 하는지, 트럼프도 시장도 알 수 없게 됐습니다. 그리고 7월, 그는 이렇게 못 박습니다."
+   ],
+   "note": "[침묵] 왜 중요한가"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0729_a.mp4",
+      "start": 85.6
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 FOMC 기자회견 2026-07-29(공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "연준 의장 · 기자회견 2026.7.29",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "지난 5년의 높은 물가 때문에 가계와 기업, 시장 전문가들에게",
+    "쉽게 지워지지 않는 오해가 생겼습니다.",
+    "연준의 숨은 물가 목표가 2%보다 높다는 오해죠.",
+    "다시 말씀드립니다. 이 위원회에 숨은 목표는 없습니다.",
+    "목표는 하나, 2%입니다."
+   ],
+   "note": "[침묵] 원음⑤ 목표는 2%뿐",
+   "news": true,
+   "sot": {
+    "clip": "ws_fomc0729_a.mp4",
+    "start": 85.6,
+    "dur": 27.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.0,
+      4.5
+     ],
+     [
+      4.5,
+      9.0
+     ],
+     [
+      9.0,
+      14.2
+     ],
+     [
+      14.4,
+      24.0
+     ],
+     [
+      24.0,
+      27.4
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_gas_plant_us.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "워싱턴 이그재미너 2026-07-10",
+   "sketch": [],
+   "lines": [
+    "그 사이 물가는 계속 올랐습니다. 이란 전쟁으로 기름값이 뛰었고, 7월 물가 상승률은 4.2%였습니다. 연준 목표의 두 배가 넘습니다."
+   ],
+   "note": "[침묵] 물가"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_jh_fox__10_9.mp4"
+     },
+     {
+      "lib": "ws_jh_fox__100_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "캔자스시티 연준 잭슨홀 심포지엄 2026-08-28 · NPR 녹취",
+   "sketch": [],
+   "lines": [
+    "8월 잭슨홀 연설에서는 한 걸음 더 나갑니다. 물가가 목표로 가고 있다는 확신이 없으면, 연준이 할 일이 남았다고 했습니다.",
+    "금리를 내리겠다던 남자의 입에서, 정반대의 말이 나오기 시작했습니다. 그리고 19일 뒤, 말은 행동이 됩니다."
+   ],
+   "note": "[R4] 말은 행동이 된다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0916_a__0_4.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그 2026-09-16 · 내셔널 모기지 뉴스 2026-09-16",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "12 대 0",
+     "sub": "만장일치 인상 · 워시도 찬성",
+     "line": 1,
+     "at": 0.35,
+     "color": "red",
+     "hold": 2.6
+    }
+   ],
+   "lines": [
+    "9월 16일. 연준이 금리를 올렸습니다. 3년 만에 처음입니다.",
+    "표결은 12명 전원 찬성이었습니다. 워시도 찬성했습니다. 중간선거를 7주 앞둔 날이었습니다."
+   ],
+   "note": "[9월] 인상",
+   "chapter": "배신의 날"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0916_c.mp4",
+      "start": 30.0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 FOMC 기자회견 2026-09-16(공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "연준 의장 · 기자회견 2026.9.16",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "행동의 기준은 이것입니다.",
+    "물가가 목표를 향해, 분명히 그리고 충분히 빠르게 가고 있다는 확신이 있어야 합니다.",
+    "오늘 위원회는 이 기준이 충족되지 않았다고 판단했습니다.",
+    "만장일치 결정은 물가 안정을 더 빨리 이루겠다는 의지를 보여 줍니다."
+   ],
+   "note": "[9월] 원음⑥ 기준이 충족되지 않았다",
+   "news": true,
+   "sot": {
+    "clip": "ws_fomc0916_c.mp4",
+    "start": 30.0,
+    "dur": 23.0,
+    "rms": 0.085,
+    "at": [
+     [
+      0.0,
+      2.0
+     ],
+     [
+      2.0,
+      9.6
+     ],
+     [
+      10.0,
+      17.0
+     ],
+     [
+      17.4,
+      22.8
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ai_p1117_trump_arms_red_tie.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "모두가 트럼프의 폭발을 기다렸습니다. 파월에게는 해고하겠다는 말까지 했던 사람이니까요.",
+    "그런데 그날 밤 공항에서, 트럼프는 워시를 욕하지 않았습니다."
+   ],
+   "note": "[9월] 트럼프의 반응"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_tr0916_full.mp4",
+      "start": 25.6
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "백악관 풀 기자단 2026-09-16(UCSB 대통령 기록) · 샬럿 공항",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "도널드 트럼프",
+     "sub": "미국 대통령 · 샬럿 공항 2026.9.16",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "케빈에게 그냥 이사회랑 같이 표를 던지라고 했습니다. 어차피 달라질 게 없으니까요.",
+    "이사회는 아주 적대적입니다. 아주 정치적이고, 잘못된 일을 하고 있습니다."
+   ],
+   "note": "[9월] 원음⑦ 적대적인 이사회",
+   "news": true,
+   "sot": {
+    "clip": "ws_tr0916_full.mp4",
+    "start": 25.6,
+    "dur": 10.4,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      4.8
+     ],
+     [
+      5.0,
+      10.2
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_tr0916_full__62_8.mp4"
+     },
+     {
+      "lib": "il_L261114t_two_chairs.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "여기서 두 사람의 말이 갈립니다.",
+    "워시의 설명은 이렇습니다. 물가가 높아서 올렸다. 트럼프의 설명은 다릅니다. 워시는 올리기 싫었는데, 이사회에 표가 모자라서 끌려갔다.",
+    "그날 기자회견에서 한 기자가 워시에게 물었습니다. 트럼프 대통령에게 전할 말이 있느냐고요."
+   ],
+   "note": "[9월] 두 개의 설명"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0916_msg.mp4",
+      "start": 11.6
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 FOMC 기자회견 2026-09-16(공식 영상) · 미디어아이트",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "연준 의장 · 기자회견 2026.9.16",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "금리를 내리라고 거듭 요구해 온 트럼프 대통령에게, 전할 말은 무엇입니까?",
+    "대통령과의 대화에 대해서는 드릴 말씀이 없습니다."
+   ],
+   "note": "[9월] 원음⑧ 답하지 않는다",
+   "news": true,
+   "sot": {
+    "clip": "ws_fomc0916_msg.mp4",
+    "start": 11.6,
+    "dur": 12.4,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      5.8
+     ],
+     [
+      6.4,
+      12.2
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261118a_conspiracy_wall.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "부인도 인정도 하지 않았습니다.",
+    "둘 중 한 사람은 사실과 다른 말을 하고 있습니다. 누구일까요. 답의 실마리는 6주 뒤에 나옵니다."
+   ],
+   "note": "[R5] 누가 사실과 다른가"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ai_p1117_trump_steeple.jpeg"
+     },
+     {
+      "lib": "il_L261118a_boardroom_seven.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그 2026-10-01 · CNBC 2026-10-02",
+   "sketch": [],
+   "lines": [
+    "10월 1일, 트럼프의 말이 조금 달라집니다. 워시가 반대표를 던졌어야 했다고 말한 겁니다.",
+    "다음 날에는 연준 이사 리사 쿡을 내보내는 절차를 시작하겠다고 했습니다. 이사회를 바꾸겠다는 뜻입니다."
+   ],
+   "note": "[10월] 압박",
+   "chapter": "선거 6일 전"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc1028_a__8_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 2026-10-28",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "선거 6일 전",
+     "sub": "금리 동결 · 10월 28일",
+     "line": 1,
+     "at": 0.6,
+     "color": "red",
+     "hold": 2.6
+    }
+   ],
+   "lines": [
+    "10월 28일. 연준은 금리를 올리지 않았습니다.",
+    "물가는 그대로 높았습니다. 달라진 건 날짜뿐입니다. 선거 6일 전이었습니다."
+   ],
+   "note": "[10월] 동결"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc1028_a__30_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 FOMC 기자회견 2026-10-28 속기록",
+   "sketch": [],
+   "lines": [
+    "그날 뉴욕타임스 기자가 정면으로 물었습니다. 물가는 그대로고 동료들도 12월 인상에 찬성하는 분위기인데, 왜 지금 올리지 않느냐고요."
+   ],
+   "note": "[10월] 질문"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc1028_why.mp4",
+      "start": 43.6
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연준 FOMC 기자회견 2026-10-28(공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "연준 의장 · 기자회견 2026.10.28",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "물가를 잡는다는 건",
+    "달력의 어느 날짜 문제가 아닙니다.",
+    "숫자 하나의 문제도 아니고요.",
+    "그 두 가지 문제였다면, 이 일은 훨씬 쉬웠을 겁니다."
+   ],
+   "note": "[10월] 원음⑨ 날짜 문제가 아니다",
+   "news": true,
+   "sot": {
+    "clip": "ws_fomc1028_why.mp4",
+    "start": 43.6,
+    "dur": 18.4,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      4.6
+     ],
+     [
+      4.6,
+      9.2
+     ],
+     [
+      9.6,
+      13.2
+     ],
+     [
+      13.6,
+      18.2
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261118a_hook_chess_night.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "로이터 칼럼(에지 말레이시아 게재) 2026-11-16",
+   "sketch": [],
+   "lines": [
+    "이번엔 반대쪽에서 의심이 나왔습니다. 워시가 선거를 앞두고 트럼프를 봐준 것 아니냐.",
+    "로이터 칼럼은 워시의 답이 설득력이 없었다고 썼습니다. 워시는 정치적 고려는 없었다고 강하게 부인했습니다."
+   ],
+   "note": "[10월] 반대쪽 의심"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261119t_two_chairs_one_man.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "9월엔 트럼프를 거슬렀고, 10월엔 트럼프를 도운 것처럼 보입니다.",
+    "도대체 누구 편일까요. 그리고 6일 뒤, 판 전체가 뒤집힙니다."
+   ],
+   "note": "[R6] 판이 뒤집힌다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261119t_ballot_stack.png"
+     },
+     {
+      "lib": "il_L261107m_capitol_dawn.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "NPR 2026-11-03 · AP",
+   "sketch": [],
+   "lines": [
+    "11월 3일, 중간선거. 민주당이 하원과 상원을 모두 가져갔습니다.",
+    "상원에서만 일곱 석이 넘어갔습니다. 텍사스, 사우스캐롤라이나 같은 공화당 텃밭까지요."
+   ],
+   "note": "[선거] 11월 3일",
+   "chapter": "판이 뒤집힌 밤"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261205w_fx_seats.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그(필라델피아 인콰이어러 게재) 2026-11-04",
+   "sketch": [],
+   "lines": [
+    "이게 연준과 무슨 상관일까요. 연준 이사는 대통령이 고르지만, 상원이 승인해야 자리에 앉습니다.",
+    "트럼프의 계획은 이사 일곱 명 가운데 과반을 자기 사람으로 채우는 것이었습니다. 그 문이 닫혔습니다."
+   ],
+   "note": "[선거] 연준과 무슨 상관"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc1028_a__60_9.mp4"
+     },
+     {
+      "lib": "il_L261114t_fed.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그(필라델피아 인콰이어러 게재) 2026-11-04",
+   "sketch": [],
+   "lines": [
+    "게다가 빈자리도 없습니다. 의장에서 물러난 파월이 이사 자리에 그대로 남았기 때문입니다. 임기는 2028년 1월까지입니다.",
+    "트럼프가 내보내고 싶어 한 그 사람이, 워시 옆자리에 앉아 표를 던지고 있습니다."
+   ],
+   "note": "[선거] 남아 있는 사람"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261110a_closing_dawn.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "아메리칸 뱅커 2026-11-04",
+   "sketch": [],
+   "lines": [
+    "미국 금융 전문지 아메리칸 뱅커는 이렇게 정리했습니다. 선거 결과로 연준은 물가를 잡을 정치적 여유를 얻었다.",
+    "워시를 묶고 있던 줄이, 그날 밤 풀린 겁니다. 이야기가 여기서 끝나는 것 같지만, 아직 하나가 남았습니다."
+   ],
+   "note": "[가짜 결말] 풀려난 연준"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261119u_calendar_pin.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "찰스 슈왑 2026-11-27 · 로이터 칼럼(맥기버) 2026-11",
+   "sketch": [],
+   "lines": [
+    "선거가 끝나자, 시장은 12월 9일 인상을 거의 확실하게 봅니다.",
+    "한 번에 0.5%포인트를 올릴 수 있다는 말까지 나왔습니다. 지난 30년 동안, 2022년 물가 급등기를 빼면 딱 한 번 있었던 일입니다."
+   ],
+   "note": "[12월] 다시 오른다",
+   "chapter": "12월 9일"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_newspaper_2020.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "로이터 칼럼(에지 말레이시아 게재) 2026-11-16",
+   "sketch": [],
+   "lines": [
+    "트럼프 쪽은 막으려 합니다. 베선트 재무장관은 방송에 나와, 기름값 때문에 오른 물가에 연준이 금리를 많이 올려서는 안 된다고 했습니다."
+   ],
+   "note": "[12월] 재무장관"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261119u_red_board.png"
+     },
+     {
+      "lib": "il_L261110a_dark_board.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "더 블록 2026-11-16(비트코인 7월 이후 최저)",
+   "sketch": [],
+   "lines": [
+    "금리가 오르면 빌린 돈으로 굴러가던 것들이 먼저 흔들립니다.",
+    "지난달 주식도, 금도, 비트코인도 같이 내렸습니다. 12월 9일은 그 모든 자산에 걸린 날입니다."
+   ],
+   "note": "[12월] 내 계좌"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "pres7_calm_2.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": false
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "그럼 처음 질문으로 돌아가겠습니다. 워시는 누구 편일까요."
+   ],
+   "note": "[진행자②] [콜백] 처음 질문"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261119t_voting_hands.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "첫 번째는 트럼프의 답입니다. 연준 이사회가 정치적이고, 자기를 방해한다.",
+    "금리가 오르면 주가가 내리고, 그 책임은 대통령이 집니다. 실제로 9월 인상은 선거 7주 전이었고, 선거는 트럼프의 패배로 끝났습니다."
+   ],
+   "note": "[답①] 트럼프의 답",
+   "chapter": "세 가지 답"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261118a_scale_dark.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "내셔널 모기지 뉴스 2026-09-16(12명 전원 찬성)",
+   "sketch": [],
+   "lines": [
+    "그런데 이 답에는 구멍이 있습니다. 정말 트럼프를 떨어뜨리려 했다면, 선거 6일 전에 왜 멈췄을까요.",
+    "그리고 9월 표결은 12명 전원 찬성이었습니다. 트럼프가 앉힌 사람들도 찬성했다는 뜻입니다."
+   ],
+   "note": "[답①] 그런데"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261119u_budget_papers.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "두 번째는 연준의 답입니다. 물가가 4%를 넘었다. 그래서 올린다. 그게 전부다.",
+    "이 답도 깔끔하지는 않습니다. 물가가 이유라면, 10월에는 왜 올리지 않았는지 설명이 필요합니다."
+   ],
+   "note": "[답②] 연준의 답"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261113g_fed_dusk.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "로이터 2026-02-01",
+   "sketch": [],
+   "lines": [
+    "세 번째 답은 워시의 과거에 있습니다.",
+    "이 남자는 서른다섯 살 때부터 물가를 걱정하던 사람입니다. 돈 풀기에 반대하다 연준을 떠났던 사람입니다. 금리 인하를 말한 건 2025년 한 해뿐이었습니다."
+   ],
+   "note": "[답③] [콜백] 서른다섯 살"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0729_a__40_9.mp4"
+     },
+     {
+      "lib": "il_L261110a_empty_podium.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "여기서부터는 밸류노트의 해석입니다.",
+    "2025년의 워시는 면접을 보는 사람이었습니다. 2017년에 한 번 떨어져 본 사람이죠.",
+    "자리에 앉은 뒤의 워시는 원래 하던 말로 돌아갔습니다. 다만 선거 전까지는 조심했습니다. 한 번 올리고, 한 번 쉬었습니다.",
+    "그리고 선거가 끝나 트럼프가 이사회를 바꿀 수 없게 되자, 조심할 이유가 사라졌습니다."
+   ],
+   "note": "[해석] 면접과 본모습"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261118a_closing_bridge_dawn.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "워시는 워시 편",
+     "sub": "밸류노트의 해석",
+     "line": 0,
+     "at": 0.65,
+     "color": "gold",
+     "hold": 2.6
+    }
+   ],
+   "lines": [
+    "그래서 밸류노트는 이렇게 봅니다. 워시는 민주당 편도 트럼프 편도 아닙니다. 워시는 워시 편입니다.",
+    "그가 지키려는 건 역사에 남을 자기 이름입니다. 물가를 놓친 의장으로 기록되고 싶지 않은 겁니다.",
+    "물론 이건 해석입니다. 틀렸는지는 12월 9일에 확인할 수 있습니다."
+   ],
+   "note": "[해석] 누구 편도 아니다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261205w_fx_watch3.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "애드미럴 마켓 2026-11(연준 일정)",
+   "sketch": [],
+   "lines": [
+    "그날 볼 것은 세 가지입니다.",
+    "얼마나 올리는가. 0.25인지 0.5인지. 0.5라면 워시는 더 이상 눈치를 보지 않는다는 뜻입니다.",
+    "반대표가 나오는가. 9월처럼 만장일치인지, 트럼프가 앉힌 이사가 반대하는지.",
+    "그리고 기자회견. 한국 시간 12월 10일 새벽 4시 30분입니다. 힌트를 주지 않는다던 워시가 내년에 대해 무슨 말을 하는지 들어 보시기 바랍니다."
+   ],
+   "note": "[볼 것] 12월 9일"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_nbc_trump__20_8.mp4"
+     },
+     {
+      "lib": "ws_swear_a__30_8c.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "트럼프는 금리를 올릴 사람은 뽑지 않았을 거라고 했습니다. 그리고 워시를 뽑았습니다.",
+    "지금 그 남자는, 트럼프가 가장 싫어하는 일을 하려 합니다."
+   ],
+   "note": "[마무리] [콜백] 수미상관"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_fomc0916_a__100_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "트럼프가 속은 걸까요, 워시가 변한 걸까요. 여러분의 생각을 댓글로 남겨 주세요."
+   ],
+   "note": "[마무리] 질문"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261123s_fed_dawn.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "여러분의 구독, 좋아요, 댓글은 영상 제작에 큰 힘이 됩니다."
+   ],
+   "note": "[마무리] 구독"
+  },
+  {
+   "v": {
+    "type": "end",
+    "sub": "",
+    "btn_at": [
+     "0:거시적",
+     "0:거시적",
+     "0:거시적"
+    ],
+    "note": {
+     "text": ""
+    },
+    "dark_end": true,
+    "end_v2": true,
+    "slogan": [
+     "시장의 흐름 뒤",
+     "숨은 이야기를 읽는 채널",
+     "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"
+    ]
+   },
+   "lines": [
+    "거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "note": "[북엔드] 끝 화면"
+  }
+ ]
+}
