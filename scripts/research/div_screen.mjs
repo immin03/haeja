@@ -54,6 +54,6 @@ try {
 // 스크리너 자료에 이익 증가율이 비어 있는 회사는 회사 공시로 확인한 값을 넣는다 (근거를 함께 적는다)
 const EPS_FIX = { '8306-t': [28.6, '미쓰비시UFJ 결산: 1주당 순이익 60.49엔(2021.3) → 213.16엔(2026.3)'] };
 for (const [k, [e, src]] of Object.entries(EPS_FIX)) if (out[k] && out[k].eps == null) { out[k].eps = e; out[k].epsSrc = src; }
-for (const v of Object.values(out)) { if (v.err) continue; v.ok = [v.keep >= 10 ? 1 : 0, v.g5 != null && v.g5 >= 10 ? 1 : 0, v.yld != null && v.yld >= 3 ? 1 : 0, v.eps != null && v.eps > 0 ? 1 : 0]; v.pass = v.ok.reduce((x, y) => x + y, 0); }
+for (const v of Object.values(out)) { if (v.err) continue; v.ok = [v.keep >= 10 ? 1 : 0, v.g5 != null && v.g5 >= 10 ? 1 : 0, v.yld != null && v.yld >= 3 ? 1 : 0, v.eps != null && v.eps > 0 ? 1 : 0, v.px5 != null && v.px5 > 0 ? 1 : 0]; v.pass = v.ok.reduce((x, y) => x + y, 0); v.gr = v.pass === 5 ? 'S' : v.pass === 4 ? 'A' : v.pass === 3 ? 'B' : ''; }   // 2026-11-29 대표: 기준 5개(주가 5년 상승 추가) · 5개 통과 S등급
 fs.writeFileSync(path.join(ROOT, 'c', 'div-screen.json'), JSON.stringify({ built: NOW.toISOString().slice(0, 10), last: LAST, note: '배당락일 기준 달력 연도 합계 · 야후 파이낸스 · 분할 반영', c: out }));
 console.log('종목', keys.length, '실패', fail);
