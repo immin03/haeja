@@ -125,7 +125,7 @@ def draw(img, beats, u, lines):
             img = im_.convert("RGB"); beats = [b for b in beats if b not in v2k]
     bs = [b for b in beats if b.get("kind") in ("print", "write", "chart", "bars", "pct", "table", "icon")]
     pu = [b for b in beats if b.get("kind") == "punch"]
-    ov_ = [b for b in beats if b.get("kind") in ("stamp", "lower", "quote", "acct", "tag")]   # 2026-11-06 방송국 다큐 연출: 장소·날짜 도장, 하단 자막띠, 인용 카드
+    ov_ = [b for b in beats if b.get("kind") in ("inset", "stamp", "lower", "quote", "acct", "tag")]   # inset: 2026-11-30 대표 워시 편 "관련 사진·보도를 위에 얹어 풍부하게"   # 2026-11-06 방송국 다큐 연출: 장소·날짜 도장, 하단 자막띠, 인용 카드
     # 2026-11-20 12:22 대표 "스샷처럼 겹쳐진 곳들 안 나오게" (3:21 큰 숫자 위에 꼬리표·출처가 겹침): 강조(펀치)가 떠 있는 동안
     # 같은 왼쪽 아래 자리를 쓰는 꼬리표(tag)·도장(stamp)은 그리지 않는다. 펀치가 끝나면 다시 나온다.
     if pu and ov_ and punch_active(pu, u, lines):
@@ -349,8 +349,54 @@ def punch_active(beats, u, lines):
     return False
 
 
+_INSET = {}
+def _inset_card(b):
+    """2026-11-30 대표 워시 편: 이야기하는 인물·사건의 실제 사진(인화 사진처럼)이나 보도 카드를 장면 위에 얹는다."""
+    key = (b.get("img"), b.get("head"), b.get("w", 720))
+    if key in _INSET: return _INSET[key]
+    mw = b.get("w", 720); pad = 16
+    if b.get("img"):
+        p = os.path.join(HERE, "..", "..", "blog", "media", "lib", b["img"])
+        src = Image.open(p).convert("RGB")
+        if b.get("crop"): x0, y0, x1, y1 = b["crop"]; src = src.crop((int(src.width * x0), int(src.height * y0), int(src.width * x1), int(src.height * y1)))
+        mh = b.get("h", 520); sc = min(mw / src.width, mh / src.height); pic = src.resize((max(1, int(src.width * sc)), max(1, int(src.height * sc))), Image.LANCZOS)
+        cap = b.get("cap"); ch = 58 if cap else 0
+        card = Image.new("RGBA", (pic.width + pad * 2, pic.height + pad * 2 + ch), (244, 241, 234, 255)); card.paste(pic, (pad, pad))
+        if cap:
+            d = ImageDraw.Draw(card); d.text((pad + 4, pic.height + pad + 12), cap, font=F("Bold", 28), fill=(40, 40, 44))
+    else:   # 보도 카드: 매체·날짜 + 제목(우리말 요약) — 실제 지면을 흉내 내지 않는 밸류노트 카드
+        head = b.get("head", ""); srcl = b.get("src", ""); fh = F("Heavy", 46); fs_ = F("Bold", 28)
+        tmp = ImageDraw.Draw(Image.new("RGB", (10, 10))); rows, line = [], ""
+        for wd in head.split(" "):
+            t = (line + " " + wd).strip()
+            if tmp.textlength(t, font=fh) > mw - 64 and line: rows.append(line); line = wd
+            else: line = t
+        if line: rows.append(line)
+        hh = 40 + 40 + 62 * len(rows) + 30
+        card = Image.new("RGBA", (mw, hh), (20, 20, 24, 240)); d = ImageDraw.Draw(card)
+        d.rectangle((0, 0, mw, 6), fill=(255, 77, 109, 255))
+        d.text((32, 34), srcl, font=fs_, fill=(255, 77, 109))
+        for i, r in enumerate(rows): d.text((32, 84 + i * 62), r, font=fh, fill=WHITE)
+    rot = b.get("rot", -2.0)
+    sh = Image.new("RGBA", (card.width + 80, card.height + 80), (0, 0, 0, 0)); sh.paste(Image.new("RGBA", card.size, (0, 0, 0, 150)), (40, 52))
+    sh = sh.filter(ImageFilter.GaussianBlur(18)); sh.alpha_composite(card, (40, 40))
+    out = sh.rotate(rot, resample=Image.BICUBIC, expand=True)
+    _INSET[key] = out; return out
+
+
 def _broadcast(im, beats, u, lines):
     for b in beats:
+        if b.get("kind") == "inset":
+            p = u - _t0(b, lines)
+            if p < 0: continue
+            hold = (float(b["until"]) - _t0(b, lines)) if b.get("until") is not None else (_scene_end(lines) - _t0(b, lines) - .2)
+            a = min(eout(p / .45), 1 - eio((p - hold + .4) / .4))
+            if a <= 0: continue
+            c = _inset_card(b); x = (W - c.width - 70) if b.get("pos", "right") == "right" else 70 if b.get("pos") == "left" else (W - c.width) // 2
+            y = max(30, (H - 250 - c.height) // 2 + 40) + int((1 - a) * 40)
+            if a < 1: c = c.copy(); al = np.asarray(c).copy(); al[..., 3] = (al[..., 3] * a).astype(np.uint8); c = Image.fromarray(al, "RGBA")
+            im.alpha_composite(c, (int(x), int(y)))
+            continue
         p = u - _t0(b, lines)
         if p < 0: continue
         k = b["kind"]
