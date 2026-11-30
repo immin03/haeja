@@ -1,0 +1,33 @@
+{
+ "id": "il_L261203d_kitchen_phone",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, first-person or over-the-shoulder point of view, moody dark charcoal and deep blue-black color grade with cool bluish screen glow as the main light, shallow depth of field, fine film grain, rich realistic detail, ordinary Korean apartment or office setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Early morning in a small dim kitchen, first-person view of one's own hands holding a smartphone above a wooden table, a mug of coffee and a folded bank envelope beside it, grey pre-dawn light from a window on the left, the phone screen a soft blurred blue-white glow lighting the thumbs.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22d6a-20dd-7387-bdb9-f6bd8ca7561a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d6a-20dd-7387-bdb9-f6bd8ca7561a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d6a-20dd-7387-bdb9-f6bd8ca7561a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22d6a-20dd-7387-bdb9-f6bd8ca7561a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d6a-20dd-7387-bdb9-f6bd8ca7561a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d6a-20dd-7387-bdb9-f6bd8ca7561a/cancel",
+  "expires_at": "2026-12-07T17:05:40.571554+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22d6a-20dd-7387-bdb9-f6bd8ca7561a/3a0b3154-d78d-4e19-a4e7-561cbdd10fc2.jpeg"
+   }
+  ]
+ },
+ "seconds": 82,
+ "file": "scripts/blog/media/lib/il_L261203d_kitchen_phone.jpeg"
+}

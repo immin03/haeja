@@ -1,0 +1,33 @@
+{
+ "id": "il_L261203d_window_night",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, first-person or over-the-shoulder point of view, moody dark charcoal and deep blue-black color grade with cool bluish screen glow as the main light, shallow depth of field, fine film grain, rich realistic detail, ordinary Korean apartment or office setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: A person seen from behind as a dark silhouette standing at a high apartment window at night, holding a phone down at their side with a faint glow, blurred city lights and rain streaks on the glass, deep shadows in the room.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22d6a-20fa-747c-a827-a2d2f0e5dc49",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d6a-20fa-747c-a827-a2d2f0e5dc49/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d6a-20fa-747c-a827-a2d2f0e5dc49/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22d6a-20fa-747c-a827-a2d2f0e5dc49",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d6a-20fa-747c-a827-a2d2f0e5dc49/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d6a-20fa-747c-a827-a2d2f0e5dc49/cancel",
+  "expires_at": "2026-12-07T17:04:32.368828+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22d6a-20fa-747c-a827-a2d2f0e5dc49/f38bf0fa-c8c3-4631-aa7c-a1f7cd81d918.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261203d_window_night.png"
+}

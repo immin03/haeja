@@ -1,0 +1,28 @@
+{
+ "id": "il_L261203d_bus_morning",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, first-person or over-the-shoulder point of view, moody dark charcoal and deep blue-black color grade with cool bluish screen glow as the main light, shallow depth of field, fine film grain, rich realistic detail, ordinary Korean apartment or office setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: First-person view on a city bus in the early morning, one hand gripping a pole, the other holding a smartphone low with a blurred glowing screen, fogged window with soft sunrise bokeh, other passengers only as dark blurred shapes.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22d6a-57ea-77b1-9928-daca872a31be",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d6a-57ea-77b1-9928-daca872a31be/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d6a-57ea-77b1-9928-daca872a31be/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "failed",
+ "result": {
+  "status": "failed",
+  "error": "Generation failed",
+  "request_id": "01a22d6a-57ea-77b1-9928-daca872a31be",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d6a-57ea-77b1-9928-daca872a31be/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d6a-57ea-77b1-9928-daca872a31be/cancel",
+  "expires_at": "2026-12-07T17:04:34.129258+00:00"
+ },
+ "seconds": 7
+}
