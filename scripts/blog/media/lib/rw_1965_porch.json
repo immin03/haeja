@@ -1,0 +1,34 @@
+{
+ "id": "rw_1965_porch",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1965, front porch of a Texas ranch house, two middle-aged men in dark business suits standing face to face, a very tall broad-shouldered man with slicked hair jabbing his finger toward the chest of a shorter slim grey-haired man wearing glasses who stands firm with arms at his sides, both clearly adult men in their fifties, seen from the side at medium distance, winter fields behind, tense mood.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22bb7-ae84-7c6f-871f-0ce141ed4eb8",
+  "status_url": "https://api.higgsfield.ai/requests/01a22bb7-ae84-7c6f-871f-0ce141ed4eb8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22bb7-ae84-7c6f-871f-0ce141ed4eb8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22bb7-ae84-7c6f-871f-0ce141ed4eb8",
+  "status_url": "https://api.higgsfield.ai/requests/01a22bb7-ae84-7c6f-871f-0ce141ed4eb8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22bb7-ae84-7c6f-871f-0ce141ed4eb8/cancel",
+  "expires_at": "2026-12-07T09:10:01.263466+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22bb7-ae84-7c6f-871f-0ce141ed4eb8/4e994348-6164-43c7-9b29-bc4083031f3c.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/rw_1965_porch.png"
+}
