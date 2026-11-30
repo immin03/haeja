@@ -5396,6 +5396,7 @@ async function videoPop(){
   try{
     if(store.isGuest || store.isDemo || !store.client || pushPrefs().vpop === false || document.querySelector('.ch-gate, .vpop, .gz-pop, .gate, .intro, .qz, [role="dialog"], .modal, .ob')) return;
     const born = Date.parse(store.user?.created_at || ''); if(born && Date.now() - born < 20 * 3600e3) return;
+    if(window.__fbDue && window.__fbDue()) return;   /* 만족도 팝업 차례면 이번 접속에는 양보 (2026-11-30) */
     const { data: v } = await store.client.rpc('latest_video'); if(!v || !v.id) return;
     const seenKey = 'vn-vpop-' + v.id; try{ if(localStorage.getItem(seenKey) || sessionStorage.getItem('vn-vpop-s-' + v.id)) return; }catch(_){}
     if(document.querySelector('.ch-gate, .vpop, .gz-pop, .gate, .intro, .qz, [role="dialog"], .modal, .ob')) return;
@@ -5437,6 +5438,7 @@ function wantApply(){
       if(!S.pushChecked && typeof checkPush === 'function'){ try{ await checkPush(); }catch(_){} }
       /* 2026-11-24: 카톡 채널·이 기기 알림 중 하나라도 되어 있으면 띄우지 않는다 */
       if(store.isGuest || store.isDemo || document.querySelector('.ch-gate, [role="dialog"], .modal, .ob')) return;
+      if(window.__fbDue && window.__fbDue()) return;   /* 만족도 팝업 차례면 이번 접속에는 양보 (2026-11-30) */
       if(pushPrefs().ch || pushGuess() === 'on') return videoPop();   /* 알림이 이미 되어 있으면 새 영상 팝업만 본다 (2026-11-27) */
       let last = 0; try{ last = +localStorage.getItem('vn-ch-later') || 0; }catch(_){}
       if(Date.now() - last < 20 * 3600e3) return videoPop();
@@ -8622,7 +8624,7 @@ html.dark .gz-pop .gz-in,body.dark .gz-pop .gz-in{background:#fff;color:#111}
       var tries = 0;
       (function wait(){
         var app = document.getElementById('app');
-        var busy = document.querySelector(OTHER) || document.getElementById('splash') && getComputedStyle(document.getElementById('splash')).display !== 'none' || !app || !app.children.length;
+        var busy = (window.__fbDue && window.__fbDue()) || document.querySelector(OTHER) || document.getElementById('splash') && getComputedStyle(document.getElementById('splash')).display !== 'none' || !app || !app.children.length;
         if(busy && tries++ < 40){ setTimeout(wait, 1500); return; }
         if(busy) return;
         try{ sessionStorage.setItem(SEEN, '1'); localStorage.setItem('vn-gz-seen-day', JSON.stringify(new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10))); }catch(_){}
@@ -8680,20 +8682,24 @@ nav.tabs button.gz-new .tab-dot{display:block}
    - 답했거나 닫으면 60일 동안 다시 띄우지 않는다 · 다른 팝업이 떠 있거나 그날 계기판 팝업이 떴으면 띄우지 않는다
    - 저장: app_feedback (대표에게 알림이 가고, 관리자 회원 관리 '회원 의견'에서 답하면 회원 알림함으로 돌아간다) */
 (function(){
-  var DAYS = 'vn-vd', LAST = 'vn-fb-at', NEED = 3, WAIT = 20000, GAP = 60 * 864e5;
+  /* 2026-11-30 대표: 이 팝업을 우선으로 → 물어볼 차례인 회원에게는 새 영상·알림 받을 곳 팝업을 그 접속에 띄우지 않고, 계기판 소식 팝업은 이 팝업이 닫힌 뒤에 뜬다.
+     뜬 것(fb-show)·점수 누른 것(fb-score-N)·닫은 것(fb-close)을 기록한다. 기다리는 시간 20초 → 8초 */
+  var DAYS = 'vn-vd', LAST = 'vn-fb-at', NEED = 3, WAIT = 8000, GAP = 60 * 864e5;
   var OTHER = '.gate, .intro, .ob, .qz, .ch-gate, .pn-bar, .gz-pop, .vn-modal, [role="dialog"][aria-modal="true"]';
   function kday(){ return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); }
   function getJ(k, d){ try{ var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; }catch(_){ return d; } }
   function setJ(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(_){} }
   var days = getJ(DAYS, []); if(days.indexOf(kday()) < 0){ days.push(kday()); days = days.slice(-40); setJ(DAYS, days); }
-  function ok(){
+  function due(){
+    if(/^\/(admin|studio|semi|start|lev|go|mail)/.test(location.pathname)) return false;
     var st; try{ st = store; }catch(_){ st = null; } if(!st || !st.user || !st.user.id || st.isGuest || st.isDemo || !st.client) return false;
     if(days.length < NEED) return false;
     var last = +getJ(LAST, 0); if(last && Date.now() - last < GAP) return false;
-    if(getJ('vn-gz-seen-day', '') === kday()) return false;
-    try{ if(sessionStorage.getItem('vn-pop-shown')) return false; }catch(_){}   /* 새 영상 팝업을 본 접속에는 묻지 않는다 (2026-11-28) */
-    return !document.querySelector(OTHER);
+    return true;
   }
+  window.__fbDue = due;
+  function tk(k){ try{ if(store.track) store.track('view', k); }catch(_){} }
+  function ok(){ return due() && !document.querySelector(OTHER); }
   var FACES = [['1', '별로예요'], ['2', '아쉬워요'], ['3', '보통이에요'], ['4', '좋아요'], ['5', '아주 좋아요']];
   function show(){
     setJ(LAST, Date.now());
@@ -8705,12 +8711,13 @@ nav.tabs button.gz-new .tab-dot{display:block}
       + '<button type="button" class="gz-go fb-send" style="width:100%;border:0;cursor:pointer;font:inherit;font-size:17px;font-weight:800">보내기</button></div>'
       + '<p class="gz-note" style="margin-top:12px">보내 주신 의견은 대표가 직접 읽고, 반영되면 알림으로 알려 드립니다.</p>'
       + '<button type="button" class="gz-never fb-x">다음에 할게요</button></div></div>');
-    var pop = document.querySelector('.fb-pop'), score = 0;
-    function close(){ pop.remove(); }
+    var pop = document.querySelector('.fb-pop'), score = 0, sent = false;
+    tk('fb-show');
+    function close(){ if(!sent) tk(score ? 'fb-close-scored' : 'fb-close'); pop.remove(); }
     pop.querySelector('.fb-x').onclick = close;
     pop.onclick = function(e){ if(e.target === pop) close(); };
     pop.querySelectorAll('[data-fb]').forEach(function(b){ b.onclick = function(){
-      score = +b.dataset.fb;
+      score = +b.dataset.fb; tk('fb-score-' + score);
       pop.querySelectorAll('[data-fb]').forEach(function(x){ x.setAttribute('aria-pressed', x === b); });
       var m = pop.querySelector('.fb-more'); m.hidden = false;
       pop.querySelector('.fb-q').textContent = score <= 3 ? '어떤 점이 불편하셨나요?' : '더 있었으면 하는 기능이 있나요?';
@@ -8722,7 +8729,7 @@ nav.tabs button.gz-new .tab-dot{display:block}
       try{
         var r = await store.client.from('app_feedback').insert({ uid: store.user.id, score: score, body: body || null, page: page, visits: days.length });
         if(r.error) throw r.error;
-        try{ if(store.track) store.track('view', 'feedback_sent'); }catch(_){}
+        sent = true; try{ if(store.track) store.track('view', 'feedback_sent'); }catch(_){}
         pop.querySelector('.gz-in').innerHTML = '<span class="gz-eb">고맙습니다</span><h2>소중한 의견<br>잘 받았습니다</h2><p class="gz-when">대표가 직접 읽고 검토합니다. 반영되면 알림으로 알려 드릴게요.</p><button type="button" class="gz-ok">확인</button>';
         pop.querySelector('.gz-ok').onclick = close;
       }catch(err){ e.target.disabled = false; e.target.textContent = '다시 보내기'; }
