@@ -1,0 +1,33 @@
+{
+ "id": "il_L261203d_crt_office_2000_c",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, first-person or over-the-shoulder point of view, moody dark charcoal and deep blue-black color grade with cool bluish screen glow as the main light, shallow depth of field, fine film grain, rich realistic detail, ordinary Korean apartment or office setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: A year 2000 era office cubicle at night, an old beige CRT computer monitor glowing pale blue with only blurred shapes, a beige keyboard and a landline phone, stacks of paper, fluorescent light off, nostalgic turn-of-the-millennium atmosphere, slightly warm tungsten spill from the corridor.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22d9d-47e2-7207-a8f5-051a959fc39a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d9d-47e2-7207-a8f5-051a959fc39a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d9d-47e2-7207-a8f5-051a959fc39a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22d9d-47e2-7207-a8f5-051a959fc39a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d9d-47e2-7207-a8f5-051a959fc39a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d9d-47e2-7207-a8f5-051a959fc39a/cancel",
+  "expires_at": "2026-12-07T18:01:58.869179+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22d9d-47e2-7207-a8f5-051a959fc39a/599735e3-d74b-4e89-a224-5b3cbce3a3b3.jpeg"
+   }
+  ]
+ },
+ "seconds": 111,
+ "file": "scripts/blog/media/lib/il_L261203d_crt_office_2000_c.jpeg"
+}
