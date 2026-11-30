@@ -13,6 +13,7 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 TAG = "lf03"
 VOICE = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
+RETAKE = {"a046": 2, "a139": 2}   # 12/1 0.86 에서 음성 관문 불통과 → 새 테이크, 이 두 줄만 0.9
 TEMPO = 0.86   # 12/1 01:43 대표 "이번 편부터 늦추자" (0.9 → 0.86, 줄 사이 쉼 0.8 → 1.3초)
 TITLE = "【99%가 모릅니다】 걱정을 멈추는 순간 인생이 풀리는 이유 | 명상록"
 
