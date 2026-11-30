@@ -1,0 +1,33 @@
+{
+ "id": "lf3s_049",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up top view of a sheet of paper on a kitchen table divided by a pen line, short notes on the left, long scribbles on the right, a pen Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cda-b889-720a-bf4f-78c62694bc7c",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cda-b889-720a-bf4f-78c62694bc7c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cda-b889-720a-bf4f-78c62694bc7c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cda-b889-720a-bf4f-78c62694bc7c",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cda-b889-720a-bf4f-78c62694bc7c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cda-b889-720a-bf4f-78c62694bc7c/cancel",
+  "expires_at": "2026-12-07T14:27:49.659860+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cda-b889-720a-bf4f-78c62694bc7c/52d9b8e7-4d2a-4a42-ad72-3960ffa45c2e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3s_049.png"
+}

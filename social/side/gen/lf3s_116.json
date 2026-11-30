@@ -1,0 +1,33 @@
+{
+ "id": "lf3s_116",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Seneca, a balding Roman philosopher about 65 with a short white beard, sleeping peacefully on a Roman couch under a wool blanket, moonlight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cdb-2804-7995-b180-6f93ff648857",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cdb-2804-7995-b180-6f93ff648857/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cdb-2804-7995-b180-6f93ff648857/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cdb-2804-7995-b180-6f93ff648857",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cdb-2804-7995-b180-6f93ff648857/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cdb-2804-7995-b180-6f93ff648857/cancel",
+  "expires_at": "2026-12-07T14:28:21.727114+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cdb-2804-7995-b180-6f93ff648857/57f0b3d8-44cb-48ce-9f94-cbf28f6228bf.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3s_116.png"
+}

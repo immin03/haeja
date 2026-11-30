@@ -1,0 +1,33 @@
+{
+ "id": "lf3s_139",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a rocky promontory standing firm as the sea calms around it, golden sunset light Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cdb-7819-7c23-be63-f4d6b9e73a4e",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cdb-7819-7c23-be63-f4d6b9e73a4e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cdb-7819-7c23-be63-f4d6b9e73a4e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cdb-7819-7c23-be63-f4d6b9e73a4e",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cdb-7819-7c23-be63-f4d6b9e73a4e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cdb-7819-7c23-be63-f4d6b9e73a4e/cancel",
+  "expires_at": "2026-12-07T14:28:41.506097+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cdb-7819-7c23-be63-f4d6b9e73a4e/1d106079-bc2e-4c9f-8c86-3b6cd97c1e9d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3s_139.png"
+}
