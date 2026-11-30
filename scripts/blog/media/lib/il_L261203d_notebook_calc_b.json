@@ -1,0 +1,28 @@
+{
+ "id": "il_L261203d_notebook_calc_b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, first-person or over-the-shoulder point of view, moody dark charcoal and deep blue-black color grade with cool bluish screen glow as the main light, shallow depth of field, fine film grain, rich realistic detail, ordinary Korean apartment or office setting. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable screens (screens show only soft blurred glow), no watermark, no recognizable faces. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Over-the-shoulder view of a desk late at night, an open paper notebook with a pen and a pocket calculator, next to a laptop whose screen is only a soft blurred glow of rows and columns, a hand resting on the notebook, a cold cup of tea.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22d87-8e66-771e-a625-eda9c9892a81",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d87-8e66-771e-a625-eda9c9892a81/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d87-8e66-771e-a625-eda9c9892a81/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "failed",
+ "result": {
+  "status": "failed",
+  "error": "Generation failed",
+  "request_id": "01a22d87-8e66-771e-a625-eda9c9892a81",
+  "status_url": "https://api.higgsfield.ai/requests/01a22d87-8e66-771e-a625-eda9c9892a81/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22d87-8e66-771e-a625-eda9c9892a81/cancel",
+  "expires_at": "2026-12-07T17:36:40.031181+00:00"
+ },
+ "seconds": 13
+}
