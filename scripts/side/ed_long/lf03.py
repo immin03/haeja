@@ -189,6 +189,23 @@ L = [
  (f"a cozy modern Korean bedroom at night, warm blanket, moonlight, peaceful", "오늘 밤 당신의 잠자리가, 그날 밤 그의 막사보다 조금 더 편안하기를 바랍니다."),
  (f"{M} smiling gently at the viewer, warm candlelight", "전부, 괜찮을 겁니다. 편히 주무십시오."),
 ]
+# 11/30 1차 실사 149장 점검: 사람이 없어야 할 장면에 엉뚱한 젊은 인물이 들어간 15장 → 사람 없는 장면으로 다시 생성(lf3s_)
+NOP = " Empty scene with no people at all."
+FIX = {12: "an old leather-bound book on a wooden desk beside a bright window, a cup of tea, still life" + NOP,
+       41: "close-up of raindrops running down a window pane, warm blurred lamp light inside" + NOP,
+       49: "close-up top view of a sheet of paper on a kitchen table divided by a pen line, short notes on the left, long scribbles on the right, a pen" + NOP,
+       72: "an hourglass with falling sand on a wooden table, warm light" + NOP,
+       76: "an empty park bench in warm afternoon sun with a paper cup of tea on it, autumn leaves" + NOP,
+       114: "Seneca, a balding Roman philosopher about 65 with a short white beard and a plain toga, sitting alone in a dark Roman room lit by one small oil lamp, reflecting",
+       115: "Seneca, a balding Roman philosopher about 65 with a short white beard, eyes closed in calm reflection, moonlight on a stone floor",
+       116: "Seneca, a balding Roman philosopher about 65 with a short white beard, sleeping peacefully on a Roman couch under a wool blanket, moonlight",
+       119: "a tidy Korean bedroom at night, folded clothes on a chair, a closed notebook on the nightstand, calm moonlight" + NOP,
+       120: "a quiet seaside at sunset with distant mountains, gentle waves" + NOP,
+       122: "a small cozy candlelit room with a single wooden chair by a window, very quiet" + NOP,
+       131: "a fast clear river with floating autumn leaves and small branches, golden light" + NOP,
+       132: "close-up of a single yellow leaf being carried away on flowing river water" + NOP,
+       139: "a rocky promontory standing firm as the sea calms around it, golden sunset light" + NOP,
+       148: "a cozy modern Korean bedroom at night with a warm blanket on the bed and moonlight through the curtain" + NOP}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
@@ -196,7 +213,7 @@ def rows():
     out = []
     for i, (scene, txt) in enumerate(L, 1):
         m = SRC_RE.search(txt); src = m.group(1) if m else None; t = SRC_RE.sub("", txt).strip()
-        out.append({"k": f"a{i:03d}", "img": f"lf3r_{i:03d}", "scene": scene, "text": t, "src": src})
+        out.append({"k": f"a{i:03d}", "img": f"lf3s_{i:03d}" if i in FIX else f"lf3r_{i:03d}", "scene": FIX.get(i, scene), "text": t, "src": src})
     return out
 
 
