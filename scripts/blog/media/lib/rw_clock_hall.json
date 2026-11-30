@@ -1,0 +1,34 @@
+{
+ "id": "rw_clock_hall",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: A huge old wall clock with roman-style tick marks but no numerals in a grand marble central bank hall, long shadows, a lone man in a suit standing small beneath it looking up, seen from behind.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c6e-7c20-70f3-9baa-25bc774ba7fa",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c6e-7c20-70f3-9baa-25bc774ba7fa/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c6e-7c20-70f3-9baa-25bc774ba7fa/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c6e-7c20-70f3-9baa-25bc774ba7fa",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c6e-7c20-70f3-9baa-25bc774ba7fa/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c6e-7c20-70f3-9baa-25bc774ba7fa/cancel",
+  "expires_at": "2026-12-07T12:29:43.408896+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c6e-7c20-70f3-9baa-25bc774ba7fa/5247a228-73da-4924-9b40-38f20455773d.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/rw_clock_hall.png"
+}

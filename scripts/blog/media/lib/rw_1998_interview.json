@@ -1,0 +1,34 @@
+{
+ "id": "rw_1998_interview",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1998, a television interview set in a wood-paneled study, seen from behind an elderly white-haired man in a navy blazer sitting in an armchair facing a TV camera and an interviewer whose face is out of focus, studio lights, quiet reflective mood.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c6c-fe7c-7e07-80e0-53a88d239439",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c6c-fe7c-7e07-80e0-53a88d239439/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c6c-fe7c-7e07-80e0-53a88d239439/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c6c-fe7c-7e07-80e0-53a88d239439",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c6c-fe7c-7e07-80e0-53a88d239439/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c6c-fe7c-7e07-80e0-53a88d239439/cancel",
+  "expires_at": "2026-12-07T12:29:52.473154+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c6c-fe7c-7e07-80e0-53a88d239439/dad4b487-cc16-4996-8b83-16a65a8e5383.png"
+   }
+  ]
+ },
+ "seconds": 123,
+ "file": "scripts/blog/media/lib/rw_1998_interview.png"
+}

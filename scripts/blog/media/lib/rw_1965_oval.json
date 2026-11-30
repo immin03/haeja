@@ -1,0 +1,34 @@
+{
+ "id": "rw_1965_oval",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1965, a presidential office, a very tall broad man in a dark suit leaning with both hands on a large desk, talking down to a slim grey-haired man in glasses seated in a chair with a calm face, both in their fifties, seen from the side.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c6d-4b93-7701-a461-8f23d74538f6",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c6d-4b93-7701-a461-8f23d74538f6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c6d-4b93-7701-a461-8f23d74538f6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c6d-4b93-7701-a461-8f23d74538f6",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c6d-4b93-7701-a461-8f23d74538f6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c6d-4b93-7701-a461-8f23d74538f6/cancel",
+  "expires_at": "2026-12-07T12:28:24.552595+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c6d-4b93-7701-a461-8f23d74538f6/5612a756-b3bb-4133-b700-326c84f1333f.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/rw_1965_oval.png"
+}
