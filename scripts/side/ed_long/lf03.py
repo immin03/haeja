@@ -206,6 +206,44 @@ FIX = {12: "an old leather-bound book on a wooden desk beside a bright window, a
        132: "close-up of a single yellow leaf being carried away on flowing river water" + NOP,
        139: "a rocky promontory standing firm as the sea calms around it, golden sunset light" + NOP,
        148: "a cozy modern Korean bedroom at night with a warm blanket on the bed and moonlight through the curtain" + NOP}
+# 12/1 01:44 대표 "황제 얼굴이 달라졌어" + 01:18 "황제와 현대인 섞지 말 것" → 황제가 나오는 장면 전부를 기준 얼굴(c1_emp_talk)을 참고 그림으로
+# 다시 만든다(lf3m_, grok-imagine + ref). 현대인과 함께 있던 23장은 로마 배경에 황제 혼자로 바꾼다.
+EMP_REF = "social/side/gen/c1_emp_talk"
+EMP_ID = ("The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, "
+          "brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference.")
+EMP = "the same man as the reference image (Roman emperor Marcus Aurelius)"
+ALONE = {13: f"{EMP} seated at a wooden table in a Roman villa study, gently gesturing toward an empty chair across as if welcoming a guest",
+         14: f"{EMP} seated at a table in a Roman villa study, speaking sincerely toward the viewer",
+         18: f"{EMP} tapping his temple gently, speaking toward the viewer, Roman villa study",
+         22: f"{EMP} walking slowly alone along a cypress-lined path in a Roman garden, thoughtful",
+         24: f"{EMP} holding a single small wooden box in his palm and looking at it calmly, Roman storeroom with stacked crates behind",
+         37: f"{EMP} seated by a window in a Roman villa with a clay cup of warm drink, explaining calmly toward the viewer",
+         38: f"{EMP} lifting an open palm as if letting something go, sunny Roman courtyard",
+         43: f"{EMP} listening patiently with a kind face, Roman villa study",
+         44: f"{EMP} shaking his head kindly with a soft smile, Roman villa study",
+         47: f"{EMP} drawing a vertical line down the middle of a wax tablet with a stylus at a Roman desk",
+         52: f"{EMP} with his hand over his heart, speaking toward the viewer, Roman courtyard at golden hour",
+         64: f"{EMP} smiling encouragingly toward the viewer, Roman villa study",
+         71: f"{EMP} speaking softly beside a bronze brazier in a Roman room at evening",
+         83: f"{EMP} nodding with a gentle smile in a Roman villa garden",
+         90: f"{EMP} with a wry gentle smile under a marble Roman portico",
+         97: f"{EMP} with one hand resting on a wooden table, calm, nodding, Roman study",
+         101: f"{EMP} with one hand raised to make a point, inside a Roman military tent",
+         109: f"{EMP} looking gently toward the viewer with compassion, Roman villa window at dusk",
+         117: f"{EMP} shaking his head kindly as if saying do not blame yourself, Roman study by lamplight",
+         129: f"{EMP} smiling warmly in a Roman garden in afternoon sun",
+         130: f"{EMP} standing alone on a riverbank watching a wide river flow with floating leaves, Danube frontier",
+         140: f"{EMP} standing on a hill watching the sunrise over a Roman army camp, calm",
+         143: f"{EMP} holding up three fingers kindly toward the viewer, Roman study by lamplight"}
+
+
+def emp_scene(i, scene):
+    """황제 장면이면 (참고 그림용 장면, True). 젊은 시절(33)은 기준 얼굴과 나이가 달라 그대로 둔다."""
+    if i == 33 or not ("Marcus Aurelius" in scene or "Roman emperor" in scene): return scene, False
+    if i in ALONE: return ALONE[i], True
+    return scene.replace(M, EMP).replace(R, f"{EMP}, writing on a scroll by an oil lamp inside a military leather tent at night"), True
+
+
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
@@ -213,7 +251,9 @@ def rows():
     out = []
     for i, (scene, txt) in enumerate(L, 1):
         m = SRC_RE.search(txt); src = m.group(1) if m else None; t = SRC_RE.sub("", txt).strip()
-        out.append({"k": f"a{i:03d}", "img": f"lf3s_{i:03d}" if i in FIX else f"lf3r_{i:03d}", "scene": FIX.get(i, scene), "text": t, "src": src})
+        sc, emp = emp_scene(i, FIX.get(i, scene))
+        img = f"lf3m_{i:03d}" if emp else (f"lf3s_{i:03d}" if i in FIX else f"lf3r_{i:03d}")
+        out.append({"k": f"a{i:03d}", "img": img, "scene": sc, "emp": emp, "text": t, "src": src})
     return out
 
 
