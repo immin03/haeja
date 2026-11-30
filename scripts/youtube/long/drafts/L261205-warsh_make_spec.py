@@ -412,7 +412,7 @@ RW("[1장] 도쿄 -3.2%", ["rw_1996_tokyo", "rw_1996_traders", "il_L261114s_stoc
 RW("[2장] 기차역", ["rw_1910_station", "rw_1910_platform", "rw_1910_railcar"],
    ["1910년 11월, 뉴저지의 한 기차역.", "남자들이 한 명씩, 서로 모르는 척하며 개인 열차 칸에 오릅니다.",
     "오리 사냥을 간다는 핑계였습니다. 빌린 사냥총을 든 사람도 있었죠."])
-RW("[2장] 이름만 부른 사람들", [V(JK2, 20, 9), "rw_jekyll_library", "il_L261104g_banker_silhouette.jpeg"],
+RW("[2장] 이름만 부른 사람들", [V(JK2, 20, 9), "rw_jekyll_library", V(JK2, 34, 6)],
    ["기차 안에서 그들은 서로 성을 부르지 않았습니다. 넬슨, 해리, 프랭크, 폴. 이름만 불렀습니다. 승무원이 누군지 알아채지 못하게요.",
     "상원 금융위원장 넬슨 올드리치, 재무부 차관보,", "그리고 제이피모건의 파트너를 비롯한 월가 은행가들이었습니다."])
 RW("[2장] 지킬섬", ["rw_jekyll_dock", "rw_jekyll_club", "rw_jekyll_table"],
@@ -454,7 +454,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "트럼프가 뽑은 연준 의장 케빈 워시의 소름 돋는 큰 그림 | 대통령이 뽑은 의장은 왜 75년째 배신하나"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 18,
+ "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 19,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 75년 전 트루먼의 한마디 '배신자' → 113년 전 지킬섬 비밀 회의",
  "hook_type": "인물 원음 + 반전 + 역사 반복(배신자)",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
