@@ -384,7 +384,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "힘 빠진 트럼프에 발톱 드러낸 케빈 워시 | 대통령이 뽑은 연준 의장은 왜 75년째 배신하나"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 14,
+ "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 15,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 75년 전 트루먼의 한마디 '배신자' → 113년 전 지킬섬 비밀 회의",
  "hook_type": "인물 원음 + 반전 + 역사 반복(배신자)",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
