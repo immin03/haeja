@@ -222,6 +222,7 @@ def check(spec, spec_path, use_db=True):
         for k in ("l1", "l2"):
             if pt.get(k) and st.get(k) and norm(pt[k]) != norm(st[k]): fail("⑦", f"썸네일 {k} 가 기획 확정본과 다름 — 기획: {pt[k]} / 스펙: {st[k]}")
     elif spec.get("plan") and use_db: warn("⑦", "기획을 찾지 못해 제목·썸네일 대조 못 함")
+    elif spec.get("plan") and not use_db: warn("⑦", f"--no-db: 기획({spec['plan']}) 확정 제목·썸네일과 대조하지 않음 — 제목·썸네일을 바꿨다면 푸시 전에 yt_plans 도 같이 고칠 것(안 고치면 서버 관문에서 렌더가 막힌다)")
     elif not spec.get("plan"): warn("⑦", "스펙에 plan(기획 id) 없음 — 제목·썸네일 대조 못 함")
 
     # ⑨ 금지어 (r183 대표 11/19 19:10 "다음 롱폼부터 무조건"): 고유어 날짜 수사(하루 제외)·AI 상투어 — 하나라도 있으면 렌더 금지

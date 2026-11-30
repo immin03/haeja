@@ -57,6 +57,13 @@ def _on_term(*_):   # 2026-11-20 대표 "왜 그런 실수를 자꾸": 실행을
     raise KeyboardInterrupt("취소 신호")   # 취소(SIGTERM)도 예외로 바꿔 finally 의 unlock 이 반드시 돌게 한다
 
 
+_DRAFT0 = os.environ.get("DRAFT", "")
+def _failed(sid, why):
+    """렌더하지 못한 편을 적어 둔다 — 워크플로 마지막 단계가 이 파일을 보고 실행을 실패로 표시한다(2026-11-30)."""
+    try: open("/tmp/yt_long_failed", "a", encoding="utf-8").write(f"{sid}: {why}\n")
+    except Exception: pass
+
+
 def main(only):
     import signal; signal.signal(signal.SIGTERM, _on_term)
     now = dt.datetime.now(dt.timezone.utc)
@@ -84,7 +91,7 @@ def main(only):
         if _miss:
             os.makedirs(os.path.join(OUT, sid), exist_ok=True)
             open(os.path.join(OUT, sid, "build_error.txt"), "w", encoding="utf-8").write(now.isoformat() + "\n렌더 전 필수 칸 없음: " + ", ".join(_miss))
-            print("  ✗ 필수 칸 없음 — 렌더 안 함:", sid, _miss, flush=True); continue
+            print("  ✗ 필수 칸 없음 — 렌더 안 함:", sid, _miss, flush=True); _failed(sid, "필수 칸 없음 " + ", ".join(_miss)); continue
         print("렌더:", sid, spec["title"], flush=True)
         # 2026-11-19 대표 18:07: 렌더 전 관문 — 원고·스펙 검수가 실패하면 렌더를 시작하지 않는다 (사유는 기획 progress·alerts 에 기록)
         g = subprocess.run([sys.executable, os.path.join(HERE, "prerender_gate.py"), f, "--report"], capture_output=True, text=True)
@@ -92,7 +99,8 @@ def main(only):
         if g.returncode != 0:
             os.makedirs(os.path.join(OUT, sid), exist_ok=True)
             open(os.path.join(OUT, sid, "build_error.txt"), "w", encoding="utf-8").write(now.isoformat() + "\n렌더 전 관문 실패 — 렌더 안 함\n" + g.stdout[-3000:])
-            print("  ✗ 렌더 전 관문 실패 — 렌더 안 함:", sid, flush=True); continue
+            print("  ✗ 렌더 전 관문 실패 — 렌더 안 함:", sid, flush=True)
+            _failed(sid, "렌더 전 관문 실패: " + " / ".join(l.strip() for l in g.stdout.split("\n") if "✗" in l)[:600]); continue
         # 2026-11-19: 한 영상 한 작업 — 같은 롱폼을 두 작업이 동시에 렌더하지 않게 DB 잠금 (docs locks 'render-<id>')
         holder = f"{os.environ.get('GITHUB_WORKFLOW', 'local')}#{os.environ.get('GITHUB_RUN_ID', os.getpid())}"
         lk = lock(sid, holder)
@@ -144,6 +152,10 @@ def main(only):
                     _p = os.path.join(OUT, sid, _n)
                     if os.path.exists(_p): _keep[_n] = open(_p, "rb").read()
                 print("확정 썸네일 보존:", sid, sorted(_keep) or "없음(처음 렌더)")
+            # 2026-11-30: 원고에 "draft": true 를 넣어 푸시하면 검수용 빠른 시안(960x540)으로 렌더한다 — 직접 실행(workflow_dispatch) 없이도 시안을 먼저 볼 수 있게.
+            # 시안이 괜찮으면 "draft" 를 지우고 다시 푸시해 최종 렌더.
+            if spec.get("draft"): os.environ["DRAFT"] = "1"
+            elif _DRAFT0 != "1": os.environ.pop("DRAFT", None)
             sh([sys.executable, os.path.join(HERE, renderer), f])
             if spec.get("thumb_v8") and not _keep:   # 2026-11-17 썸네일 v8(큰 2줄 · 핑크 밑줄) 3안 — 렌더러가 만든 옛 썸네일을 덮는다
                 # 2026-11-20 대표 "이거 최신 규칙 맞아? 왜 자꾸 이러지" — 11/18 확정 썸네일 틀은 v9(핑크 큰 머리글·밑줄 없음, thumb_v9.py)인데
@@ -182,7 +194,7 @@ def main(only):
             done.append(sid)
         except Exception as e:
             import traceback
-            print("  ✗ 실패:", sid, e, flush=True)
+            print("  ✗ 실패:", sid, e, flush=True); _failed(sid, "렌더 중 오류: " + str(e)[:300])
             # 2026-11-21: 영상은 다 구웠는데 그 뒤(썸네일·메타·자막)에서 죽으면 영상까지 버려졌다 → 영상만이라도 릴리스에 올린다
             _v = os.path.join(OUT, sid, "video.mp4")
             if os.path.exists(_v) and os.path.getsize(_v) > 1_000_000:
