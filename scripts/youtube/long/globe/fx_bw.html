@@ -168,7 +168,9 @@ function docs(C,t){
   bg(); kicker(C,t);
   const D=C.docs||[], st=C.step||0.55, F=window.FS||1, cols=C.cols||4, cw=Math.round((C.cw||380)*Math.min(F,1.25)), ch=Math.round((C.ch||190)*F), gx=36, gy=34;
   const rows=Math.ceil(D.length/cols), x0=(W-(cols*cw+(cols-1)*gx))/2, y0=C.y0||250;
-  D.forEach((d,i)=>{ const t0=0.5+i*st, a=ease(cl((t-t0)/0.45)); if(a<=0) return;
+  const AT=C.at||null; /* 2026-11-30 대표 워시 편 11:40: 카드는 그 말을 할 때 하나씩, 강조 테두리는 지금 말하는 칸으로 */
+  D.forEach((d,i)=>{ const t0=AT&&AT[i]!=null?AT[i]:0.5+i*st, a=ease(cl((t-t0)/0.45)); if(a<=0) return;
+    if(AT){ const nx=(i+1<D.length&&AT[i+1]!=null)?AT[i+1]:1e9; d={...d, hl: t>=t0 && t<nx}; }
     const col=i%cols, row=Math.floor(i/cols), x=x0+col*(cw+gx), y=y0+row*(ch+gy)+(1-a)*30;
     g.save(); g.globalAlpha=a; g.shadowColor='rgba(0,0,0,0.5)'; g.shadowBlur=24; g.shadowOffsetY=8;
     g.fillStyle='#18181b'; g.beginPath(); g.roundRect(x,y,cw,ch,14); g.fill(); g.shadowBlur=0; g.shadowOffsetY=0;
@@ -179,7 +181,7 @@ function docs(C,t){
     g.fillStyle='#ffffff'; g.font='800 '+Math.round(29*F)+'px SUIT';
     const words=(d.title||'').split(' '); let line='', ly=y+70*Math.max(1,F*0.95); const lh=Math.round(38*F);
     words.forEach(wd=>{ const tst=line?line+' '+wd:wd; if(g.measureText(tst).width>cw-48){ g.fillText(line,x+24,ly); line=wd; ly+=lh; } else line=tst; }); if(line) g.fillText(line,x+24,ly);
-    g.fillStyle='rgba(225,225,228,0.62)'; g.font='600 '+Math.round(21*F)+'px SUIT'; g.fillText(d.date||'',x+24,y+ch-26);
+    g.fillStyle='rgba(225,225,228,0.62)'; g.font='600 '+Math.round(21*F)+'px SUIT'; g.fillText(d.date||'',x+24,C.compact?ly+Math.round(46*F):y+ch-26);
     g.restore(); });
   if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
