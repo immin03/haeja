@@ -1,6 +1,12 @@
 """쇼츠 표지 흑백 + 핑크 v2 (2026-11-17 22:28 대표님: 글씨가 작다 → 잘된 쇼츠 표지(제목 2줄 크게 → 회사 이름 → 큰 숫자 → 기준 문구 → 얇은 그래프 → 로고) 틀을 흑백+핑크로).
 python3 thumb_bw.py <spec.json> <out.jpg>
-spec: {photo, l1, l2, name, big, big_label, from_label?, tone: loss|gain, fx?}"""
+spec: {photo, l1, l2, name, big, big_label, from_label?, tone: loss|gain, fx?}
+
+v5 (2026-11-30 대표 "썸네일 규칙 좀 따라가 줘 제발 — 롱폼에서 까다롭게 맞추는데 쇼츠에서 같은 실수 반복"): 새 쇼츠 표지는 "v": 5 로만 만든다.
+  롱폼 최신 썸네일 틀(11/29 배당 편)과 같은 문법 — 대제목 바로 위 핑크 세로선 배너(tag) + 큰 2줄 제목(흰 글씨, 핵심어 hl 만 핑크)
+  + 큰 숫자(무슨 숫자인지 big_label 로 바로 보이게) + 그래프 + 로고. 사진은 예전보다 밝게(11/29 "밝은 썸네일이 클릭 더 많음").
+  subject: 표지·제목에 반드시 보여야 하는 주제어 목록(예 ["일본", "배당주"]) — preflight.py 가 확인한다.
+  연계 쇼츠는 롱폼 썸네일 A안의 문구를 그대로 살려 같은 영상 시리즈로 알아보게 한다."""
 import json, os, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
@@ -21,9 +27,11 @@ def render(sp, out):
     a = np.asarray(ph, np.float32); g = a.mean(2, keepdims=True); a = (a * .6 + g * .4) * 1.1
     yy = np.linspace(0, 1, H)[:, None, None]
     m = .30 + .35 * np.clip((.55 - yy) / .45, 0, 1) + .35 * np.clip((yy - .78) / .22, 0, 1)
+    if sp.get("v") == 5: m = m * .72   # 2026-11-29 대표: 사진은 더 밝게
     img = Image.fromarray(np.clip(a * (1 - m), 0, 255).astype(np.uint8)).convert("RGBA")
     col = PINK if sp.get("tone", "loss") == "loss" else WH
     if sp.get("layout") == "slogan": return slogan(img, sp, out)
+    if sp.get("v") == 5: return v5(img, sp, out, col)
     # 제목 2줄 (흰색 · 둘째 줄 핑크)
     f1 = fit(SUIT, "Heavy", sp["l1"], 150, W - 70); st(img, (W / 2, 250), sp["l1"], f1, WH)   # 22:29 대표님: 제목은 짧게, 글씨는 크게(150 기준)
     f2 = fit(SUIT, "Heavy", sp["l2"], 150, W - 70); st(img, (W / 2, 420), sp["l2"], f2, PINK)
@@ -47,6 +55,35 @@ def render(sp, out):
         ye = pts[-1][1]; d.polygon([(x1 + 30, ye), (x1 - 4, ye - 20), (x1 - 4, ye + 20)], fill=PINK)
         if sp.get("from_label"): st(img, (x0 + 10, y0 - 50), sp["from_label"], SUIT("ExtraBold", 50), WH, anchor="lm")
     # 로고 + 핑크 밑줄
+    fb2, fl2 = MON("ExtraBold", 64), MON("Light", 64); lw = fb2.getlength("VALUE") + fl2.getlength("NOTE") + 10; lx = (W - lw) / 2; ly = 1560
+    st(img, (lx, ly), "VALUE", fb2, WH, anchor="lm"); st(img, (lx + fb2.getlength("VALUE") + 10, ly), "NOTE", fl2, WH, anchor="lm")
+    ImageDraw.Draw(img).rounded_rectangle([lx, ly + 46, lx + lw, ly + 56], 5, fill=PINK)
+    img.convert("RGB").save(out, quality=92)
+def _hl(img, y, txt, hl, size, maxw):
+    """한 줄 제목: 흰 글씨, hl 부분만 핑크 (2026-11-29 대표: 글자를 다 핑크로 칠하지 말 것)"""
+    f = fit(SUIT, "Heavy", txt, size, maxw); x = (W - f.getlength(txt)) / 2
+    i = txt.find(hl) if hl else -1
+    parts = [(txt, WH)] if i < 0 else [(txt[:i], WH), (hl, PINK), (txt[i + len(hl):], WH)]
+    for t, c in parts:
+        if t: st(img, (x, y), t, f, c, anchor="lm", blur=16, a=225); x += f.getlength(t)
+    return f.size
+def v5(img, sp, out, col):
+    tag = sp.get("tag", "").strip()
+    if not tag: raise SystemExit("✗ v5 표지에 tag(제목 위 배너 문구)가 없습니다")
+    ft = fit(SUIT, "Heavy", tag, 66, W - 160); tw = ft.getlength(tag); x0 = (W - (tw + 34)) / 2; yb = 250
+    ImageDraw.Draw(img).rectangle([x0, yb - 38, x0 + 12, yb + 38], fill=PINK); st(img, (x0 + 34, yb), tag, ft, WH, anchor="lm", blur=10, a=200)
+    s1 = _hl(img, 410, sp["l1"], sp.get("hl1", sp.get("hl", "")), 150, W - 70)
+    s2 = _hl(img, 575, sp["l2"], sp.get("hl2", sp.get("hl", "")), 150, W - 70)
+    if min(s1, s2) < 124: raise SystemExit(f"✗ 표지 제목이 길어 글씨가 {min(s1, s2)}px 로 작아졌습니다 — 더 짧게: {sp['l1']} / {sp['l2']}")
+    fb = fit(SUIT, "Heavy", sp["big"], 170, W - 90); st(img, (W / 2, 800), sp["big"], fb, col, blur=20, a=230)
+    fl = fit(SUIT, "Bold", sp["big_label"], 50, W - 120); st(img, (W / 2, 925), sp["big_label"], fl, (240, 240, 242))
+    if sp.get("trend") != "none":
+        d = ImageDraw.Draw(img); x0, x1, y0, y1 = 120, 960, 1090, 1225
+        pts = [(x0, y0), (x0 + 260, y0 + 30), (x0 + 430, y1 - 40), (x0 + 600, y1), (x1, y1 + 4)]
+        if sp.get("trend") == "up": pts = [(x, y0 + y1 - y) for x, y in pts]
+        fill = Image.new("RGBA", img.size, (0, 0, 0, 0)); ImageDraw.Draw(fill).polygon(pts + [(x1, y1 + 90), (x0, y1 + 90)], fill=(*PINK, 46)); img.alpha_composite(fill)
+        d = ImageDraw.Draw(img); d.line(pts, fill=PINK, width=9, joint="curve"); d.ellipse([pts[0][0] - 13, pts[0][1] - 13, pts[0][0] + 13, pts[0][1] + 13], fill=WH)
+        ye = pts[-1][1]; d.polygon([(x1 + 30, ye), (x1 - 4, ye - 20), (x1 - 4, ye + 20)], fill=PINK)
     fb2, fl2 = MON("ExtraBold", 64), MON("Light", 64); lw = fb2.getlength("VALUE") + fl2.getlength("NOTE") + 10; lx = (W - lw) / 2; ly = 1560
     st(img, (lx, ly), "VALUE", fb2, WH, anchor="lm"); st(img, (lx + fb2.getlength("VALUE") + 10, ly), "NOTE", fl2, WH, anchor="lm")
     ImageDraw.Draw(img).rounded_rectangle([lx, ly + 46, lx + lw, ly + 56], 5, fill=PINK)
