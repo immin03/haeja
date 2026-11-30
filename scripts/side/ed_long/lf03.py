@@ -13,7 +13,7 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 TAG = "lf03"
 VOICE = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
-TEMPO = 0.9
+TEMPO = 0.86   # 12/1 01:43 대표 "이번 편부터 늦추자" (0.9 → 0.86, 줄 사이 쉼 0.8 → 1.3초)
 TITLE = "【99%가 모릅니다】 걱정을 멈추는 순간 인생이 풀리는 이유 | 명상록"
 
 # 11/30 22:31 대표: "애니메이션으로 하란 적은 없는데, 이미지가 너무 안 맞지 않아?" → 웹툰풍 폐기, 실사 시네마틱(lf01 계열)로.
@@ -226,7 +226,7 @@ def gen():
         imgs.append({"id": r["img"], "kind": "image", "endpoint": "z-image/turbo", "raw_prompt": True, "body": {"prompt": p, "aspect_ratio": "16:9"}})
     json.dump(imgs, open(os.path.join(ROOT, "scripts/side/gen/EDL261130-lf03r.json"), "w"), ensure_ascii=False, indent=1)
     V = [{"name": r["k"], "id": VOICE, "line": r["text"], "emotion": "tonedown", "tempo": TEMPO} for r in R_]
-    json.dump({"requested": "2026-11-30T23:00", "note": "lf03 위로 독백형 — 황제(명일) 한 목소리, 속도 0.9", "tag": TAG, "keep": True,
+    json.dump({"requested": "2026-12-01T01:50", "note": "lf03 위로 독백형 — 황제(명일) 속도 0.86으로 다시(녹음 캐시, 0원)", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 {len(imgs)}장(약 ${len(imgs) * 0.015:.2f}) · 녹음 {len(V)}줄 · 글자 {sum(len(v['line']) for v in V)}")
@@ -249,7 +249,7 @@ def spec():
     subs["o1"] = ["좋아요와 구독은, 영상 제작에 큰 힘이 됩니다."]; subs["o2"] = ["감사합니다."]
     shots = [{"type": "black", "dur": 0.3, "fixed": True}]
     for j, r in enumerate(R_):
-        s = {"type": "still", "src": r["img"], "voice": [r["k"]], "pre": 0.25 if j else 0.6, "post": 0.55,
+        s = {"type": "still", "src": r["img"], "voice": [r["k"]], "pre": 0.5 if j else 0.8, "post": 0.8,
              "move": {"zoom": [1.0, 1.06] if j % 2 == 0 else [1.06, 1.0]}, "tin": "dissolve", "fin": 0.6}
         if r["src"]:
             lab = r["src"] if not re.match(r"^\d", r["src"]) else f"명상록 {r['src'].replace('.', '권 ', 1)}절"
