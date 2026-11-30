@@ -12,9 +12,9 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-11-30 19:21 대표가 직접 만든 이미지 3장("이걸로 골라서 해 줘") — 생성 이미지라 썸네일에 'AI 생성 이미지' 표기
-    dict(kind="full", file="thumb_a.jpg", photo="ws_thumb_ai_behind.png", cy=.36, top="트럼프가 뽑은 연준 의장", l1=[("케빈 워시의", "w")], l2=[("소름 돋는 큰 그림", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="ws_thumb_ai_whisper.png", cy=.40, top="트럼프가 뽑은 연준 의장", l1=[("케빈 워시의", "w")], l2=[("진짜 큰 그림", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="ws_thumb_ai_office.png", cy=.36, top="트럼프는 알았을까", l1=[("자기가 뽑은 워시의", "w")], l2=[("큰 그림", "pink")]),
+    dict(kind="full", file="thumb_a.jpg", photo="ws_thumb_ai_behind.png", cy=.36, top="미국을 움직이는 진짜 권력", l1=[("대통령도 갈아치우는", "w")], l2=[("연준 의장", "pink")]),
+    dict(kind="full", file="thumb_b.jpg", photo="ws_thumb_ai_whisper.png", cy=.40, top="트럼프가 뽑은 케빈 워시", l1=[("대통령도 갈아치우는", "w")], l2=[("연준 의장", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="ws_thumb_ai_office.png", cy=.36, top="미국 대통령 5명이 싸웠다", l1=[("대통령도 못 자르는", "w")], l2=[("연준 의장", "pink")]),
 ]
 
 

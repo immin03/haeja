@@ -392,10 +392,12 @@ def _broadcast(im, beats, u, lines):
             p = u - _t0(b, lines)
             if p < 0: continue
             hold = (float(b["until"]) - _t0(b, lines)) if b.get("until") is not None else (_scene_end(lines) - _t0(b, lines) - .2)
+            if b.get("dur"): hold = min(hold, float(b["dur"]))   # 2026-11-30 21:03 대표 "너무 오래 띄우지 마"
             a = min(eout(p / .45), 1 - eio((p - hold + .4) / .4))
             if a <= 0: continue
             c = _inset_card(b); x = (W - c.width - 70) if b.get("pos", "right") == "right" else 70 if b.get("pos") == "left" else (W - c.width) // 2
             y = max(30, (H - 250 - c.height) // 2 + 40) + int((1 - a) * 40)
+            if b.get("y") == "low": y = H - 235 - c.height + int((1 - a) * 40)   # 21:03 대표 "화면(얼굴)을 가리면 안 되지, 좀 낮게": 자막 바로 위
             if a < 1: c = c.copy(); al = np.asarray(c).copy(); al[..., 3] = (al[..., 3] * a).astype(np.uint8); c = Image.fromarray(al, "RGBA")
             im.alpha_composite(c, (int(x), int(y)))
             continue
