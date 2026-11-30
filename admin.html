@@ -976,6 +976,55 @@ table.sp-t tr:last-child td{border-bottom:0}
 .sp-note{font-size:12px;color:var(--muted);line-height:1.55}.sp-note2{font-size:12.5px;line-height:1.55;color:var(--ink2)}
 .sp-bc h3 a{color:inherit;text-decoration:none}.sp-bc h3 a:hover{text-decoration:underline}
 .sp-note a{color:var(--ink2)}
+/* 회고 (2026-12-01 대표: 롱폼·숏폼 형식별 성적표 + 시사점, 나침반 역할) */
+.rv-top{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.rv-top .chips{margin:0}.rv-top .sp{flex:1}
+.rv-compass{border-left:3px solid var(--gold)}
+.rv-compass .hl{font-size:16px;font-weight:800;line-height:1.5;margin:0 0 4px}
+.rv-compass .at{font-size:12px;color:var(--muted)}
+.rv-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.rv-3 h3{font-size:13px;font-weight:800;margin:0 0 8px;display:flex;align-items:center;gap:6px}
+.rv-3 h3 i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.rv-3 .g i{background:var(--good)}.rv-3 .b i{background:var(--bad)}.rv-3 .n i{background:var(--ink)}
+.rv-3 ul,.rv-plan ul{margin:0;padding:0;list-style:none}
+.rv-3 li,.rv-plan li{font-size:13.5px;line-height:1.55;padding:7px 0;border-top:1px solid var(--line)}
+.rv-3 li:first-child,.rv-plan li:first-child{border-top:0;padding-top:0}
+.rv-3 li small,.rv-plan li small{display:block;color:var(--muted);font-size:12px;margin-top:2px;line-height:1.5}
+.rv-plan{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rv-plan h3{font-size:13px;font-weight:800;margin:0 0 8px}
+.rv-kpis{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.rv-kpis .kpi{padding:12px 14px}.rv-kpis .kpi .v{font-size:22px}
+.rv-t{width:100%;border-collapse:collapse;font-size:13px}
+.rv-t th{cursor:default;user-select:none}
+.rv-t th[data-rv-sort]{cursor:pointer}.rv-t th[data-rv-sort]:hover{color:var(--ink)}
+.rv-t th.on{color:var(--ink);font-weight:800}
+.rv-t td.r,.rv-t th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rv-t tr.row{cursor:pointer}.rv-t tr.row:hover td{background:var(--bg)}
+.rv-t .ti{min-width:240px;max-width:380px}
+.rv-t .ti a{color:var(--ink);font-weight:700;text-decoration:none;line-height:1.45}
+.rv-t .ti a:hover{text-decoration:underline}
+.rv-t .ti .m{font-size:11.5px;color:var(--muted);margin-top:3px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.rv-tag{display:inline-block;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--ink2);white-space:nowrap}
+.rv-bar{display:flex;align-items:center;gap:8px;min-width:150px}
+.rv-bar .tr{flex:1;height:8px;border-radius:4px;background:var(--bg);overflow:hidden}
+.rv-bar .tr i{display:block;height:100%;border-radius:4px;background:var(--ink2)}
+.rv-bar.top .tr i{background:var(--gold)}
+.rv-v{font-size:11px;font-weight:800;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.rv-v.good{color:var(--good);background:rgba(45,122,95,.1)}.rv-v.bad{color:var(--bad);background:rgba(216,65,90,.1)}.rv-v.mid{color:var(--muted);background:var(--bg)}
+.rv-hi{color:var(--good);font-weight:800}.rv-lo{color:var(--bad);font-weight:800}
+.rv-det td{background:var(--bg);padding:14px 12px}
+.rv-det .g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px}
+.rv-ret{display:flex;align-items:flex-end;gap:8px;height:120px;padding-top:16px}
+.rv-ret div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;gap:4px;min-width:0}
+.rv-ret i{display:block;width:100%;max-width:44px;border-radius:5px 5px 0 0;background:var(--ink2);min-height:2px}
+.rv-ret .dp i{background:var(--bad)}
+.rv-ret b{font-size:11.5px;font-variant-numeric:tabular-nums}.rv-ret span{font-size:11px;color:var(--muted);white-space:nowrap}
+.rv-dl{font-size:12.5px;line-height:1.9;color:var(--ink2)}.rv-dl b{color:var(--ink)}
+.rv-fmt{display:flex;gap:6px;align-items:center;margin-top:8px;flex-wrap:wrap}
+.rv-fmt input{font:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);width:150px}
+.rv-fb{display:flex;gap:8px;align-items:flex-end}
+.rv-fb textarea{flex:1;font:inherit;font-size:14px;min-height:64px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);resize:vertical}
+@media (max-width:860px){.rv-det .g{position:sticky;left:12px;width:calc(100vw - 88px)}.rv-3,.rv-plan,.rv-det .g{grid-template-columns:1fr}.rv-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.rv-t{font-size:12.5px}.rv-t .ti{min-width:200px}}
 @media (max-width:860px){.sp-hero{grid-template-columns:1fr}.sp-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-cal{grid-template-columns:repeat(2,minmax(0,1fr))}.sp-day.off{display:none}}
 </style>
 <style>@font-face{font-family:"Montserrat";font-style:normal;font-weight:800;font-display:block;src:url(/fonts/montserrat-800.woff2) format("woff2")}@font-face{font-family:"Montserrat";font-style:normal;font-weight:300;font-display:block;src:url(/fonts/montserrat-300.woff2) format("woff2")}
@@ -1066,17 +1115,20 @@ function barsList(obj, order){
   return `<div class="bars">${ent.map(([k, v]) => `<div class="row"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${v/max*100}%"></div></div><span class="n">${n0(v)}</span></div>`).join('')}</div>`;
 }
 
+/* 2026-12-01 대표님: "회고할 수 있는 리뷰 페이지, 자주 볼 수 있는 곳에" → 홈 바로 옆 맨 위 메뉴 '회고'(롱폼·숏폼 성적표 + 시사점) */
 /* 관리자 메뉴 (2026-10-24 개편): 큰 묶음 4개 → 그 안의 세부 메뉴. 블로그도 콘텐츠 안으로 들임 */
 /* 2026-11-14 대표님 2차: "중복 없애고 핵심만, 성과·검수 하나로" → 홈(할 일·숫자·개선·핫토픽) · 콘텐츠(검수 도구) · 회원. 나머지 화면은 주소(#mail 등)로만 연다 */
 /* 2026-11-15 대표님: "블로그는 매일 내가 직접 하는 일인데 왜 없앴냐" → 블로그를 맨 위 메뉴로 되살림. 칼럼은 Claude가 알아서 관리하므로 메뉴에서 뺌(#column 주소로만) */
 const GROUPS = [
   ['home', '홈', ['brief']],
+  ['review', '회고', ['review']],
   ['blog', '블로그', ['blog']],
   ['content', '콘텐츠', ['youtube', 'social', 'bench']],
   ['member', '회원', ['users']],
 ];
 const PAGES = [
   ['brief', '홈'],
+  ['review', '회고'],
   ['youtube', '유튜브'],
   ['social', '인스타·쓰레드'],
   ['column', '칼럼'],
@@ -3145,6 +3197,102 @@ function spCal(D){
   }
   return html;
 }
+/* ── 회고 (2026-12-01 대표: "지금까지 올린 롱폼·숏폼이 어떤 형태였고 성적이 어땠는지 한눈에, 잘한 것·못한 것·개선할 것까지 — 나침반")
+   숫자: review_admin() — youtube_posts.stats(서버가 3시간마다 수집) + 형식 분류(yt_formats) + 영상별 방문·가입.
+   시사점: docs agent 'review-YYYY-MM-DD' — '밸류노트 회고' 예약 작업이 월·수·금 아침에 새로 쓴다. ── */
+const RV = { data: null, busy: false, err: '', days: 0, fmt: '', sort: 'pub', dir: -1, open: null };
+async function rvLoad(){ RV.busy = true; const { data, error } = await sb.rpc('review_admin'); RV.busy = false; RV.err = error ? error.message : ''; RV.data = error ? null : data; if(page() === 'review') render(); }
+const rvNum = v => v == null || v === '' || !isFinite(+v) ? null : +v;
+const rvAvg = a => { const b = a.filter(v => v != null); return b.length ? b.reduce((x, y) => x + y, 0) / b.length : null; };
+const rvMed = a => { const b = a.filter(v => v != null).sort((x, y) => x - y); if(!b.length) return null; const m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+const rvP = (v, d = 1) => v == null ? '–' : (+v).toFixed(d) + '%';
+const rvN = v => v == null ? '–' : n0(Math.round(v));
+const rvK = v => v == null ? '–' : v >= 1e4 ? (v / 1e4).toFixed(v >= 1e5 ? 0 : 1) + '만' : n0(Math.round(v));
+const rvDay = iso => { const d = new Date(Date.parse(iso) + 9 * 3600e3); return (d.getUTCMonth() + 1) + '/' + d.getUTCDate(); };
+function rvDrop(v){
+  const r = v.ret || {};
+  const P = v.kind === 'short' ? [['시작', 100], ['15초', r.s15], ['30초', r.s30], ['1분', r.m1], ['끝', r.end]]
+    : [['시작', 100], ['15초', r.s15], ['30초', r.s30], ['1분', r.m1], ['25%', r.p25], ['절반', r.p50], ['75%', r.p75], ['끝', r.end]];
+  const Q = P.map(p => [p[0], rvNum(p[1])]).filter(p => p[1] != null); if(Q.length < 3) return null;
+  let best = null; for(let i = 1; i < Q.length; i++){ const d = Q[i - 1][1] - Q[i][1]; if(!best || d > best.d) best = { d, i, from: Q[i - 1][0], to: Q[i][0] }; }
+  return { ...best, pts: Q };
+}
+function rvList(L){ return (L || []).map(x => typeof x === 'string' ? `<li>${esc(x)}</li>` : `<li>${esc(x.t || '')}${x.ev ? `<small>${esc(x.ev)}</small>` : ''}</li>`).join('') || '<li class="muted">아직 없습니다</li>'; }
+function vReview(){
+  if(!RV.data && !RV.err){ if(!RV.busy) rvLoad(); return '<div class="empty">불러오는 중</div>'; }
+  if(RV.err) return `<div class="card"><b>회고 숫자를 불러오지 못했습니다.</b><div class="sp-note">${esc(RV.err)}</div></div>`;
+  const kind = subPage() === 'short' ? 'short' : 'long', KN = kind === 'long' ? '롱폼' : '숏폼';
+  const all = (RV.data.videos || []).filter(v => v.kind === kind);
+  const cut = RV.days ? Date.now() - RV.days * 864e5 : 0;
+  const base = all.filter(v => Date.parse(v.pub) >= cut);
+  const fmts = [...new Set(all.map(v => v.fmt || '미분류'))];
+  const L = base.filter(v => !RV.fmt || (v.fmt || '미분류') === RV.fmt);
+  const rep = (RV.data.reports || [])[0], R = rep ? rep.data || {} : null, S = R ? R[kind] || {} : {};
+  const nAll = n => (RV.data.videos || []).filter(v => v.kind === n).length;
+  const seg = `<div class="seg" style="margin:0"><a href="#review"${kind === 'long' ? ' aria-current="page"' : ''}>롱폼<b>${nAll('long')}</b></a><a href="#review/short"${kind === 'short' ? ' aria-current="page"' : ''}>숏폼<b>${nAll('short')}</b></a></div>`;
+  const dch = [[0, '전체'], [30, '최근 30일'], [14, '최근 14일']].map(([d, t]) => `<button class="chip" type="button" data-rv-days="${d}" aria-pressed="${RV.days === d}">${t}</button>`).join('');
+  /* 나침반 */
+  const compass = R ? `<div class="card rv-compass"><div class="hl">${esc(S.headline || R.headline || '')}</div><div class="at">${esc(kst(R.at || rep.at))} 기준 · ${esc(R.by || 'Claude')} · 다음 갱신 ${esc(R.next || '월·수·금 아침')}</div>
+    <div class="rv-3"><div class="g"><h3><i></i>잘한 것</h3><ul>${rvList(S.good)}</ul></div><div class="b"><h3><i></i>못한 것</h3><ul>${rvList(S.bad)}</ul></div><div class="n"><h3><i></i>다음에 할 것</h3><ul>${rvList(S.next)}</ul></div></div></div>`
+    : '<div class="card"><div class="empty">시사점은 월·수·금 아침에 올라옵니다.</div></div>';
+  const G = R && R.growth, plan = G ? `<h2>목표까지 <span class="qcount">${esc(G.title || '')}</span></h2><div class="card rv-plan"><div><h3>선택과 집중</h3><ul>${rvList(G.focus)}</ul></div><div><h3>새로 시도할 형식</h3><ul>${rvList(G.try)}</ul></div></div>` : '';
+  /* 숫자 카드 */
+  const sum = k => L.reduce((a, v) => a + (rvNum(v[k]) || 0), 0), views = sum('views'), subs = sum('subs'), sg = sum('signups');
+  const kp = (l, v, s) => `<div class="card kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s || ''}</div></div>`;
+  const kpis = `<div class="rv-kpis">${kp(KN + ' 편수', n0(L.length), RV.fmt || (RV.days ? '최근 ' + RV.days + '일' : '전체'))}${kp('조회 합계', rvK(views), '한 편 중앙값 ' + rvN(rvMed(L.map(v => rvNum(v.views)))))}${kp('평균 클릭률', rvP(rvAvg(L.map(v => rvNum(v.ctr)))), kind === 'long' ? '목표 5% 이상' : '피드 노출 대비')}${kp('평균 시청률', rvP(rvAvg(L.map(v => rvNum(v.avg_pct)))), kind === 'long' ? '목표 40% 이상' : '영상 길이 대비')}${kp('구독 증가', n0(subs), '조회 1천 회당 ' + (views ? (subs / views * 1000).toFixed(1) : '–') + '명')}${kp('밸류노트 가입', n0(sg), kind === 'long' ? '영상 링크 경유(추정 포함)' : '11/29부터 집계')}</div>`;
+  /* 형식별 */
+  const allMed = rvMed(base.map(v => rvNum(v.views))) || 0;
+  const rows = fmts.map(f => { const A = base.filter(v => (v.fmt || '미분류') === f); if(!A.length) return null; const vw = A.reduce((a, v) => a + (rvNum(v.views) || 0), 0), sb2 = A.reduce((a, v) => a + (rvNum(v.subs) || 0), 0);
+    return { f, n: A.length, med: rvMed(A.map(v => rvNum(v.views))) || 0, max: Math.max(...A.map(v => rvNum(v.views) || 0)), ctr: rvAvg(A.map(v => rvNum(v.ctr))), pct: rvAvg(A.map(v => rvNum(v.avg_pct))), s30: rvAvg(A.map(v => rvNum((v.ret || {}).s30))), subs: sb2, per: vw ? sb2 / vw * 1000 : null, sg: A.reduce((a, v) => a + (rvNum(v.signups) || 0), 0) }; }).filter(Boolean).sort((a, b) => b.med - a.med);
+  const mx = Math.max(1, ...rows.map(r => r.med));
+  const verdict = r => r.n < 2 ? ['mid', '표본 1편'] : r.med >= allMed * 3 && r.med >= 1000 ? ['good', '계속'] : r.med <= allMed * 0.6 ? ['bad', '약함'] : ['mid', '보통'];
+  const fmtT = `<div class="tbl"><table class="rv-t"><thead><tr><th>형식</th><th class="r">편수</th><th>한 편 중앙 조회</th><th class="r">최고 조회</th><th class="r">클릭률</th><th class="r">평균 시청률</th><th class="r">30초 잔존</th><th class="r">구독</th><th class="r">1천 회당 구독</th><th class="r">가입</th><th>판정</th></tr></thead><tbody>${rows.map((r, i) => { const [c, t] = verdict(r); return `<tr class="row" data-rv-fmt="${esc(r.f)}"><td><b>${esc(r.f)}</b></td><td class="r">${r.n}</td><td><div class="rv-bar${i === 0 ? ' top' : ''}"><div class="tr"><i style="width:${Math.max(2, r.med / mx * 100)}%"></i></div><span>${rvN(r.med)}</span></div></td><td class="r">${rvK(r.max)}</td><td class="r">${rvP(r.ctr)}</td><td class="r">${rvP(r.pct)}</td><td class="r">${rvP(r.s30)}</td><td class="r">${n0(r.subs)}</td><td class="r">${r.per == null ? '–' : r.per.toFixed(1)}</td><td class="r">${n0(r.sg)}</td><td><span class="rv-v ${c}">${t}</span></td></tr>`; }).join('')}</tbody></table></div><div class="sp-note" style="margin-top:8px">형식 줄을 누르면 아래 영상 목록이 그 형식만 남습니다. 판정은 ${KN} 전체 중앙값(${rvN(allMed)}회)과 비교한 값이고, 1편뿐인 형식은 판정하지 않습니다.</div>`;
+  /* 영상별 */
+  const key = { pub: v => Date.parse(v.pub), views: v => rvNum(v.views), imp: v => rvNum(v.impressions), ctr: v => rvNum(v.ctr), pct: v => rvNum(v.avg_pct), end: v => rvNum((v.ret || {}).end), subs: v => rvNum(v.subs), sg: v => rvNum(v.signups), reel: v => rvNum((v.reel || {}).reach) }[RV.sort] || (v => Date.parse(v.pub));
+  const LS = [...L].sort((a, b) => { const x = key(a), y = key(b); return (x == null) - (y == null) || ((x > y) - (x < y)) * RV.dir; });
+  const th = (k, t) => `<th class="r${RV.sort === k ? ' on' : ''}" data-rv-sort="${k}">${t}${RV.sort === k ? (RV.dir < 0 ? ' ↓' : ' ↑') : ''}</th>`;
+  const mCtr = rvAvg(base.map(v => rvNum(v.ctr))), mPct = rvAvg(base.map(v => rvNum(v.avg_pct)));
+  const cls = (v, m) => v == null || m == null ? '' : v >= m * 1.25 ? ' rv-hi' : v <= m * 0.7 ? ' rv-lo' : '';
+  const cols = kind === 'long' ? 10 : 11;
+  const vrow = v => { const d = rvDrop(v), open = RV.open === v.id, r = v.ret || {}, reel = v.reel;
+    const det = !open ? '' : `<tr class="rv-det"><td colspan="${cols}"><div class="g"><div>${d ? `<div class="rv-ret">${d.pts.map((p, i) => `<div class="${i === d.i ? 'dp' : ''}"><b>${p[1].toFixed(0)}%</b><i style="height:${Math.min(100, Math.max(2, p[1]))}%"></i><span>${p[0]}</span></div>`).join('')}</div><div class="sp-note" style="margin-top:8px">남아 있는 시청자 비율입니다. 붉은 막대가 가장 많이 빠진 구간(${esc(d.from)} → ${esc(d.to)}, ${d.d.toFixed(1)}%p)입니다.${r.note ? ' ' + esc(r.note) : ''}</div>` : `<div class="empty">시청 지속 곡선이 아직 없습니다${r.note ? ' · ' + esc(r.note) : ''}</div>`}</div>
+      <div class="rv-dl"><div><b>평균 시청</b> ${v.avg_sec != null ? Math.floor(v.avg_sec / 60) + '분 ' + Math.round(v.avg_sec % 60) + '초' : '–'}${v.dur ? ' / 영상 ' + Math.floor(v.dur / 60) + '분 ' + Math.round(v.dur % 60) + '초' : ''} · <b>시청 시간</b> ${v.watch_hours != null ? n0(Math.round(v.watch_hours)) + '시간' : '–'}</div>
+      <div><b>좋아요</b> ${rvN(v.likes)} · <b>댓글</b> ${rvN(v.comments)} · <b>공유</b> ${rvN(v.shares)}${v.viewed_pct != null ? ' · <b>넘기지 않고 본 비율</b> ' + rvP(v.viewed_pct) : ''}</div>
+      ${v.sources ? `<div><b>유입</b> ${(() => { const E = Object.entries(v.sources).filter(e => +e[1] > 0), T = E.reduce((a, e) => a + +e[1], 0) || 1; return E.sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, x]) => esc(k) + ' ' + (x / T * 100).toFixed(0) + '%').join(' · '); })()}</div>` : ''}
+      <div><b>밸류노트 유입</b> ${v.tracked ? `방문 ${n0(v.visits)} → 가입 ${n0(v.signups)}${v.land ? ' (' + esc(v.land) + ')' : ''}` : '이 영상은 따로 집계되는 링크가 없습니다'}</div>
+      ${reel ? `<div><b>인스타 릴스</b> 도달 ${rvN(reel.reach)} · 조회 ${rvN(reel.views)} · 저장 ${rvN(reel.saved)} · 공유 ${rvN(reel.shares)} · 평균 ${reel.avg_watch_sec ?? '–'}초</div>` : ''}
+      <div class="rv-fmt"><b>형식</b><input list="rvfmts" value="${esc(v.fmt || '')}" data-rv-fmtin="${esc(v.id)}" placeholder="형식"><input value="${esc(v.topic || '')}" data-rv-topin="${esc(v.id)}" placeholder="소재"><button class="lnk" type="button" data-rv-save="${esc(v.id)}">분류 고치기</button></div></div></div></td></tr>`;
+    return `<tr class="row" data-rv-open="${esc(v.id)}"><td class="ti"><a href="https://youtu.be/${esc(v.youtube_id)}" target="_blank" rel="noopener" data-stop>${esc(v.title)}</a><div class="m"><span>${rvDay(v.pub)}</span><span class="rv-tag">${esc(v.fmt || '미분류')}</span>${v.topic ? `<span>${esc(v.topic)}</span>` : ''}</div></td>
+      <td class="r"><b>${rvN(v.views)}</b></td><td class="r">${rvK(rvNum(v.impressions))}</td><td class="r${cls(rvNum(v.ctr), mCtr)}">${rvP(rvNum(v.ctr))}</td><td class="r${cls(rvNum(v.avg_pct), mPct)}">${rvP(rvNum(v.avg_pct))}</td>
+      <td class="r">${d ? esc(d.from) + ' → ' + esc(d.to) + ' <span class="muted">−' + d.d.toFixed(0) + '</span>' : '–'}</td><td class="r">${rvP(rvNum(r.end), 0)}</td><td class="r">${rvN(rvNum(v.subs))}</td><td class="r">${v.tracked ? n0(v.signups) : '–'}</td>${kind === 'short' ? `<td class="r">${reel ? rvN(reel.reach) : '–'}</td>` : ''}<td class="r muted">${open ? '접기' : '자세히'}</td></tr>${det}`; };
+  const fch = `<div class="chips"><button class="chip" type="button" data-rv-f="" aria-pressed="${!RV.fmt}">전체 ${base.length}</button>${rows.map(r => `<button class="chip" type="button" data-rv-f="${esc(r.f)}" aria-pressed="${RV.fmt === r.f}">${esc(r.f)} ${r.n}</button>`).join('')}</div>`;
+  const vidT = `${fch}<div class="tbl"><table class="rv-t"><thead><tr><th>영상</th>${th('views', '조회')}${th('imp', '노출')}${th('ctr', '클릭률')}${th('pct', '평균 시청률')}<th class="r">가장 많이 빠진 구간</th>${th('end', '끝까지')}${th('subs', '구독')}${th('sg', '가입')}${kind === 'short' ? th('reel', '릴스 도달') : ''}<th></th></tr></thead><tbody>${LS.map(vrow).join('') || `<tr><td colspan="${cols}" class="muted">해당하는 영상이 없습니다</td></tr>`}</tbody></table></div><datalist id="rvfmts">${fmts.map(f => `<option value="${esc(f)}">`).join('')}</datalist>
+    <div class="sp-note" style="margin-top:8px">제목 옆 칸을 누르면 시청 지속 그래프·유입·릴스 성적이 펼쳐집니다. 초록은 ${KN} 평균보다 25% 이상 높은 값, 붉은색은 30% 이상 낮은 값입니다.</div>`;
+  const bio = RV.data.bio || {};
+  return `${head('회고', `롱폼·숏폼 성적표와 시사점 · 숫자는 서버가 3시간마다 수집 · 시사점은 월·수·금 아침 갱신`, 'review')}
+  <div class="rv-top">${seg}<span class="sp"></span><div class="chips">${dch}</div></div>
+  <h2>나침반 <span class="qcount">${KN}에서 잘한 것 · 못한 것 · 다음에 할 것</span></h2>${compass}
+  ${kpis ? `<h2>${KN} 성적 요약 <span class="qcount">${RV.days ? '최근 ' + RV.days + '일' : '전체 기간'}${RV.fmt ? ' · ' + esc(RV.fmt) : ''}</span></h2>${kpis}` : ''}
+  <h2>형식별 성적표 <span class="qcount">어떤 형태가 통했나</span></h2><div class="card">${fmtT}</div>
+  <h2>영상별 성적표 <span class="qcount">${L.length}편 · 제목 줄을 누르면 자세히</span></h2><div class="card">${vidT}</div>
+  ${plan}
+  <h2>의견 남기기</h2><div class="card"><div class="rv-fb"><textarea data-rv-fb placeholder="이 회고를 보고 바꾸고 싶은 것, 더 보고 싶은 숫자를 적어 주세요. 다음 작업부터 반영합니다."></textarea><button class="go sm" type="button" data-rv-send>보내기</button></div>
+  <div class="sp-note" style="margin-top:10px">가입 집계 방식: 11/29부터는 영상마다 다른 주소(www.valuenote.co.kr/semi/영상이름)로 들어온 방문·가입을 그대로 셉니다. 그 전 영상은 고정 댓글 주소(/semi · /gold · /lev · /rate · /dividend)로 들어온 사람을 그 영상 공개부터 같은 주소를 쓴 다음 영상 공개 전까지로 나눈 추정입니다. 채널 소개란 링크로 들어온 방문 ${n0(bio.visits)} · 가입 ${n0(bio.signups)}명은 어느 영상 덕인지 나눌 수 없어 표에 넣지 않았습니다.</div></div>`;
+}
+function bindReview(){
+  const box = $('#main');
+  box.querySelectorAll('[data-rv-days]').forEach(b => b.onclick = () => { RV.days = +b.dataset.rvDays; RV.fmt = ''; render(); });
+  box.querySelectorAll('[data-rv-f]').forEach(b => b.onclick = () => { RV.fmt = b.dataset.rvF; RV.open = null; render(); });
+  box.querySelectorAll('[data-rv-fmt]').forEach(b => b.onclick = () => { RV.fmt = RV.fmt === b.dataset.rvFmt ? '' : b.dataset.rvFmt; RV.open = null; render(); });
+  box.querySelectorAll('[data-rv-sort]').forEach(b => b.onclick = () => { const k = b.dataset.rvSort; if(RV.sort === k) RV.dir = -RV.dir; else { RV.sort = k; RV.dir = -1; } render(); });
+  box.querySelectorAll('[data-rv-open]').forEach(tr => tr.onclick = e => { if(e.target.closest('[data-stop]')) return; RV.open = RV.open === tr.dataset.rvOpen ? null : tr.dataset.rvOpen; render(); });
+  box.querySelectorAll('[data-rv-save]').forEach(b => b.onclick = async () => { const id = b.dataset.rvSave, f = (box.querySelector(`[data-rv-fmtin="${CSS.escape(id)}"]`).value || '').trim(), t = (box.querySelector(`[data-rv-topin="${CSS.escape(id)}"]`).value || '').trim(); if(!f){ toast('형식을 적어 주세요', true); return; }
+    b.disabled = true; const { error } = await sb.rpc('review_set_fmt', { p_id: id, p_fmt: f, p_topic: t }); if(error){ toast('고치지 못했습니다: ' + error.message, true); b.disabled = false; return; }
+    const v = (RV.data.videos || []).find(x => x.id === id); if(v){ v.fmt = f; v.topic = t || v.topic; v.fmt_by = 'owner'; } toast('분류를 고쳤습니다. 다음 회고부터 이 분류로 계산합니다.'); render(); });
+  const sd = box.querySelector('[data-rv-send]'); if(sd) sd.onclick = async () => { const t = box.querySelector('[data-rv-fb]'), text = (t.value || '').trim(); if(!text){ t.focus(); return; } sd.disabled = true;
+    if(await brSaveInbox({ kind: 'feedback', ref: 'review', text: '[회고] ' + text })){ t.value = ''; toast('받았습니다. 다음 작업부터 반영합니다.'); } sd.disabled = false; };
+}
+
 function vSprint(){
   if(!SP.loaded){ if(!SP.busy){ SP.busy = true; spLoad().then(() => { SP.busy = false; if(page() === 'sprint') render(); }).catch(() => { SP.busy = false; }); } return '<div class="empty">불러오는 중</div>'; }
   const D = { start: '2026-11-10', end: '2026-12-09', start_subs: 580, target: 3000, stretch: 5000, ...(SP.doc || {}) };
@@ -3715,9 +3863,10 @@ function render(s){
   const sub = nav.querySelector('.sub'); sub.hidden = g[2].length < 2;
   sub.firstElementChild.innerHTML = g[2].map(id => `<a href="#${id}"${id === p ? ' aria-current="page"' : ''}>${title(id)}${badge(id)}</a>`).join('');
   document.title = 'ValueNote 관리자 · ' + g[1] + (g[2].length > 1 ? ' › ' + title(p) : '');
-  let html; try { html = p === 'brief' ? vBrief() : p === 'improve' ? vImprove() : p === 'bench' ? vBenchTab() : p === 'sprint' ? vSprint() : p === 'survey' ? vSurvey(s) : p === 'users' ? vUsers() : p === 'mail' ? vMail() : p === 'stocks' ? vStocks() : p === 'traffic' ? vTraffic(s) : p === 'landing' ? vLanding() : p === 'dm' ? vDm() : p === 'column' ? vColumn() : p === 'qual' ? vQual() : p === 'social' ? vSocial() : p === 'youtube' ? vYoutube() : p === 'rules' ? vRules() : p === 'blog' ? vBlog() : p === 'calendar' ? vCalendar() : vOverview(s); } catch(e) { console.error(e); html = `<div class="card"><b>이 화면을 그리지 못했습니다.</b><div class="m">데이터 한 건이 형식에 맞지 않습니다: ${esc(e.message)} — 위 요청칸에 그대로 알려 주시면 고칩니다.</div></div>`; }
+  let html; try { html = p === 'brief' ? vBrief() : p === 'review' ? vReview() : p === 'improve' ? vImprove() : p === 'bench' ? vBenchTab() : p === 'sprint' ? vSprint() : p === 'survey' ? vSurvey(s) : p === 'users' ? vUsers() : p === 'mail' ? vMail() : p === 'stocks' ? vStocks() : p === 'traffic' ? vTraffic(s) : p === 'landing' ? vLanding() : p === 'dm' ? vDm() : p === 'column' ? vColumn() : p === 'qual' ? vQual() : p === 'social' ? vSocial() : p === 'youtube' ? vYoutube() : p === 'rules' ? vRules() : p === 'blog' ? vBlog() : p === 'calendar' ? vCalendar() : vOverview(s); } catch(e) { console.error(e); html = `<div class="card"><b>이 화면을 그리지 못했습니다.</b><div class="m">데이터 한 건이 형식에 맞지 않습니다: ${esc(e.message)} — 위 요청칸에 그대로 알려 주시면 고칩니다.</div></div>`; }
   $('#main').innerHTML = html;
   if(p === 'brief') bindBrief();
+  if(p === 'review') bindReview();
   if(p === 'sprint') bindSprint();
   if(p === 'bench'){ bindHot(); bindOut(); }
   if(p === 'users') bindUsers();
@@ -3762,7 +3911,7 @@ async function load(){
   if(error){ if(/not admin/.test(error.message)){ $('#tabs').hidden = true; $('#main').innerHTML = '<div class="card login"><b>관리자 계정이 아닙니다.</b><div class="note">관리자 계정으로 로그인한 상태에서 열어 주세요.</div><a class="lnk" href="./" style="display:inline-block;margin-top:12px">앱으로 돌아가기</a></div>'; } else $('#main').innerHTML = `<div class="card">불러오지 못했습니다: ${esc(error.message)}</div>`; return; }
   render(data);
 }
-$('#reload').onclick = () => { LD.data = null; CRM.data = undefined; CRM.det = {}; ML.d = undefined; load(); };
+$('#reload').onclick = () => { RV.data = null; RV.err = ''; LD.data = null; CRM.data = undefined; CRM.det = {}; ML.d = undefined; load(); };
 $('#out').onclick = async () => { await sb.auth.signOut({ scope: 'local' }); load(); };
 window.__render = render;
 /* 좌우 스와이프로 옆 메뉴 이동 (2026-10-27 운영자 요청)
