@@ -363,7 +363,9 @@ def _inset_card(b):
         cap = b.get("cap"); ch = 58 if cap else 0
         card = Image.new("RGBA", (pic.width + pad * 2, pic.height + pad * 2 + ch), (244, 241, 234, 255)); card.paste(pic, (pad, pad))
         if cap:
-            d = ImageDraw.Draw(card); d.text((pad + 4, pic.height + pad + 12), cap, font=F("Bold", 28), fill=(40, 40, 44))
+            d = ImageDraw.Draw(card); _fs = 28
+            while _fs > 16 and d.textlength(cap, font=F("Bold", _fs)) > pic.width - 8: _fs -= 1   # 2026-11-30 대표 "뒤에 꺼 잘린 것 같은데": 사진 폭에 맞춰 글씨를 줄인다
+            d.text((pad + 4, pic.height + pad + 12), cap, font=F("Bold", _fs), fill=(40, 40, 44))
     else:   # 보도 카드: 매체·날짜 + 제목(우리말 요약) — 실제 지면을 흉내 내지 않는 밸류노트 카드
         head = b.get("head", ""); srcl = b.get("src", ""); fh = F("Heavy", 46); fs_ = F("Bold", 28)
         tmp = ImageDraw.Draw(Image.new("RGB", (10, 10))); rows, line = [], ""
