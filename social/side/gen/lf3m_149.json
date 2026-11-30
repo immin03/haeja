@@ -1,0 +1,36 @@
+{
+ "id": "lf3m_149",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) smiling gently at the viewer, warm candlelight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22da6-43b9-7c48-823c-83fde145be9e",
+  "status_url": "https://api.higgsfield.ai/requests/01a22da6-43b9-7c48-823c-83fde145be9e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22da6-43b9-7c48-823c-83fde145be9e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22da6-43b9-7c48-823c-83fde145be9e",
+  "status_url": "https://api.higgsfield.ai/requests/01a22da6-43b9-7c48-823c-83fde145be9e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22da6-43b9-7c48-823c-83fde145be9e/cancel",
+  "expires_at": "2026-12-07T18:10:31.918228+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22da6-43b9-7c48-823c-83fde145be9e/b3074f4e-3ab2-4e78-8f56-9bd0e57609d5.jpeg"
+   }
+  ]
+ },
+ "seconds": 32,
+ "file": "social/side/gen/lf3m_149.jpeg"
+}
