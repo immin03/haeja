@@ -2410,6 +2410,18 @@ def preflight(spec):
                 if n and not n.startswith("globe_"): _seen.setdefault(n, []).append(i)
         for n, ix in _seen.items():
             if len(ix) > 1: errs.append(f"같은 사진·영상 반복 {n} (장면 {ix})")
+        # 2026-11-30 19:10 대표 "똑같은 사진 너무 오랫동안 쓴다 — 예전에 규칙 넣어 놨을 건데"(11/27 사진 한 장 4~5초) → 기억에 맡기지 않고 막는다
+        if _d >= 261130:
+            for i, sc in enumerate(spec.get("scenes", [])):
+                _v = sc.get("v") or {}; _cs = _v.get("cuts", []) or []; _ls = sc.get("lines") or []
+                if not _cs or not _ls or sc.get("sot"): continue
+                _sec = [len(str(l)) / 7.5 + .45 for l in _ls]
+                if _v.get("cut_by_line"):
+                    _per = _sec[:len(_cs)] if len(_cs) >= len(_ls) else _sec[:len(_cs) - 1] + [sum(_sec[len(_cs) - 1:])]
+                else: _per = [sum(_sec) / len(_cs)] * len(_cs)
+                for c, t_ in zip(_cs, _per):
+                    n = (c.get("lib") if isinstance(c, dict) else c) or ""
+                    if n.lower().endswith((".png", ".jpg", ".jpeg")) and t_ > 7.0: errs.append(f"사진 한 장을 약 {t_:.0f}초 씀(4~5초 규칙) 장면 {i} {n} — 줄을 나누고 줄마다 컷을 바꿀 것")
         # 2026-11-12 12:18 대표: 애니메이션(수채화·스케치) 그림은 이제 톤이 안 맞는다 → 새 그림은 실사만. 옛 그림은 꼭 필요할 때만 컷에 "allow_anim": true
         _anim = _re.compile(r"watercolor|sketch|ink wash|illustration|hand-drawn|painting|pen and ink", _re.I)
         for i, sc in enumerate(spec.get("scenes", [])):

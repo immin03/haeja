@@ -380,19 +380,88 @@ for _i, _s in enumerate(sc):
     _lines = [l for _, l, _ in _k]
     if len(_lines) != len(set(_lines)): raise SystemExit(f"겹침: 장면 {_i} 같은 줄에 강조 2개 {_k}")
 
+
+# ── 2026-11-30 19:10 대표 "똑같은 사진 너무 오랫동안 쓴다 — 예전에 규칙 넣어 놨다": 사진 한 장 4~5초. 긴 줄은 문장 단위로 쪼개고 줄마다 컷을 바꾼다 ──
+def RW(note, cuts, lines, remap=None, **kw):
+    hit = [x for x in sc if note in x.get("note", "")]; assert len(hit) == 1, (note, len(hit))
+    x = hit[0]; assert len(cuts) <= len(lines), note
+    x["v"]["cuts"] = cut(*cuts); x["v"]["cut_by_line"] = True; x["lines"] = lines
+    for o in x.get("sketch", []):
+        if isinstance(o, dict) and remap and o.get("line", 0) in remap: o["line"], o["at"] = remap[o.get("line", 0)]
+    for k in ("pause_after", "hold"):
+        if k in kw: x[k] = kw[k]
+
+RW("[훅] 75년 전 배신자", ["rw_1951_whitehouse", "rw_1951_desk", "rw_1950s_street", "rw_1950s_street_cu"],
+   ["이상한 일 같지만, 처음이 아닙니다.",
+    "지난 75년 동안, 미국 대통령들은 자기 손으로 뽑은 연준 의장에게 번번이 당했습니다.",
+    "트루먼 대통령은 자기가 앉힌 의장을 뉴욕 길에서 마주치자,",
+    "딱 한 마디를 했다고 전해집니다.",
+    "배신자."], remap={2: (4, 0.0)}, pause_after={"3": 0.9, "4": 1.6}, hold=1.2)
+RW("[1장] 다우 -1,008", [V(PJ2, 60, 8), "il_L261110a_red_screens.jpeg", "il_L261107m_trading_red.jpeg"],
+   ["그날 다우 지수는 1,008포인트 떨어졌습니다.", "블룸버그는 그 8분 동안,", "미국 최고 부자들의 재산 780억 달러가 사라졌다고 계산했습니다."])
+RW("[훅] 반복되는 배신", ["rw_1965_porch", V(TP, 20, 9), V(TP, 32, 7)],
+   ["존슨 대통령은 의장을 목장으로 불러 몰아세웠고,",
+    "트럼프는 자기가 뽑은 파월을 시진핑보다 더 큰 적이라고 불렀습니다.",
+    "대통령이 직접 고른 사람인데, 왜 이 자리에만 앉으면 대통령 말을 듣지 않게 될까요."])
+RW("[1장] 잭슨홀 2022", ["rw_2022_jackson", "rw_2022_lodge", V(PJ, 20, 9)],
+   ["2022년 8월 26일, 미국 와이오밍 산속의 잭슨홀.", "연준 의장 제롬 파월이 연단에 섭니다.",
+    "연설은 8분 남짓이었습니다. 그 안에, 시장이 가장 듣기 싫어하던 말이 들어 있었습니다."])
+RW("[1장] 도쿄 -3.2%", ["rw_1996_tokyo", "rw_1996_traders", "il_L261114s_stock_board_red.jpeg", "rw_1996_dinner"],
+   ["미국은 밤이었지만, 도쿄 시장은 열려 있었습니다.", "일본 증시는 3.2% 빠지며 그해 가장 크게 떨어졌고,",
+    "홍콩과 독일 증시가 줄줄이 따라 내렸습니다.", "정확히 30년 전, 12월 5일의 일입니다."], remap={1: (3, 0.1)}, hold=1.0)
+RW("[2장] 기차역", ["rw_1910_station", "rw_1910_platform", "rw_1910_railcar"],
+   ["1910년 11월, 뉴저지의 한 기차역.", "남자들이 한 명씩, 서로 모르는 척하며 개인 열차 칸에 오릅니다.",
+    "오리 사냥을 간다는 핑계였습니다. 빌린 사냥총을 든 사람도 있었죠."])
+RW("[2장] 이름만 부른 사람들", [V(JK2, 20, 9), "rw_jekyll_library", "il_L261104g_banker_silhouette.jpeg"],
+   ["기차 안에서 그들은 서로 성을 부르지 않았습니다. 넬슨, 해리, 프랭크, 폴. 이름만 불렀습니다. 승무원이 누군지 알아채지 못하게요.",
+    "상원 금융위원장 넬슨 올드리치, 재무부 차관보,", "그리고 제이피모건의 파트너를 비롯한 월가 은행가들이었습니다."])
+RW("[2장] 지킬섬", ["rw_jekyll_dock", "rw_jekyll_club", "rw_jekyll_table"],
+   ["목적지는 조지아 해안의 지킬섬.", "당시 잡지가 세계에서 가장 들어가기 어려운 클럽이라고 부른, 부자들의 사냥 별장입니다.",
+    "이곳에서 일주일 동안, 그들은 미국 중앙은행의 설계도를 씁니다."])
+RW("[4장] 존슨 목장", ["rw_1965_ranchgate", "rw_1965_walk", "rw_1965_ranch2", "rw_1965_ranchroom", V(FV, 30, 6)],
+   ["1965년 12월, 마틴이 금리를 올리자,", "존슨 대통령은 그를 텍사스 목장으로 불러들였습니다.", "그리고 그 목장에서 그를 밀어붙이며,",
+    "베트남에서 젊은이들이 죽어 가는데 돈을 안 풀어 주느냐고 몰아세웠다고 전해집니다.", "마틴은 버텼습니다. 그런데 다음 대통령은 더 집요했습니다."])
+RW("[4장] 닉슨 테이프", ["il_L261105g_cin_tv1971.jpeg", "rw_1971_desk", "rw_1971_tape"],
+   ["1970년, 닉슨 대통령은 자기 경제 고문이던 아서 번스를 의장에 앉힙니다.", "그리고 재선을 앞둔 1971년,",
+    "백악관 녹음테이프 속 닉슨은 번스에게 돈을 더 풀라고 거듭 압박합니다."])
+RW("[4장] 볼커 토요일 밤", [V(VP, 36, 6), "rw_1979_fednight", "rw_1979_pressroom"],
+   ["그 불을 끈 사람이 폴 볼커입니다.", "1979년 10월 6일 토요일 밤, 볼커는 예정에 없던 기자회견을 엽니다.", "물가를 잡을 때까지 돈줄을 죄겠다는 선언이었습니다."])
+RW("[4장] 버틴 대가", ["rw_1980_carlot", "rw_1979_tractors", V(VP, 70, 8), V(VP, 82, 6), "rw_1980_jobline", V(VP, 28, 7)],
+   ["금리는 20%까지 올랐습니다.", "화가 난 농민들은 트랙터로 연준 건물을 막아섰고,", "집이 안 팔린 건설업자들은 각목을 연준에 우편으로 보냈습니다.",
+    "볼커를 앉힌 카터 대통령은 이듬해 선거에서 졌습니다.", "하지만 물가는 1983년 3% 아래로 내려왔고,", "볼커는 지금 가장 존경받는 의장으로 남았습니다."])
+RW("[5장] 2006~2011", ["il_L261114t_fed.png", "rw_2008_floor", "rw_2008_boxes", "il_L261121j_storm_skyline.png", "il_L261116p_bank_boardroom.png", "il_L261117n_empty_desks.png"],
+   ["2006년, 서른다섯 살.", "2년 뒤 금융위기 때 워시는 연준과 월가를 잇는 연락 창구였습니다.", "베어스턴스를 제이피모건에 넘기는 거래에도 관여했습니다.",
+    "그런데 위기가 지나고 연준이 돈을 더 풀기로 하자,", "이사 가운데 거의 혼자 의문을 제기합니다.", "그리고 2011년, 연준을 떠납니다."])
+RW("[6장] 트럼프의 반응", ["ai_p1117_trump_arms_red_tie.jpeg", V(TRF, 40, 6)],
+   ["모두가 트럼프의 폭발을 기다렸습니다.", "그런데 그날 밤 공항에서, 트럼프는 워시를 욕하지 않았습니다."])
+RW("[7장] 압박", ["ai_p1117_trump_steeple.jpeg", "il_L261118a_revolving_door.png", "il_L261118a_boardroom_seven.png"],
+   ["10월 1일, 트럼프는 워시가 반대표를 던졌어야 했다고 말합니다.", "다음 날엔 연준 이사 리사 쿡을 내보내는 절차를 시작하겠다고 했습니다.", "이사회를 바꾸겠다는 뜻입니다."])
+RW("[7장] 선거", ["il_L261119t_ballot_stack.png", "il_L261107m_capitol_dawn.jpeg", "rw_fed_hall"],
+   ["그리고 11월 3일, 중간선거. 민주당이 하원과 상원을 모두 가져갔습니다.", "연준 이사는 상원이 승인해야 자리에 앉습니다.",
+    "이사회를 자기 사람으로 채우려던 트럼프의 길이 막혔습니다."])
+RW("[가짜 결말] 풀려난 연준", ["rw_fed_sunrise", "il_L261110a_closing_dawn.jpeg", "il_L261118a_chain_links.png", "il_L261118a_key_closeup.png"],
+   ["미국 금융 전문지 아메리칸 뱅커는 이렇게 정리했습니다.", "선거 결과로, 연준은 물가를 잡을 정치적 여유를 얻었다.",
+    "워시를 묶고 있던 줄이 풀린 겁니다.", "이야기가 여기서 끝나는 것 같지만, 아직 하나가 남았습니다."])
+RW("[해석] 실수와 성공", ["rw_fed_storm", "il_L261105g_cin_fedbuilding.jpeg", "il_L261113g_fed_dusk.jpeg"],
+   ["여기서부터는 밸류노트의 해석입니다.", "과거의 실수는 번스, 과거의 성공은 볼커입니다.", "그리고 워시는 1년 전 이미, 더 큰 말을 했습니다."])
+RW("[해석] 큰 그림의 순서", [V(W28, 90, 9), "il_L261118a_scale_dark.png", "rw_blueprint"],
+   ["연준을 바꾸려면 먼저 증명할 게 있습니다. 나는 번스가 아니다. 대통령 말을 듣는 의장이 연준을 바꾸자고 하면, 그건 개혁이 아니라 장악으로 들리니까요.",
+    "그래서 선거 전엔 조심했고, 선거로 트럼프의 손이 묶이자 금리를 올려 신뢰를 쌓습니다.", "볼커처럼 보이는 것. 그게 큰 그림의 첫 단계입니다."],
+   remap={1: (2, 0.0)}, hold=1.0)
+
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261126-son.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
-TITLE = "힘 빠진 트럼프에 발톱 드러낸 케빈 워시 | 대통령이 뽑은 연준 의장은 왜 75년째 배신하나"
+TITLE = "트럼프가 뽑은 연준 의장 케빈 워시의 소름 돋는 큰 그림 | 대통령이 뽑은 의장은 왜 75년째 배신하나"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 16,
+ "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 18,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 75년 전 트루먼의 한마디 '배신자' → 113년 전 지킬섬 비밀 회의",
  "hook_type": "인물 원음 + 반전 + 역사 반복(배신자)",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
  "title": TITLE,
  "doc_title": "케빈 워시의 큰 그림",
  "title_en": "Why Fed chairs always turn on the presidents who pick them: Kevin Warsh and a secret meeting from 1910",
- "description_head": "트럼프는 금리를 내려 줄 사람이라며 케빈 워시를 연준 의장에 앉혔습니다. 그런데 워시는 9월에 금리를 올렸고, 12월 9일 또 올릴 가능성이 높습니다.\n대통령이 직접 뽑은 연준 의장이 대통령에게 등을 돌린 건 처음이 아닙니다. 1910년 오리 사냥으로 위장한 지킬섬 비밀 회의부터, 트루먼의 '배신자', 존슨의 목장, 닉슨 녹음테이프, 볼커의 20% 금리, 트럼프와 파월까지. 연준 의장이라는 자리의 힘과 역사를 따라가면, 워시가 그리는 큰 그림이 보입니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate",
+ "description_head": "트럼프는 금리를 내려 줄 사람이라며 케빈 워시를 연준 의장에 앉혔습니다. 그런데 워시는 9월에 금리를 올렸고, 12월 9일 또 올릴 가능성이 높습니다.\n대통령이 직접 뽑은 연준 의장이 대통령에게 등을 돌린 건 처음이 아닙니다. 1910년 오리 사냥으로 위장한 지킬섬 비밀 회의부터, 트루먼의 '배신자', 존슨의 목장, 닉슨 녹음테이프, 볼커의 20% 금리, 트럼프와 파월까지. 연준 의장이라는 자리의 힘과 역사를 따라가면, 워시가 그리는 큰 그림이 보입니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 썸네일과 일부 재연 장면은 AI로 생성한 이미지입니다.",
  "description_en": "Trump picked Kevin Warsh to cut rates. Warsh raised them. It is not the first time a Fed chair turned on the president who appointed him: from the secret 1910 Jekyll Island meeting to Truman calling Martin a traitor, LBJ at his ranch, the Nixon tapes, Volcker, and Trump vs. Powell. Interpretation is labeled as ours. Not investment advice.",
  "pinned_comment": "워시가 그리는 큰 그림, 여러분은 어떻게 보시나요?\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 원음: 연준 FOMC 기자회견 2026.7·9·10, 잭슨홀 2026, 상원 인준 청문회 2026.4, CNBC 2025.7, NBC 2026.2, 백악관 2026.5. 숫자 기준 2026년 11월 27일. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
  "hook_promises": ["워시가 트럼프를 거스른 과정", "워시 본인의 말로 본 큰 그림", "12월 9일에 볼 것 세 가지"],
@@ -405,7 +474,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-11-29 — 썸네일은 drafts/L261205-warsh_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "ws_thumb_warsh_smile.png", "focus_x": 0.6, "l1": "힘 빠진 트럼프", "l2": "발톱 드러낸 워시", "pos": "left"},
+ "thumb": {"photo": "ws_thumb_warsh_smile.png", "focus_x": 0.6, "l1": "케빈 워시의", "l2": "소름 돋는 큰 그림", "pos": "left"},
  "scenes": sc,
 })
 for _s in spec['scenes']:

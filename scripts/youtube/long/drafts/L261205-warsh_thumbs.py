@@ -11,13 +11,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-11-30 17:56 대표 "힘빠진 트럼프에 발톱 드러내는 워시 이런 느낌"
-    dict(file="thumb_a.jpg", photo="ws_thumb_trump_warsh.png", face=(.53, .30), zoom=1.05, fx=.5, side="right",
-         top="트럼프가 뽑은 연준 의장", l1=[("힘 빠진 트럼프", "w")], l2=[("발톱 드러낸 워시", "pink")]),
-    dict(file="thumb_b.jpg", photo="ws_thumb_warsh_smile.png", face=(.47, .36), zoom=1.45, fx=.5, fpos=.80, side="right",
-         top="힘 빠진 트럼프 앞에서", l1=[("케빈 워시가", "w")], l2=[("발톱을 드러냈다", "pink")]),
-    dict(file="thumb_c.jpg", photo="ws_thumb_trump_warsh.png", face=(.53, .30), zoom=1.05, fx=.5, side="right",
-         top="대통령이 뽑은 연준 의장", l1=[("75년째 반복된", "w")], l2=[("배신", "pink")]),
+SETS = [   # 2026-11-30 19:21 대표가 직접 만든 이미지 3장("이걸로 골라서 해 줘") — 생성 이미지라 썸네일에 'AI 생성 이미지' 표기
+    dict(kind="full", file="thumb_a.jpg", photo="ws_thumb_ai_behind.png", cy=.36, top="트럼프가 뽑은 연준 의장", l1=[("케빈 워시의", "w")], l2=[("소름 돋는 큰 그림", "pink")]),
+    dict(kind="full", file="thumb_b.jpg", photo="ws_thumb_ai_whisper.png", cy=.40, top="트럼프가 뽑은 연준 의장", l1=[("케빈 워시의", "w")], l2=[("진짜 큰 그림", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="ws_thumb_ai_office.png", cy=.36, top="트럼프는 알았을까", l1=[("자기가 뽑은 워시의", "w")], l2=[("큰 그림", "pink")]),
 ]
 
 
@@ -56,6 +53,16 @@ def grade(t):
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for x in range(TW): ld.line([x, 0, x, TH], fill=(0, 0, 0, int(235 * max(0, 1 - x / (TW * .62)) ** 1.3)))
     out.alpha_composite(L)
+    f2 = t.get("face2")
+    if f2:   # 두 번째 얼굴(왼쪽 위): 같은 흑백 톤으로, 가장자리를 어둠 속으로 녹인다
+        p = Image.open(os.path.join(LIB, f2["photo"])).convert("RGB"); r = int(p.height * f2["r"])
+        cx, cy = int(p.width * f2["c"][0]), int(p.height * f2["c"][1])
+        p = p.crop((cx - r, cy - r, cx + r, cy + r)).resize((f2["size"], f2["size"]), Image.LANCZOS)
+        p = ImageEnhance.Contrast(ImageEnhance.Color(p).enhance(.12)).enhance(1.3); p = ImageEnhance.Brightness(p).enhance(.95)
+        mk = Image.new("L", p.size, 0); md = ImageDraw.Draw(mk); n = f2["size"]
+        md.ellipse([n * .10, n * .06, n * .90, n * .94], fill=255); mk = mk.filter(ImageFilter.GaussianBlur(n * .07))
+        out.paste(Image.new("RGB", p.size, (10, 10, 12)), f2["at"], mk.filter(ImageFilter.GaussianBlur(n * .05)).point(lambda v: min(255, int(v * 1.4))))   # 밑 사진이 비치지 않게
+        out.paste(p, f2["at"], mk)
     return out
 
 
@@ -92,14 +99,29 @@ def render_chips(t, out):
     th.convert("RGB").save(out, quality=93); print(t["file"])
 
 
+def grade_full(t):
+    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB"); k = max(TW / im.width, TH / im.height)
+    im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
+    y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
+    im = im.crop((x0, y0, x0 + TW, y0 + TH))
+    # 2026-11-30 19:22 대표 "사진은 밝은 톤 유지해서": 색·밝기를 그대로 두고(흑백으로 죽이지 않는다) 글씨 자리만 아래에서 살짝 어둡게
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(1.0).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
+    L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
+    for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
+    g.alpha_composite(L)
+    # 2026-11-30 19:25 대표: 썸네일에 "AI 생성 이미지" 글씨는 쓰지 않는다 — 영상 설명란에 밝힌다
+    return g
+
+
 def render(t, out):
     if t.get("kind") == "chips": return render_chips(t, out)
-    th = grade(t)
+    th = grade_full(t) if t.get("kind") == "full" else grade(t)
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
     ft = F("ExtraBold", 74)
     z = 124
+    if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
     fb = F("Heavy", z)
     y2 = TH - 64 - fb.size; y1 = y2 - 8 - fb.size; yt = y1 - 30 - ft.size
