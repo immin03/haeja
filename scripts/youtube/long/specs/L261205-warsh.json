@@ -65,7 +65,7 @@
  "plan": "P261205-warsh",
  "scheduled_at": "2026-12-01T11:30:00+09:00",
  "manual": true,
- "qa_rev": 20,
+ "qa_rev": 21,
  "opening": "부시의 고백(금리를 더 내렸다면 재선됐을 것) → 트럼프 원음 → 그렇게 뽑힌 워시가 금리를 올렸다 → 대통령 다섯 명이 이 자리와 싸웠다",
  "hook_type": "전직 대통령의 고백 + 인물 원음 + 반전",
  "endscreen_target": "L261126-son",
@@ -73,7 +73,7 @@
  "title": "미국 대통령도 갈아치우는 자리, 연준 의장 | 대통령 5명과의 싸움, 그리고 트럼프가 뽑은 케빈 워시",
  "doc_title": "대통령 대 연준 의장",
  "title_en": "The job that can cost a US president his job: five presidents vs. the Fed chair, and now Trump vs. Kevin Warsh",
- "description_head": "1998년 부시 전 대통령은 금리를 더 과감히 내렸다면 재선됐을 거라고 말했습니다. 그가 탓한 사람은 자기 손으로 다시 앉힌 연준 의장이었습니다.\n대통령이 뽑지만 대통령 뜻대로 되지 않는 자리. 트루먼의 거짓 발표와 '배신자', 존슨의 쓸개 수술과 목장, 닉슨이 흘린 월급 소문, 볼커에게 날아든 각목과 차 열쇠, 그리고 부시까지. 대통령 다섯 명과 연준 의장의 싸움을 따라가면, 트럼프가 뽑은 케빈 워시가 12월 9일 왜 또 금리를 올리려 하는지가 보입니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 썸네일과 일부 재연 장면은 AI로 생성한 이미지입니다. 선거 결과의 원인에 대한 평가는 당사자 발언과 연구를 인용한 것이며, 해석은 제작진의 의견입니다.",
+ "description_head": "1998년 부시 전 대통령은 금리를 더 과감히 내렸다면 재선됐을 거라고 말했습니다. 그가 탓한 사람은 자기 손으로 다시 앉힌 연준 의장이었습니다.\n대통령이 뽑지만 대통령 뜻대로 되지 않는 자리. 트루먼의 거짓 발표와 '배신자', 존슨의 쓸개 수술과 목장, 닉슨이 흘린 월급 소문, 볼커에게 날아든 각목과 차 열쇠, 그리고 부시까지. 대통령 다섯 명과 연준 의장의 싸움을 따라가면, 트럼프가 뽑은 케빈 워시가 12월 9일 왜 또 금리를 올리려 하는지가 보입니다. 연준은 누구를 위해 일하는가라는 100년 묵은 질문과, 그 연준을 가장 세게 비판해 온 워시 본인의 말도 함께 봅니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 썸네일과 일부 재연 장면은 AI로 생성한 이미지입니다. 선거 결과의 원인에 대한 평가는 당사자 발언과 연구를 인용한 것이며, 해석은 제작진의 의견입니다.",
  "description_en": "In 1998 George H. W. Bush said he would have been reelected had rates been cut faster, and blamed the Fed chair he had reappointed. Five presidents fought the Fed chair: Truman, Johnson, Nixon, Carter, Bush. Now Trump and Kevin Warsh. Thumbnail and some reenactment stills are AI-generated. Interpretation is labeled as ours. Not investment advice.",
  "pinned_comment": "워시는 번스의 길을 갈까요, 볼커의 길을 갈까요?\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 원음: 연준 FOMC 기자회견 2026.7·9·10, 잭슨홀 2026, 상원 인준 청문회 2026.4, CNBC 2025.7, NBC 2026.2, 백악관 2026.5. 숫자 기준 2026년 11월 27일. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
  "hook_promises": [
@@ -668,6 +668,42 @@
     "연준이 태어난 날입니다."
    ],
    "note": "[2장] 1913"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "fh_jekyll_a__36_6.mp4"
+     },
+     {
+      "lib": "il_L261118a_conspiracy_wall.png"
+     },
+     {
+      "lib": "il_L261116p_bank_boardroom.png"
+     },
+     {
+      "lib": "il_L261114t_fed.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "cut_by_line": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "미 의회조사국 IN10322(2015-10) · 세인트루이스 연준 2015-10-13",
+   "sketch": [],
+   "lines": [
+    "은행가들이 몰래 모여 설계한 기관.",
+    "그래서 100년 넘게 같은 질문이 따라다닙니다. 연준은 누구를 위해 일하는가.",
+    "지금도 12개 지역 연준은행의 주주는 민간 은행들입니다.",
+    "다만 이 주주들은 금리 결정에 표가 없고, 연준의 이익은 대부분 정부로 넘어갑니다."
+   ],
+   "note": "[2장] 누구를 위해 일하는가"
   },
   {
    "v": {
@@ -1829,7 +1865,7 @@
    "src": "",
    "sketch": [],
    "lines": [
-    "그럼 워시는 번스의 길을 갈까요, 볼커의 길을 갈까요. 답은 그가 이미 해 둔 말에 있습니다."
+    "그럼 워시는 번스의 길을 갈까요, 볼커의 길을 갈까요. 답은 그가 의장이 되기 전에 해 둔 말에 있습니다."
    ],
    "note": "[진행자②] 번스인가 볼커인가"
   },
@@ -1840,74 +1876,13 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ws_swear_reform_sotc.mp4",
-      "start": 0.0
-     }
-    ],
-    "wash_amt": 0.85,
-    "cine": true,
-    "doc_cine": true,
-    "news_scale": 0.66
-   },
-   "sketch_add": [],
-   "asof": false,
-   "src": "백악관 워시 의장 취임식 2026-05-22 · CBS 2026-05-22",
-   "sketch": [
-    {
-     "kind": "lower",
-     "text": "케빈 워시",
-     "sub": "연준 의장 · 취임 연설 2026.5.22",
-     "line": 0,
-     "at": 0.3
-    }
-   ],
-   "lines": [
-    "이 사명을 이루기 위해, 저는 개혁하는 연준을 이끌겠습니다.",
-    "과거의 성공과 실수, 그 모두에서 배우고",
-    "낡은 틀과 모델에서 벗어나",
-    "분명한 원칙과 성과의 기준을 지키는 연준입니다."
-   ],
-   "note": "[4장] 원음⑦ 성공과 실수에서 배우는 개혁",
-   "news": true,
-   "sot": {
-    "clip": "ws_swear_reform_sotc.mp4",
-    "start": 0.0,
-    "dur": 17.4,
-    "rms": 0.085,
-    "at": [
-     [
-      0.2,
-      5.6
-     ],
-     [
-      5.6,
-      9.6
-     ],
-     [
-      9.6,
-      13.6
-     ],
-     [
-      13.6,
-      17.2
-     ]
-    ]
-   }
-  },
-  {
-   "v": {
-    "type": "media",
-    "full": true,
-    "wash": "none",
-    "cuts": [
+      "lib": "il_L261121j_storm_skyline.png"
+     },
      {
       "lib": "rw_fed_storm.png"
      },
      {
-      "lib": "il_L261105g_cin_fedbuilding.jpeg"
-     },
-     {
-      "lib": "ws_fomc0729_a__40_9.mp4"
+      "lib": "il_L261118a_office_tower_lights.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1917,14 +1892,88 @@
    },
    "sketch_add": [],
    "asof": false,
-   "src": "",
-   "sketch": [],
-   "lines": [
-    "여기서부터는 밸류노트의 해석입니다.",
-    "과거의 실수는 번스, 과거의 성공은 볼커입니다.",
-    "그리고 그는 1년 전, 더 큰 말을 했습니다."
+   "src": "브루킹스 허친스 센터 2015-06-10",
+   "sketch": [
+    {
+     "kind": "inset",
+     "line": 2,
+     "at": 0.0,
+     "pos": "left",
+     "w": 600,
+     "rot": -1.5,
+     "dur": 4.0,
+     "y": "low",
+     "head": "워시 “양적완화는 거꾸로 된 로빈 후드”",
+     "src": "브루킹스 연구소 · 2015.6"
+    }
    ],
-   "note": "[해석] 실수와 성공"
+   "lines": [
+    "워시는 연준 밖에서, 연준을 가장 세게 비판해 온 사람입니다.",
+    "연준이 돈을 풀수록 자산 가진 사람만 부자가 된다.",
+    "그는 이걸, 거꾸로 된 로빈 후드라고 불렀습니다."
+   ],
+   "note": "[4장] 비판자 워시 · [콜백] 누구를 위해"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_cnbc25_b.mp4",
+      "start": 69.0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNBC 「스쿼크 박스」 2025-07-17",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "전 연준 이사 · CNBC 스쿼크 박스 2025.7.17",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "'연속성이 필요하다'는 말을 들었는데,",
+    "세상에, 그게 가장 필요 없는 겁니다.",
+    "통화 정책은 꽤 오랫동안 고장 나 있었습니다.",
+    "지금 연준은 제가 2006년에 들어갔던 연준과 완전히 다릅니다."
+   ],
+   "note": "[4장] 원음⑦ 연준은 고장 났다",
+   "news": true,
+   "sot": {
+    "clip": "ws_cnbc25_b.mp4",
+    "start": 69.0,
+    "dur": 20.0,
+    "rms": 0.085,
+    "at": [
+     [
+      0.0,
+      5.0
+     ],
+     [
+      5.0,
+      8.4
+     ],
+     [
+      8.6,
+      13.0
+     ],
+     [
+      13.0,
+      19.6
+     ]
+    ]
+   }
   },
   {
    "v": {
@@ -1989,6 +2038,108 @@
     "wash": "none",
     "cuts": [
      {
+      "lib": "ws_fomc0729_a__40_9.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNBC 「스쿼크 박스」 2025-07-17",
+   "sketch": [],
+   "lines": [
+    "연준을 통째로 바꾸겠다는 겁니다. 그리고 같은 자리에서, 본보기로 한 사람을 꼽습니다."
+   ],
+   "note": "[4장] 본보기"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "ws_cnbc25_volcker.mp4",
+      "start": 0.0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNBC 「스쿼크 박스」 2025-07-17",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "케빈 워시",
+     "sub": "전 연준 이사 · CNBC 스쿼크 박스 2025.7.17",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "폴 볼커는 와서 말했습니다. 연속성은 필요 없다, 정권 교체가 필요하다.",
+    "바로 그 교체가 물가를 되돌려 놓았고,",
+    "연준을 다시 신뢰의 등대로 세웠습니다."
+   ],
+   "note": "[4장] 원음⑨ 볼커는 정권 교체를 했다",
+   "news": true,
+   "sot": {
+    "clip": "ws_cnbc25_volcker.mp4",
+    "start": 0.0,
+    "dur": 11.4,
+    "rms": 0.085,
+    "at": [
+     [
+      0.0,
+      4.8
+     ],
+     [
+      4.8,
+      7.8
+     ],
+     [
+      7.8,
+      11.2
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261105g_cin_fedbuilding.jpeg"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "여기서부터는 밸류노트의 해석입니다. 워시가 닮고 싶은 사람은, 번스가 아니라 볼커입니다."
+   ],
+   "note": "[해석] 번스가 아니라 볼커"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
       "lib": "ws_fomc1028_a__90_9.mp4"
      },
      {
@@ -2018,7 +2169,7 @@
     }
    ],
    "lines": [
-    "연준을 통째로 바꾸는 것. 그러려면 먼저 증명해야 합니다. 나는 번스가 아니라고요.",
+    "그런데 연준을 바꾸려면 먼저 증명해야 합니다. 나는 대통령의 사람이 아니라고요.",
     "대통령 말을 듣는 의장이 연준을 바꾸자고 하면, 개혁이 아니라 장악으로 들리니까요.",
     "그래서 금리를 올려 볼커처럼 보이는 것. 그게 큰 그림의 첫 단계입니다."
    ],
@@ -2107,6 +2258,9 @@
       "lib": "fh_jekyll_a__70_8.mp4"
      },
      {
+      "lib": "fh_jekyll_a__42_6.mp4"
+     },
+     {
       "lib": "ws_nbc_trumpc__20_8.mp4"
      }
     ],
@@ -2121,7 +2275,8 @@
    "sketch": [],
    "lines": [
     "카터는 볼커를 앉히고 졌고, 부시는 그린스펀 때문에 졌다고 말했습니다.",
-    "워시가 볼커의 길을 간다면, 그 값은 다음 선거에서 누가 치르게 될까요."
+    "대통령도 갈아치우는 이 힘은, 미국을 지키는 장치일까요. 기득권을 지키는 장치일까요.",
+    "그리고 워시가 볼커의 길을 간다면, 그 값은 다음 선거에서 누가 치르게 될까요."
    ],
    "note": "[마무리] [북엔드] [콜백] 부시 · 누가 값을 치르나"
   },
