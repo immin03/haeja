@@ -1,0 +1,33 @@
+{
+ "id": "lf3r_041",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of raindrops on a window, soft warm interior light behind. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cc8-0a36-7e6b-8fdb-f3b8d1161894",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc8-0a36-7e6b-8fdb-f3b8d1161894/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc8-0a36-7e6b-8fdb-f3b8d1161894/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cc8-0a36-7e6b-8fdb-f3b8d1161894",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc8-0a36-7e6b-8fdb-f3b8d1161894/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc8-0a36-7e6b-8fdb-f3b8d1161894/cancel",
+  "expires_at": "2026-12-07T14:07:28.139590+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cc8-0a36-7e6b-8fdb-f3b8d1161894/10f084d7-5bca-4286-8938-f9815da26147.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3r_041.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf3r_130",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Marcus Aurelius, a Roman emperor about 58 with short curly grey hair and a full curly grey beard, gentle tired eyes, cream wool tunic and dark red cloak and a tired Korean man about 55 with greying temples, forehead wrinkles and worried eyebrows, beige knit sweater standing on a riverbank watching a wide river flow, leaves floating. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22ccc-e170-7607-a5b5-df934f6166a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ccc-e170-7607-a5b5-df934f6166a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ccc-e170-7607-a5b5-df934f6166a6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22ccc-e170-7607-a5b5-df934f6166a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ccc-e170-7607-a5b5-df934f6166a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ccc-e170-7607-a5b5-df934f6166a6/cancel",
+  "expires_at": "2026-12-07T14:12:43.818507+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22ccc-e170-7607-a5b5-df934f6166a6/0966327b-ea20-4ee8-992b-c88e84b78aed.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "social/side/gen/lf3r_130.png"
+}

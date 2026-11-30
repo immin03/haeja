@@ -1,0 +1,33 @@
+{
+ "id": "lf3r_007",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Roman soldiers marching through a cold northern forest in rain, banners, tired faces. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cc6-126c-7984-9d09-df3d7d5669bd",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc6-126c-7984-9d09-df3d7d5669bd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc6-126c-7984-9d09-df3d7d5669bd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cc6-126c-7984-9d09-df3d7d5669bd",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc6-126c-7984-9d09-df3d7d5669bd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc6-126c-7984-9d09-df3d7d5669bd/cancel",
+  "expires_at": "2026-12-07T14:05:17.541390+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cc6-126c-7984-9d09-df3d7d5669bd/0592e563-9341-4c21-a5ea-6bd3021941a3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3r_007.png"
+}

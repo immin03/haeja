@@ -1,0 +1,33 @@
+{
+ "id": "lf3r_012",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an old leather-bound book on a wooden desk beside a window, warm light, a cup of tea. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cc6-4b16-73d0-945f-102154644eb9",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc6-4b16-73d0-945f-102154644eb9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc6-4b16-73d0-945f-102154644eb9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cc6-4b16-73d0-945f-102154644eb9",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc6-4b16-73d0-945f-102154644eb9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc6-4b16-73d0-945f-102154644eb9/cancel",
+  "expires_at": "2026-12-07T14:05:33.218990+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cc6-4b16-73d0-945f-102154644eb9/8c009751-701c-4d95-83b3-ffd58800bd99.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3r_012.png"
+}

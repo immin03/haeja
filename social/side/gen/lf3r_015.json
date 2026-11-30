@@ -1,0 +1,33 @@
+{
+ "id": "lf3r_015",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Roman emperor Marcus Aurelius, short curly grey beard, writing on a scroll by an oil lamp inside a military leather tent at night, looking up thoughtfully from the scroll. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cc6-82c0-7ed5-84e7-10b10f5defdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc6-82c0-7ed5-84e7-10b10f5defdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc6-82c0-7ed5-84e7-10b10f5defdb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cc6-82c0-7ed5-84e7-10b10f5defdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cc6-82c0-7ed5-84e7-10b10f5defdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cc6-82c0-7ed5-84e7-10b10f5defdb/cancel",
+  "expires_at": "2026-12-07T14:05:48.101162+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cc6-82c0-7ed5-84e7-10b10f5defdb/c396ccfc-e47c-4430-ace6-90ee46191ea5.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3r_015.png"
+}

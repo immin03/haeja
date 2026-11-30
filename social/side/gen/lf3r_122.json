@@ -1,0 +1,33 @@
+{
+ "id": "lf3r_122",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a small cozy candlelit room with a single chair by a window, very quiet. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22ccc-71af-7b72-8a07-cf62b2da33bf",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ccc-71af-7b72-8a07-cf62b2da33bf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ccc-71af-7b72-8a07-cf62b2da33bf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22ccc-71af-7b72-8a07-cf62b2da33bf",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ccc-71af-7b72-8a07-cf62b2da33bf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ccc-71af-7b72-8a07-cf62b2da33bf/cancel",
+  "expires_at": "2026-12-07T14:12:15.176126+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22ccc-71af-7b72-8a07-cf62b2da33bf/527fae29-0ff6-4bb7-961a-a738a772f17d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3r_122.png"
+}
