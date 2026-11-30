@@ -31,7 +31,9 @@ export default async function handler(req) {
       }
       if (!out.has('accept-ranges')) out.set('accept-ranges', 'bytes');
       out.set('content-type', 'video/mp4');
-      out.set('cache-control', 'public, max-age=300');
+      // 2026-11-30: 부분 요청(Range)은 캐시하지 않는다 — 1바이트 응답이 캐시돼 유튜브 자동 업로드가 '조각 크기 불일치'로 실패
+      out.set('cache-control', range ? 'no-store' : 'public, max-age=300');
+      if (range) out.set('vary', 'range');
       return new Response(method === 'HEAD' ? null : r.body, { status: r.status, headers: out });
     }
   }
