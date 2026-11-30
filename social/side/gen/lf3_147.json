@@ -1,0 +1,33 @@
+{
+ "id": "lf3_147",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Roman emperor Marcus Aurelius, short curly grey beard, writing on a scroll by an oil lamp inside a military leather tent at night, blowing out the oil lamp, starry night through the tent opening. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb9-af55-78b9-a9cb-d87715a6f9b4",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb9-af55-78b9-a9cb-d87715a6f9b4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb9-af55-78b9-a9cb-d87715a6f9b4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb9-af55-78b9-a9cb-d87715a6f9b4",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb9-af55-78b9-a9cb-d87715a6f9b4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb9-af55-78b9-a9cb-d87715a6f9b4/cancel",
+  "expires_at": "2026-12-07T13:51:45.940004+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb9-af55-78b9-a9cb-d87715a6f9b4/81b6adf0-6f6c-4e6b-95dd-9b327d1c1d08.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_147.png"
+}

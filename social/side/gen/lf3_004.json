@@ -1,0 +1,33 @@
+{
+ "id": "lf3_004",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 58 with a short permed bob, soft wrinkles, worried kind face, lavender cardigan at a kitchen table, untouched bowl of rice, staring out the window blankly. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a/cancel",
+  "expires_at": "2026-12-07T13:42:49.905887+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb1-7cee-74f5-a2b9-4c00e2f43d2a/eabeef34-520e-4a52-9f57-a472622a2555.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_004.png"
+}

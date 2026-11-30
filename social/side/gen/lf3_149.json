@@ -1,0 +1,33 @@
+{
+ "id": "lf3_149",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Marcus Aurelius as a kind elderly Roman philosopher, short curly grey hair, full curly grey beard, gentle eyes, cream tunic and dark red cloak smiling gently at the viewer, warm candlelight. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb9-bf61-729d-a4ac-74b475ccc4d3",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb9-bf61-729d-a4ac-74b475ccc4d3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb9-bf61-729d-a4ac-74b475ccc4d3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb9-bf61-729d-a4ac-74b475ccc4d3",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb9-bf61-729d-a4ac-74b475ccc4d3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb9-bf61-729d-a4ac-74b475ccc4d3/cancel",
+  "expires_at": "2026-12-07T13:51:48.546517+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb9-bf61-729d-a4ac-74b475ccc4d3/c30fabb5-b8de-466e-a663-aa5eac331d56.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "social/side/gen/lf3_149.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf3_049",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of the paper with a short left column and a very long right column of scribbles. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce/cancel",
+  "expires_at": "2026-12-07T13:45:40.833096+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb4-1ba2-7f7f-b390-b48d3f2cb8ce/9487ca1a-8e98-4480-99ec-5991b82e81d1.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_049.png"
+}

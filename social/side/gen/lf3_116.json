@@ -1,0 +1,33 @@
+{
+ "id": "lf3_116",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Seneca sleeping peacefully on a Roman couch, moonlight. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458/cancel",
+  "expires_at": "2026-12-07T13:49:56.384852+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb7-ff0d-78c5-8fd0-ad97c6fe5458/128f1358-cda5-41fe-96bc-c27741b5637b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_116.png"
+}

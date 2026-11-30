@@ -1,0 +1,33 @@
+{
+ "id": "lf3_068",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 58 with a short permed bob, soft wrinkles, worried kind face, lavender cardigan writing one short line in a small notebook on the nightstand, then closing it. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb5-30e4-7ab8-b270-17585defbb86",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb5-30e4-7ab8-b270-17585defbb86/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb5-30e4-7ab8-b270-17585defbb86/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb5-30e4-7ab8-b270-17585defbb86",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb5-30e4-7ab8-b270-17585defbb86/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb5-30e4-7ab8-b270-17585defbb86/cancel",
+  "expires_at": "2026-12-07T13:46:50.277720+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb5-30e4-7ab8-b270-17585defbb86/eb6b4e72-e222-47e1-a516-ead662e6d652.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_068.png"
+}

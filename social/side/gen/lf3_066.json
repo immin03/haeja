@@ -1,0 +1,33 @@
+{
+ "id": "lf3_066",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a tired Korean man about 55 with greying temples, forehead wrinkles and worried eyebrows, beige knit sweater letting go of a balloon that floats up into a blue sky, relieved face. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb5-11ae-7427-aef1-52b7c6f475a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb5-11ae-7427-aef1-52b7c6f475a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb5-11ae-7427-aef1-52b7c6f475a6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb5-11ae-7427-aef1-52b7c6f475a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb5-11ae-7427-aef1-52b7c6f475a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb5-11ae-7427-aef1-52b7c6f475a6/cancel",
+  "expires_at": "2026-12-07T13:46:43.620975+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb5-11ae-7427-aef1-52b7c6f475a6/8fca3680-870c-4c1b-a010-04616454c2a7.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_066.png"
+}

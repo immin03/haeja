@@ -1,0 +1,33 @@
+{
+ "id": "lf3_118",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a tired Korean man about 55 with greying temples, forehead wrinkles and worried eyebrows, beige knit sweater in bed with a small gentle smile, eyes half closed. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb8-17f3-7e04-a47f-88e49ed03de4",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb8-17f3-7e04-a47f-88e49ed03de4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb8-17f3-7e04-a47f-88e49ed03de4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb8-17f3-7e04-a47f-88e49ed03de4",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb8-17f3-7e04-a47f-88e49ed03de4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb8-17f3-7e04-a47f-88e49ed03de4/cancel",
+  "expires_at": "2026-12-07T13:50:01.452282+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb8-17f3-7e04-a47f-88e49ed03de4/23014451-3cc1-4ae5-9f3a-f3efec558bb2.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_118.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf3_008",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a quiet Roman street with closed doors and mourning families, smoke from distant fires, somber mood. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22cb1-b622-71ab-9f10-a2b1e220884a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb1-b622-71ab-9f10-a2b1e220884a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb1-b622-71ab-9f10-a2b1e220884a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22cb1-b622-71ab-9f10-a2b1e220884a",
+  "status_url": "https://api.higgsfield.ai/requests/01a22cb1-b622-71ab-9f10-a2b1e220884a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22cb1-b622-71ab-9f10-a2b1e220884a/cancel",
+  "expires_at": "2026-12-07T13:43:05.123776+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22cb1-b622-71ab-9f10-a2b1e220884a/147491b0-fe64-4807-8b30-142b22c59bea.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3_008.png"
+}
