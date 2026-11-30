@@ -23,9 +23,9 @@ for i in sys.argv[1:]:
             if i[1:7] >= "261130":
                 tbj = json.load(open(tb, encoding="utf-8")); why = []
                 if tbj.get("v") != 5: why.append('표지가 v5 가 아님("v": 5 — 롱폼 최신 썸네일 틀)')
-                if not tbj.get("tag"): why.append("표지 배너(tag) 없음")
+                if not tbj.get("tag") and not tbj.get("lines"): why.append("표지 배너(tag) 없음")
                 subj = tbj.get("subject") or []
-                cov = " ".join([tbj.get("tag", ""), tbj.get("l1", ""), tbj.get("l2", "")])
+                cov = " ".join([tbj.get("tag", ""), tbj.get("l1", ""), tbj.get("l2", "")] + list(tbj.get("lines") or []))
                 if not subj: why.append('표지 subject(주제어 목록) 없음')
                 for w in subj:
                     if w not in cov: why.append(f"표지 제목에 주제어 '{w}' 가 안 보임")

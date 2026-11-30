@@ -67,7 +67,20 @@ def _hl(img, y, txt, hl, size, maxw):
     for t, c in parts:
         if t: st(img, (x, y), t, f, c, anchor="lm", blur=16, a=225); x += f.getlength(t)
     return f.size
+def v5_title(img, sp, out):
+    """v5 제목만 (2026-11-30 21:43 대표: "첫 줄 빼고, 제목을 최대한 크게, 불필요한 건 안 보여 줘도 돼")
+    lines: 2~3줄, 줄마다 폭에 맞춰 최대 크기(첫 줄은 이끄는 말이라 조금 작아도 됨), hl 만 핑크. 배너·숫자·그래프 없음, 로고만."""
+    L = sp["lines"]; fs = [fit(SUIT, "Heavy", t, sp.get("max", 230), W - 70) for t in L]
+    if min(f.size for f in fs[1:] or fs) < 140: raise SystemExit(f"✗ 표지 제목이 길어 {min(f.size for f in fs)}px — 더 짧게: {L}")
+    gap = 24; tot = sum(f.size for f in fs) + gap * (len(fs) - 1); y = 860 - tot / 2
+    for t, f in zip(L, fs):
+        y += f.size / 2; _hl(img, y, t, sp.get("hl", ""), f.size, W - 70); y += f.size / 2 + gap
+    fb2, fl2 = MON("ExtraBold", 64), MON("Light", 64); lw = fb2.getlength("VALUE") + fl2.getlength("NOTE") + 10; lx = (W - lw) / 2; ly = 1560
+    st(img, (lx, ly), "VALUE", fb2, WH, anchor="lm"); st(img, (lx + fb2.getlength("VALUE") + 10, ly), "NOTE", fl2, WH, anchor="lm")
+    ImageDraw.Draw(img).rounded_rectangle([lx, ly + 46, lx + lw, ly + 56], 5, fill=PINK)
+    img.convert("RGB").save(out, quality=92)
 def v5(img, sp, out, col):
+    if sp.get("lines"): return v5_title(img, sp, out)
     tag = sp.get("tag", "").strip()
     if not tag: raise SystemExit("✗ v5 표지에 tag(제목 위 배너 문구)가 없습니다")
     ft = fit(SUIT, "Heavy", tag, 66, W - 160); tw = ft.getlength(tag); x0 = (W - (tw + 34)) / 2; yb = 250
