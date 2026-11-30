@@ -443,17 +443,20 @@ def _dchecks(E, img, it, L, u, y):
     각 항목 {"t": 글, "line": 나오는 음성 줄}. 지금 말하는 항목은 핑크 밑줄, 지난 항목은 살짝 흐리게, 아직 안 나온 항목은 숨김."""
     starts = [_tat(E, L, int(i.get("line", k)), 0.0) for k, i in enumerate(it)]
     cur = max([k for k, t in enumerate(starts) if u >= t] or [-1])
-    fs = 92; fnt = E.F("Heavy", fs); nf = E.F("Heavy", 70); d = ImageDraw.Draw(img)
+    # 2026-11-30: 항목이 4~5개면 자막·로고와 겹쳤다 → 자막 위(1360)까지 들어가게 간격·글씨를 줄인다 (3개 이하는 예전 그대로)
+    # 마지막 항목(밑줄 포함)이 자막(위 끝 약 1400) 위 1300 에서 끝나게
+    step = min(230, (1300 - (y + 70)) / max(1, len(it) - 1)); sc = step / 230
+    fs = int(min(92, max(80, 92 * sc))); fnt = E.F("Heavy", fs); nf = E.F("Heavy", int(fs * .76)); d = ImageDraw.Draw(img)
     while fs > 64 and max(d.textlength(i["t"], font=fnt) for i in it) > BAND_W - 170: fs -= 4; fnt = E.F("Heavy", fs)
     for k, i in enumerate(it):
         p = u - starts[k]
         if p <= 0: continue
-        r = _eout(p / .45); ry = y + 70 + k * 230; a = 1.0 if k == cur else .55
-        cx = X0 + 58; d = ImageDraw.Draw(img)
+        r = _eout(p / .45); ry = y + 70 + k * step; a = 1.0 if k == cur else .55
+        cx = X0 + 58; d = ImageDraw.Draw(img); rr = int(fs * .56)
         col = PINK if k == cur else (120, 120, 120)
-        d.ellipse([cx - 52, ry - 52, cx + 52, ry + 52], fill=(*col,) if r >= 1 else tuple(int(c * r) for c in col))
+        d.ellipse([cx - rr, ry - rr, cx + rr, ry + rr], fill=(*col,) if r >= 1 else tuple(int(c * r) for c in col))
         _dtext(img, (cx, ry + 2), str(k + 1), nf, (255, 255, 255, int(255 * r)), anchor="mm")
-        tx = X0 + 150 + int(26 * (1 - r))
+        tx = X0 + 58 + rr + 40 + int(26 * (1 - r))
         _dtext(img, (tx, ry + 2), i["t"], fnt, (255, 255, 255, int(255 * r * a)), glow=True, anchor="lm")
         if k == cur:
             d = ImageDraw.Draw(img); tw = d.textlength(i["t"], font=fnt) * _eout((p - .2) / .5)
@@ -477,7 +480,8 @@ def _dpct(E, img, it, p, y):
 
 def _dbars(E, img, it, p, y):
     # 2026-11-18 대표님: 막대 위 숫자끼리 겹치지 않게 — 칸을 넓히고, 숫자·이름은 막대 가운데 정렬, 그래도 넘치면 글자를 줄인다
-    d = ImageDraw.Draw(img); h = 420; base = y + 80 + h; vmax = max(abs(i["v"]) for i in it); n = len(it)
+    # 2026-11-30 대표 "레이아웃 안 벗어나게": 막대 아래 이름이 자막(위 끝 약 1400)에 가렸다 → 바닥선을 1320 위로
+    d = ImageDraw.Draw(img); h = max(220, min(420, 1320 - (y + 80))); base = y + 80 + h; vmax = max(abs(i["v"]) for i in it); n = len(it)
     step = min(420, (BAND_W - 40) // n); bw = min(170, int(step * .5)); gap = 36
     fs = 58
     while fs > 34 and max(d.textlength(i.get("text", ""), font=E.F("Heavy", fs)) for i in it) > step - gap: fs -= 2
