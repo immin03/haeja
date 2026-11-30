@@ -156,6 +156,10 @@ def main(only):
             # 시안이 괜찮으면 "draft" 를 지우고 다시 푸시해 최종 렌더.
             if spec.get("draft"): os.environ["DRAFT"] = "1"
             elif _DRAFT0 != "1": os.environ.pop("DRAFT", None)
+            # "draft": {"scenes": [14, 15, 16]} 이면 그 장면만 시안으로 굽는다(고친 곳만 빨리 확인) — render2 의 RENDER_SCENES
+            _sc = spec["draft"].get("scenes") if isinstance(spec.get("draft"), dict) else None
+            if _sc: os.environ["RENDER_SCENES"] = ",".join(str(int(x)) for x in _sc)
+            else: os.environ.pop("RENDER_SCENES", None)
             sh([sys.executable, os.path.join(HERE, renderer), f])
             if spec.get("thumb_v8") and not _keep:   # 2026-11-17 썸네일 v8(큰 2줄 · 핑크 밑줄) 3안 — 렌더러가 만든 옛 썸네일을 덮는다
                 # 2026-11-20 대표 "이거 최신 규칙 맞아? 왜 자꾸 이러지" — 11/18 확정 썸네일 틀은 v9(핑크 큰 머리글·밑줄 없음, thumb_v9.py)인데
