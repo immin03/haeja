@@ -1,7 +1,7 @@
 {
- "requested": "2026-11-30T05:12",
- "note": "황제의 일기 데일리 ep58 (11/30 19:30, list) — 해설 건석·인용 명일, 묶음별 A·B (재요청: keep 누락으로 저장소 보관 실패 → keep true)",
- "tag": "d261130",
+ "requested": "2026-11-30T23:00",
+ "note": "lf03 위로 독백형 — 황제(명일) 한 목소리, 속도 0.9",
+ "tag": "lf03",
  "keep": true,
  "lang": "kor",
  "model": "ssfm-v30",
@@ -9,100 +9,1045 @@
  "tempo": 1.0,
  "voices": [
   {
-   "name": "ep58_n1_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "자존감이 무너질 때, 절대 하면 안 되는 혼잣말.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n1_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "자존감이 무너질 때, 절대 하면 안 되는 혼잣말.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n2_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "황제도 명상록 5권에서, 같은 핑계와 싸웠습니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n2_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "황제도 명상록 5권에서, 같은 핑계와 싸웠습니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n3_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "첫째, 나는 원래 이래. 원래라는 말이, 내일의 나까지 묶어 둡니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n3_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "첫째, 나는 원래 이래. 원래라는 말이, 내일의 나까지 묶어 둡니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n4_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "둘째, 다들 나를 어떻게 볼까. 남의 눈으로 재면, 잣대가 매일 바뀝니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n4_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "둘째, 다들 나를 어떻게 볼까. 남의 눈으로 재면, 잣대가 매일 바뀝니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n5_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "셋째, 내가 뭘 할 수 있겠어. 작은 일 하나를 해내는 순간, 이 말은 힘을 잃습니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n5_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "셋째, 내가 뭘 할 수 있겠어. 작은 일 하나를 해내는 순간, 이 말은 힘을 잃습니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n6_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "그래서 황제는 일기에, 자신을 향해 이렇게 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_n6_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "그래서 황제는 일기에, 자신을 향해 이렇게 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 1.0
-  },
-  {
-   "name": "ep58_e7_A",
+   "name": "a001",
    "id": "tc_62d66c2d1523be99355fda02",
-   "line": "온전히 네 힘 안에 있는 것을, 보여 주어라.",
+   "line": "괜찮습니다. 정말로, 다 괜찮아질 겁니다.",
    "emotion": "tonedown",
    "tempo": 0.9
   },
   {
-   "name": "ep58_e7_B",
+   "name": "a002",
    "id": "tc_62d66c2d1523be99355fda02",
-   "line": "온전히 네 힘 안에 있는 것을, 보여 주어라.",
+   "line": "지금 당신을 잠 못 들게 하는 그 걱정. 그 일은 아직 일어나지 않았습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a003",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그런데도 당신은 오늘 밤에도 그 일을 머릿속에서 몇 번이고 미리 겪고 있습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a004",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "일어나지도 않은 일 때문에, 오늘의 잠과 오늘의 밥맛과 오늘의 웃음을 먼저 내어주고 있는 겁니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a005",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이천 년 전, 한 남자도 그랬습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a006",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그는 그 시대 가장 넓은 나라를 다스린 로마의 황제였습니다. 마르쿠스 아우렐리우스.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a007",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그가 황제였던 내내 국경에서는 전쟁이 끊이지 않았습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a008",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "역병이 돌아 수많은 백성이 쓰러졌고, 가장 믿었던 장군은 반란을 일으켰습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a009",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그는 여러 아이를 먼저 떠나보내야 했던 아버지이기도 했습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a010",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "누구보다 걱정할 일이 많았던 사람. 그런데 그는 전쟁터의 막사에서, 밤마다 자기 자신에게 짧은 글을 썼습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a011",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "남에게 보이려고 쓴 글이 아니었습니다. 흔들리는 자기 마음을 붙잡기 위해 쓴 글이었습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a012",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그 글이 지금 우리가 명상록이라고 부르는 책입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a013",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 이 이야기를 찾아와 주셔서 고맙습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a014",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "지금부터 들려 드릴 이야기는 잠깐 듣기 좋은 위로가 아닙니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a015",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정에 하루를 통째로 내어주며 살았던 한 황제가, 그 걱정을 내려놓기 위해 평생 붙들었던 생각들입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a016",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "끝까지 들으시면, 오늘 밤은 조금 다르게 잠드실 수 있을 겁니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a017",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 이렇게 썼습니다. 앞날의 일로 마음을 어지럽히지 마라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a018",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "필요하다면 그 일이 닥쳤을 때, 지금 쓰고 있는 바로 그 이성을 가지고 맞서면 된다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a019",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "생각해 보면 우리는 늘 두 번 아픕니다. 한 번은 걱정하면서, 또 한 번은 그 일이 실제로 일어났을 때.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a020",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그런데 밤새 했던 걱정 가운데 많은 것은 끝내 일어나지 않습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a021",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그러면 우리는 일어나지도 않은 일 때문에, 혼자서 한 번 더 아팠던 셈입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a022",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 또 이렇게 썼습니다. 네 삶 전체를 한꺼번에 떠올리며 괴로워하지 마라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a023",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "앞으로 닥칠지 모를 온갖 괴로움을 한데 모아 놓고 바라보지 마라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a024",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "대신 지금 눈앞의 일 하나하나에 이렇게 물어라. 이 일에 정말 견딜 수 없는 것이 무엇인가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a025",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그러면 부끄러워질 것이다. 너를 짓누르는 것은 미래도 과거도 아니고, 언제나 지금 이 순간뿐이다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a026",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "노후가 걱정되십니까.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a027",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "자식이 걱정되십니까.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a028",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "몸이 걱정되십니까.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a029",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그 걱정을 한꺼번에 끌어안으면, 누구라도 무너집니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a030",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "하지만 오늘 하루치만 떼어 들여다보면, 오늘 당신이 끝내 견디지 못할 일은 생각보다 많지 않습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a031",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정이 밀려올 때는 스스로에게 한 가지만 물어보십시오. 지금, 이 순간, 나는 괜찮은가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a032",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "대부분의 밤에, 대답은 괜찮다, 입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a033",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스가 젊은 시절 스승에게서 건네받아 평생 곁에 둔 책이 있습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a034",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "노예 출신의 철학자, 에픽테토스의 말을 제자가 받아 적은 책이었습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a035",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그 책에는 이런 문장이 있습니다. 사람을 괴롭히는 것은 일 그 자체가 아니라, 그 일에 대한 생각이다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a036",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 이 생각을 자기 글에서 몇 번이고 되새겼습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a037",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "바깥의 어떤 일 때문에 괴롭다면, 너를 괴롭히는 것은 그 일이 아니라 그 일에 대한 너의 판단이다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a038",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그리고 그 판단은, 지금 당장 지울 수 있다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a039",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "같은 비가 내려도 어떤 사람은 우산이 없다고 짜증을 냅니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a040",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "어떤 사람은 창밖을 보며 차를 끓입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a041",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "비는 똑같습니다. 다른 것은 비를 바라보는 마음입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a042",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "해를 입었다는 생각을 버려라. 그러면 해를 입었다는 느낌도 사라진다. 그 느낌이 사라지면, 해도 사라진다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a043",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이 말이 처음에는 차갑게 들릴 수 있습니다. 아픈 걸 아프지 않다고 우기라는 말처럼요.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a044",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "하지만 그런 뜻이 아닙니다. 일은 일어났지만, 거기에 이야기를 덧붙이는 것은 우리 자신이라는 뜻입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a045",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "나는 왜 이렇게 운이 없을까. 이러다 다 잃으면 어떡하지. 다 내 잘못이야.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a046",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이런 이야기들이, 일어난 일보다 더 무겁게 우리를 짓누릅니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a047",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그러니 걱정이 커질 때는, 일어난 사실과 내가 덧붙인 이야기를 나누어 보십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a048",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "종이에 적어 보셔도 좋습니다. 왼쪽에는 일어난 일. 오른쪽에는 내가 덧붙인 생각.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a049",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "대부분의 무게는 오른쪽에 있다는 걸 알게 되실 겁니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a050",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그리고 오른쪽은, 당신이 지울 수 있는 쪽입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a051",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "에픽테토스의 책은 이런 문장으로 시작합니다. 세상에는 우리 손에 달린 것이 있고, 우리 손에 달리지 않은 것이 있다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a052",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "우리 손에 달린 것은 우리의 생각, 우리의 선택, 무엇을 바라고 무엇을 피할지입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a053",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "우리 손에 달리지 않은 것은 몸과 재산, 남들의 평판, 그리고 지위입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a054",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정의 대부분은 손에 달리지 않은 것을 붙잡으려는 데서 시작됩니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a055",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "다 큰 자식의 인생.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a056",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "회사의 결정.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a057",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "내일의 날씨, 남의 마음.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a058",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "아무리 밤을 새워 걱정해도, 그것은 당신의 손 밖에 있습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a059",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 황제였습니다. 세상에서 가장 많은 것을 손에 쥔 사람이었죠.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a060",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그런데도 그는 자기 손으로 어쩔 수 없는 일이 얼마나 많은지 누구보다 잘 알았습니다. 역병도, 전쟁도, 아이들의 목숨도.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a061",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그래서 그는 손에 달린 일에만 온 힘을 쏟았습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a062",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 해야 할 일을 하고, 오늘 만나는 사람에게 바르게 대하고, 오늘 자기 마음을 지키는 일.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a063",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "일어나는 모든 일은 네가 견딜 수 있게 타고난 것이거나, 그렇지 않은 것이다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a064",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "견딜 수 있는 일이라면, 불평하지 말고 타고난 대로 견뎌라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a065",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "손에 달린 것에는 최선을 다하고, 손에 달리지 않은 것은 내려놓는다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a066",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이것은 포기가 아닙니다. 내 힘을 쓸 곳에 정확히 쓰는 것입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a067",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 밤 걱정이 떠오르면, 한 번만 물어보십시오. 이것은 내 손에 있는가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a068",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "손에 있다면, 내일 아침에 할 일 하나만 정해 두고 잠드십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a069",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "손에 없다면, 그냥 내려놓고 잠드십시오. 그것은 오늘 밤 당신이 짊어질 짐이 아닙니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a070",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 이렇게 썼습니다. 삼천 년을 살든 삼만 년을 살든 기억하라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a071",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "누구도 지금 살고 있는 삶 말고 다른 삶을 잃지 않는다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a072",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "지나간 것과 오지 않은 것은 잃을 수 없다. 갖고 있지 않은 것을 어떻게 빼앗기겠는가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a073",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "우리가 가진 것은 오직 지금 이 순간뿐입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a074",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정은 언제나 마음을 앞으로 끌고 갑니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a075",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "후회는 언제나 마음을 뒤로 끌고 갑니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a076",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그러는 동안 정작 지금 이 순간은, 아무도 살아 주지 않은 채 지나가 버립니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a077",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "차 한 잔을 마시면서도 내일 일을 생각하고,",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a078",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "손주를 안고 있으면서도 지난 일을 곱씹습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a079",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 자신에게 몇 번이고 일렀습니다. 지금 손에 든 일을, 삶의 마지막 일처럼 정성껏 하라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a080",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "밥을 먹을 때는 밥을 먹고,",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a081",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걸을 때는 걷고,",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a082",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "사람을 만날 때는 그 사람만 보는 것.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a083",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이렇게 단순한 것이, 걱정을 이기는 가장 오래된 방법입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a084",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "지금 이 이야기를 들으시는 동안, 숨을 한 번 깊게 들이쉬어 보십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a085",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그리고, 천천히 내쉬어 보십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a086",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "지금 이 순간, 당신은 숨을 쉬고 있고, 무사히 여기 있습니다. 그것으로 충분합니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a087",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정 가운데 아주 많은 것이, 사실은 남의 눈에 대한 걱정입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a088",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "저 사람이 나를 어떻게 볼까. 내 나이에 이러면 우습지 않을까. 체면이 서야 할 텐데.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a089",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 이렇게 썼습니다. 나는 자주 이상하게 여겼다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a090",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "사람은 누구나 다른 누구보다 자기 자신을 사랑하면서, 자신에 대한 자기 생각보다 남들의 생각을 더 무겁게 여긴다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a091",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "황제였던 그도 그랬습니다. 원로원의 평가, 백성의 소문, 훗날 역사가 자신을 어떻게 적을지.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a092",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그래서 그는 자신에게 이렇게 일렀습니다. 이웃이 무엇을 말하고 무엇을 생각하는지 보지 않는 사람은, 얼마나 많은 시간을 얻는가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a093",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "생각해 보십시오. 당신이 신경 쓰는 그 사람들은, 지금 이 순간 당신을 생각하고 있지 않습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a094",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그들도 자기 걱정을 하느라 바쁩니다. 자기 노후, 자기 자식, 자기 몸.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a095",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "남의 눈을 의식하며 사는 삶은, 남의 마음속에 세 들어 사는 것과 같습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a096",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이제 그 방에서 나와, 당신 자신의 집으로 돌아오십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a097",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "남이 나를 어떻게 볼지는 내 손에 있지 않습니다. 내가 오늘 어떻게 살지는, 내 손에 있습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a098",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "몸이 아플 때, 걱정은 더 커집니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a099",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 평생 몸이 약했습니다. 가슴과 배가 자주 아팠고, 잠을 잘 이루지 못했다고 전해집니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a100",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그런 그가 아플 때마다 되새긴 말이 있습니다. 고통은 견딜 수 없는 것도 아니고, 영원한 것도 아니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a101",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "네가 그 한계를 기억하고, 거기에 상상을 덧붙이지 않는다면.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a102",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "아픔 그 자체보다 우리를 더 아프게 하는 것은 상상입니다. 이러다 더 나빠지면 어떡하지. 큰 병이면 어떡하지.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a103",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "물론 아플 때는 병원을 찾고, 해야 할 일을 해야 합니다. 그것은 내 손에 있는 일입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a104",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그러나 결과를 기다리는 밤까지, 상상으로 몇 배 더 아프게 만들 필요는 없습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a105",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘의 아픔은, 오늘만큼만 아프면 됩니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a106",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "가장 깊은 걱정은, 사랑하는 사람을 잃을까 하는 걱정입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a107",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 그 걱정을 누구보다 잘 알았습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a108",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그는 이렇게 썼습니다. 어떤 사람은 이렇게 기도한다. 내 아이를 잃지 않게 해 주소서.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a109",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "너는 이렇게 기도하라. 아이를 잃을까 두려워하지 않게 해 주소서.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a110",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "사랑하는 사람을 지키고 싶은 마음은 당연합니다. 그러나 잃을까 두려워하는 마음은, 지금 함께 있는 시간을 조금씩 갉아먹습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a111",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정하는 대신, 오늘 한 번 더 안부를 물어 주십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a112",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 한 번 더, 그 손을 잡아 주십시오. 그것이 걱정을 사랑으로 바꾸는 방법입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a113",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이번에는 마르쿠스보다 조금 앞서 살았던 로마의 철학자, 세네카의 이야기를 하나 들려 드리겠습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a114",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "세네카는 매일 밤 등불이 꺼지고 집안이 조용해지면, 하루를 처음부터 다시 돌아보았다고 썼습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a115",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 나는 어떤 나쁜 습관을 고쳤는가. 어떤 잘못을 이겨냈는가. 어디에서 조금 더 나아졌는가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a116",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그리고 이렇게 덧붙였습니다. 이렇게 자신을 돌아본 뒤에 오는 잠은, 얼마나 깊고 평온한가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a117",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "중요한 것은, 그가 자신을 꾸짖으려고 하루를 돌아본 것이 아니라는 점입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a118",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘은 여기서 실수했구나. 다음엔 이렇게 하자. 그리고 이제는, 쉬자.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a119",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "하루를 이렇게 정리하고 나면, 걱정이 밤새 머릿속을 돌아다닐 자리가 없어집니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a120",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스도 비슷한 말을 남겼습니다. 사람들은 쉴 곳을 찾아 바닷가로, 산으로 가지만,",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a121",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "너는 원할 때 언제든, 네 안으로 물러날 수 있다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a122",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "사람이 물러날 곳 가운데, 자기 영혼보다 조용하고 한가로운 곳은 없다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a123",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "잠들기 전 몇 분은, 그 안쪽 방으로 물러나는 시간입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a124",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "명상록의 첫 권은, 통째로 고마운 사람들의 목록입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a125",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "할아버지에게서는 온화함을 배웠고,",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a126",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "어머니에게서는 소박하게 사는 법을 배웠다고, 그는 한 사람 한 사람 고마움을 적었습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a127",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 하루 고마웠던 일 세 가지를 떠올려 보십시오. 아주 작은 것이라도 괜찮습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a128",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "따뜻한 밥 한 끼. 안부를 물어 온 전화 한 통. 베란다에 든 햇볕 한 줌.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a129",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "걱정이 많은 밤일수록, 걱정 대신 고마움을 세어 보십시오. 마음은 한 번에 두 가지를 붙잡기 어렵습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a130",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 세상을 거대한 강물에 비유했습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a131",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "시간은 일어나는 일들로 이루어진 강이며, 그 물살은 거세다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a132",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "무엇이 보이자마자 떠내려가고, 다른 것이 오고, 그것도 곧 떠내려간다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a133",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 당신을 괴롭히는 그 일도, 이 강물 위에 떠 있는 나뭇잎 하나입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a134",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "지금은 커 보이지만, 몇 년 뒤에 돌아보면 무엇이 그렇게 무서웠는지조차 잘 떠오르지 않을 겁니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a135",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "지난 십 년 동안 밤잠을 설치게 했던 걱정들을 떠올려 보십시오. 그 가운데 몇 개가 지금도 당신을 괴롭히고 있습니까.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a136",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "대부분은 흘러갔습니다. 어떤 것은 걱정한 것보다 훨씬 쉽게 지나갔고, 어떤 것은 아예 오지 않았습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a137",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그리고 정말 힘든 일이 왔을 때조차, 당신은 결국 여기까지 걸어왔습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a138",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "마르쿠스는 이렇게 썼습니다. 이런 일이 내게 닥치다니 나는 불행하다고 말하지 마라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a139",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이런 일이 닥쳤는데도 꺾이지 않았으니, 나는 다행이라고 말하라.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a140",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "당신은 이미 수많은 일을 견뎌 낸 사람입니다. 그 사실이, 앞으로의 일도 견딜 수 있다는 가장 확실한 증거입니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a141",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "그러니 물살을 거슬러 헤엄치느라 지치지 마십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a142",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "손에 달린 노는 성실하게 젓되, 물살은 물살에 맡기십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a143",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 밤, 이 세 가지만 기억하고 잠드십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a144",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "첫째. 걱정이 떠오르면 물어보십시오. 지금, 이 순간, 나는 괜찮은가.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a145",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "둘째. 이것은 내 손에 있는가. 있다면 내일 할 일 하나만 정하고, 없다면 내려놓으십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a146",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "셋째. 오늘 고마웠던 일 세 가지를 떠올리며 눈을 감으십시오.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a147",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "이천 년 전 전쟁터의 막사에서, 한 황제도 이렇게 자신을 달래며 잠들었습니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a148",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "오늘 밤 당신의 잠자리가, 그날 밤 그의 막사보다 조금 더 편안하기를 바랍니다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "a149",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "전부, 괜찮을 겁니다. 편히 주무십시오.",
    "emotion": "tonedown",
    "tempo": 0.9
   }
