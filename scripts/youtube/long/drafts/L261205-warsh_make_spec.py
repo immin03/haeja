@@ -385,17 +385,17 @@ for _i, _s in enumerate(sc):
 
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261126-son.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
-TITLE = "미국 대통령도 갈아치우는 자리, 연준 의장 | 대통령 5명과의 싸움, 그리고 트럼프가 뽑은 케빈 워시"
+TITLE = "트럼프도 못 자르는 연준 의장 케빈 워시 | 대통령 5명과 싸운 자리, 12월 9일 또 금리를 올린다"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-12-01T11:30:00+09:00", "manual": True, "qa_rev": 22,
+ "scheduled_at": "2026-12-01T17:30:00+09:00", "manual": True, "qa_rev": 22,
  "opening": "부시의 고백(금리를 더 내렸다면 재선됐을 것) → 트럼프 원음 → 그렇게 뽑힌 워시가 금리를 올렸다 → 대통령 다섯 명이 이 자리와 싸웠다",
  "hook_type": "전직 대통령의 고백 + 인물 원음 + 반전",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
  "title": TITLE,
  "doc_title": "대통령 대 연준 의장",
  "title_en": "The job that can cost a US president his job: five presidents vs. the Fed chair, and now Trump vs. Kevin Warsh",
- "description_head": "1998년 부시 전 대통령은 금리를 더 과감히 내렸다면 재선됐을 거라고 말했습니다. 그가 탓한 사람은 자기 손으로 다시 앉힌 연준 의장이었습니다.\n대통령이 뽑지만 대통령 뜻대로 되지 않는 자리. 트루먼의 거짓 발표와 '배신자', 존슨의 쓸개 수술과 목장, 닉슨이 흘린 월급 소문, 볼커에게 날아든 각목과 차 열쇠, 그리고 부시까지. 대통령 다섯 명과 연준 의장의 싸움을 따라가면, 트럼프가 뽑은 케빈 워시가 12월 9일 왜 또 금리를 올리려 하는지가 보입니다. 연준은 누구를 위해 일하는가라는 100년 묵은 질문과, 그 연준을 가장 세게 비판해 온 워시 본인의 말도 함께 봅니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 썸네일과 일부 재연 장면은 AI로 생성한 이미지입니다. 선거 결과의 원인에 대한 평가는 당사자 발언과 연구를 인용한 것이며, 해석은 제작진의 의견입니다.",
+ "description_head": "트럼프는 금리를 내려 줄 사람이라며 케빈 워시를 연준 의장에 앉혔습니다. 그런데 워시는 9월에 금리를 올렸고, 12월 9일 또 올릴 가능성이 높습니다. 그리고 트럼프는 그를 마음대로 내보낼 수 없습니다.\n처음 있는 일이 아닙니다. 1998년 부시 전 대통령은 금리를 더 과감히 내렸다면 재선됐을 거라며, 자기 손으로 다시 앉힌 연준 의장을 탓했습니다. 대통령이 뽑지만 대통령 뜻대로 되지 않는 자리. 트루먼의 거짓 발표와 '배신자', 존슨의 쓸개 수술과 목장, 닉슨이 흘린 월급 소문, 볼커에게 날아든 각목과 차 열쇠, 그리고 부시까지. 대통령 다섯 명과 연준 의장의 싸움을 따라가면, 트럼프가 뽑은 케빈 워시가 12월 9일 왜 또 금리를 올리려 하는지가 보입니다. 연준은 누구를 위해 일하는가라는 100년 묵은 질문과, 그 연준을 가장 세게 비판해 온 워시 본인의 말도 함께 봅니다.\n\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 썸네일과 일부 재연 장면은 AI로 생성한 이미지입니다. 선거 결과의 원인에 대한 평가는 당사자 발언과 연구를 인용한 것이며, 해석은 제작진의 의견입니다.",
  "description_en": "In 1998 George H. W. Bush said he would have been reelected had rates been cut faster, and blamed the Fed chair he had reappointed. Five presidents fought the Fed chair: Truman, Johnson, Nixon, Carter, Bush. Now Trump and Kevin Warsh. Thumbnail and some reenactment stills are AI-generated. Interpretation is labeled as ours. Not investment advice.",
  "pinned_comment": "워시는 번스의 길을 갈까요, 볼커의 길을 갈까요?\n📈 금리가 내 자산에 주는 영향 👉 valuenote.co.kr/rate\n\n※ 원음: 연준 FOMC 기자회견 2026.7·9·10, 잭슨홀 2026, 상원 인준 청문회 2026.4, CNBC 2025.7, NBC 2026.2, 백악관 2026.5. 숫자 기준 2026년 11월 27일. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
  "hook_promises": ["대통령 다섯 명과 연준 의장의 싸움", "워시는 번스인가 볼커인가", "12월 9일에 볼 것 세 가지"],
@@ -408,7 +408,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-11-29 — 썸네일은 drafts/L261205-warsh_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "ws_thumb_warsh_smile.png", "focus_x": 0.6, "l1": "대통령도 갈아치우는", "l2": "연준 의장", "pos": "left"},
+ "thumb": {"photo": "ws_thumb_warsh_smile.png", "focus_x": 0.6, "l1": "트럼프도 못 자르는", "l2": "단 한 사람", "pos": "left"},
  "scenes": sc,
 })
 for _s in spec['scenes']:

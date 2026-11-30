@@ -12,9 +12,9 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-11-30 19:21 대표가 직접 만든 이미지 3장("이걸로 골라서 해 줘") — 생성 이미지라 썸네일에 'AI 생성 이미지' 표기
-    dict(kind="full", file="thumb_a.jpg", photo="ws_thumb_ai_behind.png", cy=.36, top="미국을 움직이는 진짜 권력", l1=[("대통령도 갈아치우는", "w")], l2=[("연준 의장", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="ws_thumb_ai_whisper.png", cy=.40, top="트럼프가 뽑은 케빈 워시", l1=[("대통령도 갈아치우는", "w")], l2=[("연준 의장", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="ws_thumb_ai_office.png", cy=.36, top="미국 대통령 5명이 싸웠다", l1=[("대통령도 못 자르는", "w")], l2=[("연준 의장", "pink")]),
+    dict(kind="full", file="thumb_a.jpg", photo="ws_thumb_ai_behind.png", cy=.36, top="미국을 움직이는 숨은 힘", l1=[("트럼프도 못 자르는", "w")], l2=[("단 한 사람", "pink")]),
+    dict(kind="full", file="thumb_b.jpg", photo="ws_thumb_ai_whisper.png", cy=.40, top="미국을 움직이는 숨은 힘, 연준 의장", l1=[("대통령 위의 ", "w"), ("진짜 권력", "pink")], l2=[]),
+    dict(kind="full", file="thumb_c.jpg", photo="ws_thumb_ai_office.png", cy=.36, top="미국을 움직이는 숨은 힘", l1=[("대통령이 뽑고", "w")], l2=[("대통령이 당한다", "pink")]),
 ]
 
 
@@ -119,18 +119,20 @@ def render(t, out):
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
-    ft = F("ExtraBold", 74)
+    ft = F("ExtraBold", 80 if t.get("kind") == "full" else 74)   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
     z = 124
     if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
     fb = F("Heavy", z)
-    y2 = TH - 64 - fb.size; y1 = y2 - 8 - fb.size; yt = y1 - 30 - ft.size
+    y2 = TH - 64 - fb.size; y1 = y2 - 8 - fb.size
+    if not t["l2"]: y1 = y2   # 2026-11-30 23:39 대표 "한 줄로 쓰자": 큰 글씨 한 줄(흰색+핑크를 한 줄에)
+    yt = y1 - 30 - ft.size
     # 위 작은 줄: 핑크 막대 + 회색 글씨
     D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
     zt = ft.size
-    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > TW * .66: zt -= 2
+    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if t.get("kind") == "full" else TW * .66): zt -= 2
     shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
-    for parts, y in ((t["l1"], y1), (t["l2"], y2)):
+    for parts, y in ((t["l1"], y1), (t["l2"], y2)) if t["l2"] else ((t["l1"], y1),):
         x = LX
         for txt, c in parts:
             shadow_text(th, (x, y), txt, fb, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=fb)
