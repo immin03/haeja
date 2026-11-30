@@ -119,8 +119,8 @@ sc.append(S(["rw_1950s_street"],
      "배신자."],
     [P("“배신자”", s="1951년 트루먼 대통령 → 자기가 앉힌 연준 의장에게", line=2, at=0.0)],
     "로버트 브렘너 『Chairman of the Fed』(예일대 출판부 2004) · 연준 역사(1951-03)", "[훅] 75년 전 배신자", pause_after={"1": 0.9, "2": 1.6}, hold=1.2))
-sc.append(S(["rw_1965_ranch2", V(TP, 20, 9)],
-    ["존슨 대통령은 의장을 목장으로 불러 벽에 밀어붙였고, 트럼프는 자기가 뽑은 파월을 시진핑보다 더 큰 적이라고 불렀습니다.",
+sc.append(S(["rw_1965_porch", V(TP, 20, 9)],
+    ["존슨 대통령은 의장을 목장으로 불러 몰아세웠고, 트럼프는 자기가 뽑은 파월을 시진핑보다 더 큰 적이라고 불렀습니다.",
      "대통령이 직접 고른 사람인데, 왜 이 자리에만 앉으면 대통령 말을 듣지 않게 될까요."],
     [], "리치먼드 연준 「Econ Focus」 2016 · CNBC 2019-08-23", "[훅] 반복되는 배신", v={"cut_by_line": True}))
 sc.append(S([V(W16, 4, 9)],
@@ -129,7 +129,7 @@ sc.append(S([V(W16, 4, 9)],
     [], "", "[약속] 의장이라는 자리 · 워시의 큰 그림", pause_after={"1": 1.2}, hold=1.0))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": "il_L261116p_wallst_red.png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
-sc.append(PRES("pres4_a_front.mp4", "먼저, 이 자리가 얼마나 센 자리인지부터 보겠습니다.", "[진행자①] 이야기 시작"))
+sc.append(PRES("pres4_a_front_nc.mp4", "먼저, 이 자리가 얼마나 센 자리인지부터 보겠습니다.", "[진행자①] 이야기 시작"))
 
 # ───────── 1장 말 한마디의 값 ─────────
 sc.append(CH(S(["rw_2022_jackson", V(PJ, 20, 9)],
@@ -305,7 +305,7 @@ sc.append(CH(S(["ai_p1117_trump_steeple.jpeg", "il_L261118a_boardroom_seven"],
     ["10월 1일, 트럼프는 워시가 반대표를 던졌어야 했다고 말합니다.",
      "다음 날엔 연준 이사 리사 쿡을 내보내는 절차를 시작하겠다고 했습니다. 이사회를 바꾸겠다는 뜻입니다."],
     [], "블룸버그 2026-10-01 · CNBC 2026-10-02", "[7장] 압박", v={"cut_by_line": True}), "선거 6일 전"))
-sc.append(S([V(W28, 8, 9)],
+sc.append(S([V(W28, 20, 11)],
     ["10월 28일. 연준은 금리를 올리지 않았습니다.",
      "물가는 그대로 높았습니다. 달라진 건 날짜뿐입니다. 선거 6일 전이었습니다."],
     [P("선거 6일 전", s="금리 동결 · 10월 28일", line=1, at=0.45)],
@@ -384,7 +384,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "힘 빠진 트럼프에 발톱 드러낸 케빈 워시 | 대통령이 뽑은 연준 의장은 왜 75년째 배신하나"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-11-30T18:00:00+09:00", "manual": True, "qa_rev": 12,
+ "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 13,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 75년 전 트루먼의 한마디 '배신자' → 113년 전 지킬섬 비밀 회의",
  "hook_type": "인물 원음 + 반전 + 역사 반복(배신자)",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
