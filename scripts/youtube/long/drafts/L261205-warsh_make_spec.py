@@ -75,9 +75,9 @@ def _hl(lines, hl):
         before = sum(ch[:li]) + len(lines[li][:lines[li].index(frag)].replace(' ', ''))
         out.append([round(before / rate + .2 * li - .15, 2), idx])
     return out
-def FX(name, mode, cfg, lines, src="", note="", hl=None, at=None, sketch=None):
+def FX(name, mode, cfg, lines, src="", note="", hl=None, at=None, sketch=None, at_scale=1.0):
     if hl: cfg = dict(cfg, hl=_hl(lines, hl))
-    if at: cfg = dict(cfg, at=[t for t, _ in _hl(lines, at)])
+    if at: cfg = dict(cfg, at=[round(t * at_scale, 2) for t, _ in _hl(lines, at)])
     sec = sum(len(l.replace(' ', '')) for l in lines) / 6.1 + 0.6 * len(lines) + 1.2
     json.dump({"page": "fx_bw.html", "mode": mode, "secs": round(sec + 1.5), "cfg": cfg}, open(GL + name + '.json', 'w'), ensure_ascii=False, indent=1)
     clip = f"globe_L261205w_fx_{name}.mp4"
@@ -210,7 +210,7 @@ sc.append(S(["il_L261105g_cin_tv1971", "rw_1971_tape_v"],
     ["1970년, 닉슨 대통령은 자기 경제 고문이던 아서 번스를 의장에 앉힙니다.",
      "그리고 재선을 앞둔 1971년, 백악관 녹음테이프 속 닉슨은 번스에게 돈을 더 풀라고 거듭 압박합니다."],
     [], "버턴 에이브럼스 「Journal of Economic Perspectives」 2006 · NPR 2025-02-07", "[4장] 닉슨 테이프", v={"cut_by_line": True}))
-sc.append(S(["il_L261116p_gas_plant_us"],
+sc.append(S([V(VP, 60, 8)],
     ["번스는 결국 돈을 풀었습니다. 닉슨은 1972년 선거에서 압승했습니다.",
      "그리고 미국은 10년 가까이 물가에 시달립니다. 1980년 3월, 물가 상승률은 14.8%까지 올랐습니다."],
     [P("14.8%", s="1980년 3월 미국 물가 상승률", line=1, at=0.55)],
@@ -344,7 +344,7 @@ sc.append(FX("watch3", "docs", {"kicker": "12월 10일 새벽, 한국 시간", "
      "얼마나 올리는가. 0.25인지 0.5인지.",
      "반대표가 나오는가. 9월처럼 만장일치인지, 트럼프가 앉힌 이사가 반대하는지.",
      "그리고 기자회견. 한국 시간 12월 10일 새벽 4시 30분입니다. 힌트를 주지 않는다던 워시가, 내년에 대해 무슨 말을 하는지 들어 보시기 바랍니다."],
-    "애드미럴 마켓 2026-11(연준 일정)", "[볼 것] 12월 9일", at=[("얼마나 올리는가", 0), ("반대표가 나오는가", 1), ("그리고 기자회견", 2)]))
+    "애드미럴 마켓 2026-11(연준 일정)", "[볼 것] 12월 9일", at=[("얼마나 올리는가", 0), ("반대표가 나오는가", 1), ("그리고 기자회견", 2)], at_scale=0.86))
 
 # ───────── 마무리 ─────────
 sc.append(S([V(JK, 70, 8), V("ws_nbc_trumpc", 20, 8)],
@@ -374,7 +374,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "트럼프가 뽑은 케빈 워시가 그리는 큰 그림 | 113년 전 비밀 회의가 만든 '대통령도 못 건드리는 자리'"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-12-05T12:30:00+09:00", "manual": True, "qa_rev": 10,
+ "scheduled_at": "2026-11-30T18:00:00+09:00", "manual": True, "qa_rev": 11,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 75년 전 트루먼의 한마디 '배신자' → 113년 전 지킬섬 비밀 회의",
  "hook_type": "인물 원음 + 반전 + 역사 반복(배신자)",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
