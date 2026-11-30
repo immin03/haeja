@@ -2,7 +2,7 @@
 11/30 대표: "기적의 마음(쇼펜하우어) 느낌으로", "다양한 형태를 5편 다르게 시도, 매일 1편" → 계획 LONGFORM-5FORMAT-PLAN-2026-11-30 의 A.
 벤치마크: @기적의마음 「"어떻게든 된다"는 최강의 진리」 — 0초부터 2인칭 위로 독백, 권위자 소개, 짧은 인사, 본문, 잠들기 전 습관, 따뜻한 웹툰풍 삽화.
 우리 규칙: 인용은 원전대로(권·절 화면 표기), 건강·돈에 대한 과장 약속 금지, 출처 틀린 인용 금지(에픽테토스·세네카는 이름을 밝힌다).
-화면: 웹툰풍 삽화(11/30 시안 A 채택) 한 줄에 한 장, 천천히 확대·축소. 인트로·카드 없음. 목소리: 명일(황제) 0.92.
+화면: 실사 시네마틱 그림(밝고 따뜻하게) 한 줄에 한 장, 천천히 확대·축소. 인트로·카드 없음. 목소리: 명일(황제) 0.92.
 
 저장소 루트에서:
   python3 scripts/side/ed_long/lf03.py gen    → scripts/side/gen/EDL261130-lf03.json(그림) + voices_req.json(tag lf03)
@@ -16,10 +16,12 @@ VOICE = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
 TEMPO = 0.9
 TITLE = "【99%가 모릅니다】 걱정을 멈추는 순간 인생이 풀리는 이유 | 명상록"
 
-STYLE = ("Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm window light, "
-         "earthy palette of cream, ochre, olive green and warm brown, calm comforting mood, storybook feel, detailed background, horizontal 16:9. "
-         "No text, no letters, no speech bubbles, no logos.")
-M = "Marcus Aurelius as a kind elderly Roman philosopher, short curly grey hair, full curly grey beard, gentle eyes, cream tunic and dark red cloak"
+# 11/30 22:31 대표: "애니메이션으로 하란 적은 없는데, 이미지가 너무 안 맞지 않아?" → 웹툰풍 폐기, 실사 시네마틱(lf01 계열)로.
+# 다만 "너무 어둡다"는 지인 피드백(11/29)에 맞춰 lf01보다 밝고 따뜻하게.
+STYLE = ("Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, "
+         "not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. "
+         "No text, no letters, no readable screens, no logos.")
+M = "Marcus Aurelius, a Roman emperor about 58 with short curly grey hair and a full curly grey beard, gentle tired eyes, cream wool tunic and dark red cloak"
 P = "a tired Korean man about 55 with greying temples, forehead wrinkles and worried eyebrows, beige knit sweater"
 W = "a Korean woman about 58 with a short permed bob, soft wrinkles, worried kind face, lavender cardigan"
 R = "Roman emperor Marcus Aurelius, short curly grey beard, writing on a scroll by an oil lamp inside a military leather tent at night"
@@ -194,7 +196,7 @@ def rows():
     out = []
     for i, (scene, txt) in enumerate(L, 1):
         m = SRC_RE.search(txt); src = m.group(1) if m else None; t = SRC_RE.sub("", txt).strip()
-        out.append({"k": f"a{i:03d}", "img": f"lf3_{i:03d}", "scene": scene, "text": t, "src": src})
+        out.append({"k": f"a{i:03d}", "img": f"lf3r_{i:03d}", "scene": scene, "text": t, "src": src})
     return out
 
 
@@ -205,7 +207,7 @@ def gen():
         p = (r["scene"] + ". " + STYLE)
         assert len(p) <= 780, (r["k"], len(p))
         imgs.append({"id": r["img"], "kind": "image", "endpoint": "z-image/turbo", "raw_prompt": True, "body": {"prompt": p, "aspect_ratio": "16:9"}})
-    json.dump(imgs, open(os.path.join(ROOT, "scripts/side/gen/EDL261130-lf03.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(imgs, open(os.path.join(ROOT, "scripts/side/gen/EDL261130-lf03r.json"), "w"), ensure_ascii=False, indent=1)
     V = [{"name": r["k"], "id": VOICE, "line": r["text"], "emotion": "tonedown", "tempo": TEMPO} for r in R_]
     json.dump({"requested": "2026-11-30T23:00", "note": "lf03 위로 독백형 — 황제(명일) 한 목소리, 속도 0.9", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
