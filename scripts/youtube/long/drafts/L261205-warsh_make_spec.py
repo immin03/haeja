@@ -166,7 +166,7 @@ sc.append(S(["rw_1913_signing", V(JK2, 50, 8)],
     ["그리고 1913년 12월 23일, 윌슨 대통령이 연방준비법에 서명합니다.", "연준이 태어난 날입니다."],
     [INS(img=FR(JK2, 118.5, "fh_1913_headline"), cap="1913년 12월 24일 신문 1면", line=0, at=0.45, pos="right", w=460, rot=2.0)],
     "NPR 2013-12-23 · 애틀랜타 연준 「지킬섬과 연준의 탄생」", "[2장] 1913", v={"cut_by_line": True}))
-sc.append(S([V(JK, 36, 6), "il_L261118a_conspiracy_wall.png", "il_L261116p_bank_boardroom.png", "il_L261114t_fed.png"],
+sc.append(S([V(JK, 36, 6), "il_L261118a_conspiracy_wall.png", "il_L261113g_bank_vault_door.jpeg", "il_L261114t_fed.png"],
     ["은행가들이 몰래 모여 설계한 기관.",
      "그래서 100년 넘게 같은 질문이 따라다닙니다. 연준은 누구를 위해 일하는가.",
      "지금도 12개 지역 연준은행의 주주는 민간 은행들입니다.",
@@ -388,7 +388,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "미국 대통령도 갈아치우는 자리, 연준 의장 | 대통령 5명과의 싸움, 그리고 트럼프가 뽑은 케빈 워시"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-12-01T11:30:00+09:00", "manual": True, "qa_rev": 21,
+ "scheduled_at": "2026-12-01T11:30:00+09:00", "manual": True, "qa_rev": 22,
  "opening": "부시의 고백(금리를 더 내렸다면 재선됐을 것) → 트럼프 원음 → 그렇게 뽑힌 워시가 금리를 올렸다 → 대통령 다섯 명이 이 자리와 싸웠다",
  "hook_type": "전직 대통령의 고백 + 인물 원음 + 반전",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
