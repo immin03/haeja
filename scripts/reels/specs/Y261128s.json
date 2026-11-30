@@ -15,7 +15,7 @@
  "end_custom": true,
  "full_say": "좋아요와 구독은 영상 제작에 큰 힘이 됩니다. 감사합니다.",
  "cover_head": 0.5,
- "version": 2,
+ "version": 3,
  "id": "Y261128s",
  "long": "L261204-rate",
  "approved": false,
@@ -23,14 +23,14 @@
  "hook_type": "반전 대비(죄 → 국방비보다 큰 이자) + 충격 숫자",
  "company": "RATE",
  "scheduled_at": "2026-11-28T21:00:00+09:00",
- "banner_tag": "금리의 모든 것",
+ "banner_tag": "12월 10일 미국 금리 결정",
  "banner": [
-  "죄였던 이자가 왕이 됐다",
-  "1%포인트에 미국 이자 3,800억 달러"
+  "미국 1년 이자 1조 달러",
+  "국방비보다 많아졌다"
  ],
- "title": "죄였던 이자, 이제 미국 국방비보다 크다? | 금리 1%포인트에 이자 3,800억 달러 · 12월 10일 새벽 금리 결정 #금리",
+ "title": "미국은 왜 이자를 국방비보다 많이 낼까? | 12월 10일 새벽 미국 금리 결정 #금리",
  "title_en": "Fed rate decision Dec 9 | +1pp = $380B more interest a year. How did a 'sin' come to rule the world? #interestrates",
- "cover_title": "죄였던 이자가\n왕이 됐다",
+ "cover_title": "미국 이자가\n국방비보다 많다",
  "hashtags": [
   "금리",
   "미국금리",
@@ -64,7 +64,7 @@
  "scenes": [
   {
    "type": "hook",
-   "top": "죄였던 이자가\n국방비보다 크다",
+   "top": "미국 이자가\n국방비보다 많다",
    "num": {
     "from": 0,
     "to": 3800,
@@ -440,5 +440,6 @@
     }
    ]
   }
- ]
+ ],
+ "cover_label": "금리 1%포인트 오르면 · 미국이 1년에 더 내는 이자"
 }
