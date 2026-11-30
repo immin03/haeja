@@ -44,9 +44,9 @@ def put(im, lines, out, x=60, bot=62):
 
 
 o = []
-o.append(put(bg('c1_emp_talk.jpeg', push=420, scale=1.25), [('걱정을 멈추면', SU(112), IVO), ('인생이 풀린다', SU(138), GOLD), ('99%가 모르는 황제의 습관', SU(56, 'Bold'), SUB)], 'lf03_t1.jpg'))
-o.append(put(bg('c1_emp_listen.jpeg', push=400, scale=1.2), [('전부 괜찮을', SU(116), IVO), ('겁니다', SU(150), GOLD), ('잠들기 전 꼭 들으세요', SU(56, 'Bold'), SUB)], 'lf03_t2.jpg'))
-o.append(put(bg('c1_emp_fire.jpeg', push=380, scale=1.2), [('오늘 밤', SU(110), IVO), ('걱정을 내려놓는 법', SU(108), GOLD), ('전쟁터의 황제가 매일 밤 한 일', SU(54, 'Bold'), SUB)], 'lf03_t3.jpg', bot=74))
+o.append(put(bg('lf3m_018.jpeg', push=430, scale=1.2), [('걱정을 멈추면', SU(112), IVO), ('인생이 풀린다', SU(138), GOLD), ('99%가 모르는 황제의 습관', SU(56, 'Bold'), SUB)], 'lf03_t1.jpg'))
+o.append(put(bg('lf3m_001.jpeg', push=420, scale=1.15), [('전부 괜찮을', SU(116), IVO), ('겁니다', SU(150), GOLD), ('잠들기 전 꼭 들으세요', SU(56, 'Bold'), SUB)], 'lf03_t2.jpg'))
+o.append(put(bg('lf3m_042.jpeg', push=470, scale=1.0, cy=.1), [('오늘 밤', SU(110), IVO), ('걱정을 내려놓는 법', SU(108), GOLD), ('전쟁터의 황제가 매일 밤 한 일', SU(54, 'Bold'), SUB)], 'lf03_t3.jpg', bot=74))
 s = Image.new('RGB', (3 * 644 + 4, 364 + 150), (22, 22, 22))
 for i, n in enumerate(o):
     t = Image.open(O + n); s.paste(t.resize((640, 360), Image.LANCZOS), (4 + i * 644, 4)); s.paste(t.resize((246, 138), Image.LANCZOS), (4 + i * 644, 372))
