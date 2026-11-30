@@ -1,0 +1,33 @@
+{
+ "id": "st3_b_walk",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Marcus Aurelius the Roman emperor as a kind elderly philosopher, about 58, short curly grey hair, full curly grey beard, gentle wise eyes, wearing a simple cream wool tunic with a dark red cloak over one shoulder and a tired Korean man in his early 50s with short black hair greying at the temples, worried eyebrows, wearing a beige knit sweater walk side by side on a quiet autumn park path with fallen ginkgo leaves, the emperor smiling and pointing ahead, the man's shoulders relaxing. Soft watercolor and colored-pencil storybook illustration, gentle linework, warm golden lamplight, muted cream, amber and sage palette, paper texture, peaceful comforting mood, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22ca2-71a4-72dc-9ec2-009bae8b4637",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ca2-71a4-72dc-9ec2-009bae8b4637/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ca2-71a4-72dc-9ec2-009bae8b4637/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22ca2-71a4-72dc-9ec2-009bae8b4637",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ca2-71a4-72dc-9ec2-009bae8b4637/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ca2-71a4-72dc-9ec2-009bae8b4637/cancel",
+  "expires_at": "2026-12-07T13:26:25.378094+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22ca2-71a4-72dc-9ec2-009bae8b4637/dad767aa-e19e-4c21-a1df-0f4abc8f6d2d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/st3_b_walk.png"
+}

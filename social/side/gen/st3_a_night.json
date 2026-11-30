@@ -1,0 +1,33 @@
+{
+ "id": "st3_a_night",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a tired Korean woman in her late 50s with a short permed bob, worried kind face, wearing a lavender cardigan lies awake in bed at night staring at the ceiling, a dim bedside lamp, a phone glowing on the nightstand, quiet worried mood. Warm hand-drawn Korean webtoon illustration, clean confident ink line art, soft cel shading, warm afternoon window light, earthy palette of cream, ochre, olive green and warm brown, cozy and calm mood, storybook feel, detailed background, horizontal 16:9. No text, no letters, no speech bubbles, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22ca2-099d-77b3-975b-3cf9a8c023d1",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ca2-099d-77b3-975b-3cf9a8c023d1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ca2-099d-77b3-975b-3cf9a8c023d1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22ca2-099d-77b3-975b-3cf9a8c023d1",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ca2-099d-77b3-975b-3cf9a8c023d1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ca2-099d-77b3-975b-3cf9a8c023d1/cancel",
+  "expires_at": "2026-12-07T13:26:07.996977+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22ca2-099d-77b3-975b-3cf9a8c023d1/5d2b807a-7572-4826-8b79-354bc8f3da39.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "social/side/gen/st3_a_night.png"
+}
