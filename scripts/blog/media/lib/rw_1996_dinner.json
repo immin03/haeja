@@ -1,0 +1,34 @@
+{
+ "id": "rw_1996_dinner",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: December 1996, a black-tie dinner in a grand hotel ballroom in Washington, an elderly bald man with large glasses in a tuxedo speaking at a podium seen from far back of the room, round tables with guests, chandeliers.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c01-3a40-73f3-b563-69b179b60b90",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c01-3a40-73f3-b563-69b179b60b90/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c01-3a40-73f3-b563-69b179b60b90/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c01-3a40-73f3-b563-69b179b60b90",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c01-3a40-73f3-b563-69b179b60b90/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c01-3a40-73f3-b563-69b179b60b90/cancel",
+  "expires_at": "2026-12-07T10:31:06.387606+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c01-3a40-73f3-b563-69b179b60b90/53882de2-390d-4868-895e-536e8c3e74da.png"
+   }
+  ]
+ },
+ "seconds": 62,
+ "file": "scripts/blog/media/lib/rw_1996_dinner.png"
+}

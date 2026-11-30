@@ -1,0 +1,34 @@
+{
+ "id": "rw_1965_walk",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1965, two middle-aged men in dark suits walking along a fence on a Texas ranch in winter, the very tall one gesturing forcefully, the shorter grey-haired one in glasses listening with a firm face, cattle behind, seen from the front at a distance.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c00-d4c2-7b4f-bd84-09c102d094ca",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c00-d4c2-7b4f-bd84-09c102d094ca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c00-d4c2-7b4f-bd84-09c102d094ca/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c00-d4c2-7b4f-bd84-09c102d094ca",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c00-d4c2-7b4f-bd84-09c102d094ca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c00-d4c2-7b4f-bd84-09c102d094ca/cancel",
+  "expires_at": "2026-12-07T10:29:57.779299+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c00-d4c2-7b4f-bd84-09c102d094ca/361d548c-908e-476a-bf23-fb882bd1ced6.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/rw_1965_walk.png"
+}

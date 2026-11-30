@@ -1,0 +1,34 @@
+{
+ "id": "rw_1951_whitehouse",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1951, the White House north front in Washington on a grey winter day, 1950s black sedans parked in the driveway, bare trees, wide shot.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c00-d596-75e2-986d-0c692bf76549",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c00-d596-75e2-986d-0c692bf76549/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c00-d596-75e2-986d-0c692bf76549/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c00-d596-75e2-986d-0c692bf76549",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c00-d596-75e2-986d-0c692bf76549/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c00-d596-75e2-986d-0c692bf76549/cancel",
+  "expires_at": "2026-12-07T10:30:03.354256+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c00-d596-75e2-986d-0c692bf76549/b03f208a-210d-4bbe-9cfd-ed25a75d7c1d.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/rw_1951_whitehouse.png"
+}

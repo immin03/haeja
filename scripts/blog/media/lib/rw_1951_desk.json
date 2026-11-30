@@ -1,0 +1,34 @@
+{
+ "id": "rw_1951_desk",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1951, seen from behind, an elderly president in a grey double-breasted suit and round glasses sitting at a large wooden desk in a 1950s office, signing a paper, flags beside the window, soft window light.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22c00-d4b9-736f-96dc-8be5055cb020",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c00-d4b9-736f-96dc-8be5055cb020/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c00-d4b9-736f-96dc-8be5055cb020/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22c00-d4b9-736f-96dc-8be5055cb020",
+  "status_url": "https://api.higgsfield.ai/requests/01a22c00-d4b9-736f-96dc-8be5055cb020/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22c00-d4b9-736f-96dc-8be5055cb020/cancel",
+  "expires_at": "2026-12-07T10:30:02.713592+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22c00-d4b9-736f-96dc-8be5055cb020/abec3485-6814-47a2-a534-54623360b5db.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/rw_1951_desk.png"
+}
