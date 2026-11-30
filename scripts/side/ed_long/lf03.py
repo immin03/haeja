@@ -209,7 +209,7 @@ FIX = {12: "an old leather-bound book on a wooden desk beside a bright window, a
        148: "a cozy modern Korean bedroom at night with a warm blanket on the bed and moonlight through the curtain" + NOP}
 # 12/1 01:44 대표 "황제 얼굴이 달라졌어" + 01:18 "황제와 현대인 섞지 말 것" → 황제가 나오는 장면 전부를 기준 얼굴(c1_emp_talk)을 참고 그림으로
 # 다시 만든다(lf3m_, grok-imagine + ref). 현대인과 함께 있던 23장은 로마 배경에 황제 혼자로 바꾼다.
-EMP_REF = "social/side/gen/c1_emp_talk"
+EMP_REF = "social/side/gen/ref_emp_face.jpeg"   # c1_emp_talk 사본(옛 CDN 주소가 만료돼 raw 주소로 읽게 .json 없는 이름)
 EMP_ID = ("The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, "
           "brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference.")
 EMP = "the same man as the reference image (Roman emperor Marcus Aurelius)"
