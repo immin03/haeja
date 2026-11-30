@@ -206,7 +206,7 @@ sc.append(S([V(FV, 12, 8)],
     ["마틴은 자기 일을 이렇게 설명했습니다.", "파티가 막 무르익을 때, 펀치 그릇을 치우라고 하는 사람."],
     [quote(["파티가 막 무르익을 때", "펀치 그릇을 치우라고 하는 사람"], "윌리엄 맥체스니 마틴 · 1955.10.19 연설", line=1, at=0.0)],
     "FRASER(세인트루이스 연준) 마틴 연설 1955-10-19", "[4장] 펀치 그릇", pause_after={"1": 1.5}, hold=1.0))
-sc.append(S(["rw_1965_ranchgate", "rw_1965_porch"],
+sc.append(S(["rw_1965_ranchgate", "rw_1965_ranch2"],
     ["1965년 12월, 마틴이 금리를 올리자 존슨 대통령은 그를 텍사스 목장으로 불러들였습니다.",
      "그리고 그 목장에서 그를 밀어붙이며, 베트남에서 젊은이들이 죽어 가는데 돈을 안 풀어 주느냐고 몰아세웠다고 전해집니다.",
      "마틴은 버텼습니다. 그런데 다음 대통령은 더 집요했습니다."],
@@ -384,7 +384,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "힘 빠진 트럼프에 발톱 드러낸 케빈 워시 | 대통령이 뽑은 연준 의장은 왜 75년째 배신하나"
 spec.update({
  "id": "L261205-warsh", "company": "FED", "no_data": True, "series": "", "plan": "P261205-warsh",
- "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 13,
+ "scheduled_at": "2026-11-30T20:00:00+09:00", "manual": True, "qa_rev": 14,
  "opening": "트럼프 원음 '올리겠다고 했다면 못 뽑혔다' → 그렇게 뽑힌 워시가 금리를 올렸다 → 75년 전 트루먼의 한마디 '배신자' → 113년 전 지킬섬 비밀 회의",
  "hook_type": "인물 원음 + 반전 + 역사 반복(배신자)",
  "endscreen_target": "L261126-son", "endscreen_also": "L261204-rate",
