@@ -1,0 +1,34 @@
+{
+ "id": "rw_1965_ranch",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and teal film color grade, slightly bright exposure, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: 1965, living room of a Texas ranch house, a very tall man in a suit leaning in and pressing a smaller man in glasses against the wall, tense confrontation, silhouettes against a window, dramatic light.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a22ad3-4952-739b-adcb-5422461cca3f",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ad3-4952-739b-adcb-5422461cca3f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ad3-4952-739b-adcb-5422461cca3f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a22ad3-4952-739b-adcb-5422461cca3f",
+  "status_url": "https://api.higgsfield.ai/requests/01a22ad3-4952-739b-adcb-5422461cca3f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a22ad3-4952-739b-adcb-5422461cca3f/cancel",
+  "expires_at": "2026-12-07T05:00:34.713837+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a22ad3-4952-739b-adcb-5422461cca3f/931cfaaf-7a84-4baa-9ee5-8a3dc3355f06.png"
+   }
+  ]
+ },
+ "seconds": 20,
+ "file": "scripts/blog/media/lib/rw_1965_ranch.png"
+}
