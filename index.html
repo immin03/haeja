@@ -8683,8 +8683,8 @@ nav.tabs button.gz-new .tab-dot{display:block}
    - 저장: app_feedback (대표에게 알림이 가고, 관리자 회원 관리 '회원 의견'에서 답하면 회원 알림함으로 돌아간다) */
 (function(){
   /* 2026-11-30 대표: 이 팝업을 우선으로 → 물어볼 차례인 회원에게는 새 영상·알림 받을 곳 팝업을 그 접속에 띄우지 않고, 계기판 소식 팝업은 이 팝업이 닫힌 뒤에 뜬다.
-     뜬 것(fb-show)·점수 누른 것(fb-score-N)·닫은 것(fb-close)을 기록한다. 기다리는 시간 20초 → 8초 */
-  var DAYS = 'vn-vd', LAST = 'vn-fb-at', NEED = 3, WAIT = 8000, GAP = 60 * 864e5;
+     뜬 것(fb-show)·점수 누른 것(fb-score-N)·닫은 것(fb-close)을 기록한다. 기다리는 시간 20초 → 들어가자마자(화면이 그려지면 바로) */
+  var DAYS = 'vn-vd', LAST = 'vn-fb-at', NEED = 3, WAIT = 1200, GAP = 60 * 864e5;   /* 2026-11-30 대표: 8초가 아니라 들어가자마자 */
   var OTHER = '.gate, .intro, .ob, .qz, .ch-gate, .pn-bar, .gz-pop, .vn-modal, [role="dialog"][aria-modal="true"]';
   function kday(){ return new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10); }
   function getJ(k, d){ try{ var v = JSON.parse(localStorage.getItem(k) || 'null'); return v == null ? d : v; }catch(_){ return d; } }
@@ -8699,7 +8699,8 @@ nav.tabs button.gz-new .tab-dot{display:block}
   }
   window.__fbDue = due;
   function tk(k){ try{ if(store.track) store.track('view', k); }catch(_){} }
-  function ok(){ return due() && !document.querySelector(OTHER); }
+  function ready(){ var app = document.getElementById('app'), sp = document.getElementById('splash'); return !!(app && app.children.length) && !(sp && getComputedStyle(sp).display !== 'none'); }
+  function ok(){ return due() && ready() && !document.querySelector(OTHER); }
   var FACES = [['1', '별로예요'], ['2', '아쉬워요'], ['3', '보통이에요'], ['4', '좋아요'], ['5', '아주 좋아요']];
   function show(){
     setJ(LAST, Date.now());
@@ -8736,7 +8737,7 @@ nav.tabs button.gz-new .tab-dot{display:block}
     };
   }
   var t0 = Date.now();
-  function tick(){ if(Date.now() - t0 < WAIT) return setTimeout(tick, 4000); if(ok()) show(); else if(Date.now() - t0 < 10 * 60e3) setTimeout(tick, 15000); }
+  function tick(){ if(ok()) show(); else if(Date.now() - t0 < 10 * 60e3) setTimeout(tick, Date.now() - t0 < 30000 ? 800 : 15000); }
   setTimeout(tick, WAIT);
   window.__fbShow = show;
 })();
