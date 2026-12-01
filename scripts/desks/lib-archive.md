@@ -48,3 +48,13 @@ Stop and report (do not improvise) if: a Storage copy cannot be verified; the fu
 - insert into docs (owner, collection, id, data) values (publisher_id(), 'alerts', 'lib-archive-<KST date>', jsonb_build_object('at', now(), 'level', 'info', 'title', '클립 창고 정리 결과', 'body', '<저장소 A→B GB · 옮긴 파일 N개 · 남긴 이유 한 줄 · 다음에 할 일 한 줄>', 'read', false, 'push', false, 'source', '클립 창고 정리')) on conflict (owner, collection, id) do update set data = excluded.data, updated_at = now();
 - Append a dated section "## 결과 <KST date>" to this file (what was measured, done, skipped and why; how to revert) and push.
 - FINAL MESSAGE one line: "완료: 저장소 A→B GB · U n개 · P n개 정리" / "중단: <단계> · <이유>".
+
+## 결과 2026-12-01
+- 12/1 01:30 1회성 예약 작업은 시작 2분 만에 실행 오류(RUN_ERRORED)로 끝나 아무것도 하지 못했다. 같은 날 대화 작업(09:10~11:00)에서 이 안내대로 직접 진행했다.
+- 측정: 정리 전 저장소 현재 파일 12.93GB(11/29 11.8GB에서 이틀 새 다시 늘어남), lib 6,027개 5.31GB.
+- 옮긴 것: 351개 2.0GB (공개 끝난 롱폼만 쓰던 클립 + 일주일 넘게 어느 원고도 쓰지 않은 원본 클립). Storage media 버킷 같은 경로, 크기 하나씩 확인. 목록 scripts/blog/media/lib_stored.json. 커밋 d0e82d9.
+- 남긴 것: 제작 중·예정 편(L261203-soxl-dca, L261207-soxl-pov, 배당 2편, L261205-warsh, L261204-rate, L261121-ionq-quantum, T261130-rendertest)과 연계 쇼츠가 쓰는 클립, 최근 7일 안에 바뀐 클립, il_·commons_·무료 영상 창고(다시 쓰는 재료), wants.json 이 부르는 것, m4a·wav·webm 13개(Storage 형식 제한으로 올라가지 않음).
+- clip-queue.json 에서 옮긴 클립 줄 107개 삭제(대표 PC 수집기가 다시 받지 않게).
+- 렌더 쪽: prerender_gate.py 가 시작할 때 scripts/ci/lib_restore.py 로 원고가 쓰는 옮긴 클립을 Storage 에서 받는다(curl, 끊기면 지우고 3번까지). GitHub 에서 공개 끝난 3편(L261126-son 44개, L261113-apple-duo 12개, L261114-tesla-spacex 13개)으로 확인: 69개 모두 크기 일치로 받아짐(워크플로 lib-restore-check, run 46555248899). 그 실행의 '파일 없음'은 시험용으로 사진·음악 폴더를 받지 않아서 생긴 것이고 옮긴 클립은 하나도 없다.
+- 결과: 저장소 현재 파일 12.93GB → 11.04GB. 목표 9GB 는 못 미침 — 남은 큰 것은 최근 2주 안에 추가된 클립(제작 중 편 재료)이라 지금 빼면 안 된다. 그 편들이 공개되고 2주가 지나면 같은 방식으로 다시 줄일 수 있다.
+- 되돌리기: 커밋 d0e82d9 revert(파일은 git 이력과 Storage 에 그대로 있다).
