@@ -273,6 +273,11 @@ def main():
     try: spec = json.load(open(p, encoding="utf-8"))
     except Exception as e: print("✗ 스펙을 읽지 못함:", e); sys.exit(1)
     if not isinstance(spec, dict) or not spec.get("scenes"): print("✗ scenes 없는 스펙"); sys.exit(1)
+    # 2026-12-01: 클립 창고에서 Storage 로 빼 둔 파일(scripts/blog/media/lib_stored.json)을 원고가 쓰면 먼저 받아 온다 (렌더 작업·대화 작업 모두)
+    try:
+        import subprocess
+        subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "ci", "lib_restore.py"), p], timeout=1800)
+    except Exception as e: print("클립 받기 단계 오류(관문은 계속):", e)
     r = check(spec, p, use_db="--no-db" not in sys.argv)
     if "--json" in sys.argv: print(json.dumps(r, ensure_ascii=False, indent=1))
     else:
