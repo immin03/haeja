@@ -7,13 +7,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("povthumbs", os.path.join(HERE, "L261207-soxl-pov_thumbs.py"))
 pv = importlib.util.module_from_spec(sp); sp.loader.exec_module(pv)
 
-SETS = [   # yt_plans P261203-soxl-dca 의 ab_sets 와 같은 약속
+SETS = [   # yt_plans P261203-soxl-dca 의 ab_sets 와 같은 약속 (2026-12-01 11:29 대표: "투자 시나리오 18,975번 · 물타기 1위 시나리오" 방향)
     dict(file="thumb_a.jpg", photo="il_L261203d_kitchen_phone.jpeg", face=(.5, .5), zoom=1.0, dark=.45, lit=1.25,
-         top="16년을 18,975번 돌렸다", top_hi="16년", l1=[("SOXL ", "w"), ("-87%", "pink")], l2=[("지금 2배로 넣어도 될까?", "w")]),
+         top="투자 시나리오 18,975번", top_hi="18,975번", l1=[("SOXL 물타기", "w")], l2=[("1위", "pink"), (" 시나리오", "w")]),
     dict(file="thumb_b.jpg", photo="il_L261203d_calendar_desk.png", face=(.45, .5), zoom=1.0, dark=.45, lit=1.25,
-         top="18,975번 돌려 본 결과", top_hi="18,975번", l1=[("SOXL 적립", "w")], l2=[("-80%", "pink"), ("에서만 통했다", "w")]),
+         top="18,975번 돌려 봤다", top_hi="18,975번", l1=[("SOXL 수익률", "w")], l2=[("극대화", "pink"), (" 시나리오", "w")]),
     dict(file="thumb_c.jpg", photo="il_L261203d_window_night.png", face=(.5, .45), zoom=1.0, dark=.5, lit=1.3,
-         top="더 넣은 계좌의 결과", top_hi="더 넣은 계좌", l1=[("3,000만 원이", "w")], l2=[("345만 원", "pink"), (" 됐을 때", "w")]),
+         top="18,975번 돌려 본 결과", top_hi="18,975번", l1=[("SOXL ", "w"), ("-87%", "pink")], l2=[("물타기 1위는?", "w")]),
 ]
 
 if __name__ == "__main__":
