@@ -65,7 +65,7 @@
  "plan": "P261202-kospi-dec",
  "scheduled_at": "2026-12-02T18:00:00+09:00",
  "manual": true,
- "qa_rev": 1,
+ "qa_rev": 2,
  "opening": "코스피 하루 6%·3거래일 11% 반등 → 뉴스는 증안펀드 덕분이라 했다 → 그런데 날짜 세 개가 남았다(12/4·12/10·12/15)",
  "hook_type": "큰 숫자 + 남은 날짜 예고",
  "endscreen_target": "L261205-warsh",
@@ -279,7 +279,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_krxboard_2_wide.jpg"
+      "lib": "commons_krxboard_2.jpg"
      },
      {
       "lib": "commons_yeouido_1.jpg"
@@ -331,7 +331,7 @@
       "lib": "il_L261116p_yeouido_dawn_2020.png"
      },
      {
-      "lib": "commons_seoulnight_1_wide.jpg"
+      "lib": "commons_seoulnight_1.jpg"
      }
     ],
     "wash_amt": 0.85,
@@ -368,7 +368,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_krxboard_3_wide.jpg"
+      "lib": "commons_krxboard_3.jpg"
      },
      {
       "lib": "il_L261114t_phone_chart.png"
@@ -609,7 +609,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_jensenhuang_1_wide.jpg"
+      "lib": "commons_jensenhuang_1.jpg"
      },
      {
       "lib": "commons_nvidiahq_1.jpg"
@@ -1209,7 +1209,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_datacenter_3_wide.jpg"
+      "lib": "commons_datacenter_3.jpg"
      },
      {
       "lib": "il_L261109p_dots_city.jpeg"
@@ -1254,10 +1254,10 @@
       "lib": "il_L261107m_wallst_cheer.jpeg"
      },
      {
-      "lib": "commons_jensenhuang_2_wide.jpg"
+      "lib": "ai_amodei_arms_right.jpeg"
      },
      {
-      "lib": "ai_amodei_arms_right.jpeg"
+      "lib": "il_L261119u_analyst_screens.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1438,10 +1438,10 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ws_fomc1028_a__90_9.mp4"
+      "lib": "il_L261119u_red_board.png"
      },
      {
-      "lib": "ws_fomc0916_a__60_7.mp4"
+      "lib": "il_L261119u_trader_calm.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1504,10 +1504,10 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ws_fomc0916_a__100_9.mp4"
+      "lib": "il_L261116p_blue_board.png"
      },
      {
-      "lib": "ws_fomc1028_a__30_9.mp4"
+      "lib": "il_L261118a_storm_city.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1532,7 +1532,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ws_fomc1028_a__8_9.mp4"
+      "lib": "il_L261119t_kr_investor_night.png"
      }
     ],
     "wash_amt": 0.85,

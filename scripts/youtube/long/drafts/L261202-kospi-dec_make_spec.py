@@ -262,7 +262,7 @@ sc.append(S(["commons_datacenter_3", "il_L261109p_dots_city", "commons_datacente
      "증권가에서는 지수 편입으로 들어오던 매수가 끝난 뒤를 조심하라는 의견이 나옵니다."],
     [P("23차례 · 약 155억 주", "2027년 11월까지 매도 제한 해제", line=1, at=0.0)],
     "앤트로픽 최종 투자설명서(위키트리 2026-11-25) · 한화투자증권(경제타임스 2026-11-20)", "[4장] 스물세 번", **CL))
-sc.append(S(["il_L261107m_wallst_cheer", "commons_jensenhuang_2", "ai_amodei_arms_right"],
+sc.append(S(["il_L261107m_wallst_cheer", "ai_amodei_arms_right", "il_L261119u_analyst_screens"],
     ["11월 30일의 급등에는 AI 보안 이슈도 있었습니다.",
      "앤트로픽이 다음 모델 학습을 최소 6주 늦추고 보안을 강화하겠다고 했습니다.",
      "그러자 보안주가 함께 뛰었습니다. 기대 하나에 시장 전체가 움직인 겁니다."],
@@ -291,14 +291,14 @@ sc.append(S(["commons_seouldept_1", "il_L261107m_subway_phone", "il_L261108p_ana
      "코스피200 변동성지수는 과거의 세 배 수준에 머물러 있습니다."],
     [P("과거의 3배", "코스피200 변동성지수", line=2, at=0.3)],
     "신한투자증권 2026-12-01(금융소비자뉴스)", "[5장] 반도체 쏠림 · 변동성", **CL))
-sc.append(S([V(W28, 90, 9), V(W16, 60, 7)],
+sc.append(S(["il_L261119u_red_board", "il_L261119u_trader_calm"],
     ["증권사들이 내놓은 12월 코스피 범위는, KB증권 기준 4,300에서 6,200입니다.",
      "위아래 폭이 1,900포인트입니다. 그만큼 변동성을 크게 본다는 뜻입니다."],
     [P("4,300 ~ 6,200", "KB증권 12월 코스피 예상 범위", line=0, at=0.8)],
     "재경일보 2026-12-01", "[5장] 1,900포인트", **CL))
 
 # ───────── 결말 ─────────
-sc.append(CH(FX("watch4", "docs", {"kicker": "2026년 12월 · 한국 시간", "title": "꼭 볼 것 네 가지", "cols": 2, "cw": 780, "ch": 230, "y0": 300, "compact": True, "fs": 2.0, "docs": [
+sc.append(CH(FX("watch4", "docs", {"kicker": "2026년 12월 · 한국 시간", "title": "꼭 볼 것 네 가지", "cols": 2, "cw": 780, "ch": 140, "y0": 290, "compact": True, "fs": 2.0, "docs": [
         {"tag": "4일 0시", "title": "젠슨 황 청문회", "date": "수출 통제 발언"},
         {"tag": "10일 새벽 4시", "title": "미국 금리 결정", "date": "내년에 몇 번 더 올리나"},
         {"tag": "15일", "title": "앤트로픽 3억 300만 주", "date": "풀린 뒤 주가가 버티나"},
@@ -310,11 +310,11 @@ sc.append(CH(FX("watch4", "docs", {"kicker": "2026년 12월 · 한국 시간", "
      "넷째, 증안펀드가 실제로 주식을 사는 날입니다. 그날 외국인이 사는지 파는지를 보십시오."],
     "인베스팅닷컴 2026-11-30 · 연준 일정 · 앤트로픽 최종 투자설명서", "[볼 것] 네 가지",
     at=[("첫째", 0), ("둘째", 1), ("셋째", 2), ("넷째", 3)], at_scale=0.9), "꼭 볼 것 네 가지"))
-sc.append(S(["commons_jensenhuang_1x"] if False else [V(W16, 100, 9), V(W28, 30, 9)],
+sc.append(S(["il_L261116p_blue_board", "il_L261118a_storm_city"],
     ["3일에 11% 오른 시장은, 3일에 11% 내릴 수도 있는 시장입니다.",
      "반등을 의심하라는 말이 아닙니다. 날짜를 알고 들어가라는 말입니다."],
     [], "", "[마무리] [북엔드] [콜백] 3일 11%", **CL))
-sc.append(S([V(W28, 8, 9)], ["여러분은 이 반등, 어떻게 보십니까. 생각을 댓글로 남겨 주세요."], [], "", "[마무리] 질문"))
+sc.append(S(["il_L261119t_kr_investor_night"], ["여러분은 이 반등, 어떻게 보십니까. 생각을 댓글로 남겨 주세요."], [], "", "[마무리] 질문"))
 sc.append(S(["il_L261123s_fed_dawn"],
     ["여러분의 구독, 좋아요, 댓글은 영상 제작에 큰 힘이 됩니다."], [], "", "[마무리] 구독"))
 sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:거시적", "0:거시적", "0:거시적"], "note": {"text": ""}, "dark_end": True, "end_v2": True,
@@ -335,7 +335,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "코스피 반등 믿어도 되나 | 12월 10일 금리, 12월 15일 앤트로픽 13억 주… 꼭 볼 날짜 4가지"
 spec.update({
  "id": "L261202-kospi-dec", "company": "KOSPI", "no_data": True, "series": "", "plan": "P261202-kospi-dec",
- "scheduled_at": "2026-12-02T18:00:00+09:00", "manual": True, "qa_rev": 1,
+ "scheduled_at": "2026-12-02T18:00:00+09:00", "manual": True, "qa_rev": 2,
  "opening": "코스피 하루 6%·3거래일 11% 반등 → 뉴스는 증안펀드 덕분이라 했다 → 그런데 날짜 세 개가 남았다(12/4·12/10·12/15)",
  "hook_type": "큰 숫자 + 남은 날짜 예고",
  "endscreen_target": "L261205-warsh", "endscreen_also": "L261204-rate",
