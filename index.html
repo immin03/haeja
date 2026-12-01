@@ -3263,6 +3263,7 @@ function viewPortfolio(){
     ${editing ? holdForm(editing) : ''}
     <div class="pf-list">${rows.length ? rows.map(row).join('') : `<div class="empty">아직 보유 종목이 없습니다. "종목 추가"로 첫 종목을 넣으세요.</div>`}<label class="pf-row static pf-cash"><span class="pf-dot" style="background:var(--c-cash)"></span><span class="pf-name"><b>현금 (예수금)</b><span class="small muted">비중 ${fmt(cashW,0)}%</span></span><span class="pf-ret"><input class="num" type="text" inputmode="numeric" data-cash="1" value="${(st.cashKRW||0).toLocaleString('ko-KR')}" aria-label="예수금 (원)"><span class="small muted">원</span></span></label></div>
   </div>
+  ${pfNews(rows)}
   ${dipCard(dayPct, rows)}
   ${gradeCard()}
   ${rows.length ? `<h2>지금 할 일</h2>
@@ -5599,6 +5600,47 @@ function nextRun(list){
 }
 const hhmm = t => { const d = new Date(t + 9*3600e3); return String(d.getUTCHours()).padStart(2,'0') + ':' + String(d.getUTCMinutes()).padStart(2,'0'); };
 function quoteAt(){ let t = 0; try{ t = +(localStorage.getItem('q-at') || 0); }catch(_){} return t || null; }
+/* 2026-12-01 대표: 회원이 가장 많이 보는 화면이 포트폴리오 → 올 때마다 새로 볼 것이 있게.
+   지난 방문(다른 날) 때의 가격·점수를 이 기기에 적어 두고, 그 뒤 달라진 것만 2~4줄로 보여 준다. 종목이 없으면 많이 담는 종목을 한 번에 넣게 한다. */
+const PF_QUICK = [['삼성전자','005930','KR','KRW','stock'],['SK하이닉스','000660','KR','KRW','stock'],['엔비디아','NVDA','US','USD','stock'],['테슬라','TSLA','US','USD','stock'],['SOXL','SOXL','US','USD','lev']];
+function pfNews(rows){
+  if(S.editHold) return '';
+  if(!rows.length) return `<div class="card pfn"><div class="eyebrow">회원들이 많이 담은 종목</div><b class="pfn-t">내 종목을 눌러서 바로 넣어 보세요</b>
+    <div class="pfn-q">${PF_QUICK.map((q, i) => `<button type="button" class="chip" data-pfq="${i}"><b>${q[0]}</b></button>`).join('')}</div>
+    <p class="small muted" style="margin:8px 0 0">종목을 넣으면 수익률·비중·지금 할 일과 주간 리포트를 받아 볼 수 있습니다. 수량과 매수가는 나중에 넣어도 됩니다.</p></div>`;
+  const key = 'vn-pf-snap-' + (store.user?.id || 'g'); let sn = null; try{ sn = JSON.parse(localStorage.getItem(key) || 'null'); }catch(_){}
+  const now = {d: today(), px: Object.fromEntries(rows.filter(r => isNum(r.h.price)).map(r => [r.h.id, r.h.price])), sc: Object.fromEntries(rows.filter(r => r.ev && isNum(r.ev.total)).map(r => [r.h.id, r.ev.total]))};
+  let prev = sn?.prev || null; if(sn?.cur && sn.cur.d !== now.d) prev = sn.cur;
+  try{ if(!store.isDemo) localStorage.setItem(key, JSON.stringify({prev, cur: now})); }catch(_){}
+  const nm = r => esc(String(r.h.name || '').replace(/\s*\(.*\)$/, '')), md = d => `${+d.slice(5,7)}월 ${+d.slice(8,10)}일`, sg = v => `<b class="num ${v > 0 ? 'up' : v < 0 ? 'down' : 'muted'}">${pct(v)}</b>`;
+  const out = [];
+  if(prev){
+    const mv = rows.map(r => { const p0 = prev.px?.[r.h.id]; return isNum(p0) && p0 > 0 && isNum(r.h.price) ? {r, pc: (r.h.price / p0 - 1) * 100, won: (r.calc.value || 0) * (1 - p0 / r.h.price)} : null; }).filter(Boolean);
+    if(mv.length){
+      const won = mv.reduce((a, m) => a + m.won, 0), base = mv.reduce((a, m) => a + (m.r.calc.value || 0), 0) - won;
+      if(base > 0) out.push(`<span>${md(prev.d)} 방문 이후</span><span><b class="num ${won > 0 ? 'up' : won < 0 ? 'down' : 'muted'}">${won > 0 ? '+' : won < 0 ? '−' : ''}${fmtKRW(Math.abs(won))}</b> ${sg(won / base * 100)}</span>`);
+      const top = [...mv].sort((a, b) => Math.abs(b.pc) - Math.abs(a.pc))[0];
+      if(top && mv.length > 1 && Math.abs(top.pc) >= 0.5) out.push(`<span>가장 많이 움직인 종목</span><span>${nm(top.r)} ${sg(top.pc)}</span>`);
+    }
+    const scs = rows.map(r => { const a = prev.sc?.[r.h.id], b = now.sc[r.h.id]; return isNum(a) && isNum(b) && Math.round(a) !== Math.round(b) ? {r, a: Math.round(a), b: Math.round(b)} : null; }).filter(Boolean).sort((x, y) => Math.abs(y.b - y.a) - Math.abs(x.b - x.a));
+    if(scs[0]) out.push(`<span>밸류노트 점수가 바뀐 종목</span><span>${nm(scs[0].r)} <b class="num">${scs[0].a} → ${scs[0].b}점</b>${scs.length > 1 ? ` 외 ${scs.length - 1}개` : ''}</span>`);
+  } else {
+    const dm = rows.map(r => isNum(r.h.prevClose) && r.h.prevClose > 0 && isNum(r.h.price) ? {r, pc: (r.h.price / r.h.prevClose - 1) * 100} : null).filter(Boolean).sort((a, b) => b.pc - a.pc);
+    if(dm.length && Math.abs(dm[0].pc) >= 0.3) out.push(`<span>최근 거래일 가장 오른 종목</span><span>${nm(dm[0].r)} ${sg(dm[0].pc)}</span>`);
+    if(dm.length > 1 && dm.at(-1).pc <= -0.3) out.push(`<span>최근 거래일 가장 내린 종목</span><span>${nm(dm.at(-1).r)} ${sg(dm.at(-1).pc)}</span>`);
+  }
+  const held = new Set(S.holdings.map(h => companyFor(h)?.id).filter(Boolean));
+  const near = S.companies.filter(c => c.pinned && c.kind === 'stock' && !held.has(c.id)).map(c => { const ev = evaluate(c); return isNum(ev.buyBelow) && ev.buyBelow > 0 && isNum(c.price) && c.price > 0 ? {c, g: (c.price / ev.buyBelow - 1) * 100} : null; }).filter(Boolean).sort((a, b) => a.g - b.g)[0];
+  if(near) out.push(`<span>관심 종목 중 적정 매수가에 가장 가까운 회사</span><span><button type="button" class="linkbtn" data-act="pick" data-id="${near.c.id}">${esc(near.c.name)}</button> <b class="num">${near.g <= 0 ? '적정 매수가 아래' : `${fmt(near.g, 0)}% 더 내려오면 도달`}</b></span>`);
+  else if(!S.companies.some(c => c.pinned)) out.push(`<span>관심 종목</span><span><button type="button" class="linkbtn" data-act="go-tab" data-v="companies">담아 두면 적정 매수가까지 거리 표시 ›</button></span>`);
+  if(!out.length) return '';
+  return `<div class="card pfn"><div class="eyebrow">내 포트폴리오 소식 <span class="muted" style="font-weight:400">· ${md(now.d)}</span></div>${out.slice(0, 4).map(x => `<div class="pfn-r">${x}</div>`).join('')}</div>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-pfq]'); if(!b) return; const q = PF_QUICK[+b.dataset.pfq]; if(!q) return;
+  store.track('view', 'pf-quick'); S.editHold = {name: q[0], ticker: q[1], market: q[2], kind: q[4], qty: null, avg: null, price: null, currency: q[3]}; render();
+  setTimeout(() => { const f = document.querySelector('#h-name'); if(f){ f.scrollIntoView({block: 'center'}); if(typeof holdNameInput === 'function') try{ holdNameInput(f); }catch(_){} } }, 60);
+});
 function freshPortfolio(){
   const q = quoteAt(), every = typeof QUOTE_EVERY !== 'undefined';
   const last = q ? `시세 ${hhmm(q)} 기준` : '시세 종가 기준';
@@ -5743,7 +5785,10 @@ function missions(){
   const M = [
     {id:'g-cash', m:'graham', p:5, t:'예수금 입력하기', why:'현금을 알아야 비중을 지킬 수 있습니다.', ok: (st.cashKRW||0) > 0, go:'portfolio', btn:'예수금 넣기'},
     {id:'g-cashw', m:'graham', p:8, t:'대기 자금 10~20% 지키기', why:'폭락 때 더 살 수 있어야 시장을 이용합니다. 현금이나 단기 국채로 둡니다.', ok: !!P && P.cashAll >= PLAN.cashLo && P.cashAll <= PLAN.cashHi, now: P ? `지금 ${fmt(P.cashAll,0)}%` : '', go:'portfolio'},
-    {id:'g-lev', m:'graham', p:8, t:'레버리지·인버스 0%', why:'시간이 갈수록 깎이는 상품은 투기입니다.', ok: has && !rows.some(r => r.h.kind === 'lev'), now: rows.filter(r => r.h.kind === 'lev').map(r => r.h.ticker || r.h.name).join(', '), go:'portfolio'},
+    /* 2026-12-01 대표: 공격적으로 투자하는 회원에게 레버리지를 없애라고만 하는 건 맞지 않다 → 공격형은 '도전 칸 10% 안에서'가 미션 */
+    (() => { const lev = rows.filter(r => r.h.kind === 'lev'), levW = lev.reduce((a, r) => a + (r.w || 0), 0), bold = invStyles().includes('공격형') || inv().type === 'bold';
+      return bold ? {id:'g-lev', m:'graham', p:8, t:'레버리지·인버스는 10% 안에서', why:'공격적으로 투자하더라도 잃어도 괜찮은 만큼만. 한도를 넘으면 알려 드립니다.', ok: has && levW <= 10.5, now: lev.length ? `지금 ${fmt(levW,0)}% (${lev.map(r => r.h.ticker || r.h.name).join(', ')})` : '', go:'portfolio'}
+        : {id:'g-lev', m:'graham', p:8, t:'레버리지·인버스 0%', why:'시간이 갈수록 깎이는 상품은 투기입니다. 투자 방식을 공격형으로 고르면 10% 한도로 바뀝니다.', ok: has && !lev.length, now: lev.map(r => r.h.ticker || r.h.name).join(', '), go:'portfolio'}; })(),
     {id:'g-mos', m:'graham', p:8, t:'안전마진 30% 가격에 산 종목 1개', why:'충분히 싸게 사면 틀려도 크게 잃지 않습니다.', ok: mosHit.length > 0, now: mosHit.map(r => r.h.name).join(', '), go:'companies', btn:'기준 통과 보기'},
     {id:'b-first', m:'buffett', p:4, t:'보유 종목 등록하기', why:'내 회사부터 같은 기준으로 봅니다.', ok: has, go:'portfolio', btn:'종목 추가'},
     {id:'b-core3', m:'buffett', p:8, t:'주력 3종목 채우기', why:'잘 아는 좋은 회사 세 곳이면 충분합니다.', ok: !!P && P.core.length >= PLAN.coreN, now: P ? `${P.core.length}/3` : '0/3', go:'portfolio'},
@@ -5765,6 +5810,28 @@ function missions(){
   const next = LEVELS.find(l => l.min > score);
   return {M, score, lv, next, done: M.filter(x => x.ok).length};
 }
+/* 2026-12-01 대표: 주 단위는 너무 빠르다 → 한 달에 미션 하나. 달이 바뀌면 남은 미션 중 점수가 가장 큰 것으로 새로 정한다 */
+function monthMission(g){
+  const ym = today().slice(0,7), pg = prog(); let mm = pg.mm;
+  if((!mm || mm.ym !== ym) && S.loaded?.s && S.loaded?.h && S.loaded?.c){
+    const todo = g.M.filter(x => !x.ok).sort((a,b) => b.p - a.p);
+    const pick = (!S.holdings.length && todo.find(x => x.id === 'b-first')) || todo[0];
+    mm = {ym, id: pick ? pick.id : null, s0: g.score};
+    if(!store.isGuest && !store.isDemo && !S.__mmSave){ S.__mmSave = 1; const hist = {...(pg.hist||{})}; if(pg.mm?.ym) hist[pg.mm.ym] = g.score;
+      setTimeout(() => { saveProg({mm, hist}); S.__mmSave = 0; }, 0); }
+  }
+  if(!mm || !mm.id) return null;
+  const x = g.M.find(m => m.id === mm.id); if(!x) return null;
+  const now = new Date(Date.now() + 9*3600e3), last = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() + 1, 0)).getUTCDate();
+  return {x, month: now.getUTCMonth() + 1, left: last - now.getUTCDate(), delta: g.score - (mm.s0 ?? g.score)};
+}
+function monthMissionHtml(g, big){
+  const m = monthMission(g); if(!m) return '';
+  const d = m.delta ? ` <span class="mm-d ${m.delta > 0 ? 'up' : 'down'}">이번 달 ${m.delta > 0 ? '+' : ''}${m.delta}점</span>` : '';
+  if(m.x.ok) return `<div class="mm${big ? ' big' : ''} done"><span class="mm-k">${m.month}월의 미션 완료</span><b>✓ ${esc(m.x.t)}</b><span class="mm-s">+${m.x.p}점을 받았습니다. 다음 미션은 ${m.month === 12 ? 1 : m.month + 1}월 1일에 정해집니다.${d}</span></div>`;
+  return `<div class="mm${big ? ' big' : ''}"><span class="mm-k">${m.month}월의 미션 · ${m.left}일 남음</span><b>${esc(m.x.t)} <span class="gr-pt">+${m.x.p}</span></b>
+    <span class="mm-s">${esc(m.x.why)}${m.x.now ? ` <em>${esc(m.x.now)}</em>` : ''}${d}</span>${missionBtn(m.x)}</div>`;
+}
 function missionBtn(x){
   if(x.act === 'push') return `<button type="button" class="btn" data-al="open">${x.btn}</button>`;
   return `<button type="button" class="btn" data-act="go-tab" data-v="${x.go}">${x.btn || '하러 가기'}</button>`;
@@ -5780,7 +5847,7 @@ function gradeCard(){
         <span class="small muted num">${g.score}점 · ${g.next ? `${esc(g.next.name)}까지 ${g.next.min - g.score}점` : '최고 등급'}</span></span>
       <span class="gr-chev" aria-hidden="true">›</span>
     </button>
-    ${nx ? `<div class="gr-next"><span class="small"><span class="muted">다음 미션</span> <b>${esc(nx.t)}</b> <span class="gr-pt">+${nx.p}</span></span>${missionBtn(nx)}</div>` : ''}
+    ${monthMissionHtml(g) || (nx ? `<div class="gr-next"><span class="small"><span class="muted">다음 미션</span> <b>${esc(nx.t)}</b> <span class="gr-pt">+${nx.p}</span></span>${missionBtn(nx)}</div>` : '')}
   </div>`;
 }
 function viewGrade(){
@@ -5809,6 +5876,7 @@ function viewGrade(){
     <div class="gr-steps">${LEVELS.map(l => `<div class="gr-step${l.n === g.lv.n ? ' cur' : l.n < g.lv.n ? ' past' : ''}"><i></i><span>${esc(l.name)}</span><small class="num">${l.min}점</small></div>`).join('')}</div>
     <div class="gr-tip">${nx ? `<b>${esc(nx.name)}</b>까지 <b class="num">${nx.min - g.score}점</b> 남았습니다.${top ? ` 가장 큰 미션은 <b>${esc(top.t)}</b>(+${top.p})입니다.` : ''}` : '최고 등급입니다. 이제 원칙을 계속 지키기만 하면 됩니다.'}</div>
   </div>
+  ${(() => { const h = monthMissionHtml(g, true); return h ? `<div class="card">${h}</div>` : ''; })()}
   ${inviteCardHtml()}
   ${groups.map(({m, xs}) => { const todo = xs.filter(x => !x.ok).sort((a,b) => b.p - a.p), done = xs.filter(x => x.ok); const got = sum(done), all = sum(xs);
     return `<div class="ms-h"><b>${esc(m.l)}<small>${esc(m.s)}</small></b><span class="ms-meter"><i><i style="width:${all ? got/all*100 : 0}%"></i></i><span class="num">${got}/${all}</span></span></div>
@@ -8652,6 +8720,8 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .gz-lamps span i{display:block;width:11px;height:11px;border-radius:6px;background:#4a4a4a;margin:0 auto 7px}
 .gz-lamps span.on{border-color:#FF4D6D;background:#2a1418;color:#fff}.gz-lamps span.on i{background:#FF4D6D;box-shadow:0 0 8px rgba(255,77,109,.8)}
 .gz-meta{font-size:13px;color:#8a8a8a;margin-top:12px;line-height:1.5}.gz-share{margin-top:14px;background:transparent;border:1px solid #5a5a5a;color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer}.gz-share:active{background:#2a2a2a}.gz-meta b{color:#fff}
+.pfn{margin-top:14px}.pfn-t{display:block;margin:4px 0 10px;font-size:17px}.pfn-q{display:flex;flex-wrap:wrap;gap:8px}.pfn-r{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 0;border-top:1px solid var(--line);font-size:15px;word-break:keep-all}.pfn-r:first-of-type{border-top:0}.pfn-r>span:first-child{color:var(--muted);font-size:14px;flex:0 1 46%}.pfn-r>span:last-child{text-align:right;flex:1}.pfn-r .linkbtn{font-size:15px;text-align:right}
+.mm{display:flex;flex-direction:column;gap:4px;padding:12px 0 2px;border-top:1px solid var(--line);margin-top:12px;word-break:keep-all}.mm.big{border-top:0;margin-top:0;padding-top:0}.mm-k{font-size:13px;font-weight:800;color:#E8336B}.mm b{font-size:16px}.mm.big b{font-size:18px}.mm-s{font-size:14px;color:var(--muted);line-height:1.5}.mm-s em{font-style:normal;font-weight:700;color:var(--ink,inherit)}.mm-d{font-weight:800;margin-left:4px}.mm .btn{align-self:flex-start;margin-top:8px}.mm.done b{color:#1f9d6b}.gr-card .mm{padding:12px 16px 14px;margin-top:0}
 .dv-land{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:14px 16px;border-radius:14px;background:#141414;color:#fff;text-decoration:none;border-left:5px solid #FF4D6D;word-break:keep-all}.dv-land span:first-child{flex:1;display:flex;flex-direction:column;gap:3px}.dv-land b{font-size:16px}.dv-land small{font-size:13px;color:#bdbdbd;line-height:1.4}.dv-go{font-size:20px;font-weight:800;color:#FF4D6D}
 .gz-pu{display:flex;align-items:center;gap:10px;margin-top:12px;border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.45;word-break:keep-all}.gz-pu span{flex:1}.gz-pu .btn{font-size:14px;padding:6px 14px;white-space:nowrap}.gz-pu-x{background:none;border:0;color:inherit;opacity:.55;font-size:20px;line-height:1;padding:4px 6px;cursor:pointer}
 .gz-al{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-top:12px;border:1.5px solid #FF4D6D;border-radius:16px;padding:14px 16px;background:rgba(255,77,109,.06)}
@@ -8755,6 +8825,115 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .fb-pop .fb-q{display:block;font-size:17px;font-weight:800;margin:0 0 8px;color:#111}
 .fb-pop textarea{width:100%;box-sizing:border-box;border:1.5px solid #DDD;border-radius:12px;padding:12px;font:inherit;font-size:16px;resize:vertical;color:#111;background:#fff}
 .fb-pop textarea:focus{outline:none;border-color:#111}
+</style>
+<script>
+/* 2026-12-01 대표: 투표는 재미로, 오는 사람 모두에게 가끔 팝업으로. 투표한 뒤에는 한 줄 의견을 남길 수 있게.
+   - 투표 하나당 이 기기에서 한 번만 뜬다(주 1개). 만족도 팝업 차례면 양보, 다른 창이 떠 있으면 기다린다.
+   - 회원: poll_vote → 결과 막대 + 한 줄 의견(poll_comment, 80자). 둘러보는 사람: 결과만 보여 주고 표는 세지 않는다.
+   - 기록: poll-show · poll-vote · poll-comment · poll-close */
+(function(){
+  var OTHER = '.gate, .intro, .ob, .qz, .ch-gate, .pn-bar, .gz-pop, .vn-modal, [role="dialog"][aria-modal="true"]';
+  if(/^\/(admin|studio|semi|start|lev|go|mail|dividend|w)/.test(location.pathname)) return;
+  function tk(k){ try{ if(store.track) store.track('view', k); }catch(_){} }
+  function es(v){ return String(v == null ? '' : v).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function ready(){ var app = document.getElementById('app'), sp = document.getElementById('splash'); return !!(app && app.children.length) && !(sp && getComputedStyle(sp).display !== 'none'); }
+  function st(){ try{ return store; }catch(_){ return null; } }
+  function member(){ var x = st(); return !!(x && x.user && x.user.id && !x.isGuest && !x.isDemo); }
+  var poll = null, asked = false;
+  async function load(){
+    var x = st(); if(!x || !x.client || x.isDemo) return null;
+    try{ var r = await x.client.rpc('poll_current'); if(r.error || !r.data || !r.data.id) return null; return r.data; }catch(_){ return null; }
+  }
+  function seen(id){ try{ return !!localStorage.getItem('vn-poll-' + id); }catch(_){ return true; } }
+  function mark(id){ try{ localStorage.setItem('vn-poll-' + id, String(Date.now())); }catch(_){} }
+  function bars(d, mine){
+    var tot = Math.max(1, d.total || 0);
+    return '<div class="pl-res">' + d.opts.map(function(o, i){ var n = (d.counts || [])[i] || 0, pc = Math.round(n / tot * 100);
+      return '<div class="pl-b' + (i === mine ? ' me' : '') + '"><i style="width:' + pc + '%"></i><span>' + es(o) + (i === mine ? ' ✓' : '') + '</span><b>' + pc + '%</b></div>'; }).join('')
+      + '</div><p class="pl-n">' + (d.total ? '회원 ' + d.total + '명이 답했습니다.' : '아직 답한 회원이 없습니다. 첫 표를 남겨 보세요.') + '</p>';
+  }
+  function cmts(d){
+    var a = (d.comments || []).slice(0, 6); if(!a.length) return '';
+    return '<div class="pl-cs"><p class="pl-ch">다른 회원이 남긴 한마디</p>' + a.map(function(c){ return '<p class="pl-c"><em>' + es(d.opts[c.o] || '') + '</em>' + es(c.c) + '</p>'; }).join('')
+      + '<p class="pl-d">회원 개인의 의견이며 밸류노트의 의견이나 투자 권유가 아닙니다.</p></div>';
+  }
+  function show(d){
+    mark(d.id);
+    document.body.insertAdjacentHTML('beforeend', '<div class="gz-pop pl-pop" role="dialog" aria-modal="true" aria-label="밸류노트 투표"><div class="gz-in">'
+      + '<span class="gz-eb">이번 주 투표</span><h2>' + es(d.q) + '</h2><div class="pl-body"></div><button type="button" class="gz-never pl-x">닫기</button></div></div>');
+    var pop = document.querySelector('.pl-pop'), body = pop.querySelector('.pl-body'), voted = false;
+    tk('poll-show');
+    function close(){ if(!voted) tk('poll-close'); pop.remove(); }
+    pop.querySelector('.pl-x').onclick = close; pop.onclick = function(e){ if(e.target === pop) close(); };
+    function result(d2, mine){
+      voted = true;
+      var h = bars(d2, mine);
+      if(member()) h += (d2.my_comment ? '<p class="pl-my">내 한마디: ' + es(d2.my_comment) + '</p>'
+        : '<div class="pl-w"><input type="text" class="pl-i" maxlength="80" placeholder="이유를 한 줄로 (선택)"><button type="button" class="pl-s">남기기</button></div><p class="pl-e" hidden></p>');
+      else h += '<p class="pl-my">가입하면 내 표가 반영되고 한 줄 의견도 남길 수 있습니다.</p>';
+      body.innerHTML = h + cmts(d2);
+      pop.querySelector('.pl-x').textContent = '확인';
+      var sb = body.querySelector('.pl-s'); if(!sb) return;
+      sb.onclick = async function(){
+        var inp = body.querySelector('.pl-i'), er = body.querySelector('.pl-e'), t = inp.value.trim();
+        if(t.length < 2){ er.hidden = false; er.textContent = '두 글자 이상 적어 주세요.'; return; }
+        sb.disabled = true;
+        try{
+          var r = await store.client.rpc('poll_comment', {p_id: d.id, p_text: t}); if(r.error) throw r.error;
+          tk('poll-comment');
+          var d3 = r.data && r.data.opts ? r.data : (await store.client.rpc('poll_state', {p_id: d.id})).data;
+          result(d3 || Object.assign({}, d2, {my_comment: t}), mine);
+        }catch(err){ sb.disabled = false; er.hidden = false; er.textContent = /link|링크|번호|phone/i.test(String(err && err.message)) ? '링크나 전화번호는 적을 수 없습니다.' : '남기지 못했습니다. 잠시 뒤 다시 눌러 주세요.'; }
+      };
+    }
+    if(d.mine != null){ result(d, d.mine); return; }
+    body.innerHTML = '<div class="pl-os">' + d.opts.map(function(o, i){ return '<button type="button" data-pl="' + i + '">' + es(o) + '</button>'; }).join('') + '</div>'
+      + '<p class="pl-n">' + (d.note ? es(d.note) : '재미로 하는 투표입니다. 누르면 다른 회원들의 답을 볼 수 있습니다.') + '</p>';
+    body.querySelectorAll('[data-pl]').forEach(function(b){ b.onclick = async function(){
+      var i = +b.dataset.pl; body.querySelectorAll('[data-pl]').forEach(function(x){ x.disabled = true; });
+      tk('poll-vote');
+      if(!member()){ result(d, i); return; }
+      try{
+        var r = await store.client.rpc('poll_vote', {p_id: d.id, p_opt: i}); if(r.error) throw r.error;
+        var d2 = r.data && r.data.opts ? r.data : (await store.client.rpc('poll_state', {p_id: d.id})).data;
+        result(d2 || d, i);
+      }catch(err){ body.querySelectorAll('[data-pl]').forEach(function(x){ x.disabled = false; }); }
+    }; });
+  }
+  var t0 = Date.now();
+  async function tick(){
+    if(Date.now() - t0 > 10 * 60e3) return;
+    var busy = !ready() || (window.__fbDue && window.__fbDue()) || document.querySelector(OTHER) || !st() || !st().client;
+    if(busy){ setTimeout(tick, 4000); return; }
+    if(!asked){ asked = true; poll = await load(); if(!poll || seen(poll.id)) return; setTimeout(tick, 1500); return; }
+    show(poll);
+  }
+  setTimeout(tick, 9000);
+  window.__pollShow = async function(){ var d = await load(); if(d) show(d); };
+})();
+</script>
+<style>
+.pl-pop h2{word-break:keep-all}
+.pl-pop .pl-os{display:flex;flex-direction:column;gap:8px;margin:6px 0 12px}
+.pl-pop .pl-os button{all:unset;cursor:pointer;box-sizing:border-box;width:100%;border:1.5px solid #DDD;border-radius:12px;padding:14px 16px;font-size:17px;font-weight:700;color:#111;text-align:left}
+.pl-pop .pl-os button:hover{border-color:#111}.pl-pop .pl-os button:disabled{opacity:.5}
+.pl-pop .pl-res{display:flex;flex-direction:column;gap:8px;margin:6px 0 8px}
+.pl-pop .pl-b{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;border:1.5px solid #E5E5E5;border-radius:12px;padding:12px 14px;font-size:16px;color:#111;overflow:hidden}
+.pl-pop .pl-b i{position:absolute;left:0;top:0;bottom:0;background:#F1F1F1;z-index:0}
+.pl-pop .pl-b span,.pl-pop .pl-b b{position:relative;z-index:1}.pl-pop .pl-b b{font-variant-numeric:tabular-nums}
+.pl-pop .pl-b.me{border-color:#111;font-weight:800}.pl-pop .pl-b.me i{background:#FCE1EA}
+.pl-pop .pl-n{font-size:14px;color:#777;margin:0 0 12px;text-align:left}
+.pl-pop .pl-w{display:flex;gap:8px;margin:4px 0 6px}
+.pl-pop .pl-i{flex:1;min-width:0;box-sizing:border-box;border:1.5px solid #DDD;border-radius:12px;padding:12px;font:inherit;font-size:16px;color:#111;background:#fff}
+.pl-pop .pl-i:focus{outline:none;border-color:#111}
+.pl-pop .pl-s{all:unset;cursor:pointer;background:#111;color:#fff;border-radius:12px;padding:0 16px;font-size:15px;font-weight:800;white-space:nowrap}
+.pl-pop .pl-e{font-size:14px;font-weight:700;color:#E8336B;margin:0 0 8px;text-align:left}
+.pl-pop .pl-my{font-size:15px;color:#111;font-weight:700;margin:4px 0 10px;text-align:left;word-break:keep-all}
+.pl-pop .pl-cs{border-top:1px solid #EEE;margin-top:6px;padding-top:10px;text-align:left;max-height:180px;overflow:auto}
+.pl-pop .pl-ch{font-size:13px;font-weight:800;color:#777;margin:0 0 6px}
+.pl-pop .pl-c{font-size:15px;color:#111;margin:0 0 8px;line-height:1.45;word-break:keep-all}
+.pl-pop .pl-c em{font-style:normal;font-size:12px;font-weight:800;color:#E8336B;margin-right:6px}
+.pl-pop .pl-d{font-size:12px;color:#999;margin:6px 0 0}
 </style>
 </body>
 </html>
