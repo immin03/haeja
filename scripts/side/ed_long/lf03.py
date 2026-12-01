@@ -248,14 +248,31 @@ def emp_scene(i, scene):
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
-def rows():
+# 12/1 15:00 대표 "인트로가 너무 길다, 본론부터 들려주고 인트로를 짧게" → 위로 4줄 + 본론(두 번 아픕니다) 3줄로 열고,
+# 황제 소개는 4줄(새 줄 a150이 전쟁·역병·자식 잃음·막사의 글을 한 줄로 묶음), 그다음 1장. 본론 시작 1:49 → 약 1:10.
+# 같은 날 "역병 사진이 현대가 나온다" → 역병 거리(a008)는 빠지고, 로마인이 현대 가구와 섞인 2장(116 소파, 126 유리컵 식탁)은 다시 만든다.
+NEW = {150: ("(lf3m_010 재사용)", "전쟁과 역병, 아이들을 먼저 떠나보내는 슬픔 속에서도, 그는 밤마다 전쟁터의 막사에서 자기 자신에게 짧은 글을 썼습니다.")}
+FIX2 = {116: "Seneca, a balding Roman philosopher about 65 with a short white beard, sleeping peacefully on a carved wooden ancient Roman couch with a plain wool blanket, bare stone walls, a small clay oil lamp, moonlight through a narrow window, ancient Roman bedroom, no modern furniture, no cushions",
+        126: "a kind Roman mother in a simple wool tunic serving bread, olives and lentils in clay bowls to her young son at a rough wooden table in an ancient Roman house, terracotta jug and clay cups, stone walls, warm daylight, no glass, no modern objects"}
+ORDER = [1, 2, 3, 4, 19, 20, 21, 5, 6, 150, 12] + [i for i in range(17, 150) if i not in (19, 20, 21)]
+
+
+def all_rows():
     out = []
-    for i, (scene, txt) in enumerate(L, 1):
+    for i, (scene, txt) in list(enumerate(L, 1)) + list(NEW.items()):
         m = SRC_RE.search(txt); src = m.group(1) if m else None; t = SRC_RE.sub("", txt).strip()
         sc, emp = emp_scene(i, FIX.get(i, scene))
         img = f"lf3m_{i:03d}" if emp else (f"lf3s_{i:03d}" if i in FIX else f"lf3r_{i:03d}")
-        out.append({"k": f"a{i:03d}", "img": img, "scene": sc, "emp": emp, "text": t, "src": src})
+        if i in FIX2: sc, emp, img = FIX2[i], False, f"lf3t_{i:03d}"
+        if i == 150: sc, emp, img = "", True, "lf3m_010"
+        out.append({"k": f"a{i:03d}", "i": i, "img": img, "scene": sc, "emp": emp, "text": t, "src": src})
     return out
+
+
+def rows():
+    """영상에 나오는 순서(ORDER)대로."""
+    by = {r["i"]: r for r in all_rows()}
+    return [by[i] for i in ORDER]
 
 
 def gen():
@@ -284,7 +301,8 @@ def subs_of(txt):
 
 def spec():
     R_ = rows()
-    vf = {r["k"]: f"voice_{TAG}_{i:02d}_{r['k']}.mp3" for i, r in enumerate(R_, 1)}
+    vf = {r["k"]: f"voice_{TAG}_{r['i']:02d}_{r['k']}.mp3" for r in R_}
+    vf["a150"] = "voice_lf03_01_a150.mp3"   # 12/1 새 줄 따로 녹음(요청 1줄이라 순번 01)
     vf.update({"m_x1": "../lp3/voice_lp3_07_m_x1.mp3", "e_x2": "../ep01x/voice_ep01x_01_e_x2.mp3", "o1": "../lf01/voice_lf01_105_o1.mp3", "o2": "../lf01/voice_lf01_106_o2.mp3"})
     subs = {r["k"]: subs_of(r["text"]) for r in R_}
     subs["o1"] = ["좋아요와 구독은, 영상 제작에 큰 힘이 됩니다."]; subs["o2"] = ["감사합니다."]
