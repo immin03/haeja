@@ -4641,6 +4641,8 @@ function viewDividend(){
   const held = new Set(S.holdings.map(h => normKey(h.ticker)));
   return `
   <h2>배당</h2>
+  <a class="dv-land" href="/dividend?from=app-dividend" onclick="try{store.track('view','dv-land-card')}catch(_){}">
+    <span><b>S등급 배당주 한눈에 비교</b><small>한국·일본·중국·미국 681개 회사 중 기준 5개를 모두 통과한 회사</small></span><span class="dv-go">→</span></a>
   <p class="small muted" style="margin:-4px 0 10px">배당 적합: 수익률 3% 이상(미국 2.5%), 배당성향 20~70%, 5년 이상 삭감 없음, 잉여현금흐름으로 감당. 수익률은 현재가 기준으로 다시 계산합니다.</p>
   <div class="chips" role="group">${['배당 적합','보통','배당 부적합','무배당','전체'].map(k => `<button class="chip" data-act="dv-v" data-v="${k}" aria-current="${vf===k}"><b>${k}</b><small>${k==='전체' ? Object.values(counts).reduce((a,b)=>a+b,0) : (counts[k]||0)}개</small></button>`).join('')}</div>
   <div class="chips" role="group" style="margin-top:8px">${[['ALL','전체'],['KR','한국'],['US','미국'],['JP','일본'],['CN','중국'],['HK','홍콩']].map(([k,l]) => `<button class="chip" data-act="dv-mkt" data-v="${k}" aria-current="${mk===k}"><b>${l}</b></button>`).join('')}</div>
@@ -8650,6 +8652,7 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .gz-lamps span i{display:block;width:11px;height:11px;border-radius:6px;background:#4a4a4a;margin:0 auto 7px}
 .gz-lamps span.on{border-color:#FF4D6D;background:#2a1418;color:#fff}.gz-lamps span.on i{background:#FF4D6D;box-shadow:0 0 8px rgba(255,77,109,.8)}
 .gz-meta{font-size:13px;color:#8a8a8a;margin-top:12px;line-height:1.5}.gz-share{margin-top:14px;background:transparent;border:1px solid #5a5a5a;color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer}.gz-share:active{background:#2a2a2a}.gz-meta b{color:#fff}
+.dv-land{display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:14px 16px;border-radius:14px;background:#141414;color:#fff;text-decoration:none;border-left:5px solid #FF4D6D;word-break:keep-all}.dv-land span:first-child{flex:1;display:flex;flex-direction:column;gap:3px}.dv-land b{font-size:16px}.dv-land small{font-size:13px;color:#bdbdbd;line-height:1.4}.dv-go{font-size:20px;font-weight:800;color:#FF4D6D}
 .gz-pu{display:flex;align-items:center;gap:10px;margin-top:12px;border:1px solid rgba(128,128,128,.35);border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.45;word-break:keep-all}.gz-pu span{flex:1}.gz-pu .btn{font-size:14px;padding:6px 14px;white-space:nowrap}.gz-pu-x{background:none;border:0;color:inherit;opacity:.55;font-size:20px;line-height:1;padding:4px 6px;cursor:pointer}
 .gz-al{display:flex;align-items:center;gap:12px;justify-content:space-between;margin-top:12px;border:1.5px solid #FF4D6D;border-radius:16px;padding:14px 16px;background:rgba(255,77,109,.06)}
 .gz-al b{display:block;font-size:15.5px;color:var(--ink)}.gz-al span{display:block;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.5}
