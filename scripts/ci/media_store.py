@@ -17,6 +17,7 @@ import json, os, subprocess, sys, urllib.request
 FN = "https://msjbrwyzkiueqnzjeicm.supabase.co/functions/v1/media-put"
 SITE = "https://www.valuenote.co.kr/"
 PUB = "https://msjbrwyzkiueqnzjeicm.supabase.co/storage/v1/object/public/media/"
+CTYPE = {"mp4": "video/mp4", "mp3": "audio/mpeg", "webm": "video/webm", "m4a": "audio/mp4", "wav": "audio/wav", "mov": "video/quicktime"}   # 2026-12-01: 클립 창고(mp3·webm 포함)도 올린다
 
 
 def _fn(op, body, timeout=30):
@@ -32,7 +33,7 @@ def put(path):
     url = _fn("sign", {"path": path})["url"]
     with open(path, "rb") as f:
         req = urllib.request.Request(url, data=f, method="PUT",
-                                     headers={"Content-Type": "video/mp4", "Content-Length": str(size), "x-upsert": "true"})
+                                     headers={"Content-Type": CTYPE.get(path.rsplit(".", 1)[-1].lower(), "video/mp4"), "Content-Length": str(size), "x-upsert": "true"})
         urllib.request.urlopen(req, timeout=900).read()
     return size
 

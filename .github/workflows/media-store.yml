@@ -12,7 +12,7 @@ concurrency: media-store
 jobs:
   put:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
         with:
@@ -24,7 +24,8 @@ jobs:
         env:
           PATHS: ${{ github.event.inputs.paths }}
         run: |
-          for p in $PATHS; do git sparse-checkout add "/$p"; done
+          # 2026-12-01: 수백 개를 한 번에 올릴 때 파일마다 sparse-checkout add 를 부르면 너무 느려 한 번에 넣는다
+          printf '/%s\n' $PATHS | git sparse-checkout add --stdin
           ls -la $PATHS
       - name: Storage 로 올리기
         env:
