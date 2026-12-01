@@ -1,0 +1,34 @@
+{
+ "id": "il_L261202k_hourglass",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic conceptual photograph, photorealistic, dramatic low-key studio lighting, deep charcoal black background with one crimson-pink rim light and soft silver highlights, shallow depth of field, film grain, rich detail, striking symbolic composition. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A large hourglass on a dark desk with nearly all the sand already fallen, the last thin stream of sand glowing crimson, city night lights blurred behind.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233e7-ceb5-7e1c-8f33-9752aeac2fac",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-ceb5-7e1c-8f33-9752aeac2fac/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-ceb5-7e1c-8f33-9752aeac2fac/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233e7-ceb5-7e1c-8f33-9752aeac2fac",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-ceb5-7e1c-8f33-9752aeac2fac/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-ceb5-7e1c-8f33-9752aeac2fac/cancel",
+  "expires_at": "2026-12-08T23:19:32.526467+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233e7-ceb5-7e1c-8f33-9752aeac2fac/e61fd3a9-f892-4e7c-9dce-aeacf159ecfa.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261202k_hourglass.png"
+}

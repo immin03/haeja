@@ -1,0 +1,34 @@
+{
+ "id": "il_L261202k_mirage",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic conceptual photograph, photorealistic, dramatic low-key studio lighting, deep charcoal black background with one crimson-pink rim light and soft silver highlights, shallow depth of field, film grain, rich detail, striking symbolic composition. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A straight empty desert highway leading to a shimmering mirage of a glass city skyline floating above the horizon in heat haze, the mirage clearly unreal and wavering.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233e7-4468-7095-b88a-d06def9dd88e",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-4468-7095-b88a-d06def9dd88e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-4468-7095-b88a-d06def9dd88e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233e7-4468-7095-b88a-d06def9dd88e",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-4468-7095-b88a-d06def9dd88e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-4468-7095-b88a-d06def9dd88e/cancel",
+  "expires_at": "2026-12-08T23:18:57.737607+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233e7-4468-7095-b88a-d06def9dd88e/b9fd71af-ecea-4ccc-8c96-b4389670f5a9.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261202k_mirage.png"
+}

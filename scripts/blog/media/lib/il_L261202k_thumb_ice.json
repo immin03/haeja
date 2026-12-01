@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202k_thumb_ice",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "High-key bright editorial product photograph, photorealistic, clean bright light-gray studio background, crisp daylight, vivid color, sharp detail. Absolutely no text, no letters, no numbers, no logos, no watermark, no people. Composition: keep the left 40 percent of the frame empty bright background; subject in the right 60 percent. Scene: a shiny bronze bull figurine standing on bright white thin ice that is cracking in a dramatic spiderweb pattern beneath it, vivid red light glowing up through the cracks.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233e7-e93c-79c6-bc2c-ade96a5df4bd",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-e93c-79c6-bc2c-ade96a5df4bd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-e93c-79c6-bc2c-ade96a5df4bd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233e7-e93c-79c6-bc2c-ade96a5df4bd",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-e93c-79c6-bc2c-ade96a5df4bd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-e93c-79c6-bc2c-ade96a5df4bd/cancel",
+  "expires_at": "2026-12-08T23:20:27.290713+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233e7-e93c-79c6-bc2c-ade96a5df4bd/8baa1194-9616-4560-8f72-3b24977e7cd5.jpeg"
+   }
+  ]
+ },
+ "seconds": 63,
+ "file": "scripts/blog/media/lib/il_L261202k_thumb_ice.jpeg"
+}

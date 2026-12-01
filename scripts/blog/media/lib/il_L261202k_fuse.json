@@ -1,0 +1,34 @@
+{
+ "id": "il_L261202k_fuse",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic conceptual photograph, photorealistic, dramatic low-key studio lighting, deep charcoal black background with one crimson-pink rim light and soft silver highlights, shallow depth of field, film grain, rich detail, striking symbolic composition. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A blank desk flip calendar on a dark desk with a lit fuse cord burning toward it, bright sparks and a thin trail of smoke, macro shot.",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233e6-daef-7978-99b0-767a2441af44",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e6-daef-7978-99b0-767a2441af44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e6-daef-7978-99b0-767a2441af44/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233e6-daef-7978-99b0-767a2441af44",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e6-daef-7978-99b0-767a2441af44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e6-daef-7978-99b0-767a2441af44/cancel",
+  "expires_at": "2026-12-08T23:18:38.663635+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233e6-daef-7978-99b0-767a2441af44/c732f265-2579-4f90-8678-91b761ccdb7f.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/il_L261202k_fuse.png"
+}

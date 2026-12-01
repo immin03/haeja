@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202k_thumb_trap",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "High-key bright editorial product photograph, photorealistic, clean bright light-gray studio background, crisp daylight, vivid color, sharp detail. Absolutely no text, no letters, no numbers, no logos, no watermark, no people. Composition: keep the left 40 percent of the frame empty bright background; subject in the right 60 percent. Scene: a shiny bronze bull figurine walking confidently toward a large steel-and-wood mousetrap, the bait on the trap is a bright glowing green upward arrow, the trap bar raised and ready, dramatic but bright, slight red glow under the trap.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233e7-e795-73d8-9c1e-ac1e1ee7712c",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-e795-73d8-9c1e-ac1e1ee7712c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-e795-73d8-9c1e-ac1e1ee7712c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233e7-e795-73d8-9c1e-ac1e1ee7712c",
+  "status_url": "https://api.higgsfield.ai/requests/01a233e7-e795-73d8-9c1e-ac1e1ee7712c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233e7-e795-73d8-9c1e-ac1e1ee7712c/cancel",
+  "expires_at": "2026-12-08T23:20:16.305720+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233e7-e795-73d8-9c1e-ac1e1ee7712c/52e28b27-ea16-4a54-acbf-9a873dd98598.jpeg"
+   }
+  ]
+ },
+ "seconds": 56,
+ "file": "scripts/blog/media/lib/il_L261202k_thumb_trap.jpeg"
+}
