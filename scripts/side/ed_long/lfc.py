@@ -207,6 +207,12 @@ G = [
   "매일 밤, 황제처럼 생각하라."]),
 ]
 
+# 12/2 격자 점검: 현대 물건이 보인 4장(유리 램프·찻주전자·유리창과 철 난로·유약 머그) → 다시 만든다(lfct_)
+REDO = {2: "close-up of a weathered man's hand resting on a sealed papyrus letter on a rough wooden table beside a small terracotta clay oil lamp with an open flame, ancient Roman tent interior at night, only the hand visible",
+        18: "a simple ancient Roman house kitchen with a round loaf of bread on a rough wooden board, terracotta bowls and an amphora, rough stone walls, morning light from a small square opening without glass" + NOP,
+        27: "an empty ancient Roman stone room at evening with a low wooden stool beside a cold open hearth of rough stones, a small unglazed window opening without glass, soft dusk light" + NOP,
+        29: "two plain unglazed terracotta cups and a round loaf of bread on a rough wooden table set for a guest, ancient Roman stone room, small clay oil lamp glowing, evening" + NOP}
+
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
@@ -215,6 +221,7 @@ def rows():
     out = []; n = 0
     for g, (scene, emp, lines) in enumerate(G, 1):
         img = f"lfcm_{g:02d}" if emp else f"lfcs_{g:02d}"
+        if g in REDO: img, scene = f"lfct_{g:02d}", REDO[g]
         for t in lines:
             n += 1
             m = SRC_RE.search(t); src = m.group(1) if m else None
