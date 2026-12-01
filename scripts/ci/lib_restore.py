@@ -34,24 +34,42 @@ def wanted(texts, man):
     return sorted(out)
 
 
+PUB = "https://msjbrwyzkiueqnzjeicm.supabase.co/storage/v1/object/public/media/scripts/blog/media/lib/"
+
+
+def _curl(n, p):
+    """curl 로 받는다(빠름). 실패하면 False."""
+    import shutil, subprocess
+    if not shutil.which("curl"): return False
+    r = subprocess.run(["curl", "-sfL", "--retry", "3", "--max-time", "600", "-o", p + ".part", PUB + n])
+    if r.returncode == 0 and os.path.exists(p + ".part"):
+        os.replace(p + ".part", p); return True
+    if os.path.exists(p + ".part"): os.remove(p + ".part")
+    return False
+
+
 def fetch(names, man):
     import media_store
     bad = []
+    os.makedirs(LIB, exist_ok=True)
     for n in names:
         p = os.path.join(LIB, n)
         if os.path.exists(p) and os.path.getsize(p) == man.get(n, -1): continue
         rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
         cwd = os.getcwd(); os.chdir(ROOT)
-        try:
-            media_store.get(rel)
-        except Exception as e:
-            print("  받기 실패", n, e); bad.append(n)
-        finally:
-            os.chdir(cwd)
-        if n not in bad:
+        ok = False
+        for attempt in range(3):   # 받다가 끊기면(크기 다름) 지우고 다시
+            try:
+                if not _curl(n, p): media_store.get(rel)
+            except Exception as e:
+                print("  받기 실패", n, e, flush=True)
             got = os.path.getsize(p) if os.path.exists(p) else -1
-            if got != man.get(n, got): print("  크기 다름", n, got, man.get(n)); bad.append(n)
-            else: print("  받음", n, got)
+            if got == man.get(n, -2): ok = True; break
+            print("  크기 다름", n, got, man.get(n), "— 다시 받음" if attempt < 2 else "", flush=True)
+            if os.path.exists(p): os.remove(p)   # 잘린 파일이 남으면 관문이 '있음'으로 보고 렌더가 깨진다
+        os.chdir(cwd)
+        if ok: print("  받음", n, got, flush=True)
+        else: bad.append(n)
     return bad
 
 
@@ -61,7 +79,7 @@ def main(argv):
     if argv[:1] == ["--name"]: names = [n for n in argv[1:] if n in man]
     else: names = wanted([open(f, encoding="utf-8", errors="ignore").read() for f in argv if os.path.exists(f)], man)
     if not names: return 0
-    print(f"클립 창고에서 뺀 파일 {len(names)}개를 Storage 에서 받습니다")
+    print(f"클립 창고에서 뺀 파일 {len(names)}개를 Storage 에서 받습니다", flush=True)
     bad = fetch(names, man)
     if bad: print("✗ 받지 못한 파일:", " ".join(bad)); return 1
     return 0
