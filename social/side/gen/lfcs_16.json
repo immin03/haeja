@@ -1,0 +1,33 @@
+{
+ "id": "lfcs_16",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wide calm river flowing past a Roman stone bridge at sunset, leaves drifting on the water Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233eb-c4b3-7539-ae6e-8533952e016a",
+  "status_url": "https://api.higgsfield.ai/requests/01a233eb-c4b3-7539-ae6e-8533952e016a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233eb-c4b3-7539-ae6e-8533952e016a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233eb-c4b3-7539-ae6e-8533952e016a",
+  "status_url": "https://api.higgsfield.ai/requests/01a233eb-c4b3-7539-ae6e-8533952e016a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233eb-c4b3-7539-ae6e-8533952e016a/cancel",
+  "expires_at": "2026-12-08T23:23:46.754268+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233eb-c4b3-7539-ae6e-8533952e016a/c5999cb2-0890-4d56-9a87-a32c46ba469c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lfcs_16.png"
+}

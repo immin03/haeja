@@ -1,0 +1,33 @@
+{
+ "id": "lfcs_14",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a single olive tree standing on a quiet hillside under a wide clear sky, golden hour Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a233eb-a022-775c-8619-9bac73270c62",
+  "status_url": "https://api.higgsfield.ai/requests/01a233eb-a022-775c-8619-9bac73270c62/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233eb-a022-775c-8619-9bac73270c62/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a233eb-a022-775c-8619-9bac73270c62",
+  "status_url": "https://api.higgsfield.ai/requests/01a233eb-a022-775c-8619-9bac73270c62/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a233eb-a022-775c-8619-9bac73270c62/cancel",
+  "expires_at": "2026-12-08T23:23:38.187889+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a233eb-a022-775c-8619-9bac73270c62/9e87e624-fc46-4b1b-bfa1-30ea4449542d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lfcs_14.png"
+}
