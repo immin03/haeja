@@ -1,0 +1,33 @@
+{
+ "id": "lf3t_126",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a kind Roman mother in a simple wool tunic serving bread, olives and lentils in clay bowls to her young son at a rough wooden table in an ancient Roman house, terracotta jug and clay cups, stone walls, warm daylight, no glass, no modern objects. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. No text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23039-b6b6-767e-8597-799ac9440966",
+  "status_url": "https://api.higgsfield.ai/requests/01a23039-b6b6-767e-8597-799ac9440966/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23039-b6b6-767e-8597-799ac9440966/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23039-b6b6-767e-8597-799ac9440966",
+  "status_url": "https://api.higgsfield.ai/requests/01a23039-b6b6-767e-8597-799ac9440966/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23039-b6b6-767e-8597-799ac9440966/cancel",
+  "expires_at": "2026-12-08T06:10:26.661246+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23039-b6b6-767e-8597-799ac9440966/0a6785fc-11af-40ac-a47e-13d020b637b3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf3t_126.png"
+}
