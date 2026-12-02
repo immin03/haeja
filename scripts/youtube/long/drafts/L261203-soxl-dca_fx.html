@@ -157,12 +157,12 @@ K.choice=(p,t)=>{const L=p.opts||['손절한다','한 번에 물을 탄다','나
 const HL=(w,u,cls)=>{const e=Math.max(0,Math.min(1,u));   /* 2026-12-01 11:29 대표 "하이라이트 할 때 글자에는 하지 마, 밑줄만 긋고": 글자는 흰색 그대로, 핑크 밑줄만 왼쪽에서 그어진다 */
   return `<span style="position:relative;display:inline-block;padding:0 .04em" class="${cls||''}"><span style="position:relative;color:#fff">${w}</span><span style="position:absolute;left:0;bottom:-.1em;height:.085em;width:${(e*100).toFixed(1)}%;border-radius:.05em;background:#FF4D6D;box-shadow:0 0 18px rgba(255,77,109,${(.6*e).toFixed(2)})"></span></span>`};
 
-K.big=(p,t)=>{const vn=p.style=='vn';const a1=eo((t-.25)/.6),a2=eo((t-(p.d2||.9))/.6);const ul=eio(lin(t,(p.d2||.9)+.5,(p.d2||.9)+1.0));
+K.big=(p,t)=>{const vn=p.style=='vn';const D2=p.d2||.35;const a1=eo((t-.04)/.32),a2=eo((t-D2)/.34);const ul=eio(lin(t,D2+.3,D2+.7));   /* 2026-12-03 대표 '더 긴박하게': 말 시작과 거의 동시에 글자가 서도록 등장을 1초 → 0.4초로 */
   return (vn?BGV:env(t,p.id,'255,255,255',.055))+`<div class="abs" style="left:${640-170+Math.sin(t*.4)*30}px;top:150px;width:340px;height:340px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,77,109,.08),transparent);filter:blur(20px)"></div>
   <div class="abs" style="left:0;right:0;top:${p.top||210}px;text-align:center;transform:${vn?'none':cam(t,.7)}">
    ${p.pre?`<div style="display:inline-flex;align-items:center;gap:14px;font-size:30px;font-weight:600;color:rgba(255,255,255,.62);opacity:${a1};margin-bottom:14px"><i style="display:block;width:${36*a1}px;height:2px;background:rgba(255,255,255,.4)"></i>${p.pre}<i style="display:block;width:${36*a1}px;height:2px;background:rgba(255,255,255,.4)"></i></div>`:''}
    <div style="font-size:${p.s1||54}px;font-weight:${p.w1||500};letter-spacing:-.5px;color:rgba(255,255,255,${p.o1||.8});opacity:${a1};filter:blur(${(1-a1)*10}px);transform:translateY(${(1-a1)*16}px)">${p.l1}</div>
-   ${p.l2?`<div style="font-size:${p.s2||86}px;font-weight:800;letter-spacing:-2.5px;margin-top:16px;opacity:${t>=(p.d2||.9)?a2:0};filter:blur(${(1-a2)*12}px);transform:translateY(${(1-a2)*16}px);text-shadow:0 0 60px rgba(255,255,255,.18)">${p.l2.replace(/\[(.+?)\]/,(m,w)=>HL(w,ul,p.col))}</div>`:''}
+   ${p.l2?`<div style="font-size:${p.s2||86}px;font-weight:800;letter-spacing:-2.5px;margin-top:16px;opacity:${t>=D2?a2:0};filter:blur(${(1-a2)*12}px);transform:translateY(${(1-a2)*16}px);text-shadow:0 0 60px rgba(255,255,255,.18)">${p.l2.replace(/\[(.+?)\]/,(m,w)=>HL(w,ul,p.col))}</div>`:''}
    ${p.l3?`<div style="font-size:34px;font-weight:600;color:rgba(255,255,255,.7);margin-top:30px;opacity:${lin(t,2.2,2.8)}">${p.l3}</div>`:''}</div>`};
 /* 가려진 날짜 */
 K.redact=(p,t)=>{const real=['2','0','2','2','.','1','0','.','1','3'];const M=[2,3,5,6,8,9];let s='';const rv=p.mode=='reveal';
