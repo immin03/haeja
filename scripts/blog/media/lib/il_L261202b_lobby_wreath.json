@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_lobby_wreath",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: The plain lobby of a mid-century office tower with a single white floral wreath on a stand, a security guard seen from behind.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2356a-9587-7db1-9ff9-e6e13af15b00",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356a-9587-7db1-9ff9-e6e13af15b00/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356a-9587-7db1-9ff9-e6e13af15b00/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2356a-9587-7db1-9ff9-e6e13af15b00",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356a-9587-7db1-9ff9-e6e13af15b00/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356a-9587-7db1-9ff9-e6e13af15b00/cancel",
+  "expires_at": "2026-12-09T06:22:17.344566+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2356a-9587-7db1-9ff9-e6e13af15b00/6e777fec-84e8-4c96-9be7-f7393ef3972b.png"
+   }
+  ]
+ },
+ "seconds": 32,
+ "file": "scripts/blog/media/lib/il_L261202b_lobby_wreath.png"
+}

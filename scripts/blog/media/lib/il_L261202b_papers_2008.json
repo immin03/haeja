@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_papers_2008",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: October 2008, a row of newspapers on a newsstand (front pages blurred and unreadable), worried passersby seen from behind.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2356f-2335-7e3d-95f2-d196fe6d4d4d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356f-2335-7e3d-95f2-d196fe6d4d4d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356f-2335-7e3d-95f2-d196fe6d4d4d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2356f-2335-7e3d-95f2-d196fe6d4d4d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356f-2335-7e3d-95f2-d196fe6d4d4d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356f-2335-7e3d-95f2-d196fe6d4d4d/cancel",
+  "expires_at": "2026-12-09T06:26:53.339986+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2356f-2335-7e3d-95f2-d196fe6d4d4d/85cd7570-8004-471a-aa5b-77b8fd868f09.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261202b_papers_2008.png"
+}

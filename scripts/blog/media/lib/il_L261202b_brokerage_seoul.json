@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_brokerage_seoul",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: 2004, a South Korean brokerage branch with electronic quote boards (blurred) and elderly investors seen from behind on benches.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2356d-84b6-70e8-ba22-4602486b79c4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356d-84b6-70e8-ba22-4602486b79c4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356d-84b6-70e8-ba22-4602486b79c4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2356d-84b6-70e8-ba22-4602486b79c4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356d-84b6-70e8-ba22-4602486b79c4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356d-84b6-70e8-ba22-4602486b79c4/cancel",
+  "expires_at": "2026-12-09T06:25:07.113609+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2356d-84b6-70e8-ba22-4602486b79c4/13c80cd7-8ffb-4c86-bed8-de3562cc0dc3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261202b_brokerage_seoul.png"
+}

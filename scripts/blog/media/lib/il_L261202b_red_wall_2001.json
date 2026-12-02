@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_red_wall_2001",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: 2001, a man seen from behind looking up at a giant outdoor wall of stock screens (blurred) at dusk.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2356d-5bdd-7834-9c17-95ede2495ab3",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356d-5bdd-7834-9c17-95ede2495ab3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356d-5bdd-7834-9c17-95ede2495ab3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2356d-5bdd-7834-9c17-95ede2495ab3",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356d-5bdd-7834-9c17-95ede2495ab3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356d-5bdd-7834-9c17-95ede2495ab3/cancel",
+  "expires_at": "2026-12-09T06:24:56.840650+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2356d-5bdd-7834-9c17-95ede2495ab3/8eb10c2b-fc75-43a7-a9f9-f7371b415530.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261202b_red_wall_2001.png"
+}

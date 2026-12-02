@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_graduation",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: 1950, university graduates in caps and gowns seen from behind walking across a lawn.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2356b-73e5-7fe8-b035-923bf40a2742",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356b-73e5-7fe8-b035-923bf40a2742/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356b-73e5-7fe8-b035-923bf40a2742/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2356b-73e5-7fe8-b035-923bf40a2742",
+  "status_url": "https://api.higgsfield.ai/requests/01a2356b-73e5-7fe8-b035-923bf40a2742/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2356b-73e5-7fe8-b035-923bf40a2742/cancel",
+  "expires_at": "2026-12-09T06:23:03.993694+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2356b-73e5-7fe8-b035-923bf40a2742/9fbd2730-be2c-4f98-a744-09ff355b2f22.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/il_L261202b_graduation.png"
+}
