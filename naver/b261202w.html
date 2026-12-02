@@ -1,0 +1,170 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · CU 도시락은 불티나게 팔리는데 회사 매출은 왜 2%만 늘었을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">CU 도시락은 불티나게 팔리는데 회사 매출은 왜 2%만 늘었을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261202w/01.jpg" alt="CU 간판을 단 서울의 한 편의점 앞" width="720"></p>
+<p><br></p>
+<p><b><span style="color:#000000">요약</span></b></p><p><span style="color:#000000">· 점심값이 오르면서 올해 CU 도시락 매출은 두 자릿수로 늘었습니다. 그런데 CU를 운영하는 BGF리테일의 3분기 매출은 2.1% 느는 데 그쳤어요. 도시락이 이렇게 팔리는데 회사 매출은 왜 천천히 늘까요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">1992년 서울의 한 세븐일레븐 직원은 찾아오는 사람마다 같은 설명을 해야 했습니다. 이 비닐은 순서대로 당겨야 밥과 김이 만난다고요. 새로 들여온 일본식 주먹밥, 삼각김밥 이야기입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">값은 900원이었습니다. 그때 짜장면 한 그릇이 1,000원이었으니 주먹밥 하나가 짜장면값과 맞먹었죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 비싼 주먹밥은 몇 해 뒤 외환위기를 만나 국민 간식이 됩니다. 그리고 한 세대가 지난 지금, 점심값에 지친 직장인들이 다시 편의점 냉장고 앞에 서요. 이번에 손에 드는 건 도시락입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">비닐 한 장이 주먹밥을 팔리게 했다</span></b></span></p>
+
+<p><span style="color:#000000">편의점 주먹밥은 일본에서 먼저 시작됐습니다. 1974년 도쿄에 문을 연 일본 첫 세븐일레븐은 첫 매장부터 주먹밥을 팔았어요. 집에서 싸 오는 음식이라 처음엔 하루에 두세 개밖에 안 팔렸다고 합니다. 회사 안에서도 편의점에서는 안 팔릴 거라는 걱정이 많았어요. 그래도 세븐일레븐은 사람들이 바빠질수록 밖에서 사 먹을 일이 생긴다고 보고 밀고 나갔습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">답은 포장에서 나왔습니다. 1978년 세븐일레븐은 밥과 김 사이에 필름을 끼워 먹기 직전에 김을 감게 했어요. 김이 눅눅해지지 않자 사람들이 사기 시작했습니다. 지금 세븐일레븐 일본은 주먹밥을 한 해 약 21억 개 팝니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">한국 삼각김밥을 띄운 건 외환위기였다</span></b></span></p>
+
+<p><span style="color:#000000">한국 첫 편의점은 1989년 서울 방이동에 문을 연 세븐일레븐 올림픽점입니다. 삼각김밥이 날개를 단 건 1998년 외환위기 뒤였어요. 회사가 문을 닫고 월급이 깎이던 때, 싸게 한 끼를 해결할 주먹밥을 찾는 사람이 늘었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">700원짜리 참치마요네즈 삼각김밥이 나온 뒤 2002년에는 한 해 1억 개 넘게 팔렸습니다. 우리나라 사람 한 명이 한 해 두 개씩은 먹은 숫자예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">도시락은 한참 늦게 자리를 잡았습니다. 2010년 GS25가 배우 김혜자 씨 이름을 단 도시락을 내놓으면서 분위기가 바뀌었어요. 값에 비해 반찬이 푸짐하다는 평이 돌면서 &#39;혜자롭다&#39;라는 말까지 생겼죠. 배우 이름이 &#39;가성비 좋다&#39;는 뜻의 형용사가 된 드문 경우입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">점심값이 만 원에 다가서자 도시락이 다시 팔린다</span></b></span></p>
+
+<p><span style="color:#000000">식당 밥값은 재료값과 인건비, 임대료가 한꺼번에 오르면 좀처럼 내려오지 않습니다. 한국소비자원 집계로 올해 2월 서울 칼국수 한 그릇 평균값은 9,923원이었어요. 만 원에 거의 닿았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">직장인들은 메뉴 대신 장소를 바꿨습니다. 올해 들어 편의점마다 도시락 매출이 두 자릿수로 늘었어요. 업계는 이 흐름을 런치플레이션이라고 부릅니다. 점심(런치)과 물가 상승(인플레이션)을 붙인 말이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">오늘 아침 한국경제 기사를 보면 세븐일레븐은 반찬 열네 가지를 담은 대용량 도시락을 내놓았습니다. 담당 팀장은 런치플레이션이 길어지고 있다고 말했어요. 삼각김밥이 외환위기 때 떴듯이, 도시락은 점심값이 만 원 가까이 오른 해에 다시 뜨고 있습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">CU 도시락은 11% 늘었는데 회사 매출은 2% 늘었다</span></b></span></p>
+
+<p><span style="color:#000000">도시락을 사러 들어가는 곳 가운데 하나가 CU입니다. 일본 훼미리마트의 이름을 빌려 쓰다가 2012년 계약이 끝나자 CU로 이름을 바꿨고, 운영 회사는 BGF리테일이 됐어요. 그때 업계에서는 간판만 바꿨다는 말도 나왔습니다. 지금은 GS25를 운영하는 GS리테일과 편의점 업계 선두를 다툽니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">올해 상반기 CU 도시락 매출은 한 해 전보다 11.3% 늘었습니다. 그런데 같은 해 9월까지 BGF리테일 매출은 4.3% 늘었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">3분기만 떼어 보면 2.1%로 더 느려집니다. 도시락이 느는 속도와 비교하면 한참 뒤처지죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">저는 이 간격을 세 가지로 설명해 보려 합니다. 하나는 편의점 숫자, 하나는 도시락이 매장에서 차지하는 자리, 나머지 하나는 도시락이라는 물건의 성격입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">편의점이 처음으로 줄었다</span></b></span></p>
+
+<p><span style="color:#000000">첫째는 점포 수입니다. 산업통상자원부 집계로 지난해 말 주요 편의점 네 곳의 점포 수는 5만 3천여 개였어요. 이 업종이 한국에 생긴 뒤 처음으로 한 해 전보다 줄었습니다.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261202w/02.png" alt="편의점 4사 점포 수 추이" width="720"></p><p><span style="color:#555555;font-size:14px">편의점 4사 점포 수 추이</span></p>
+<p><br></p>
+<p><span style="color:#000000">점포 수가 줄면 남은 매장에서 도시락이 아무리 잘 팔려도 회사 전체 매출은 크게 늘기 어렵습니다. 문을 닫는 매장이 생길 때마다 그 매장 매출이 통째로 빠지니까요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">둘째는 도시락이 매장의 여러 선반 가운데 하나라는 점입니다. 도시락이 두 자릿수로 늘었는데 전체가 2%대에 머물렀다면, 도시락이 차지하는 몫이 생각보다 작거나 다른 선반의 물건이 덜 팔렸다는 이야기가 됩니다. 도시락 증가세도 느려지고 있습니다. CU 도시락 매출 증가율은 2024년 24%에서 올해 상반기 그 절반쯤으로 내려왔어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그나마 매출을 받친 건 외국인 관광객이었습니다. 3분기 CU의 외국인 매출은 한 해 전보다 크게 뛰었어요. CU 매장 매출이 늘어난 금액 가운데 3분의 1 넘게는 외국인이 쓴 돈이었습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">버린 도시락 값은 누가 낼까</span></b></span></p>
+
+<p><span style="color:#000000">셋째는 도시락이라는 물건 자체입니다. 도시락에는 과자나 음료에 없는 비용이 붙어요. 폐기입니다. 유통기한이 짧은 도시락은 제때 못 팔면 버려야 하고, 그 값은 기본적으로 물건을 주문한 점주가 냅니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">도시락 열 개 중 하나를 버리면 남은 아홉 개가 버린 한 개 값까지 벌어야 합니다. 그래서 본사들은 폐기 지원금을 줘요. 세븐일레븐은 버린 도시락 값의 최대 절반을 본사가 냅니다. CU는 신상품 지원과 폐기 지원을 합쳐 조건을 다 채운 점포에 한 달 70만 원 가까이를 줘요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">본사가 왜 버린 도시락 값을 나눠 낼까요. 제가 보기에 답은 냉장고에 있습니다. 점주가 버릴 걱정에 적게 주문하면 냉장고가 비고, 점심을 사러 온 사람은 다른 편의점으로 갑니다. 도시락을 많이 팔수록 이런 비용도 함께 따라붙어요. 도시락 한 개에서 점주와 본사가 각각 얼마를 남기는지는 어느 회사도 밝히지 않습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">매출보다 이익이 빨리 느는지 보자</span></b></span></p>
+
+<p><span style="color:#000000">편의점 회사를 볼 때 저는 이 질문 하나를 써 보려 합니다. 도시락을 사는 사람이 늘어난 만큼 회사에 남는 돈도 늘었나. 도시락이 사람을 불러와도 그 사람이 음료와 과자까지 집어 가야 회사 몫이 함께 커집니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다행히 BGF리테일의 3분기 영업이익은 3.2% 늘어 매출보다 조금 빨리 늘었습니다. 물건 하나 팔 때 남는 돈이 아주 조금 커진 거죠. 다음 실적에서는 이 두 숫자의 간격이 벌어지는지, 그리고 점포 수가 또 줄었는지 두 가지를 보면 됩니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">1992년 삼각김밥을 처음 산 사람은 비닐 뜯는 법부터 배워야 했습니다. 지금은 누구나 띠를 당겨 김을 감을 줄 알죠. 그사이 편의점 밥은 사람들이 지갑을 닫아야 했던 해마다 한 단계씩 컸어요. 이번에도 도시락은 잘 팔립니다. 남은 질문은 그 도시락이 편의점 회사의 지갑까지 두껍게 해 줄 수 있느냐예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">회사마다 매출과 이익이 어떻게 움직였는지 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/?utm_source=naver&amp;utm_campaign=b261202w">회사 숫자 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#CU #편의점도시락 #BGF리테일 #삼각김밥 #세븐일레븐 #GS25 #김혜자도시락 #런치플레이션 #편의점 #외환위기</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 한국 삼각김밥의 역사는 생글생글(한국경제)·뉴시스(2018년 5월), 일본 세븐일레븐 주먹밥은 워커플러스(2024년 2월)·프레지던트(2018년 10월)·nippon.com, CU의 출발과 이름 교체는 J-CAST·머니위크(2012년), 도시락 매출과 외식비는 세계일보(2026년 3월)·토요경제(2026년 7월)·한국경제(2026년 12월 2일), BGF리테일 실적은 뉴데일리·아시아경제(2026년 11월), 점포 수는 아시아경제·CEO스코어데일리(2026년)를 참고했습니다. 맨 위 사진은 위키미디어 공용(hyolee2, CC BY-SA 3.0)입니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261202w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261202w/01.jpg" download="valuenote-b261202w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261202w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261202w/02.png" download="valuenote-b261202w-2.png"><img src="https://www.valuenote.co.kr/naver/b261202w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-02 10:00</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-02 10:04</b> · 새 글 (v9)</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: CU 간판을 단 서울의 한 편의점 앞]\n\n요약\n· 점심값이 오르면서 올해 CU 도시락 매출은 두 자릿수로 늘었습니다. 그런데 CU를 운영하는 BGF리테일의 3분기 매출은 2.1% 느는 데 그쳤어요. 도시락이 이렇게 팔리는데 회사 매출은 왜 천천히 늘까요.\n\n1992년 서울의 한 세븐일레븐 직원은 찾아오는 사람마다 같은 설명을 해야 했습니다. 이 비닐은 순서대로 당겨야 밥과 김이 만난다고요. 새로 들여온 일본식 주먹밥, 삼각김밥 이야기입니다.\n\n값은 900원이었습니다. 그때 짜장면 한 그릇이 1,000원이었으니 주먹밥 하나가 짜장면값과 맞먹었죠.\n\n이 비싼 주먹밥은 몇 해 뒤 외환위기를 만나 국민 간식이 됩니다. 그리고 한 세대가 지난 지금, 점심값에 지친 직장인들이 다시 편의점 냉장고 앞에 서요. 이번에 손에 드는 건 도시락입니다.\n\n■ 비닐 한 장이 주먹밥을 팔리게 했다\n\n편의점 주먹밥은 일본에서 먼저 시작됐습니다. 1974년 도쿄에 문을 연 일본 첫 세븐일레븐은 첫 매장부터 주먹밥을 팔았어요. 집에서 싸 오는 음식이라 처음엔 하루에 두세 개밖에 안 팔렸다고 합니다. 회사 안에서도 편의점에서는 안 팔릴 거라는 걱정이 많았어요. 그래도 세븐일레븐은 사람들이 바빠질수록 밖에서 사 먹을 일이 생긴다고 보고 밀고 나갔습니다.\n\n답은 포장에서 나왔습니다. 1978년 세븐일레븐은 밥과 김 사이에 필름을 끼워 먹기 직전에 김을 감게 했어요. 김이 눅눅해지지 않자 사람들이 사기 시작했습니다. 지금 세븐일레븐 일본은 주먹밥을 한 해 약 21억 개 팝니다.\n\n■ 한국 삼각김밥을 띄운 건 외환위기였다\n\n한국 첫 편의점은 1989년 서울 방이동에 문을 연 세븐일레븐 올림픽점입니다. 삼각김밥이 날개를 단 건 1998년 외환위기 뒤였어요. 회사가 문을 닫고 월급이 깎이던 때, 싸게 한 끼를 해결할 주먹밥을 찾는 사람이 늘었습니다.\n\n700원짜리 참치마요네즈 삼각김밥이 나온 뒤 2002년에는 한 해 1억 개 넘게 팔렸습니다. 우리나라 사람 한 명이 한 해 두 개씩은 먹은 숫자예요.\n\n도시락은 한참 늦게 자리를 잡았습니다. 2010년 GS25가 배우 김혜자 씨 이름을 단 도시락을 내놓으면서 분위기가 바뀌었어요. 값에 비해 반찬이 푸짐하다는 평이 돌면서 '혜자롭다'라는 말까지 생겼죠. 배우 이름이 '가성비 좋다'는 뜻의 형용사가 된 드문 경우입니다.\n\n■ 점심값이 만 원에 다가서자 도시락이 다시 팔린다\n\n식당 밥값은 재료값과 인건비, 임대료가 한꺼번에 오르면 좀처럼 내려오지 않습니다. 한국소비자원 집계로 올해 2월 서울 칼국수 한 그릇 평균값은 9,923원이었어요. 만 원에 거의 닿았습니다.\n\n직장인들은 메뉴 대신 장소를 바꿨습니다. 올해 들어 편의점마다 도시락 매출이 두 자릿수로 늘었어요. 업계는 이 흐름을 런치플레이션이라고 부릅니다. 점심(런치)과 물가 상승(인플레이션)을 붙인 말이에요.\n\n오늘 아침 한국경제 기사를 보면 세븐일레븐은 반찬 열네 가지를 담은 대용량 도시락을 내놓았습니다. 담당 팀장은 런치플레이션이 길어지고 있다고 말했어요. 삼각김밥이 외환위기 때 떴듯이, 도시락은 점심값이 만 원 가까이 오른 해에 다시 뜨고 있습니다.\n\n■ CU 도시락은 11% 늘었는데 회사 매출은 2% 늘었다\n\n도시락을 사러 들어가는 곳 가운데 하나가 CU입니다. 일본 훼미리마트의 이름을 빌려 쓰다가 2012년 계약이 끝나자 CU로 이름을 바꿨고, 운영 회사는 BGF리테일이 됐어요. 그때 업계에서는 간판만 바꿨다는 말도 나왔습니다. 지금은 GS25를 운영하는 GS리테일과 편의점 업계 선두를 다툽니다.\n\n올해 상반기 CU 도시락 매출은 한 해 전보다 11.3% 늘었습니다. 그런데 같은 해 9월까지 BGF리테일 매출은 4.3% 늘었어요.\n\n3분기만 떼어 보면 2.1%로 더 느려집니다. 도시락이 느는 속도와 비교하면 한참 뒤처지죠.\n\n저는 이 간격을 세 가지로 설명해 보려 합니다. 하나는 편의점 숫자, 하나는 도시락이 매장에서 차지하는 자리, 나머지 하나는 도시락이라는 물건의 성격입니다.\n\n■ 편의점이 처음으로 줄었다\n\n첫째는 점포 수입니다. 산업통상자원부 집계로 지난해 말 주요 편의점 네 곳의 점포 수는 5만 3천여 개였어요. 이 업종이 한국에 생긴 뒤 처음으로 한 해 전보다 줄었습니다.\n\n[사진: 편의점 4사 점포 수 추이]\n\n점포 수가 줄면 남은 매장에서 도시락이 아무리 잘 팔려도 회사 전체 매출은 크게 늘기 어렵습니다. 문을 닫는 매장이 생길 때마다 그 매장 매출이 통째로 빠지니까요.\n\n둘째는 도시락이 매장의 여러 선반 가운데 하나라는 점입니다. 도시락이 두 자릿수로 늘었는데 전체가 2%대에 머물렀다면, 도시락이 차지하는 몫이 생각보다 작거나 다른 선반의 물건이 덜 팔렸다는 이야기가 됩니다. 도시락 증가세도 느려지고 있습니다. CU 도시락 매출 증가율은 2024년 24%에서 올해 상반기 그 절반쯤으로 내려왔어요.\n\n그나마 매출을 받친 건 외국인 관광객이었습니다. 3분기 CU의 외국인 매출은 한 해 전보다 크게 뛰었어요. CU 매장 매출이 늘어난 금액 가운데 3분의 1 넘게는 외국인이 쓴 돈이었습니다.\n\n■ 버린 도시락 값은 누가 낼까\n\n셋째는 도시락이라는 물건 자체입니다. 도시락에는 과자나 음료에 없는 비용이 붙어요. 폐기입니다. 유통기한이 짧은 도시락은 제때 못 팔면 버려야 하고, 그 값은 기본적으로 물건을 주문한 점주가 냅니다.\n\n도시락 열 개 중 하나를 버리면 남은 아홉 개가 버린 한 개 값까지 벌어야 합니다. 그래서 본사들은 폐기 지원금을 줘요. 세븐일레븐은 버린 도시락 값의 최대 절반을 본사가 냅니다. CU는 신상품 지원과 폐기 지원을 합쳐 조건을 다 채운 점포에 한 달 70만 원 가까이를 줘요.\n\n본사가 왜 버린 도시락 값을 나눠 낼까요. 제가 보기에 답은 냉장고에 있습니다. 점주가 버릴 걱정에 적게 주문하면 냉장고가 비고, 점심을 사러 온 사람은 다른 편의점으로 갑니다. 도시락을 많이 팔수록 이런 비용도 함께 따라붙어요. 도시락 한 개에서 점주와 본사가 각각 얼마를 남기는지는 어느 회사도 밝히지 않습니다.\n\n■ 매출보다 이익이 빨리 느는지 보자\n\n편의점 회사를 볼 때 저는 이 질문 하나를 써 보려 합니다. 도시락을 사는 사람이 늘어난 만큼 회사에 남는 돈도 늘었나. 도시락이 사람을 불러와도 그 사람이 음료와 과자까지 집어 가야 회사 몫이 함께 커집니다.\n\n다행히 BGF리테일의 3분기 영업이익은 3.2% 늘어 매출보다 조금 빨리 늘었습니다. 물건 하나 팔 때 남는 돈이 아주 조금 커진 거죠. 다음 실적에서는 이 두 숫자의 간격이 벌어지는지, 그리고 점포 수가 또 줄었는지 두 가지를 보면 됩니다.\n\n1992년 삼각김밥을 처음 산 사람은 비닐 뜯는 법부터 배워야 했습니다. 지금은 누구나 띠를 당겨 김을 감을 줄 알죠. 그사이 편의점 밥은 사람들이 지갑을 닫아야 했던 해마다 한 단계씩 컸어요. 이번에도 도시락은 잘 팔립니다. 남은 질문은 그 도시락이 편의점 회사의 지갑까지 두껍게 해 줄 수 있느냐예요.\n\n회사마다 매출과 이익이 어떻게 움직였는지 더 궁금한 분은 아래에 정리해 뒀어요.\n\n회사 숫자 더 보기 https://www.valuenote.co.kr/?utm_source=naver&utm_campaign=b261202w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 한국 삼각김밥의 역사는 생글생글(한국경제)·뉴시스(2018년 5월), 일본 세븐일레븐 주먹밥은 워커플러스(2024년 2월)·프레지던트(2018년 10월)·nippon.com, CU의 출발과 이름 교체는 J-CAST·머니위크(2012년), 도시락 매출과 외식비는 세계일보(2026년 3월)·토요경제(2026년 7월)·한국경제(2026년 12월 2일), BGF리테일 실적은 뉴데일리·아시아경제(2026년 11월), 점포 수는 아시아경제·CEO스코어데일리(2026년)를 참고했습니다. 맨 위 사진은 위키미디어 공용(hyolee2, CC BY-SA 3.0)입니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#CU #편의점도시락 #BGF리테일 #삼각김밥 #세븐일레븐 #GS25 #김혜자도시락 #런치플레이션 #편의점 #외환위기";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261202w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
