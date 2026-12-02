@@ -234,7 +234,7 @@ sc.append(S([I("capitol"), I("bond_floor"), I("hearing")],
     [ST("1991 · 워싱턴")], "미국 하원 에너지·상무위 소위 1991-09-04 · 포춘 1997-10-27", "[4장] [R3] 살로먼", v={"cut_by_line": True}))
 sc.append(SOT("y1991", "wb_1991_salomon.mp4", 30.0, 16.0, [],
     "워렌 버핏 (61세)", "살로먼 임시 회장 · 미국 하원 청문회 1991.9.4", "미국 하원 청문회 1991-09-04(C-SPAN)", "[4장] 원음④ 평판"))
-sc.append(S([V("wb_1991_salomon", 60, 6), V("wb_fl98_ltcm", 1, 6)],
+sc.append(S([V("wb_1991_salomon", 2, 6), V("wb_fl98_ltcm", 1, 6)],
     ["살로먼은 살아남았습니다. 그리고 이 말은 지금도 2년마다 버크셔 해서웨이의 모든 경영자에게 편지로 전달됩니다.",
      "1998년 플로리다 대학교. 한 학생이, 그해 파산 직전까지 간 유명 헤지펀드에 대해 묻습니다. 노벨상 수상자들이 큰 빚을 내 운용하던 펀드였습니다."],
     [], "버크셔 해서웨이 경영자 서한 · 플로리다 대학교 1998-10-15", "[4장] 플로리다 소개", v={"cut_by_line": True}))
@@ -265,11 +265,11 @@ sc.append(CH(S([I("library_hall"), I("signing"), C("buffett_gates_1")],
      "가진 버크셔 해서웨이 주식의 85%를, 다섯 개 재단에 해마다 나눠 주겠다는 약속이었습니다. 당시 가치로 약 370억 달러였습니다.",
      "그는 자녀들에게 무엇이든 할 수 있을 만큼은 주되, 아무것도 안 해도 될 만큼은 주지 않겠다고 말해 왔습니다."],
     [ST("2006 · 뉴욕")], "포춘 2006-06-25 · ABC 뉴스 2026-12-01", "[6장] 기부 약속", v={"cut_by_line": True}), "돈을 버는 것보다 어려운 일"))
-sc.append(S([V("wb_fl98_lottery", 1, 6)],
-    ["그는 자신의 성공이 실력만이 아니라고 여러 번 말했습니다. 그가 즐겨 쓴 표현은 '난소 복권'이었습니다."],
-    [], "플로리다 대학교 1998-10-15", "[6장] 난소 복권 소개"))
+sc.append(S([V("wb_fl98_enjoy", 24, 6)],
+    ["그는 자신의 성공이 실력만으로 된 것이 아니라고 여러 번 말했습니다. 태어난 나라와 타고난 재능부터가 운이었다는 겁니다."],
+    [], "플로리다 대학교 1998-10-15", "[6장] 운 소개"))
 sc.append(SOT("fl_lottery", "wb_fl98_lottery.mp4", 15.0, 18.0, [],
-    "워렌 버핏 (68세)", "플로리다 대학교 강연 1998.10.15", "플로리다 대학교 경영대학 강연 1998-10-15", "[6장] 원음⑥ 난소 복권"))
+    "워렌 버핏 (68세)", "플로리다 대학교 강연 1998.10.15", "플로리다 대학교 경영대학 강연 1998-10-15", "[6장] 원음⑥ 운"))
 sc.append(S([I("boxes_2008"), I("trader_2008"), I("doorstep_paper")],
     ["2008년 가을. 리먼 브라더스가 무너지고 전 세계 주가가 급락하던 때였습니다.",
      "10월 16일 아침, 뉴욕타임스에 그의 글이 실립니다. 제목은 '미국 주식을 사라. 나는 사고 있다'였습니다.",
@@ -297,7 +297,7 @@ sc.append(S([C("berkshiremtg_1"), C("buffett_meeting_1"), C("buffett_2")],
 # ───────── 7장 작별 ─────────
 sc.append(CH(S([I("two_chairs"), C("munger_2")],
     ["2023년 11월 28일, 찰리 멍거가 99세로 세상을 떠납니다. 100번째 생일을 34일 앞둔 날이었습니다.",
-     "이듬해 5월 주주총회. 64년 만에 처음으로 옆자리의 사람이 바뀐 채, 워렌 버핏이 입을 엽니다."],
+     "이듬해 5월 주주총회. 64년 만에 처음으로 찰리 멍거 없이 무대에 오른 워렌 버핏이, 주주들에게 이렇게 말합니다."],
     [ST("2023 · 오마하")], "버크셔 해서웨이 2023-11-28 발표", "[7장] 멍거 별세", v={"cut_by_line": True}), "작별"))
 sc.append(SOT("y2024", "wb_2024_munger_a.mp4", 20.0, 18.0, [],
     "워렌 버핏 (93세)", "버크셔 해서웨이 주주총회 2024.5.4", "버크셔 해서웨이 주주총회 2024-05-04(CNBC 중계)", "[7장] 원음⑦ 찰리 멍거"))
@@ -332,7 +332,7 @@ sc.append(S([V("wb_cnbc_dies", 20, 6), C("buffett_4"), C("berkshirehq_2")],
     [P("99%", "사회에 환원되는 재산의 비율", line=2, at=0.2)], SRC_DIE + " · WOWT 2026-12-01(블룸버그·포브스 추정 재산)", "[7장] [약속 회수②] 재산의 행방", v={"cut_by_line": True}))
 
 # ───────── 결말 그가 남긴 것 ─────────
-sc.append(CH(S([I("teacher"), V("wb_ga01_admire", 1, 6)],
+sc.append(CH(S([I("teacher"), V("wb_ga01_admire", 32, 6)],
     ["그가 남긴 것은 숫자만이 아닙니다.",
      "그가 학생들 앞에서 가장 자주 한 조언은, 어떤 주식을 사라는 말이 아니었습니다."],
     [], "조지아 대학교 테리 경영대학 2001-07-18", "[결말] 교사", v={"cut_by_line": True}), "그가 남긴 것"))
@@ -344,7 +344,7 @@ sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib":
                      "밸류노트는 워렌 버핏의 그 기준에서 영감을 받아 만든 서비스입니다.",
                      "밸류노트가 지향하는 가치투자에서 그는 아버지 같은 존재였습니다. 그래서 이 영상으로 감사의 인사를 전합니다."],
            "note": "[진행자②] 밸류노트와 워렌 버핏(대표 14:56)"})
-sc.append(S([V("wb_fl98_enjoy", 1, 6)],
+sc.append(S([V("wb_fl98_enjoy", 64, 6)],
     ["마지막으로, 그가 학생들에게 남긴 말을 하나 더 들어 보겠습니다."],
     [], "플로리다 대학교 1998-10-15", "[결말] 원음 소개"))
 sc.append(SOT("fl_enjoy", "wb_fl98_enjoy.mp4", 30.0, 16.0, [],
@@ -387,24 +387,24 @@ MAP = {
  "[4장] 1985 소개": [["tv_crew_1985", VV("wb_1985_rule", 4, 6)]],
  "[4장] [콜백]": [["diner_soda"], ["crash_1987", "board_1987", "bottling"], ["crates_market"], ["village_cooler", "C:cokehq_1", "C:cokehq_3"]],
  "[4장] [R3]": [["tower_night"], ["bond_floor", "treasury"], ["capitol", "hearing", "oath"]],
- "[4장] 플로리다 소개": [[VV("wb_1991_salomon", 48, 5), "memo"], ["lecture_1998", "equations", VV("wb_fl98_ltcm", 1, 5)]],
+ "[4장] 플로리다 소개": [[VV("wb_1991_salomon", 2, 5), "memo"], ["lecture_1998", "equations", VV("wb_fl98_ltcm", 1, 5)]],
  "[4장] 닷컴 버블": [["dotcom_party", "confetti_1999"], ["newsstand", "newspapers_dawn"], ["red_wall_2001", "dotcom_empty"], ["reading_chair"]],
  "[5장] 한국 주식": [["seoul_2004"], ["thick_manual", "yearbooks"], ["brokerage_seoul", "flour_mill"], ["steel_pour"]],
  "[5장] 대구 방문": [["jet_tarmac"], ["tool_factory", "workers_applaud"]],
  "[6장] 기부 약속": [["library_hall", "library_donor"], ["signing", "C:buffett_gates_1", "vaccine_village"], ["three_siblings", "door_corridor"]],
- "[6장] 난소 복권 소개": [["newborn_hand", VV("wb_fl98_lottery", 1, 5)]],
+ "[6장] 운 소개": [["newborn_hand", VV("wb_fl98_enjoy", 24, 5)]],
  "[6장] [R4]": [["press_2008", "boxes_2008"], ["trader_2008", "doorstep_paper"], ["papers_2008"], ["glass_meeting", "C:buffett_obama_1"]],
  "[6장] 철도": [["freight_train", "C:bnsf_train_1", "rail_yard"], ["phone_store", "C:applepark_1"], ["apple_hands", "C:applepark_2"]],
  "[6장] 검소한 일상": [["old_sedan"], ["drive_thru", "breakfast_bag", "five_cans"], ["C:kiewit_plaza_2"], ["desk_no_computer", "C:buffett_obama_3"]],
- "[6장] 주주총회": [["queue_arena"], ["mic_question", "candy_hands"], [VV("wb_ga01_admire", 40, 5)]],
- "[7장] 멍거 별세": [["white_flowers", "chair_jacket"], ["two_chairs", VV("wb_2024_munger_a", 2, 5)]],
+ "[6장] 주주총회": [["queue_arena"], ["mic_question", "candy_hands"], [VV("wb_ga01_admire", 44, 5)]],
+ "[7장] 멍거 별세": [["white_flowers", "chair_jacket"], ["two_chairs", VV("wb_2024_munger_b", 1, 5)]],
  "[7장] 2025 소개": [[VV("wb_2025_stepdown", 1, 6)]],
  "[7장] 기립 박수": [["crowd_gasp"], ["ovation"], ["empty_stage", "keys_handover"]],
  "[7장] 퇴임": [["last_day", "window_evening"], ["board_empty_head"], ["arena", "omaha_dusk"]],
  "[7장] [북엔드] 마지막 편지": [["hands"], ["gift_box", "village_school"], ["frame_desk", "three_chairs"], ["letter_end"], ["street_snow_night", "bench_snow"]],
  "[7장] [약속 회수②]": [[VV("wb_cnbc_dies", 20, 5)], ["vault", "binders"], ["three_pens", "siblings_table"], ["chair_window", "lectern"]],
- "[결말] 교사": [["teacher"], [VV("wb_ga01_admire", 1, 6)]],
- "[결말] 원음 소개": [[VV("wb_fl98_enjoy", 1, 6)]],
+ "[결말] 교사": [["teacher"], [VV("wb_ga01_admire", 32, 6)]],
+ "[결말] 원음 소개": [[VV("wb_fl98_enjoy", 64, 6)]],
  "[결말] [북엔드] 부고": [["sunrise_plains"], ["notebook_sunrise", "pen_letter"], ["C:buffett_2_wide", "path_snow"]],
 }
 def _tok(t):
