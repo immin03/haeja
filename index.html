@@ -6381,9 +6381,9 @@ function viewGuide(){
    - 데이터: semi-gauge · gold-gauge(지금) / semi-backtest · gold-backtest(과거) — 모두 읽기 전용 함수 */
 const GZ_FN = 'https://msjbrwyzkiueqnzjeicm.supabase.co/functions/v1/';
 const GZ_META = {
-  semi: { nm: '반도체', live: 'semi-gauge', bt: 'semi-backtest', idx: '필라델피아 반도체지수', sig: ['실적', '가격', '기간', '공포', '금리'],
+  semi: { nm: '반도체', live: 'semi-gauge', bt: 'semi-backtest', idx: '필라델피아 반도체지수', subj: '반도체지수가', sig: ['실적', '가격', '기간', '공포', '금리'],
     btFoot: '반도체지수 종가 기준 · 2011·2015·2018·2022 하락장(뱅크오브아메리카 보고서와 같은 4번) · 가격(예상 PER)은 과거 일별 자료가 없어 빈칸 · 금리는 과거를 "6개월 최고보다 0.5%p 이상 하락"으로 대신 계산' },
-  gold: { nm: '금', live: 'gold-gauge', bt: 'gold-backtest', idx: '금 선물(1온스)', sig: ['실질금리', '연준', '달러', '금 ETF', '공포'],
+  gold: { nm: '금', live: 'gold-gauge', bt: 'gold-backtest', idx: '금 선물(1온스)', subj: '금값이', sig: ['실질금리', '연준', '달러', '금 ETF', '공포'],
     btFoot: '금 선물 종가 · FRED · 달러지수 기준 · 금 ETF는 과거 일별 자료가 없어 빈칸' },
 };
 const gzKind = () => S.tab === 'gaugeGold' ? 'gold' : 'semi';
@@ -6454,11 +6454,26 @@ function gzDots(a){ return `<span class="gz-dots">${(a || []).map(x => `<i class
 function gzSum(eps, M){
   const f = eps.filter(e => e.first2); if(!eps.length) return '';
   const lo = eps.map(e => e.atLow.n), avg = a => a.reduce((x, y) => x + y, 0) / (a.length || 1);
-  const pre = eps.filter(e => (e.cnt || []).some(c => c[0] < e.low[0] && Date.parse(e.low[0]) - Date.parse(c[0]) > 30 * 864e5 && c[1] >= 2)).length;
-  return `<div class="gz-sum"><div><small>바닥이던 날 켜진 신호</small><b>${Math.min(...lo)}~${Math.max(...lo)}개</b></div>
-    <div><small>2개 이상 처음 켜진 때</small><b>${f.length ? '바닥 뒤 평균 ' + Math.round(avg(f.map(e => e.first2.days))) + '일' : '-'}</b></div>
+  /* 2026-12-02 대표: "2개 켜졌으니 저점"으로 읽혀 크게 들어갔다가 더 빠지면 곤란 → 바닥 한 달 넘게 전에 2개 이상 켜졌던 하락장을 숫자로 크게 보여 준다 */
+  const pre = eps.map(e => {
+    const cs = (e.cnt || []).filter(c => c[0] < e.low[0] && Date.parse(e.low[0]) - Date.parse(c[0]) > 30 * 864e5 && c[1] >= 2);
+    if(!cs.length) return null;
+    const ser = e.ser || [], px = d => { const p = ser.find(x => x[0] >= d); return p ? p[1] : null; };
+    const v = cs.map(c => px(c[0])).filter(x => x), drops = v.map(x => (e.low[1] / x - 1) * 100);
+    if(!drops.length) return null;
+    const a = Math.round(Math.abs(Math.max(...drops)) / 5) * 5, b = Math.round(Math.abs(Math.min(...drops)) / 5) * 5;
+    if(Math.max(a, b) < 10) return null; /* 5% 남짓 더 빠진 정도는 경고로 올리지 않는다 */
+    const y0 = cs[0][0].slice(0, 4), m0 = +cs[0][0].slice(5, 7), m1 = +cs.at(-1)[0].slice(5, 7), y1 = cs.at(-1)[0].slice(0, 4), yl = e.low[0].slice(0, 4);
+    const when = y0 !== y1 ? `${y0}년 ${m0}월~${y1}년 ${m1}월` : m0 === m1 ? `${y0}년 ${m0}월` : `${y0}년 ${m0}~${m1}월`;
+    return { when, low: (yl !== y1 ? yl + '년 ' : '') + (+e.low[0].slice(5, 7)) + '월', rng: a === b ? `약 ${a}%` : `${Math.min(a, b)}~${Math.max(a, b)}%` };
+  }).filter(Boolean);
+  return `<div class="gz-warn"><b>신호 개수만으로 바닥을 확정할 수 없습니다</b>
+    ${pre.length ? pre.map(p => `<p>${p.when}에 이미 신호 2개 이상이 켜져 있었지만, 그 뒤 ${esc(M.subj)} ${p.rng} 더 빠진 ${p.low}에야 진짜 바닥이 왔습니다.</p>`).join('') : ''}
+    <p>신호는 바닥 근처일 확률이 높아지는지 보는 참고 지표입니다. 개수만 보고 한 번에 크게 사지 말고 나눠서 판단해 주세요.</p></div>
+    <div class="gz-sum"><div><small>바닥이던 날 켜진 신호</small><b>${Math.min(...lo)}~${Math.max(...lo)}개</b></div>
+    <div><small>바닥 뒤 2개 이상 처음 켜진 때</small><b>${f.length ? '평균 ' + Math.round(avg(f.map(e => e.first2.days))) + '일 뒤' : '-'}</b></div>
     <div><small>그때 가격</small><b>${f.length ? '바닥보다 평균 ' + gzSg(avg(f.map(e => e.first2.fromLow))) : '-'}</b></div></div>
-    <p class="small muted" style="margin:8px 0 12px">바닥이던 날에는 ${Math.min(...lo)}~${Math.max(...lo)}개만 켜져 있었고, 2개 이상이 된 것은 바닥을 조금 지난 뒤였습니다.${pre ? ` 다만 ${pre}번은 바닥 한 달 넘게 전, 아직 떨어지는 중에도 2개 이상 켜진 적이 있습니다. 신호 수만으로 바닥을 확정할 수는 없습니다.` : ''}</p>`;
+    <p class="small muted" style="margin:8px 0 12px">위 두 칸은 진짜 바닥을 지난 뒤만 센 숫자입니다. 바닥 전에 켜졌다가 더 빠진 경우는 위 경고에 따로 적었습니다.</p>`;
 }
 function gzBt(k){
   const o = S.gz?.[k], M = GZ_META[k];
@@ -6506,7 +6521,8 @@ function viewGauge(){
     ${alertOn && gzPushAsk() ? `<div class="gz-pu"><span>이 기기 알림도 켜 두면 관심 기업 소식까지 바로 받아요.</span><button type="button" class="btn" data-gz-push="on">켜기</button><button type="button" class="gz-pu-x" data-gz-push="x" aria-label="닫기">×</button></div>` : ''}
     <h3 class="eyebrow" style="margin:24px 0 8px">신호 5개</h3>
     <div class="card gz-sigs">${g.signals.map(x => `<div class="gz-sig${x.on ? ' on' : ''}"><span class="gz-st">${x.on ? '켜짐' : '대기'}</span>
-      <div><b>${esc(String(x.name).replace(/^[①-⑩]\s*/, ''))}</b><span class="small">지금 ${esc(x.now || '')}</span><span class="small muted">기준 ${esc(x.target || '')}</span></div></div>`).join('')}</div>
+      <div><b>${esc(String(x.name).replace(/^[①-⑩]\s*/, ''))}</b><span class="small">지금 ${esc(String(x.now || '').replace(/^하향 시작 · /, ''))}</span><span class="small muted">기준 ${esc(x.target || '')}</span></div></div>`).join('')}</div>
+    ${k === 'semi' ? `<p class="small muted" style="margin:8px 0 0">① 실적: 반도체지수가 고점보다 20% 넘게 빠진 상태에서 최근 3달 저점보다 15% 이상 다시 오르면 켜집니다. 하락장 중간의 반짝 반등에도 켜질 수 있습니다.</p>` : ''}
     ${gzBt(k)}
     <p class="small muted" style="margin:18px 0 0">계기판은 과거 바닥의 공통점을 정리한 참고 자료이며, 매수·매도를 권하는 신호가 아닙니다. <a href="/semi${k === 'gold' ? '?tab=gold' : ''}" style="color:inherit;text-decoration:underline">계기판 자세한 설명</a></p>
   </div>`;
@@ -8740,6 +8756,7 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .gz-ep-r>div{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--muted);padding:5px 0;border-top:1px dashed var(--line)}
 .gz-ep-r>div span:first-child{flex:1}.gz-ep-r b{min-width:44px;text-align:right;color:var(--ink);font-size:14px}.gz-ep-r b.up{color:#D93654}.gz-ep-r b.dn{color:#2A6FDB}
 .gz-dots{display:inline-flex;gap:3px}.gz-dots i{width:9px;height:9px;border-radius:5px;background:#ddd}.gz-dots i.on{background:#FF4D6D}.gz-dots i.na{background:transparent;border:1px dashed #bbb;box-sizing:border-box}
+.gz-warn{border:1.5px solid #FF4D6D;border-radius:14px;padding:12px 14px;margin:0 0 12px;background:rgba(255,77,109,.06);word-break:keep-all}.gz-warn b{display:block;font-size:15px;color:var(--ink);margin-bottom:4px}.gz-warn p{margin:4px 0 0;font-size:14px;line-height:1.55;color:var(--ink)}
 .gz-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gz-sum>div{border:1.5px solid var(--ink);border-radius:14px;padding:10px 10px}.gz-sum small{display:block;font-size:12px;color:var(--muted);line-height:1.4}.gz-sum b{display:block;font-size:15px;color:var(--ink);margin-top:4px;line-height:1.35}
 .gz-lock{position:relative;border-radius:20px;overflow:hidden}
 .gz-blur{filter:blur(6px);opacity:.55;pointer-events:none;user-select:none}
