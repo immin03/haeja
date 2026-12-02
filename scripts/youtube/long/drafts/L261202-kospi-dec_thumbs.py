@@ -6,10 +6,10 @@ import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import importlib.util
 sp = importlib.util.spec_from_file_location("wt", os.path.join(HERE, "L261205-warsh_thumbs.py")); wt = importlib.util.module_from_spec(sp); sp.loader.exec_module(wt)
-SETS = [
-    dict(kind="full", file="thumb_a.jpg", photo="il_L261202k_thumb_ice.jpeg", cy=.40, top="코스피 16% 반등의 정체", l1=[("증안펀드 10조", "w")], l2=[("외국인만 웃는다", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="il_L261202k_thumb_trap.jpeg", cy=.40, top="코스피 5,400 회복", l1=[("이 반등에", "w")], l2=[("속으면 안 된다", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261202k_hourglass.png", cy=.45, top="12월 10일 금리, 15일 앤트로픽", l1=[("코스피 반등", "w")], l2=[("진짜 시험은 지금", "pink")]),   # 11:33 대표 "3번 다른 걸로"
+SETS = [   # 2026-12-02 13:16 대표 "코스피 반등의 함정 / 지금 봐야 할 4가지 이런 식으로 3개"
+    dict(kind="full", file="thumb_a.jpg", photo="il_L261202k_thumb_trap.jpeg", cy=.40, top="5일 만에 16% 오른 코스피", l1=[("코스피 반등의 ", "w"), ("함정", "pink")], l2=[("지금 봐야 할 4가지", "w")]),
+    dict(kind="full", file="thumb_b.jpg", photo="il_L261202k_thumb_ice.jpeg", cy=.40, top="증안펀드 10조의 실체", l1=[("외국인만 웃는 ", "w"), ("반등", "pink")], l2=[("지금 봐야 할 4가지", "w")]),
+    dict(kind="full", file="thumb_c.jpg", photo="il_L261202k_hourglass.png", cy=.45, top="12월 10일 금리, 15일 앤트로픽", l1=[("코스피 5,400의 ", "w"), ("함정", "pink")], l2=[("12월에 남은 4가지", "w")]),
 ]
 _gf = wt.grade_full
 def grade_full(t):   # 밝은 사진이라 작은 줄이 묻힌다 → 글씨 자리(아래 55%)만 조금 더 어둡게
