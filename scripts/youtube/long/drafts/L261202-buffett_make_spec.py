@@ -128,13 +128,13 @@ sc.append(S([I("letter_desk"), I("envelopes"), I("thanksgiving")],
     [quote(["친절은 복리로 불어납니다.", "찰리와 내가 샀던 그 무엇보다", "높은 수익률로."], "워렌 버핏 · 2026.11.16 마지막 편지", line=2, at=0.0)],
     "버크셔 해서웨이 2026-11-16 추수감사절 서한(24/7 월스트리트 2026-11-26)", "[훅] 마지막 편지", v={"cut_by_line": True}, pause_after={"2": 1.2}))
 sc.append(S([I("snowball"), I("newsboxes"), I("arena")],
-    ["1,000만 원을 60년 만에 6,100억 원으로 불린 사람이, 마지막에 남긴 말은 왜 친절이었을까요.",
+    ["1,000만 원을 60년 만에 6,100억 원으로 불린 사람이, 마지막에 남긴 말은 왜 친절이었을까요?",
      "그 답은 96년의 일생 안에 있습니다.",
      "그가 평생 가장 후회한 투자가 무엇이었는지, 그리고 200조 원 안팎의 재산을 어디에 두고 떠났는지까지 따라가 보겠습니다."],
     [], "로이터 2026-12-01(1965~2025 버크셔 약 6,100,000%)", "[훅] [약속] 왜 친절인가 · 가장 후회한 투자 · 재산의 행방", v={"cut_by_line": True}, hold=0.6))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": I("omaha_dawn") + ".png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널 밸류노트가, 워렌 버핏의 96년을 돌아봅니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
-sc.append(PRES("pres4_a_front_calm.mp4", "이야기는 1930년, 미국 한가운데의 도시 오마하에서 시작합니다.", "[진행자①] 이야기 시작"))
+_p = PRES("pres4_a_front_calm.mp4", "이야기는 1930년, 미국 한가운데의 도시 오마하에서 시작합니다.", "[진행자①] 이야기 시작"); _p["src"] = "버크셔 해서웨이 보도자료 2026-12-01(1930년 오마하 출생)"; sc.append(_p)
 
 # ───────── 1장 대공황에 태어난 아이 ─────────
 sc.append(CH(S([I("omaha_1930"), I("depression_bank"), C("howard_buffett_sr_1")],
@@ -221,7 +221,7 @@ sc.append(S([I("candy_shop"), I("chocolate_box"), C("sees_candies_1"), I("two_me
     "버크셔 해서웨이 1989·2014년 주주 서한", "[3장] 씨즈캔디 · 멍거", v={"cut_by_line": True}))
 
 # ───────── 4장 규칙 1번 ─────────
-sc.append(CH(S([V("wb_1985_rule", 4, 7)],
+sc.append(CH(S([V("wb_1985_rule", 70, 7)],
     ["1985년, 미국 공영방송이 오마하의 사무실을 찾아갑니다. 진행자가 투자의 규칙을 묻자, 그는 이렇게 답했습니다."],
     [ST("1985 · 오마하")], "PBS 「애덤 스미스의 머니 월드」 1985", "[4장] 1985 소개"), "규칙 1번"))
 sc.append(SOT("y1985", "wb_1985_rule.mp4", 18.0, 12.0, [],
@@ -254,11 +254,11 @@ sc.append(S([I("dotcom_party"), I("newsstand"), I("dotcom_empty"), I("newspapers
 
 # ───────── 5장 한국 주식을 산 사람 ─────────
 sc.append(CH(S([I("seoul_2004"), I("thick_manual"), C("posco_pohang_1")],
-    ["워렌 버핏은 한국과도 인연이 있습니다.",
+    ["그런데 워렌 버핏이 한국 주식을 직접 골라 샀다는 사실, 알고 계셨습니까?",
      "2004년 무렵, 그는 한국 상장사들의 숫자가 한 쪽씩 실린 두꺼운 안내 책자를 한 장씩 넘겼습니다.",
      "그리고 이익에 비해 주가가 아주 낮던 회사 20여 곳을 골라, 회사 돈이 아닌 개인 돈으로 샀습니다. 한국 주식이 그만큼 쌌던 때였습니다.",
      "버크셔 해서웨이는 포스코 지분을 약 4% 사들여 한때 주요 주주가 됐습니다."],
-    [ST("2004 · 한국")], "버크셔 해서웨이 주주총회 2005·2008 발언 · 2006년 연차보고서", "[5장] 한국 주식", v={"cut_by_line": True}), "한국 주식을 산 사람"))
+    [ST("2004 · 한국")], "버크셔 해서웨이 주주총회 2005·2008 발언 · 2006년 연차보고서", "[5장] [R5] 한국 주식", v={"cut_by_line": True}), "한국 주식을 산 사람"))
 sc.append(S([I("jet_tarmac"), I("tool_factory")],
     ["2007년과 2011년에는 직접 한국에 왔습니다.",
      "그가 찾은 곳은 서울이 아니라 대구였습니다. 버크셔 해서웨이의 손자회사가 된 절삭 공구 회사, 대구텍의 공장이 그곳에 있었기 때문입니다."],
@@ -276,7 +276,7 @@ sc.append(S([V("wb_fl98_enjoy", 24, 6)],
 sc.append(SOT("fl_lottery", "wb_fl98_lottery.mp4", 15.0, 18.0, [],
     "워렌 버핏 (68세)", "플로리다 대학교 강연 1998.10.15", "플로리다 대학교 경영대학 강연 1998-10-15", "[6장] 원음⑥ 운"))
 sc.append(S([I("boxes_2008"), I("trader_2008"), I("doorstep_paper")],
-    ["2008년 가을. 리먼 브라더스가 무너지고 전 세계 주가가 급락하던 때였습니다.",
+    ["2008년 가을. 리먼 브라더스가 무너지고 전 세계 주가가 급락하던 때, 그는 무엇을 했을까요?",
      "10월 16일 아침, 뉴욕타임스에 그의 글이 실립니다. 제목은 '미국 주식을 사라. 나는 사고 있다'였습니다.",
      "남들이 욕심낼 때 두려워하고, 남들이 두려워할 때 욕심내라.",
      "그는 말로 끝내지 않았습니다. 그 몇 주 사이 골드만삭스에 50억 달러, 제너럴 일렉트릭에 30억 달러를 넣었습니다."],
@@ -296,8 +296,9 @@ sc.append(S([I("drive_thru"), I("old_sedan"), I("reading_chair"), C("kiewit_plaz
 sc.append(S([C("berkshiremtg_1"), C("buffett_meeting_1"), C("buffett_2")],
     ["해마다 5월이면 주주 4만 명이 오마하로 모였습니다.",
      "그는 찰리 멍거와 나란히 앉아, 5시간 넘게 어떤 질문이든 받았습니다.",
-     "그가 가장 듣고 싶어 한 이름은 투자자가 아니라 교사였습니다."],
-    [], "그렉 에이블 추도문 2026-12-01 · 로이터 2026-12-01", "[6장] 주주총회 · 교사", v={"cut_by_line": True}))
+     "그가 가장 듣고 싶어 한 이름은 투자자가 아니라 교사였습니다.",
+     "세계 최고의 투자자, 검소한 부자, 그리고 교사. 하지만 그의 이야기는 여기서 끝이 아닙니다. 가장 어려운 일이 남아 있었습니다. 자리에서 내려오는 일입니다."],
+    [], "그렉 에이블 추도문 2026-12-01 · 로이터 2026-12-01", "[6장] [가짜 결말] 주주총회 · 교사", v={"cut_by_line": True}))
 
 # ───────── 7장 작별 ─────────
 sc.append(CH(S([I("two_chairs"), C("munger_2")],
@@ -306,10 +307,10 @@ sc.append(CH(S([I("two_chairs"), C("munger_2")],
     [ST("2023 · 오마하")], "버크셔 해서웨이 2023-11-28 발표", "[7장] 멍거 별세", v={"cut_by_line": True}), "작별"))
 sc.append(SOT("y2024", "wb_2024_munger_a.mp4", 20.0, 18.0, [],
     "워렌 버핏 (93세)", "버크셔 해서웨이 주주총회 2024.5.4", "버크셔 해서웨이 주주총회 2024-05-04(CNBC 중계)", "[7장] 원음⑦ 찰리 멍거"))
-sc.append(S([V("wb_2025_stepdown", 1, 6)],
-    ["그리고 2025년 5월 3일. 5시간의 질의응답이 끝나 갈 무렵이었습니다."],
+sc.append(S([V("wb_2025_announce", 1, 6)],
+    ["그리고 2025년 5월 3일. 5시간의 질의응답이 끝나 갈 무렵, 그는 예고에 없던 말을 꺼냅니다. 무슨 말이었을까요?"],
     [ST("2025.5.3 · 오마하")], "버크셔 해서웨이 주주총회 2025-05-03(CNBC 중계)", "[7장] 2025 소개"))
-sc.append(SOT("y2025", "wb_2025_stepdown.mp4", 8.0, 14.0, [],
+sc.append(SOT("y2025", "wb_2025_announce.mp4", 16.5, 26.0, [],
     "워렌 버핏 (94세)", "버크셔 해서웨이 주주총회 2025.5.3", "버크셔 해서웨이 주주총회 2025-05-03(CNBC 중계)", "[7장] 원음⑧ 은퇴 발표"))
 sc.append(S([I("ovation"), C("greg_abel_1"), I("empty_stage")],
     ["바로 옆에 앉아 있던 후계자 그렉 에이블도 몰랐던 발표였습니다.",
@@ -317,18 +318,18 @@ sc.append(S([I("ovation"), C("greg_abel_1"), I("empty_stage")],
      "그는 이 자리에서, 버크셔 해서웨이 주식을 단 한 주도 팔 생각이 없다고 덧붙였습니다. 전부 기부될 것이라고 했습니다."],
     [], "CNBC 2025-05-03 · AP 2025-05-03", "[7장] 기립 박수", v={"cut_by_line": True}))
 sc.append(S([I("window_evening"), C("omaha_2"), C("buffett_3")],
-    ["2025년 12월 31일, 그는 60년 동안 지킨 최고경영자 자리에서 내려왔습니다.",
+    ["그렇다면 그는 자리에서 내려온 뒤 무엇을 남겼을까요?", "2025년 12월 31일, 그는 60년 동안 지킨 최고경영자 자리에서 내려왔습니다.",
      "2026년 9월 18일에는 이사회 의장 자리도 아들 하워드 버핏에게 넘겼습니다.",
      "그가 회사를 이끈 60년 동안 버크셔 해서웨이의 주가는 약 6만 1천 배가 됐습니다. 같은 기간 미국의 대표 주가지수는 배당을 포함해 약 460배였습니다."],
-    [P("6만 1천 배", "S&P 500은 약 460배 · 1965~2025", line=2, at=0.3)], "로이터 2026-12-01 · WOWT 2026-12-01", "[7장] 퇴임 · 60년 성적", v={"cut_by_line": True}))
+    [P("6만 1천 배", "S&P 500은 약 460배 · 1965~2025", line=3, at=0.3)], "로이터 2026-12-01 · WOWT 2026-12-01", "[7장] [R6] 퇴임 · 60년 성적", v={"cut_by_line": True}))
 sc.append(S([I("hands"), I("child_library"), I("street_snow_night")],
-    ["그리고 2026년 11월 16일. 추수감사절을 앞두고 그는 마지막 편지를 씁니다.",
+    ["그리고 2026년 11월 16일. 추수감사절을 앞두고 그는 마지막 편지를 씁니다. 맨 처음에 본 그 편지입니다.",
      "이날 그는 버크셔 해서웨이 주식 922만 5천 주를 가족 재단 4곳에 기부했습니다. 평생 기부한 금액은 760억 달러를 넘습니다.",
      "편지에서 그는 자신을 가르친 3명의 이름을 불렀습니다. 스승 벤저민 그레이엄, 그리고 아무 대가 없이 그를 도왔던 선배 사업가 2명이었습니다.",
      "그리고 이렇게 부탁했습니다.",
      "이번 추수감사절에는 당신에게 베풀어 준 사람에게 감사하세요. 더 좋은 건, 당신이 누군가에게 그런 사람이 되어 주는 것입니다."],
     [ST("2026.11.16 · 오마하"), quote(["당신에게 베풀어 준 사람에게", "감사하세요.", "더 좋은 건, 당신이 누군가에게", "그런 사람이 되어 주는 것입니다."], "워렌 버핏 · 2026.11.16 마지막 편지", line=4, at=0.0)],
-    "버크셔 해서웨이 2026-11-16 서한(24/7 월스트리트 2026-11-26) · 로이터 2026-12-01", "[7장] [북엔드] 마지막 편지", v={"cut_by_line": True}, pause_after={"4": 1.2}))
+    "버크셔 해서웨이 2026-11-16 서한(24/7 월스트리트 2026-11-26) · 로이터 2026-12-01", "[7장] [북엔드] [콜백] 마지막 편지", v={"cut_by_line": True}, pause_after={"4": 1.2}))
 sc.append(S([I("candles_snow")],
     ["15일 뒤인 12월 1일, 워렌 버핏은 평화롭게 눈을 감았습니다.",
      "남긴 재산은 약 1,430억 달러, 우리 돈으로 200조 원 안팎입니다.",
@@ -360,7 +361,7 @@ sc.append(S([I("sunrise_plains"), C("buffett_portrait_1")],
      "워렌 버핏이 바란 부고는 교사였습니다. 그리고 오늘, 세계는 그를 그렇게 기억하고 있습니다."],
     [quote(["당신의 부고에 무엇이 쓰이길 바라는지", "먼저 정하십시오.", "그리고 그에 걸맞은 삶을 사십시오."], "워렌 버핏 · 2025.11.10 주주 서한", line=1, at=0.0)],
     "버크셔 해서웨이 2025-11-10 서한(CNN 2026-12-01)", "[결말] [북엔드] 부고", v={"cut_by_line": True}, pause_after={"1": 1.2}))
-sc.append(S([FR("wb_2024_munger_b", 70, "wb_frame_2024")],
+sc.append(S([FR("wb_2025_announce", 60, "wb_frame_2025")],
     ["워렌 버핏. 1930년에서 2026년. 삼가 고인의 명복을 빕니다."],
     [P("1930~2026", "워렌 에드워드 버핏", line=0, at=0.1, color="white")], "", "[결말] 추모", hold=1.5))
 sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:현명한", "0:현명한", "0:현명한"], "note": {"text": ""}, "dark_end": True, "end_v2": True,
@@ -389,24 +390,24 @@ MAP = {
  "[3장] [약속 회수①]": [["mill_closed"], ["lock_gate", "C:berkshirehq_2"], ["scale", "wall_chart"], ["C:berkshirehq_1", "C:berkshiremtg_1"]],
  "[3장] 보험": [["insurance_office", "check_1967"], ["mailroom", "office_plain"], ["C:omaha_2"]],
  "[3장] 씨즈캔디": [["candy_shop"], ["C:sees_candies_1", "chocolate_box"], ["candy_line", "C:sees_candies_2"], ["candy_choose", "C:munger_2"]],
- "[4장] 1985 소개": [["tv_crew_1985", VV("wb_1985_rule", 4, 6)]],
+ "[4장] 1985 소개": [["tv_crew_1985", VV("wb_1985_rule", 70, 6)]],
  "[4장] [콜백]": [["diner_soda"], ["crash_1987", "board_1987", "bottling"], ["crates_market"], ["village_cooler", "C:cokehq_1", "C:cokehq_3"]],
  "[4장] [R3]": [["tower_night"], ["bond_floor", "treasury"], ["capitol", "hearing", "oath"]],
  "[4장] 플로리다 소개": [[VV("wb_1991_salomon", 2, 5), "memo"], ["lecture_1998", "equations", VV("wb_fl98_ltcm", 1, 5)]],
  "[4장] 닷컴 버블": [["dotcom_party", "confetti_1999"], ["newsstand", "newspapers_dawn"], ["red_wall_2001", "dotcom_empty"], ["reading_chair"]],
- "[5장] 한국 주식": [["seoul_2004"], ["thick_manual", "yearbooks"], ["brokerage_seoul", "flour_mill"], ["steel_pour"]],
+ "[5장] [R5] 한국 주식": [["seoul_2004"], ["thick_manual", "yearbooks"], ["brokerage_seoul", "flour_mill"], ["steel_pour"]],
  "[5장] 대구 방문": [["jet_tarmac"], ["tool_factory", "workers_applaud"]],
  "[6장] 기부 약속": [["library_hall", "library_donor"], ["signing", "C:buffett_gates_1", "vaccine_village"], ["three_siblings", "door_corridor"]],
  "[6장] 운 소개": [["newborn_hand", VV("wb_fl98_enjoy", 24, 5)]],
  "[6장] [R4]": [["press_2008", "boxes_2008"], ["trader_2008", "doorstep_paper"], ["papers_2008"], ["glass_meeting", "C:buffett_obama_1"]],
  "[6장] 철도": [["freight_train", "C:bnsf_train_1", "rail_yard"], ["phone_store", "C:applepark_1"], ["apple_hands", "C:applepark_2"]],
  "[6장] 검소한 일상": [["old_sedan"], ["breakfast_bag", "five_cans"], ["C:kiewit_plaza_2"], ["desk_no_computer", "C:buffett_obama_3"]],
- "[6장] 주주총회": [["queue_arena"], ["mic_question", "candy_hands"], [VV("wb_ga01_admire", 44, 5)]],
+ "[6장] [가짜 결말]": [["queue_arena"], ["mic_question", "candy_hands"], [VV("wb_ga01_admire", 44, 5)], [VV("wb_2024_munger_b", 60, 5), VV("wb_2025_announce", 50, 5)]],
  "[7장] 멍거 별세": [["white_flowers", "chair_jacket"], ["two_chairs", VV("wb_2024_munger_b", 1, 5)]],
- "[7장] 2025 소개": [[VV("wb_2025_stepdown", 1, 6)]],
+ "[7장] 2025 소개": [[VV("wb_2025_announce", 1, 5), VV("wb_2025_announce", 44, 5)]],
  "[7장] 기립 박수": [["crowd_gasp"], ["ovation"], ["empty_stage", "keys_handover"]],
- "[7장] 퇴임": [["last_day", "window_evening"], ["board_empty_head"], ["arena", "omaha_dusk"]],
- "[7장] [북엔드] 마지막 편지": [["hands"], ["gift_box", "village_school"], ["frame_desk", "three_chairs"], ["letter_end"], ["street_snow_night", "bench_snow"]],
+ "[7장] [R6]": [["omaha_dusk"], ["last_day", "window_evening"], ["board_empty_head"], ["arena", VV("wb_2025_announce", 70, 5)]],
+ "[7장] [북엔드] [콜백] 마지막 편지": [["hands"], ["gift_box", "village_school"], ["frame_desk", "three_chairs"], ["letter_end"], ["street_snow_night", "bench_snow"]],
  "[7장] [약속 회수②]": [["candles_snow"], ["vault", "binders"], ["three_pens", "siblings_table"], ["chair_window", "lectern"]],
  "[결말] 교사": [["teacher"], [VV("wb_ga01_admire", 32, 6)]],
  "[결말] 원음 소개": [[VV("wb_fl98_enjoy", 64, 6)]],
