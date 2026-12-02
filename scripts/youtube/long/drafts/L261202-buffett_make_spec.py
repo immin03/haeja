@@ -456,7 +456,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-12-02 — 썸네일은 drafts/L261202-buffett_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "commons_buffett_1.jpg", "focus_x": 0.6, "l1": "워렌 버핏 별세", "l2": "마지막 편지", "pos": "left"},
+ "thumb": {"photo": "wb_thumbsrc_a.jpg", "focus_x": 0.6, "l1": "워렌 버핏", "l2": "마지막 편지", "pos": "left"},
  "scenes": sc,
 })
 for _s in spec['scenes']:
