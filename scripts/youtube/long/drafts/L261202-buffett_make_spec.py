@@ -446,7 +446,7 @@ for _i, _s in enumerate(sc):
 
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261126-son.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
-TITLE = "워렌 버핏 96세로 별세 | 세상을 떠나기 15일 전 남긴 마지막 편지와 6만 배의 일생"
+TITLE = "워렌 버핏에 대한 모든 것 (1930~2026) | 세상을 떠나기 15일 전 남긴 마지막 편지와 6만 배의 일생"
 spec.update({
  "id": "L261202-buffett", "company": "BRK", "no_data": True, "series": "", "plan": "P261202-buffett",
  "scheduled_at": "2026-12-02T20:00:00+09:00", "manual": True, "qa_rev": 2,
@@ -468,7 +468,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-12-02 — 썸네일은 drafts/L261202-buffett_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "wb_thumbsrc_a.jpg", "focus_x": 0.6, "l1": "워렌 버핏", "l2": "마지막 편지", "pos": "left"},
+ "thumb": {"photo": "wb_thumbsrc_a.jpg", "focus_x": 0.6, "l1": "워렌 버핏에 대한", "l2": "모든 것", "pos": "left"},
  "scenes": sc,
 })
 for _s in spec['scenes']:
