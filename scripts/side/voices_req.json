@@ -1,6 +1,6 @@
 {
- "requested": "2026-12-03T06:00",
- "note": "d261203 ep61 n11 재녹음 (A·B '아침마다' 끌기) — 문장 바꿈 C·D",
+ "requested": "2026-12-03T06:25",
+ "note": "d261203 ep61 n11 재녹음 2차 (C·D 도 끌기 — 문장 바꿈) E·F·G",
  "tag": "d261203",
  "keep": true,
  "lang": "kor",
@@ -9,16 +9,23 @@
  "tempo": 1.0,
  "voices": [
   {
-   "name": "ep61_n11_C",
+   "name": "ep61_n11_E",
    "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "아침에 눈을 뜨면, 오늘 몸이 해낼 일 하나를 정하십시오.",
+   "line": "아침에 눈을 뜨면, 할 수 있는 일 하나부터 적으십시오.",
    "emotion": "tonedown",
    "tempo": 1.0
   },
   {
-   "name": "ep61_n11_D",
+   "name": "ep61_n11_F",
    "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "아침에 눈을 뜨면, 오늘 몸이 해낼 일 하나를 정하십시오.",
+   "line": "아침에 눈을 뜨면, 할 수 있는 일 하나부터 적으십시오.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep61_n11_G",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "아침에 눈을 뜨면, 할 수 있는 일, 하나부터 적으십시오.",
    "emotion": "tonedown",
    "tempo": 1.0
   }
