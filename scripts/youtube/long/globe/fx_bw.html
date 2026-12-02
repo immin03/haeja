@@ -172,10 +172,12 @@ function docs(C,t){
   D.forEach((d,i)=>{ const t0=AT&&AT[i]!=null?AT[i]:0.5+i*st, a=ease(cl((t-t0)/0.45)); if(a<=0) return;
     if(AT){ const nx=(i+1<D.length&&AT[i+1]!=null)?AT[i+1]:1e9; d={...d, hl: t>=t0 && t<nx}; }
     /* 2026-12-02 대표 07:55 "네 가지가 블러 처리… 하나씩 보여줘야지": lock=가린 카드(제목 흐림·번호와 힌트만), open_at=그 시각에 열림, done=이미 연 카드(조금 어둡게) */
-    const lk=(d.lock&&!window.MEASURING)?(d.open_at!=null?1-ease(cl((t-d.open_at)/0.7)):1):0, fl=(d.lock&&d.open_at!=null)?cl(1-(t-d.open_at)/1.2)*(t>=d.open_at?1:0):0;
+    const lk=(d.lock&&!window.MEASURING)?(d.open_at!=null?1-ease(cl((t-d.open_at-0.5)/1.3)):1):0, fl=(d.lock&&d.open_at!=null)?cl(1-(t-d.open_at)/2.4)*(t>=d.open_at?1:0):0;
+    const OPN=D.find(q=>q.lock&&q.open_at!=null), dimO=(OPN&&OPN!==D[i]&&!window.MEASURING)?0.25+0.75*(1-cl((t-OPN.open_at+0.4)/0.5)*cl((OPN.open_at+3.2-t)/0.8)):1;
+    const sw=(d.lock&&d.open_at!=null&&!window.MEASURING)?(t-d.open_at)/1.1:-1;
     if(d.lock&&d.open_at!=null) d={...d, hl: t>=d.open_at};
     const col=i%cols, row=Math.floor(i/cols), x=x0+col*(cw+gx), y=y0+row*(ch+gy)+(1-a)*30;
-    g.save(); g.globalAlpha=a*(d.done?0.5:1); g.shadowColor='rgba(0,0,0,0.5)'; g.shadowBlur=24; g.shadowOffsetY=8;
+    g.save(); g.globalAlpha=a*(d.done?0.5:1)*dimO; g.shadowColor='rgba(0,0,0,0.5)'; g.shadowBlur=24; g.shadowOffsetY=8;
     g.fillStyle=lk>0.5?'#121214':'#18181b'; g.beginPath(); g.roundRect(x,y,cw,ch,14); g.fill(); g.shadowBlur=0; g.shadowOffsetY=0;
     if(fl>0){ g.shadowColor='rgba(255,77,109,0.9)'; g.shadowBlur=60*fl; }
     g.strokeStyle=d.hl?'rgba(255,77,109,0.9)':(lk>0.5?'rgba(255,77,109,0.45)':'rgba(235,235,238,0.14)'); g.lineWidth=d.hl?3+5*fl:(lk>0.5?2.5:1.5); if(lk>0.5) g.setLineDash([14,10]); g.stroke(); g.setLineDash([]); g.shadowBlur=0;
@@ -188,7 +190,9 @@ function docs(C,t){
     const words=(d.title||'').split(' '); let line='', ly=y+70*Math.max(1,F*0.95)+(F>1.3?10:0); const lh=Math.round(38*F);
     words.forEach(wd=>{ const tst=line?line+' '+wd:wd; if(g.measureText(tst).width>cw-48){ g.fillText(line,x+24,ly); line=wd; ly+=lh; } else line=tst; }); if(line) g.fillText(line,x+24,ly);
     g.fillStyle='rgba(225,225,228,0.62)'; g.font='600 '+Math.round(21*F)+'px SUIT'; g.fillText(d.date||'',x+24,C.compact?ly+Math.round(46*F):y+ch-26);
-    g.filter='none'; g.restore(); });
+    g.filter='none';
+    if(sw>=0&&sw<=1){ const sx=x-120+(cw+240)*sw; g.save(); g.beginPath(); g.roundRect(x,y,cw,ch,14); g.clip(); const gr=g.createLinearGradient(sx-110,0,sx+110,0); gr.addColorStop(0,'rgba(255,255,255,0)'); gr.addColorStop(0.5,'rgba(255,200,210,0.55)'); gr.addColorStop(1,'rgba(255,255,255,0)'); g.fillStyle=gr; g.fillRect(sx-110,y,220,ch); g.restore(); }
+    g.restore(); });
   if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 
