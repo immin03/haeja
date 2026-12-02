@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.pat
 TAG = "lfc"
 VOICE = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
 TEMPO = 0.86
-RETAKE = {}
+RETAKE = {"c017": 2}   # 12/2 완성본 음성 관문: 끝소리 끌기 1.71초 → 새 테이크, 이 줄만 0.9
 TITLE = "지친 당신에게, 로마 황제가 보내는 편지 | 명상록"
 
 STYLE = ("Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, not dark, "
@@ -245,7 +245,7 @@ def gen():
             S_.append({"id": r["img"], "kind": "image", "endpoint": "z-image/turbo", "raw_prompt": True, "body": {"prompt": p, "aspect_ratio": "16:9"}})
     json.dump(M_, open(os.path.join(ROOT, "scripts/side/gen/EDL261202-lfcm.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(S_, open(os.path.join(ROOT, "scripts/side/gen/EDL261202-lfcs.json"), "w"), ensure_ascii=False, indent=1)
-    V = [{"name": r["k"], "id": VOICE, "line": r["text"], "emotion": "tonedown", "tempo": TEMPO, **({"take": RETAKE[r["k"]]} if r["k"] in RETAKE else {})} for r in R_]
+    V = [{"name": r["k"], "id": VOICE, "line": r["text"], "emotion": "tonedown", "tempo": 0.9 if r["k"] in RETAKE else TEMPO, **({"take": RETAKE[r["k"]]} if r["k"] in RETAKE else {})} for r in R_]
     json.dump({"requested": "2026-12-02T08:20", "note": "lfc 황제의 편지 — 황제(명일) 0.86", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
