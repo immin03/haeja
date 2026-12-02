@@ -1,7 +1,7 @@
 {
- "requested": "2026-12-02T08:20",
- "note": "lfc 황제의 편지 — 황제(명일) 0.86",
- "tag": "lfc",
+ "requested": "2026-12-03T05:10",
+ "note": "d261203 데일리 ep61 (19:30) — 묶음별 A·B 2테이크, 해설 건석·인용 명일 0.9",
+ "tag": "d261203",
  "keep": true,
  "lang": "kor",
  "model": "ssfm-v30",
@@ -9,852 +9,242 @@
  "tempo": 1.0,
  "voices": [
   {
-   "name": "c001",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "이 편지를 읽는 당신은, 아마 오늘도 많이 지쳤을 겁니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c002",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "잘하려고 애썼는데 결과는 마음 같지 않았고, 그 말을 누구에게도 하지 못했겠지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c003",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그래서 이 편지를 씁니다. 오늘 밤만큼은, 그 짐을 잠시 내려놓으라고.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c004",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신이 지친 건, 약해서가 아닙니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c005",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그만큼 오래, 혼자 버텼기 때문입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c006",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러니 오늘은 스스로를 탓하지 마십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c007",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "이 편지에는, 내가 가장 힘들던 밤들에 나 자신에게 썼던 말들을 담았습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c008",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 로마의 황제, 마르쿠스 아우렐리우스입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c009",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "전쟁터의 막사에서, 역병과 반란 속에서, 나는 아무에게도 보이지 않을 글을 나 자신에게 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c010",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람들은 훗날 그 글을 명상록이라 불렀지요. 오늘은 그 글을, 당신에게 보냅니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c011",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "첫째로, 아침이 무거운 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c012",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "눈을 떴는데 일어날 힘이 없는 날이 있지요. 나도 그랬습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c013",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "황제의 이불 속도, 당신의 이불 속만큼 따뜻하고, 나가기 싫었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c014",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그런 아침마다, 나는 나에게 이렇게 말했습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c015",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "새벽에 일어나기 싫거든 생각하라. 나는 사람으로서 할 일을 하러 일어나는 것이다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c016",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "따뜻한 이불 속에 누워 있으려고, 나는 태어난 것이 아니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c017",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "거창한 일을 하라는 말이 아닙니다.",
-   "emotion": "tonedown",
-   "tempo": 0.9,
-   "take": 2
-  },
-  {
-   "name": "c018",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 당신 몫의 작은 일 하나. 그것을 하러 일어나면 됩니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c019",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "어제 다 못 했어도 괜찮습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c020",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘의 일은 오늘만큼만 하면 됩니다. 남은 것은, 내일의 당신이 할 겁니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c021",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 이런 글도 남겼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c022",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "넘어지더라도 싫증 내지 말고, 낙심하지 말라. 다시 돌아오라.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c023",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "넘어진 날을 세지 마십시오. 다시 일어선 날을 세십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c024",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 황제였지만, 하루에도 몇 번씩 넘어지고 다시 돌아왔습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c025",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러니 당신도, 몇 번이든 다시 시작해도 됩니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c026",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "둘째로, 사람에게 상처받은 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c027",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "믿었던 사람이 등을 돌리고, 아무렇지 않게 던진 말이 며칠씩 가슴에 남기도 하지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c028",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "황제라고 다르지 않았습니다. 가장 믿었던 장군이 나를 배신했으니까요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c029",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그래서 나는 아침마다 미리 적어 두었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c030",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 나는 참견하는 사람, 고마워할 줄 모르는 사람, 오만한 사람을 만날 것이다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c031",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그들은 무엇이 선인지 몰라서 그러는 것이다. 그러니 그들이 나를 해칠 수는 없다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c032",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "누군가 당신에게 상처를 주었다면, 똑같이 갚고 싶을 겁니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c033",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "하지만 나는 이렇게 썼습니다. 가장 좋은 복수는, 그와 같은 사람이 되지 않는 것이다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c034",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신이 그 사람처럼 되지 않은 것. 그것으로 당신은 이미 이겼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c035",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 사람의 말을 밤새 되씹는다면, 그 사람은 당신의 하루에 이어 당신의 밤까지 가져가는 겁니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c036",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 밤까지 내어 줄 필요는 없습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c037",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그리고 하나 더. 무례한 사람 때문에 화가 날 때면 이렇게 물어보십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c038",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "무례한 사람이 하나도 없는 세상이, 가능한가? 가능하지 않다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c039",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러니 오늘 만난 그 사람도, 세상에 꼭 있어야 하는 사람 중 하나일 뿐입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c040",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "셋째로, 남의 눈이 무거운 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c041",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다들 나를 어떻게 볼까. 그 생각 하나로 하루가 다 가 버리는 날이 있지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c042",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 그 마음이 늘 이상했습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c043",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "황제인 나도 원로원의 수군거림에, 백성들의 소문에, 밤잠을 설친 적이 많았으니까요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c044",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람은 누구나 자기를 가장 사랑하면서, 왜 자기 생각보다 남의 생각을 더 무겁게 여기는가.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c045",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신을 가장 오래 아는 사람은, 당신 자신입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c046",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 사람의 평가를 남의 평가보다 가볍게 여기지 마십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c047",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남이 무슨 말을 하고 무슨 생각을 하는지 살피지 않고, 제 할 일이 바른지만 보는 사람은, 얼마나 많은 수고를 더는가.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c048",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남의 표정은 당신이 정할 수 없는 일입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c049",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "정할 수 없는 일에 오늘을 쓰지 마십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c050",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신이 정할 수 있는 것은, 오늘 당신이 어떤 마음으로 일하고, 어떤 말을 하느냐. 그것뿐입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c051",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그것만 바르게 지키면, 남의 눈은 저절로 가벼워집니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c052",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "넷째로, 무언가를 잃은 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c053",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 아이들을 여럿 먼저 떠나보냈습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c054",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 슬픔이 어떤 무게인지, 나는 조금은 압니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c055",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그래서 이 말은 쉽게 하지 않습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c056",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "시간은 흘러가는 강과 같다. 무엇이 나타나면 곧 떠내려가고, 다른 것이 그 자리에 온다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c057",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "잃은 것은 사라진 것이 아니라, 강물을 따라 다른 모습으로 흘러간 것인지도 모릅니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c058",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "잃는다는 것은, 바뀐다는 것일 뿐이다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c059",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "함께한 시간은 지워지지 않습니다. 그것은 이미 당신의 일부가 되었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c060",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러니 너무 오래 혼자 울지는 마십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c061",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "슬픔은 부끄러운 것이 아닙니다. 그만큼 깊이 사랑했다는 뜻이니까요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c062",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다만 그 사랑이, 남은 당신의 날들까지 무너뜨리지 않기를 바랍니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c063",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다섯째로, 오늘이 하찮게 느껴지는 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c064",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "특별한 일 하나 없이 지나간 하루. 그런 날이 쌓이면, 내가 뭘 하고 사나 싶어지지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c065",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 이렇게 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c066",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람은 오직, 지금 이 순간만을 산다. 나머지는 이미 지나갔거나, 알 수 없는 것이다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c067",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신이 가진 것은 지금 이 하루뿐입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c068",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그것이 하찮다면, 사실 우리 모두의 삶이 하찮은 것이 됩니다. 그렇지 않지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c069",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "기운이 없을 때 나는, 곁에 있는 사람들의 좋은 점을 하나씩 떠올렸습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c070",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "누군가의 성실함, 누군가의 겸손함, 누군가의 너그러움.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c071",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 밤 당신도 한번 해 보십시오. 생각보다 많은 얼굴이 떠오를 겁니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c072",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그리고 그 얼굴들 가운데, 당신 덕분에 웃었던 사람도 분명히 있을 겁니다.",
+   "name": "ep61_n1_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "나이 들어 몸이, 약해질 때 기억할 네 가지.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c073",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신의 평범한 하루가, 누군가에게는 버팀목이었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c074",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "여섯째로, 내일이 두려운 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c075",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "아직 오지 않은 내일을, 오늘 밤 미리 몇 번이고 겪고 있지는 않습니까.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c076",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 그런 밤마다 이 문장을 붙들었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c077",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "앞일로 마음을 어지럽히지 말라. 필요하다면 너는 그 일에 닿을 것이다. 지금의 이성을 그대로 지닌 채.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c078",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "내일의 당신은, 오늘의 당신이 걱정하는 것보다 강합니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c079",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 밤의 당신이 그 일을 미리 다 짊어질 필요는 없습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c080",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "생각해 보십시오. 지난 몇 해 동안 당신이 밤새 걱정했던 일들 가운데, 정말로 그대로 일어난 것이 몇이나 됩니까.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c081",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "대부분은 오지 않았고, 온 것도 당신은 결국 지나왔습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c082",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람들은 쉬려고 시골이나 바닷가, 산속을 찾는다. 그러나 사람이 물러날 곳 가운데, 자기 마음보다 조용한 곳은 없다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c083",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "멀리 떠나지 않아도 됩니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c084",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "눈을 감고, 숨을 한 번 길게 쉬는 것. 그곳이 당신의 쉼터입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c085",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "일곱째로, 스스로가 미운 당신에게.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c086",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "왜 그때 그 말을 했을까. 왜 그 일을 그르쳤을까.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c087",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다른 사람은 다 잊었는데, 당신만 아직 그 장면을 붙들고 있지는 않습니까.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c088",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 이렇게 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "c089",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "너를 괴롭히는 것은 그 일 자체가 아니라, 그 일에 대한 너의 판단이다. 그리고 그 판단은, 지금 지울 수 있다.",
+   "name": "ep61_n1_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "나이 들어 몸이, 약해질 때 기억할 네 가지.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c090",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "지나간 일은 바꿀 수 없지만, 그 일을 붙드는 손은 오늘 놓을 수 있습니다.",
+   "name": "ep61_n2_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "명상록 7권에, 아픈 몸을 다루는 말이 있습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c091",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "해를 입었다는 생각을 버려라. 그러면 해를 입었다는 불평도 사라진다. 그 불평을 버려라. 그러면 해도 사라진다.",
+   "name": "ep61_n2_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "명상록 7권에, 아픈 몸을 다루는 말이 있습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c092",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신이 당신에게 가장 가혹한 재판관이 되지는 마십시오.",
+   "name": "ep61_n3_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "첫째, 예전의 나와 겨루지 않습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c093",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남에게 베풀던 너그러움을, 오늘 밤은 당신 자신에게도 조금 나누어 주십시오.",
+   "name": "ep61_n3_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "첫째, 예전의 나와 겨루지 않습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c094",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "실수한 당신도, 애쓴 당신도, 모두 같은 당신입니다.",
+   "name": "ep61_n4_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "계단 몇 칸에 숨이 차면, 뛰어오르던 예전이 떠오릅니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c095",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "여덟째로, 혼자라고 느끼는 당신에게.",
+   "name": "ep61_n4_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "계단 몇 칸에 숨이 차면, 뛰어오르던 예전이 떠오릅니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c096",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람들 속에 있어도, 내 마음을 아는 사람은 하나도 없는 것 같은 밤이 있지요.",
+   "name": "ep61_n5_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "비교는 어제의 나와만, 오늘 오른 만큼만 세십시오.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c097",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "황제의 자리는 세상에서 가장 외로운 자리였습니다. 그래서 나는 그 마음을 압니다.",
+   "name": "ep61_n5_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "비교는 어제의 나와만, 오늘 오른 만큼만 세십시오.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c098",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "외로운 밤이면 나는, 내게 무언가를 가르쳐 준 사람들의 이름을 하나씩 적었습니다.",
+   "name": "ep61_n6_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "둘째, 쉬는 것을 지는 것으로 여기지 않습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c099",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "할아버지에게서는 온화함을, 어머니에게서는 소박하게 사는 법을 배웠다.",
+   "name": "ep61_n6_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "둘째, 쉬는 것을 지는 것으로 여기지 않습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c100",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "명상록의 첫 권은, 그렇게 고마운 사람들의 이름으로 채워져 있습니다.",
+   "name": "ep61_n7_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "조금만 쉬어도, 남들보다 뒤처지는 것 같습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c101",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람은 서로를 위해 존재한다. 그러니 가르치거나, 참아 주어라.",
+   "name": "ep61_n7_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "조금만 쉬어도, 남들보다 뒤처지는 것 같습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c102",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신은 혼자가 아닙니다. 당신이 누군가를 기다리듯, 누군가도 당신을 기다리고 있습니다.",
+   "name": "ep61_n8_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제도 몸이 약해, 추위를 잘 견디지 못했다고 전해집니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c103",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "내일은 그 사람에게 먼저, 안부 한마디를 건네 보십시오.",
+   "name": "ep61_n8_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제도 몸이 약해, 추위를 잘 견디지 못했다고 전해집니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c104",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "짧은 한마디가, 생각보다 멀리 갑니다.",
+   "name": "ep61_n9_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "셋째, 못 하게 된 일보다 할 수 있는 일을 셉니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c105",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "아홉째로, 다 그만두고 싶은 당신에게.",
+   "name": "ep61_n9_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "셋째, 못 하게 된 일보다 할 수 있는 일을 셉니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c106",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "애쓴 만큼 돌아오지 않고, 버틸 이유가 보이지 않는 날이 있지요.",
+   "name": "ep61_n10_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "어느새, 못 하게 된 것만 손꼽고 있습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c107",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그런 날 나는, 바닷가의 바위를 떠올렸습니다.",
+   "name": "ep61_n10_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "어느새, 못 하게 된 것만 손꼽고 있습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c108",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "끊임없이 파도가 부딪히는 곶처럼 되어라. 곶은 굳게 서 있고, 그 둘레에서 물결은 잦아든다.",
+   "name": "ep61_n11_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "아침마다, 오늘 몸이 해낼 일 하나를 정하십시오.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c109",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "바위는 파도를 이기려 하지 않습니다. 그저 그 자리에 서 있을 뿐입니다.",
+   "name": "ep61_n11_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "아침마다, 오늘 몸이 해낼 일 하나를 정하십시오.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c110",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 당신도 이기지 않아도 됩니다. 그 자리에 서 있기만 하면 됩니다.",
+   "name": "ep61_n12_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "넷째, 아픔에 상상을 보태지 않습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c111",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그리고 좋은 사람이란 무엇인지, 더는 따지지 말고, 그런 사람이 되어라.",
+   "name": "ep61_n12_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "넷째, 아픔에 상상을 보태지 않습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c112",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오늘 하루를 버틴 것. 아무도 몰라도 정직하게 일한 것.",
+   "name": "ep61_n13_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "무릎이 쑤시는 밤이면, 더 나빠질 내일까지 미리 앓습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c113",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그것이 내가 아는 가장 좋은 사람의 모습입니다.",
+   "name": "ep61_n13_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "무릎이 쑤시는 밤이면, 더 나빠질 내일까지 미리 앓습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c114",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "편지를 마치며, 오늘 밤 당신에게 세 가지만 부탁하겠습니다.",
+   "name": "ep61_n14_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "지금 아픈 곳, 거기까지만 이름 붙이십시오.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c115",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "첫째, 오늘 해낸 일 하나를 떠올리고, 그것으로 충분하다고 말해 주십시오.",
+   "name": "ep61_n14_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "지금 아픈 곳, 거기까지만 이름 붙이십시오.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c116",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "둘째, 당신을 아프게 한 사람의 말은 오늘 밤 여기 두고 가십시오.",
+   "name": "ep61_n15_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제는 고통 앞에서, 이 말을 자신에게 일렀습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c117",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "셋째, 내일 일은 내일의 당신에게 맡기고, 오늘은 그냥 주무십시오.",
+   "name": "ep61_n15_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제는 고통 앞에서, 이 말을 자신에게 일렀습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c118",
+   "name": "ep61_e16_A",
    "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신은 오늘도 충분히 애썼습니다.",
+   "line": "고통은 견딜 수 없는 것도, 영원한 것도 아니다. 그 끝을 기억하고, 상상으로 보태지만 않는다면.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 0.9
   },
   {
-   "name": "c119",
+   "name": "ep61_e16_B",
    "id": "tc_62d66c2d1523be99355fda02",
-   "line": "이천 년 전의 막사에서, 당신의 벗 마르쿠스가.",
+   "line": "고통은 견딜 수 없는 것도, 영원한 것도 아니다. 그 끝을 기억하고, 상상으로 보태지만 않는다면.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 0.9
   },
   {
-   "name": "c120",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "이 편지가 위로가 되었다면, 오늘 밤 지친 누군가에게도 전해 주십시오.",
+   "name": "ep61_end_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "오늘의 할 일. 아픈 곳이 있다면, 느끼는 그대로 한 줄만 적기",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "c121",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "매일 밤, 황제처럼 생각하라.",
+   "name": "ep61_end_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "오늘의 할 일. 아픈 곳이 있다면, 느끼는 그대로 한 줄만 적기",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   }
  ]
 }
