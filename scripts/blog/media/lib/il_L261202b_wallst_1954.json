@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_wallst_1954",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: Wall Street in 1954, crowds of office workers in hats between tall stone buildings, morning light and long shadows.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23557-740b-7bf3-95fc-8cc95479cd47",
+  "status_url": "https://api.higgsfield.ai/requests/01a23557-740b-7bf3-95fc-8cc95479cd47/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23557-740b-7bf3-95fc-8cc95479cd47/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23557-740b-7bf3-95fc-8cc95479cd47",
+  "status_url": "https://api.higgsfield.ai/requests/01a23557-740b-7bf3-95fc-8cc95479cd47/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23557-740b-7bf3-95fc-8cc95479cd47/cancel",
+  "expires_at": "2026-12-09T06:01:04.706906+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23557-740b-7bf3-95fc-8cc95479cd47/956652ea-50dc-4f27-bac9-3a6018b05b4e.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "scripts/blog/media/lib/il_L261202b_wallst_1954.png"
+}

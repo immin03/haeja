@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_boy_soda",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: Summer 1936, a six-year-old boy seen from behind pulling a small wooden wagon loaded with glass soda bottles along a quiet residential street, going door to door.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23556-d3b7-7aa5-aac9-18f7890b0ffb",
+  "status_url": "https://api.higgsfield.ai/requests/01a23556-d3b7-7aa5-aac9-18f7890b0ffb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23556-d3b7-7aa5-aac9-18f7890b0ffb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23556-d3b7-7aa5-aac9-18f7890b0ffb",
+  "status_url": "https://api.higgsfield.ai/requests/01a23556-d3b7-7aa5-aac9-18f7890b0ffb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23556-d3b7-7aa5-aac9-18f7890b0ffb/cancel",
+  "expires_at": "2026-12-09T06:00:23.137728+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23556-d3b7-7aa5-aac9-18f7890b0ffb/890e640f-8150-4030-b5c7-c3c58e453e9e.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "scripts/blog/media/lib/il_L261202b_boy_soda.png"
+}

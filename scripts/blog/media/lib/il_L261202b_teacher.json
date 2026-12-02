@@ -1,0 +1,33 @@
+{
+ "id": "il_L261202b_teacher",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, warm-toned black and white with gentle sepia highlights, soft natural light, shallow depth of field, fine 35mm film grain, rich realistic period detail, quiet dignified mood. Absolutely no text, no letters, no numbers, no logos, no brand names, no watermark, no recognizable faces (people seen from behind, in silhouette or out of focus). Wide 16:9 composition, keep the lower fifth of the frame calm and uncluttered. Scene: A warm-lit lecture hall, an elderly teacher in silhouette standing before rows of young students who lean forward listening, seen from the back of the room.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2355a-0be6-7b1c-b6db-26ec7ec87d2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2355a-0be6-7b1c-b6db-26ec7ec87d2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2355a-0be6-7b1c-b6db-26ec7ec87d2a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2355a-0be6-7b1c-b6db-26ec7ec87d2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2355a-0be6-7b1c-b6db-26ec7ec87d2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2355a-0be6-7b1c-b6db-26ec7ec87d2a/cancel",
+  "expires_at": "2026-12-09T06:03:50.293806+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2355a-0be6-7b1c-b6db-26ec7ec87d2a/9166d3f2-c20d-42cd-8f7e-f09c03e1f67b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261202b_teacher.png"
+}
