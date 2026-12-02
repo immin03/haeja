@@ -160,7 +160,7 @@ sc.append(S([I("rejection"), I("columbia"), I("book_night"), C("ben_graham_1"), 
      "벤저민 그레이엄. 그가 열아홉 살에 읽고 인생이 바뀌었다고 말한 책, 『현명한 투자자』의 저자였습니다.",
      "그레이엄의 가르침은 단순했습니다. 주식은 종이가 아니라 회사의 일부이고, 가격이 가치보다 충분히 쌀 때만 산다.",
      "워렌 버핏은 훗날, 하버드에 떨어진 것이 자기 인생에서 가장 잘된 일 가운데 하나였다고 말했습니다."],
-    [lower("벤저민 그레이엄", "컬럼비아 대학교 교수 · 『현명한 투자자』 저자", line=2, at=0.2)], "『스노볼』 · 로이터 2026-12-01", "[1장] 하버드 낙방 · 그레이엄", v={"cut_by_line": True}))
+    [], "『스노볼』 · 로이터 2026-12-01", "[1장] 하버드 낙방 · 그레이엄", v={"cut_by_line": True}))
 
 # ───────── 2장 100달러로 시작한 회사 ─────────
 sc.append(CH(S([I("wallst_1954"), I("train_plains"), I("seven_table")],
@@ -202,6 +202,11 @@ sc.append(S([I("mill_closed"), I("insurance_office"), I("office_plain")],
      "그 돈을 처음부터 좋은 회사에 넣었다면 2,000억 달러를 더 벌었을 것이라고, 그는 2010년 방송 인터뷰에서 말했습니다.",
      "12.5센트에 대한 분노가 2,000억 달러짜리 실수가 된 겁니다. 그런데 그는 그 실수의 이름을, 끝까지 회사 간판으로 썼습니다."],
     [P("2,000억 달러", "본인이 계산한 실수의 값", line=2, at=0.35)], "CNBC 2010-10-18 인터뷰", "[3장] [약속 회수①] 가장 후회한 투자", v={"cut_by_line": True}))
+sc.append(S([I("insurance_office")],
+    ["전환점은 보험이었습니다. 1967년 그는 오마하의 보험사 내셔널 인뎀니티를 860만 달러에 인수합니다.",
+     "보험사는 보험료를 먼저 받고, 보험금은 나중에 줍니다. 그 사이에 쌓이는 돈을 투자에 쓸 수 있다는 점을 그는 알아봤습니다.",
+     "버크셔 해서웨이가 평생 투자에 쓴 자금의 원천이, 이때 만들어졌습니다."],
+    [], "버크셔 해서웨이 주주 서한(내셔널 인뎀니티 1967년 인수)", "[3장] 보험", v={"cut_by_line": True}))
 sc.append(S([I("candy_shop"), I("chocolate_box"), C("sees_candies_1"), I("two_men_walk")],
     ["그의 생각을 바꾼 사람은 찰리 멍거였습니다.",
      "1972년, 캘리포니아의 초콜릿 회사 씨즈캔디가 매물로 나옵니다. 가격은 2,500만 달러. 그레이엄의 기준으로는 비쌌습니다.",
@@ -211,10 +216,10 @@ sc.append(S([I("candy_shop"), I("chocolate_box"), C("sees_candies_1"), I("two_me
     "버크셔 해서웨이 1989·2014년 주주 서한", "[3장] 씨즈캔디 · 멍거", v={"cut_by_line": True}))
 
 # ───────── 4장 규칙 1번 ─────────
-sc.append(CH(S([V("wb_1985_smith_a", 4, 7)],
+sc.append(CH(S([V("wb_1985_rule", 4, 7)],
     ["1985년, 미국 공영방송이 오마하의 사무실을 찾아갑니다. 진행자가 투자의 규칙을 묻자, 그는 이렇게 답했습니다."],
     [ST("1985 · 오마하")], "PBS 「애덤 스미스의 머니 월드」 1985", "[4장] 1985 소개"), "규칙 1번"))
-sc.append(SOT("y1985", "wb_1985_smith_a.mp4", 20.0, 14.0, [],
+sc.append(SOT("y1985", "wb_1985_rule.mp4", 18.0, 12.0, [],
     "워렌 버핏 (54세)", "버크셔 해서웨이 회장 · PBS 1985", "PBS 「애덤 스미스의 머니 월드」 1985", "[4장] 원음③ 규칙 1번"))
 sc.append(S([I("diner_soda"), I("crash_1987"), I("crates_market"), C("cokehq_1")],
     ["그 규칙은 그의 가장 유명한 투자로 이어집니다.",
@@ -305,7 +310,7 @@ sc.append(S([I("ovation"), C("greg_abel_1"), I("empty_stage")],
     ["바로 옆에 앉아 있던 후계자 그렉 에이블도 몰랐던 발표였습니다.",
      "주주들은 모두 일어나 박수를 보냈습니다.",
      "그는 이 자리에서, 버크셔 해서웨이 주식을 단 한 주도 팔 생각이 없다고 덧붙였습니다. 전부 기부될 것이라고 했습니다."],
-    [lower("그렉 에이블", "버크셔 해서웨이 최고경영자(2026~)", line=0, at=0.3)], "CNBC 2025-05-03 · AP 2025-05-03", "[7장] 기립 박수", v={"cut_by_line": True}))
+    [], "CNBC 2025-05-03 · AP 2025-05-03", "[7장] 기립 박수", v={"cut_by_line": True}))
 sc.append(S([I("window_evening"), C("omaha_2"), C("buffett_3")],
     ["2025년 12월 31일, 그는 60년 동안 지킨 최고경영자 자리에서 내려왔습니다.",
      "2026년 9월 18일에는 이사회 의장 자리도 아들 하워드 버핏에게 넘겼습니다.",
@@ -358,6 +363,62 @@ sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:현명한", "0:현명�
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트였습니다. 감사합니다."],
            "sketch_add": [], "asof": False, "src": "", "note": "[북엔드] 끝 화면"})
 
+
+# ── 줄별 컷 배정(2026-11-27 대표 "사진 한 장 4~5초 넘기지 말 것") ──
+def VV(n, a, d=5): return ("V", n, a, d)
+MAP = {
+ "[훅] 별세": [["flowers_gate", "tv_breaking"], ["lobby_wreath", "C:buffett_1"]],
+ "[훅] 마지막 편지": [["letter_desk", "letter_fold"], ["envelopes", "mailbox_leaves"], ["thanksgiving"]],
+ "[훅] [약속]": [["snowball", "coins_stacks"], ["newsboxes"], ["empty_chair", "candles_snow", "morning_paper"]],
+ "[1장] 출생": [["omaha_1930", "nursery_1930"], ["depression_bank"], ["father_desk", "boy_rain"]],
+ "[1장] 콜라": [["grocery_1936", "gum_grandfather"], ["boy_soda", "nickels"], ["bottlecaps"]],
+ "[1장] [R1]": [["siblings_broker", "ticker_1942", "stock_cert"], ["chalk_hand", "boy_notebook"], ["ticker_tape"], ["child_library"]],
+ "[1장] 신문": [["news_bundles", "paper_route"], ["tax_pencil", "bike_porch"], ["pinball", "barber_coins", "farmland"], ["graduation", "college_campus"]],
+ "[1장] 하버드": [["rejection"], ["catalog", "C:columbia_low_1"], ["book_night", "bookshelf"], ["classroom", "students_notes"], ["columbia", "C:columbia_low_2"]],
+ "[2장] 귀향": [["graham_office", "wallst_1954", "train_plains", "station_1956"], ["doorstep_1956", "seven_table"], ["ledger"]],
+ "[2장] 집": [["sunroom_office"], ["moving_1958", "house_snow"], ["kitchen_night"]],
+ "[2장] 1962 영상 소개": [["tv_crew_1962", VV("wb_1962_kmtv", 2, 6)]],
+ "[2장] 조합 성과": [["phone_night", "adding_machine", "reports_magnifier"], ["C:omaha_1"], ["dinner_1959", "handshake_1959"], ["C:munger_1", "two_men_walk"]],
+ "[3장] [R2]": [["mill_ext", "mill_gate", "share_ledger"], ["mill_looms", "river_mill"], ["bargain_table", "cigar_ash"]],
+ "[3장] 12.5센트": [["two_suits_1964", "letter_grip"], ["boardroom", "magazine_table"], ["cleared_office", "fabric_rolls"]],
+ "[3장] [약속 회수①]": [["mill_closed"], ["lock_gate", "C:berkshirehq_2"], ["scale", "wall_chart"], ["C:berkshirehq_1", "C:berkshiremtg_1"]],
+ "[3장] 보험": [["insurance_office", "check_1967"], ["mailroom", "office_plain"], ["C:omaha_2"]],
+ "[3장] 씨즈캔디": [["candy_shop"], ["C:sees_candies_1", "chocolate_box"], ["candy_line", "C:sees_candies_2"], ["candy_choose", "C:munger_2"]],
+ "[4장] 1985 소개": [["tv_crew_1985", VV("wb_1985_rule", 4, 6)]],
+ "[4장] [콜백]": [["diner_soda"], ["crash_1987", "board_1987", "bottling"], ["crates_market"], ["village_cooler", "C:cokehq_1", "C:cokehq_3"]],
+ "[4장] [R3]": [["tower_night"], ["bond_floor", "treasury"], ["capitol", "hearing", "oath"]],
+ "[4장] 플로리다 소개": [[VV("wb_1991_salomon", 48, 5), "memo"], ["lecture_1998", "equations", VV("wb_fl98_ltcm", 1, 5)]],
+ "[4장] 닷컴 버블": [["dotcom_party", "confetti_1999"], ["newsstand", "newspapers_dawn"], ["red_wall_2001", "dotcom_empty"], ["reading_chair"]],
+ "[5장] 한국 주식": [["seoul_2004"], ["thick_manual", "yearbooks"], ["brokerage_seoul", "flour_mill"], ["steel_pour"]],
+ "[5장] 대구 방문": [["jet_tarmac"], ["tool_factory", "workers_applaud"]],
+ "[6장] 기부 약속": [["library_hall", "library_donor"], ["signing", "C:buffett_gates_1", "vaccine_village"], ["three_siblings", "door_corridor"]],
+ "[6장] 난소 복권 소개": [["newborn_hand", VV("wb_fl98_lottery", 1, 5)]],
+ "[6장] [R4]": [["press_2008", "boxes_2008"], ["trader_2008", "doorstep_paper"], ["papers_2008"], ["glass_meeting", "C:buffett_obama_1"]],
+ "[6장] 철도": [["freight_train", "C:bnsf_train_1", "rail_yard"], ["phone_store", "C:applepark_1"], ["apple_hands", "C:applepark_2"]],
+ "[6장] 검소한 일상": [["old_sedan"], ["drive_thru", "breakfast_bag", "five_cans"], ["C:kiewit_plaza_2"], ["desk_no_computer", "C:buffett_obama_3"]],
+ "[6장] 주주총회": [["queue_arena"], ["mic_question", "candy_hands"], [VV("wb_ga01_admire", 40, 5)]],
+ "[7장] 멍거 별세": [["white_flowers", "chair_jacket"], ["two_chairs", VV("wb_2024_munger_a", 2, 5)]],
+ "[7장] 2025 소개": [[VV("wb_2025_stepdown", 1, 6)]],
+ "[7장] 기립 박수": [["crowd_gasp"], ["ovation"], ["empty_stage", "keys_handover"]],
+ "[7장] 퇴임": [["last_day", "window_evening"], ["board_empty_head"], ["arena", "omaha_dusk"]],
+ "[7장] [북엔드] 마지막 편지": [["hands"], ["gift_box", "village_school"], ["frame_desk", "three_chairs"], ["letter_end"], ["street_snow_night", "bench_snow"]],
+ "[7장] [약속 회수②]": [[VV("wb_cnbc_dies", 20, 5)], ["vault", "binders"], ["three_pens", "siblings_table"], ["chair_window", "lectern"]],
+ "[결말] 교사": [["teacher"], [VV("wb_ga01_admire", 1, 6)]],
+ "[결말] 원음 소개": [[VV("wb_fl98_enjoy", 1, 6)]],
+ "[결말] [북엔드] 부고": [["sunrise_plains"], ["notebook_sunrise", "pen_letter"], ["C:buffett_2_wide", "path_snow"]],
+}
+def _tok(t):
+    if isinstance(t, tuple): return V(t[1], t[2], t[3])
+    return G(("commons_" + t[2:]) if t.startswith("C:") else I(t))
+for _s in sc:
+    _n = _s.get("note", ""); _m = next((v for k, v in MAP.items() if _n.startswith(k)), None)
+    if not _m or _s.get("sot"): continue
+    assert len(_m) == len(_s["lines"]), ("줄 수 다름", _n, len(_m), len(_s["lines"]))
+    cuts = []
+    for _l, _c in zip(_s["lines"], _m):
+        _sec = len(_l.replace(" ", "")) / 6.1 + 0.6
+        for _t in _c: cuts.append({"lib": _tok(_t), "d": round(_sec / len(_c), 2)})
+    _s["v"]["cuts"] = cuts; _s["v"]["cut_by_line"] = False; _s["_fixed_d"] = True
 ph = [c["lib"] for x in sc for c in x["v"].get("cuts", []) if str(c["lib"]).startswith(("il_", "ai_", "commons_"))]
 dups = sorted({l for l in ph if ph.count(l) > 1})
 if dups: raise SystemExit(f"같은 사진 두 번: {dups}")
@@ -395,7 +456,7 @@ spec.update({
 })
 for _s in spec['scenes']:
     _v = _s.get('v') or {}; _cs = _v.get('cuts') or []
-    if len(_cs) < 2 or _v.get('cut_by_line') or any(str(c.get('lib', '')).endswith('.mp4') for c in _cs): continue
+    if _s.pop('_fixed_d', None) or len(_cs) < 2 or _v.get('cut_by_line') or any(str(c.get('lib', '')).endswith('.mp4') for c in _cs): continue
     _sec = sum(len(l.replace(' ', '')) for l in _s.get('lines', []) if isinstance(l, str)) / 6.1 + 0.6 * len(_s.get('lines', []))
     _d = round(max(2.5, _sec / len(_cs)), 2)
     for c in _cs[:-1]: c['d'] = _d
@@ -408,5 +469,5 @@ print('scenes', len(sc), 'narr_sec', round(narr / 6.1), 'sot_sec', sot, 'total_m
 for i, s in enumerate(sc):
     if s.get('sot') or not s['v'].get('cuts'): continue
     sec = sum(len(l.replace(' ', '')) for l in s['lines']) / 6.1 + 0.6 * len(s['lines'])
-    per = sec / len(s['v']['cuts'])
-    if per > 6.5: print('  긴 컷', i, round(per, 1), s['note'])
+    for c in s['v']['cuts']:
+        if c.get('d', 0) > 6.0: print('  긴 컷', i, c['d'], c['lib'], s['note'])
