@@ -9,7 +9,7 @@ sp = importlib.util.spec_from_file_location("wt", os.path.join(HERE, "L261205-wa
 SETS = [   # 2026-12-02 17:06 대표 "조금 더 자극적으로, 워렌 버핏 사진 잘 나오게, '워렌 버핏에 대한 모든 것', 출생·사망 연도 표기"
     dict(kind="full", file="thumb_a.jpg", photo="wb_thumbsrc_a.jpg", cy=.5, top="1930 ~ 2026", l1=[("워렌 버핏에 대한", "w")], l2=[("모든 것", "pink")]),
     dict(kind="full", file="thumb_b.jpg", photo="wb_thumbsrc_b.jpg", cy=.5, top="1930 ~ 2026 · 96세로 별세", l1=[("워렌 버핏이 남긴", "w")], l2=[("마지막 유언", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="wb_thumbsrc_c.jpg", cy=.5, top="워렌 버핏 1930 ~ 2026", l1=[("200조 원 유산", "w")], l2=[("누구에게 가나", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="wb_thumbsrc_c.jpg", cy=.5, top="오마하의 현인 · 1930 ~ 2026", l1=[("워렌 버핏의", "w")], l2=[("모든 것", "pink")]),
 ]
 def grade_full(t):   # 얼굴(오른쪽 위)은 밝게 두고 글씨 자리(왼쪽·아래)만 어둡게
     from PIL import Image, ImageDraw
