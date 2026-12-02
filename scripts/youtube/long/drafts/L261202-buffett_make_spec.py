@@ -109,7 +109,18 @@ def FR(clip, t, name):
 # 14:56 "밸류노트가 지향하는 가치투자의 아버지, 밸류노트도 거기서 영감 — 그래서 추모 영상" → 결말 직전 한 대목
 # 원칙: 추모 톤(음모론·공포 후킹 없음), 원음+한국어 자막, 화면 글자는 꼭 필요한 곳만, 사진 한 장 5초 이내, 매수·매도 판단 없음
 def I(k): return "il_L261202b_" + k
-def C(k): return "commons_" + k
+def C(k):
+    """공용 사진은 생성 사진과 톤이 섞이지 않게 따뜻한 흑백으로 맞춘 사본(bw_L261202b_*)을 쓴다 (대표 11/27 "처음부터 끝까지 톤을 맞출 것")"""
+    src = next((LIB + "commons_" + k + e for e in (".jpg", ".jpeg", ".png") if os.path.exists(LIB + "commons_" + k + e)), None)
+    out = "bw_L261202b_" + k + ".jpg"
+    if src and not os.path.exists(LIB + out):
+        from PIL import Image, ImageOps, ImageEnhance
+        g = ImageOps.grayscale(Image.open(src).convert("RGB")); g = ImageEnhance.Contrast(g).enhance(1.08)
+        r = g.point(lambda v: min(255, int(v * 1.05 + 4))); b = g.point(lambda v: int(v * 0.90))
+        im = Image.merge("RGB", (r, g, b))
+        if im.width > 1920: im = im.resize((1920, int(im.height * 1920 / im.width)))
+        im.save(LIB + out, quality=92)
+    return out[:-4] if src else "commons_" + k
 def ST(t, line=0, at=0.2): return {"kind": "stamp", "text": t, "line": line, "at": at}
 SRC_DIE = "버크셔 해서웨이 보도자료 2026-12-01"
 
@@ -143,12 +154,12 @@ sc.append(CH(S([I("omaha_1930"), I("depression_bank"), C("howard_buffett_sr_1")]
      "그의 첫 생일을 2주 앞두고, 증권 영업을 하던 아버지는 일하던 은행이 문을 닫으면서 일자리와 예금을 한꺼번에 잃었습니다."],
     [ST("1930 · 미국 네브래스카주 오마하")], "앨리스 슈뢰더 『스노볼』 · 로이터 2026-12-01", "[1장] 출생 · 대공황", v={"cut_by_line": True}), "대공황에 태어난 아이"))
 sc.append(S([I("grocery_1936"), I("gum_grandfather"), I("boy_soda")],
-    ["6살 워렌 버핏은 할아버지의 식료품 가게에서 콜라 6병 묶음을 25센트에 샀습니다.",
-     "그리고 동네를 돌며 한 병에 5센트씩 팔았습니다. 6병을 다 팔면 5센트가 남았습니다.",
+    ["6살 워렌 버핏은 할아버지의 식료품 가게에서 콜라 여섯 병 묶음을 25센트에 샀습니다.",
+     "그리고 동네를 돌며 한 병에 5센트씩 팔았습니다. 여섯 병을 다 팔면 5센트가 남았습니다.",
      "숫자를 세고 차익을 남기는 일을, 그는 이때부터 좋아했습니다."],
     [], "로이터 2026-12-01 · 워렌 버핏 2025-11-10 서한", "[1장] 콜라 6병", v={"cut_by_line": True}))
 sc.append(S([I("ticker_1942"), I("stock_cert"), I("college_campus")],
-    ["11살이던 1942년, 그는 모아 둔 돈으로 생애 첫 주식을 삽니다. 시티즈 서비스라는 회사의 우선주 3주, 한 주에 38달러였습니다.",
+    ["11살이던 1942년, 그는 모아 둔 돈으로 생애 첫 주식을 삽니다. 시티즈 서비스라는 회사의 우선주 세 주, 한 주에 38달러였습니다.",
      "주가는 곧 27달러까지 떨어졌습니다. 겁이 난 소년은 주가가 40달러로 돌아오자마자 팔았습니다.",
      "그 주식은 얼마 뒤 200달러를 넘었습니다.",
      "좋은 것을 샀다면 기다려야 한다. 워렌 버핏이 평생 되풀이한 이 말은, 11살의 후회에서 나왔습니다."],
@@ -169,7 +180,7 @@ sc.append(S([I("rejection"), I("columbia"), I("book_night"), C("ben_graham_1"), 
 
 # ───────── 2장 100달러로 시작한 회사 ─────────
 sc.append(CH(S([I("wallst_1954"), I("train_plains"), I("seven_table")],
-    ["졸업 뒤 그는 스승의 회사에서 2년을 일했고, 1956년 그레이엄이 은퇴하자 뉴욕을 떠나 고향 오마하로 돌아옵니다. 25살이었습니다.",
+    ["졸업 뒤 그는 스승의 회사에서 2년을 일했고, 1956년 그레이엄이 은퇴하자 뉴욕을 떠나 고향 오마하로 돌아옵니다. 25세였습니다.",
      "그해 5월, 가족과 친구 7명이 그에게 10만 5천 달러를 맡겼습니다.",
      "워렌 버핏 본인이 넣은 돈은 100달러였습니다."],
     [ST("1956 · 오마하"), P("100달러", "1956년, 본인이 넣은 돈", line=2, at=0.3)], "『스노볼』 · 버핏 파트너십 서한", "[2장] 귀향 · 투자조합", v={"cut_by_line": True}), "100달러로 시작한 회사"))
@@ -229,7 +240,7 @@ sc.append(SOT("y1985", "wb_1985_rule.mp4", 18.0, 12.0, [],
 sc.append(S([I("diner_soda"), I("crash_1987"), I("crates_market"), C("cokehq_1")],
     ["그 규칙은 그의 가장 유명한 투자로 이어집니다.",
      "1987년 10월 주가 대폭락으로 시장이 얼어붙은 뒤, 그는 코카콜라 주식을 사들이기 시작했습니다. 1994년까지 들인 돈은 13억 달러였습니다.",
-     "6살에 6병 묶음으로 팔던 바로 그 콜라였습니다.",
+     "6살에 여섯 병 묶음으로 팔던 바로 그 콜라였습니다.",
      "버크셔 해서웨이는 이 주식을 한 주도 팔지 않았습니다. 2024년 한 해에 받은 배당금만 7억 7,600만 달러. 2년 치 배당이면 원금을 넘습니다."],
     [P("7억 7,600만 달러", "2024년 코카콜라 배당 · 원금 13억 달러", line=3, at=0.3)], "버크셔 해서웨이 2022·2024년 주주 서한", "[4장] [콜백] 코카콜라", v={"cut_by_line": True}))
 sc.append(S([I("capitol"), I("bond_floor"), I("hearing")],
@@ -261,12 +272,12 @@ sc.append(CH(S([I("seoul_2004"), I("thick_manual"), C("posco_pohang_1")],
     [ST("2004 · 한국")], "버크셔 해서웨이 주주총회 2005·2008 발언 · 2006년 연차보고서", "[5장] [R5] 한국 주식", v={"cut_by_line": True}), "한국 주식을 산 사람"))
 sc.append(S([I("jet_tarmac"), I("tool_factory")],
     ["2007년과 2011년에는 직접 한국에 왔습니다.",
-     "그가 찾은 곳은 서울이 아니라 대구였습니다. 버크셔 해서웨이의 손자회사가 된 절삭 공구 회사, 대구텍의 공장이 그곳에 있었기 때문입니다."],
+     "두 번 모두 전용기가 내린 곳은 서울이 아니라 대구였습니다. 버크셔 해서웨이의 손자회사가 된 절삭 공구 회사, 대구텍의 공장이 그곳에 있었기 때문입니다."],
     [], "연합뉴스 2007-10-25 · 2011-03-21", "[5장] 대구 방문", v={"cut_by_line": True}))
 
 # ───────── 6장 돈을 버는 것보다 어려운 일 ─────────
 sc.append(CH(S([I("library_hall"), I("signing"), C("buffett_gates_1")],
-    ["2006년 6월, 75살의 워렌 버핏은 뉴욕에서 뜻밖의 발표를 합니다.",
+    ["2006년 6월, 75세의 워렌 버핏은 뉴욕에서 뜻밖의 발표를 합니다.",
      "가진 버크셔 해서웨이 주식의 85%를, 재단 5곳에 해마다 나눠 주겠다는 약속이었습니다. 당시 가치로 약 370억 달러였습니다.",
      "그는 자녀들에게 무엇이든 할 수 있을 만큼은 주되, 아무것도 안 해도 될 만큼은 주지 않겠다고 말해 왔습니다."],
     [ST("2006 · 뉴욕")], "포춘 2006-06-25 · ABC 뉴스 2026-12-01", "[6장] 기부 약속", v={"cut_by_line": True}), "돈을 버는 것보다 어려운 일"))
@@ -284,12 +295,12 @@ sc.append(S([I("boxes_2008"), I("trader_2008"), I("doorstep_paper")],
     "뉴욕타임스 2008-10-16 기고 · 로이터 2026-12-01", "[6장] [R4] 2008년", v={"cut_by_line": True}))
 sc.append(S([I("freight_train"), C("bnsf_train_1"), C("applepark_1")],
     ["이듬해에는 철도 회사 벌링턴 노던 산타페를 통째로 삽니다. 그는 이 인수를, 미국 경제의 미래에 전부를 건 투자라고 불렀습니다.",
-     "2016년에는 85살의 나이에, 평생 피해 온 기술주를 삽니다. 애플이었습니다.",
+     "2016년에는 85세의 나이에, 평생 피해 온 기술주를 삽니다. 애플이었습니다.",
      "약 310억 달러를 들인 이 주식의 가치는 한때 1,700억 달러를 넘었습니다."],
     [], "버크셔 해서웨이 2009-11-03 발표 · 2021·2023년 주주 서한", "[6장] 철도 · 애플", v={"cut_by_line": True}))
 sc.append(S([I("drive_thru"), I("old_sedan"), I("reading_chair"), C("kiewit_plaza_1")],
     ["세계에서 손꼽히는 부자가 된 뒤에도, 그의 하루는 달라지지 않았습니다.",
-     "아침은 출근길 맥도날드에서 3달러 안팎으로 해결했고, 하루에 콜라를 5캔 마셨습니다.",
+     "아침은 출근길 맥도날드에서 3달러 안팎으로 해결했고, 하루에 콜라를 다섯 캔 마셨습니다.",
      "버크셔 해서웨이에서 받은 연봉은 40년 넘게 10만 달러였습니다.",
      "시가총액 1조 달러가 넘는 회사의 본사 직원은 30명이 채 되지 않았고, 그는 하루의 대부분을 읽는 데 썼습니다."],
     [], "HBO 「워렌 버핏이 된다는 것」 2017 · 버크셔 해서웨이 위임장 설명서", "[6장] 검소한 일상", v={"cut_by_line": True}))
@@ -363,7 +374,7 @@ sc.append(S([I("sunrise_plains"), C("buffett_portrait_1")],
     "버크셔 해서웨이 2025-11-10 서한(CNN 2026-12-01)", "[결말] [북엔드] 부고", v={"cut_by_line": True}, pause_after={"1": 1.2}))
 sc.append(S([FR("wb_2025_announce", 60, "wb_frame_2025")],
     ["워렌 버핏. 1930년에서 2026년. 삼가 고인의 명복을 빕니다."],
-    [P("1930~2026", "워렌 에드워드 버핏", line=0, at=0.1, color="white")], "", "[결말] 추모", hold=1.5))
+    [lower("워렌 에드워드 버핏", "1930년 8월 30일 ~ 2026년 12월 1일", line=0, at=0.2)], "", "[결말] 추모", hold=1.5))
 sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:현명한", "0:현명한", "0:현명한"], "note": {"text": ""}, "dark_end": True, "end_v2": True,
                  "slogan": ["워렌 버핏 1930~2026", "그의 기준을 기억하겠습니다", "당신의 투자가 현명해집니다"]},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트였습니다. 감사합니다."],
@@ -415,7 +426,7 @@ MAP = {
 }
 def _tok(t):
     if isinstance(t, tuple): return V(t[1], t[2], t[3])
-    return G(("commons_" + t[2:]) if t.startswith("C:") else I(t))
+    return G(C(t[2:]) if t.startswith("C:") else I(t))
 for _s in sc:
     _n = _s.get("note", ""); _m = next((v for k, v in MAP.items() if _n.startswith(k)), None)
     if not _m or _s.get("sot"): continue
@@ -425,7 +436,7 @@ for _s in sc:
         _sec = len(_l.replace(" ", "")) / 6.1 + 0.6
         for _t in _c: cuts.append({"lib": _tok(_t), "d": round(_sec / len(_c), 2)})
     _s["v"]["cuts"] = cuts; _s["v"]["cut_by_line"] = False; _s["_fixed_d"] = True
-ph = [c["lib"] for x in sc for c in x["v"].get("cuts", []) if str(c["lib"]).startswith(("il_", "ai_", "commons_"))]
+ph = [c["lib"] for x in sc for c in x["v"].get("cuts", []) if str(c["lib"]).startswith(("il_", "ai_", "commons_", "bw_"))]
 dups = sorted({l for l in ph if ph.count(l) > 1})
 if dups: raise SystemExit(f"같은 사진 두 번: {dups}")
 for _i, _s in enumerate(sc):
@@ -438,7 +449,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 TITLE = "워렌 버핏 96세로 별세 | 세상을 떠나기 15일 전 남긴 마지막 편지와 6만 배의 일생"
 spec.update({
  "id": "L261202-buffett", "company": "BRK", "no_data": True, "series": "", "plan": "P261202-buffett",
- "scheduled_at": "2026-12-02T20:00:00+09:00", "manual": True, "qa_rev": 1,
+ "scheduled_at": "2026-12-02T20:00:00+09:00", "manual": True, "qa_rev": 2,
  "opening": "NBC 별세 속보 원음 → 15일 전 마지막 편지 '친절은 복리로 불어난다' → 6만 배를 번 사람이 왜 친절을 말했나",
  "hook_type": "속보 원음 + 마지막 편지 인용 + 질문",
  "endscreen_target": "L261126-son",
