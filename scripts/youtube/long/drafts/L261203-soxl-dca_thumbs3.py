@@ -12,10 +12,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255)
 
-SETS = [   # 2026-12-03 11:10 대표: "4편은 왼쪽 위에 4편만 적당하게 · 제목만 봐도 다 알 수 있게 — SOXL 물타기 시나리오 18,975번 돌려봤다가 눈에 보여야 · 고점 대비 -86% 같은 건 안 적어도 돼 · 나머지 하나는 3편하고 똑같이"
-    dict(file="thumb_a.jpg", photo="il_L261203d_kitchen_phone.jpeg", fx=.5, badge="4편", l1=("SOXL 물타기 시나리오", ""), l2=("18,975번", " 돌려봤다")),
-    dict(file="thumb_b.jpg", photo="il_L261203d_calendar_desk.png", fx=.45, badge="4편", l1=("SOXL 물타기 ", "18,975번"), l2=("1위", " 시나리오는?")),
-    dict(file="thumb_c.jpg", photo="il_L261105g_cin_panic.jpeg", fx=.62, badge="SOXL 4편", l1=("물타기 시나리오 ", "18,975번"), l2=("물타기 전 꼭 보세요", "")),   # 3편 썸네일 A와 같은 틀·사진
+SETS = [   # 11:23 대표: 1·2번 배지도 SOXL 4편, 3번은 SOXL 물타기 시나리오로 · 2026-12-03 11:10 대표: "4편은 왼쪽 위에 4편만 적당하게 · 제목만 봐도 다 알 수 있게 — SOXL 물타기 시나리오 18,975번 돌려봤다가 눈에 보여야 · 고점 대비 -86% 같은 건 안 적어도 돼 · 나머지 하나는 3편하고 똑같이"
+    dict(file="thumb_a.jpg", photo="il_L261203d_kitchen_phone.jpeg", fx=.5, badge="SOXL 4편", l1=("SOXL 물타기 시나리오", ""), l2=("18,975번", " 돌려봤다")),
+    dict(file="thumb_b.jpg", photo="il_L261203d_calendar_desk.png", fx=.45, badge="SOXL 4편", l1=("SOXL 물타기 ", "18,975번"), l2=("1위", " 시나리오는?")),
+    dict(file="thumb_c.jpg", photo="il_L261105g_cin_panic.jpeg", fx=.62, badge="SOXL 4편", l1=("SOXL 물타기 시나리오 ", "18,975번"), l2=("물타기 전 꼭 보세요", "")),   # 3편 썸네일 A와 같은 틀·사진
 ]
 
 
