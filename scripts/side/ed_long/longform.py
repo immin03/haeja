@@ -477,16 +477,18 @@ BRIGHT_GOLD = (226, 190, 118); BRIGHT_IVORY = (250, 244, 230)
 def card_frame(spec_shot, t, dur, cache):
     """편 안의 '문장' 카드 (템플릿, 11/3 대표 확정: 효과 없이 깔끔하게): 로마 숫자, 가는 금선, 한글 제목, 영어 부제. 서서히 나타났다 사라짐"""
     if "card" not in cache:
-        cache["card"] = (text_layer([spec_shot["num"]], "en", 84, BRIGHT_GOLD, shadow=False, height=110),
+        ns = int(spec_shot.get("num_size", 84)); cache["card_nh"] = nh = 110 if ns == 84 else int(ns * 1.25)   # 12/3 목록형: 번호를 크게(spec num_size)
+        cache["card"] = (text_layer([spec_shot["num"]], "en", ns, BRIGHT_GOLD, shadow=False, height=nh),
                          text_layer([spec_shot["title"]], "ko", 60, BRIGHT_IVORY, height=100),
                          text_layer([spec_shot.get("en", "")], "it", 40, (226, 214, 190), shadow=False, height=64))
     num, ttl, en = cache["card"]
     a = ease(t / 0.8) * (1 - ease((t - dur + 0.7) / 0.7))
     img = (warm_bg(cache, 520).astype(np.float32) * a).astype(np.uint8)
-    lay = np.zeros((H, W, 4), np.uint8); lay[350:460] = num; lay[512:612] = ttl
+    nh = cache.get("card_nh", 110); ly = 488
+    lay = np.zeros((H, W, 4), np.uint8); lay[460 - nh:460] = num; lay[512:612] = ttl
     if spec_shot.get("en"): lay[618:682] = en
     img = blend(img, lay, a)
-    line = np.zeros((H, W, 3), np.uint8); cv2.line(line, (W // 2 - 140, 488), (W // 2 + 140, 488), (92, 164, 201), 1, cv2.LINE_AA)
+    line = np.zeros((H, W, 3), np.uint8); cv2.line(line, (W // 2 - 140, ly), (W // 2 + 140, ly), (92, 164, 201), 1, cv2.LINE_AA)
     return cv2.add(img, (line.astype(np.float32) * a).astype(np.uint8))
 
 

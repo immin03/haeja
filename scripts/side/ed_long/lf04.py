@@ -345,7 +345,7 @@ def spec():
     for g, rs in sorted(groups.items()):
         if rs[0]["kind"] == "c":
             num = int(rs[0]["img"][1:]); ttl, en = CARDS[num]
-            shots.append({"type": "card", "num": str(num), "title": ttl, "en": en, "voice": [r["k"] for r in rs], "dur": 4.5,
+            shots.append({"type": "card", "num": str(num), "num_size": 220, "title": ttl, "en": en, "voice": [r["k"] for r in rs], "dur": 4.5,
                           "pre": 0.9, "post": 1.2, "nocap": True, "tin": "dissolve", "fin": 0.6, "sfx": [["paper_3.mp3", 0.25, 0.4]]})
             continue
         s = {"type": "still", "src": rs[0]["img"], "voice": [r["k"] for r in rs], "pre": 0.8 if j == 0 else 0.6, "gap": 1.3, "post": 1.0,
