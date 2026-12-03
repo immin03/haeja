@@ -15,7 +15,8 @@ TAG = "lf04"
 NARR = "tc_6731b2e0855f351b98d30c48"   # 건석(해설)
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 명상록 인용 줄
 TEMPO = 0.86
-RETAKE = {k: 2 for k in "d006 d007 d008 d009 d012 d042 d046 d066 d072 d085 d092 d093 d097 d098 d110 d117 d125 d126".split()}   # 12/3 녹음 직후 음성 관문 조각 검사: 소리 끌림·끝소리 끌기 18줄 → 새 테이크, 이 줄만 0.9
+RETAKE = {k: 2 for k in "d006 d007 d008 d009 d012 d042 d046 d066 d072 d085 d092 d093 d097 d098 d110 d117 d125 d126".split()}
+RETAKE.update({k: 3 for k in "d007 d072 d098 d110 d117".split()})   # 2차 검사에도 남은 5줄 → take 3   # 12/3 녹음 직후 음성 관문 조각 검사: 소리 끌림·끝소리 끌기 18줄 → 새 테이크, 이 줄만 0.9
 TITLE = "나이 들수록 곁에 두면 안 되는 사람 7가지 | 명상록"
 
 ROMAN = ("Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, "
@@ -310,7 +311,7 @@ def gen():
         rt = r["k"] in RETAKE
         V.append({"name": r["k"], "id": EMPV if r["emp"] else NARR, "line": r["text"], "emotion": "tonedown",
                   "tempo": 0.9 if rt else TEMPO, **({"take": RETAKE[r["k"]]} if rt else {})})
-    json.dump({"requested": "2026-12-03T09:40", "note": "lf04 목록형 — 해설 건석 0.86 + 인용 명일 0.86", "tag": TAG, "keep": True,
+    json.dump({"requested": "2026-12-03T09:35", "note": "lf04 목록형 — 해설 건석 0.86 + 인용 명일 0.86", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(M_)}장 · 그 밖 {len(S_)}장 · 녹음 {len(V)}줄(황제 {sum(r['emp'] for r in R_)}) · 글자 {sum(len(v['line']) for v in V)}")
