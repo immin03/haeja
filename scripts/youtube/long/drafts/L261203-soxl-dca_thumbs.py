@@ -13,7 +13,7 @@ SETS = [   # 2026-12-03 11:06 대표 "1·2번(물타기 1위 시나리오 / 수�
     dict(file="thumb_b.jpg", photo="il_L261203d_calendar_desk.png", face=(.45, .5), zoom=1.0, dark=.5, lit=1.25, maxw=.78, z0=180, top_fz=72, top_w=.72,
          top="4편 · 18,975번 돌려 봤다", top_hi="4편", l1=[("SOXL 수익률", "w")], l2=[("극대화", "pink"), (" 시나리오", "w")]),
     dict(file="thumb_c.jpg", photo="il_L261203d_window_night.png", face=(.5, .45), zoom=1.0, dark=.55, lit=1.3, maxw=.78, z0=180, top_fz=72, top_w=.72,
-         top="4편 · 고점 대비 -86%", top_hi="4편", l1=[("SOXL ", "w"), ("18,975번", "pink")], l2=[("물타기 1위는?", "w")]),   # 11:06 대표 "3번째는 18975가 부각되게"
+         top="4편 · 물타기 시나리오", top_hi="4편", l1=[("SOXL ", "w"), ("18,975번", "pink")], l2=[("1위 시나리오는?", "w")]),   # 11:07 대표 "SOXL 시나리오 18975번, 1위 시나리오는? 이렇게 써야지"
 ]
 
 if __name__ == "__main__":
