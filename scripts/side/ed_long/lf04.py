@@ -16,7 +16,7 @@ NARR = "tc_6731b2e0855f351b98d30c48"   # 건석(해설)
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 명상록 인용 줄
 TEMPO = 0.86
 RETAKE = {k: 2 for k in "d006 d007 d008 d009 d012 d042 d046 d066 d072 d085 d092 d093 d097 d098 d110 d117 d125 d126".split()}
-RETAKE.update({k: 3 for k in "d007 d072 d098 d110 d117".split()})   # 2차 검사에도 남은 5줄 → take 3   # 12/3 녹음 직후 음성 관문 조각 검사: 소리 끌림·끝소리 끌기 18줄 → 새 테이크, 이 줄만 0.9
+RETAKE.update({k: 3 for k in "d007 d072 d098 d110 d117".split()})   # 2·3차 검사에도 남은 5줄 → 문장을 바꿔 새로 녹음   # 12/3 녹음 직후 음성 관문 조각 검사: 소리 끌림·끝소리 끌기 18줄 → 새 테이크, 이 줄만 0.9
 TITLE = "나이 들수록 곁에 두면 안 되는 사람 7가지 | 명상록"
 
 ROMAN = ("Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, "
@@ -57,7 +57,7 @@ G = [
  # 황제 소개 4줄
  (f"{EMP} standing in a grand marble Roman audience hall surrounded by bowing courtiers in togas, calm watchful eyes", "e", [
   "마르쿠스 아우렐리우스. 로마의 황제였고, 평생 수많은 사람에게 둘러싸여 살았던 사람입니다.",
-  "아첨하는 신하, 등을 돌린 장군, 뒤에서 수군대는 원로원."]),
+  "아첨하는 신하들과 등을 돌린 장군, 그리고 뒤에서 수군대던 원로원까지."]),
  (f"{EMP} writing on a scroll with a reed pen by a clay oil lamp inside a military leather tent at night, warm lamplight on his face", "e", [
   "그는 그 사람들 사이에서 자기 마음을 지키려고, 밤마다 자신에게 짧은 글을 썼습니다. 그 글이 명상록입니다."]),
 
@@ -164,7 +164,7 @@ G = [
  ("c5", "c", ["다섯 번째. 만날 때마다 나를 남과 비교하게 만드는 사람입니다."]),
  (f"a Korean woman about 60 in pearls proudly showing photos on her phone to {W} at a cafe table, {W} smiling politely", "m", [
   "누구네 아들은 대기업 임원이 됐다더라. 누구는 이번에 넓은 집으로 옮겼다더라.",
-  "만나고 돌아오면, 괜히 내 삶이 초라해 보이게 만드는 사람이 있습니다."]),
+  "그런 이야기를 듣고 온 날이면, 괜히 내 삶이 초라하게 느껴집니다."]),
  (f"{W} sitting alone at her kitchen table at evening, looking at a family photo on the fridge, pensive", "m", [
   "그 사람은 자랑을 했을 뿐인데, 나는 하루 종일 내 자식과 내 집을 깎아내리고 있습니다."]),
  (f"{EMP} smiling wryly and shaking his head gently, seated in a Roman villa study by a clay oil lamp", "e", [
@@ -209,7 +209,7 @@ G = [
  ("c7", "c", ["일곱 번째. 자기 잘못을 절대 인정하지 않는 사람입니다."]),
  (f"{W} waiting alone at a cafe table looking at her watch, an empty chair across from her", "m", [
   "분명히 약속을 어겼는데, 사과 대신 핑계가 먼저 나옵니다.",
-  "서운했다고 말하면, 너는 왜 그렇게 예민하냐고 되묻습니다."]),
+  "서운하다고 털어놓으면, 오히려 내가 예민하다는 말을 듣습니다."]),
  (f"{P} sitting on the edge of his bed at night, rubbing his temples, confused and doubting himself, small lamp", "m", [
   "대화를 할수록, 이상하게 내가 잘못한 사람이 되어 있습니다.",
   "이런 관계가 오래되면, 나는 내 마음을 의심하게 됩니다."]),
@@ -230,7 +230,7 @@ G = [
 
  # 맺음 — 미워하지 말 것, 곁에 둘 사람
  (f"{EMP} washing his face from a clay basin at dawn in a Roman tent, morning light through the opening", "e", [
-  "일곱 가지 사람을 이야기했습니다. 그런데 이 사람들을 미워하라는 이야기는 아닙니다.",
+  "지금까지 일곱 가지 사람을 살펴보았습니다. 다만, 그들을 미워하자는 말은 아닙니다.",
   "마르쿠스는 아침마다 이렇게 마음을 다졌습니다.",
   "M|오늘 나는 참견하는 사람, 고마워할 줄 모르는 사람, 오만한 사람을 만날 것이다. 그들은 무엇이 선인지 몰라서 그러는 것이다. [2.1]"]),
  (f"{EMP} clasping hands warmly with a Roman soldier by a campfire, friendly face", "e", [
@@ -239,7 +239,7 @@ G = [
  ("Seneca, a balding Roman philosopher about 65 with a short white beard and a plain wool toga, writing a letter on a wax tablet at a wooden table in a bright Roman room, clay oil lamp, stone walls", "r", [
   "그렇다면 누구를 곁에 두어야 할까요.",
   "마르쿠스보다 앞서 살았던 로마의 철학자 세네카는, 친구에게 보낸 편지에 이렇게 썼습니다.",
-  "너를 더 나은 사람으로 만들어 줄 사람과 어울려라. 네가 더 낫게 만들어 줄 수 있는 사람을 맞아들여라. [세네카 「도덕 서한」 7]"]),
+  "너를 더 나아지게 할 사람들과 함께 지내라. 네가 더 낫게 해 줄 수 있는 사람들을 받아들여라. [세네카 「도덕 서한」 7]"]),
  (f"{EMP} writing a long list on a scroll by lamplight with a fond grateful smile", "e", [
   "명상록의 첫 권은, 그런 사람들의 이름으로 가득합니다.",
   "M|할아버지에게서는 온화함을, 어머니에게서는 소박하게 사는 법을 배웠다. [1권]",
@@ -311,7 +311,7 @@ def gen():
         rt = r["k"] in RETAKE
         V.append({"name": r["k"], "id": EMPV if r["emp"] else NARR, "line": r["text"], "emotion": "tonedown",
                   "tempo": 0.9 if rt else TEMPO, **({"take": RETAKE[r["k"]]} if rt else {})})
-    json.dump({"requested": "2026-12-03T09:35", "note": "lf04 목록형 — 해설 건석 0.86 + 인용 명일 0.86", "tag": TAG, "keep": True,
+    json.dump({"requested": "2026-12-03T09:50", "note": "lf04 목록형 — 해설 건석 0.86 + 인용 명일 0.86", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(M_)}장 · 그 밖 {len(S_)}장 · 녹음 {len(V)}줄(황제 {sum(r['emp'] for r in R_)}) · 글자 {sum(len(v['line']) for v in V)}")

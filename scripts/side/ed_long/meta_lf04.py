@@ -12,7 +12,7 @@ toc = [(0.0, "들어가며")]
 for r in R:
     if r['kind'] == 'c':
         num = int(r['img'][1:]); toc.append((g_at[r['g']], f"{num}. {lf04.CARDS[num][0]}"))
-end = next(r for r in R if r['text'].startswith("일곱 가지 사람을 이야기했습니다"))
+end = next(r for r in R if r['text'].startswith("지금까지 일곱 가지 사람을"))
 toc.append((g_at[end['g']], "미워하지 않되, 곁에 둘 사람"))
 mmss = lambda t: f"{int(t // 60)}:{int(t % 60):02d}"
 desc = """나이가 들수록, 곁에 누가 있느냐가 남은 인생의 기분을 정합니다.
