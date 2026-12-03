@@ -7,13 +7,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("povthumbs", os.path.join(HERE, "L261207-soxl-pov_thumbs.py"))
 pv = importlib.util.module_from_spec(sp); sp.loader.exec_module(pv)
 
-SETS = [   # yt_plans P261203-soxl-dca 의 ab_sets 와 같은 약속 (2026-12-01 11:29 대표: "투자 시나리오 18,975번 · 물타기 1위 시나리오" 방향)
-    dict(file="thumb_a.jpg", photo="il_L261203d_kitchen_phone.jpeg", face=(.5, .5), zoom=1.0, dark=.45, lit=1.25,
-         top="투자 시나리오 18,975번", top_hi="18,975번", l1=[("SOXL 물타기", "w")], l2=[("1위", "pink"), (" 시나리오", "w")]),
-    dict(file="thumb_b.jpg", photo="il_L261203d_calendar_desk.png", face=(.45, .5), zoom=1.0, dark=.45, lit=1.25,
-         top="18,975번 돌려 봤다", top_hi="18,975번", l1=[("SOXL 수익률", "w")], l2=[("극대화", "pink"), (" 시나리오", "w")]),
-    dict(file="thumb_c.jpg", photo="il_L261203d_window_night.png", face=(.5, .45), zoom=1.0, dark=.5, lit=1.3,
-         top="18,975번 돌려 본 결과", top_hi="18,975번", l1=[("SOXL ", "w"), ("-85%", "pink")], l2=[("물타기 1위는?", "w")]),
+SETS = [   # 2026-12-03 11:06 대표 "1·2번(물타기 1위 시나리오 / 수익률 극대화 시나리오) 느낌 괜찮아, 여기서 글자 더 크게" + "SOXL 4편 넣어야" + "조그마한 글씨는 절대 안 돼" → 배너도 크게(84), 큰 두 줄은 화면 폭 86%까지
+    dict(file="thumb_a.jpg", photo="il_L261203d_kitchen_phone.jpeg", face=(.5, .5), zoom=1.0, dark=.5, lit=1.25, maxw=.78, z0=180, top_fz=72, top_w=.72,
+         top="4편 · 투자 시나리오 18,975번", top_hi="4편", l1=[("SOXL 물타기", "w")], l2=[("1위", "pink"), (" 시나리오", "w")]),
+    dict(file="thumb_b.jpg", photo="il_L261203d_calendar_desk.png", face=(.45, .5), zoom=1.0, dark=.5, lit=1.25, maxw=.78, z0=180, top_fz=72, top_w=.72,
+         top="4편 · 18,975번 돌려 봤다", top_hi="4편", l1=[("SOXL 수익률", "w")], l2=[("극대화", "pink"), (" 시나리오", "w")]),
+    dict(file="thumb_c.jpg", photo="il_L261203d_window_night.png", face=(.5, .45), zoom=1.0, dark=.55, lit=1.3, maxw=.78, z0=180, top_fz=72, top_w=.72,
+         top="4편 · 고점 대비 -86%", top_hi="4편", l1=[("SOXL ", "w"), ("18,975번", "pink")], l2=[("물타기 1위는?", "w")]),   # 11:06 대표 "3번째는 18975가 부각되게"
 ]
 
 if __name__ == "__main__":

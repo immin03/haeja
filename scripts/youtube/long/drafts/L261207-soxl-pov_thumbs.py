@@ -127,12 +127,12 @@ SETS2 = [   # 2026-11-28 대표 "내일 11시 배포" — 제목 'SOXL -89%, 당
 def render2(t, out):
     th = grade(t)
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
-    D = ImageDraw.Draw(th); LX = 56; MAXW = int(TW * .72); COL = {"w": WHITE, "pink": (*PINK, 255)}
+    D = ImageDraw.Draw(th); LX = 56; MAXW = int(TW * t.get("maxw", .72)); COL = {"w": WHITE, "pink": (*PINK, 255)}
     def fit(parts, z0, mw):
         z = z0
         while D.textlength("".join(p for p, _ in parts), font=F("Heavy", z)) > mw: z -= 4
         return z
-    z2 = fit(t["l2"], 160, MAXW); z1 = fit(t["l1"], 150, MAXW)
+    z2 = fit(t["l2"], t.get("z0", 160), MAXW); z1 = fit(t["l1"], t.get("z0", 150), MAXW)   # maxw·z0: 2026-12-03 대표 "글자 더 크게"
     if abs(z1 - z2) < 50: z1 = z2 = min(z1, z2)
     y2 = TH - 56 - z2; y1 = y2 - 6 - z1
     # 왼쪽 위 배너 — 2026-11-28 대표 "더 세련되게": BANNER 환경변수로 모양 선택 (pill: 검은 유리 + 핑크 점 / bar: 핑크 세로선 / chip: 핑크 칩 + 유리 띠)
