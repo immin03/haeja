@@ -1,0 +1,33 @@
+{
+ "id": "lf4s_17",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a narrow dirt path bending around a thorny bramble bush in a sunny green Italian meadow Empty scene with no people at all.. Photorealistic cinematic film still of a timeless natural landscape, bright warm natural light, gentle amber and cream tones, not dark, 35mm film look with subtle grain, horizontal 16:9. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23933-d91a-7c89-9b57-35a15bed99b6",
+  "status_url": "https://api.higgsfield.ai/requests/01a23933-d91a-7c89-9b57-35a15bed99b6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23933-d91a-7c89-9b57-35a15bed99b6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23933-d91a-7c89-9b57-35a15bed99b6",
+  "status_url": "https://api.higgsfield.ai/requests/01a23933-d91a-7c89-9b57-35a15bed99b6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23933-d91a-7c89-9b57-35a15bed99b6/cancel",
+  "expires_at": "2026-12-10T00:00:37.496616+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23933-d91a-7c89-9b57-35a15bed99b6/587682a4-8a2f-4f3a-9b45-e4df9fc39882.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf4s_17.png"
+}

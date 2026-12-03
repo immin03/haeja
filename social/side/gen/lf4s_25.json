@@ -1,0 +1,33 @@
+{
+ "id": "lf4s_25",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a calm wide lake at sunrise reflecting mountains, perfectly still water Empty scene with no people at all.. Photorealistic cinematic film still of a timeless natural landscape, bright warm natural light, gentle amber and cream tones, not dark, 35mm film look with subtle grain, horizontal 16:9. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23934-4a46-7616-8553-55d31304fbfa",
+  "status_url": "https://api.higgsfield.ai/requests/01a23934-4a46-7616-8553-55d31304fbfa/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23934-4a46-7616-8553-55d31304fbfa/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23934-4a46-7616-8553-55d31304fbfa",
+  "status_url": "https://api.higgsfield.ai/requests/01a23934-4a46-7616-8553-55d31304fbfa/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23934-4a46-7616-8553-55d31304fbfa/cancel",
+  "expires_at": "2026-12-10T00:01:05.644231+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23934-4a46-7616-8553-55d31304fbfa/c8b0e3d1-dafd-40b9-8285-51e8da0118ce.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf4s_25.png"
+}

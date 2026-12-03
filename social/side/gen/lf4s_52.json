@@ -1,0 +1,33 @@
+{
+ "id": "lf4s_52",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 60 with greying short hair sitting on the edge of his bed at night, rubbing his temples, confused and doubting himself, small lamp. Photorealistic cinematic film still, bright warm natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame, contemporary Korea. No ancient or Roman elements, no text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23935-5232-7191-b354-067ce65fcd7f",
+  "status_url": "https://api.higgsfield.ai/requests/01a23935-5232-7191-b354-067ce65fcd7f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23935-5232-7191-b354-067ce65fcd7f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23935-5232-7191-b354-067ce65fcd7f",
+  "status_url": "https://api.higgsfield.ai/requests/01a23935-5232-7191-b354-067ce65fcd7f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23935-5232-7191-b354-067ce65fcd7f/cancel",
+  "expires_at": "2026-12-10T00:02:12.274936+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23935-5232-7191-b354-067ce65fcd7f/f2967c22-ea96-4e31-9230-75f1480a1120.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf4s_52.png"
+}

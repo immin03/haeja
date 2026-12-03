@@ -1,0 +1,33 @@
+{
+ "id": "lf4s_10",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an hourglass with golden sand running on a rough wooden table beside a clay oil lamp, ancient Roman room, soft light Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23933-a057-786a-a4b1-9389f31b4bdc",
+  "status_url": "https://api.higgsfield.ai/requests/01a23933-a057-786a-a4b1-9389f31b4bdc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23933-a057-786a-a4b1-9389f31b4bdc/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23933-a057-786a-a4b1-9389f31b4bdc",
+  "status_url": "https://api.higgsfield.ai/requests/01a23933-a057-786a-a4b1-9389f31b4bdc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23933-a057-786a-a4b1-9389f31b4bdc/cancel",
+  "expires_at": "2026-12-10T00:00:22.380998+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23933-a057-786a-a4b1-9389f31b4bdc/6d2e6c67-b6be-49cc-b144-421591f6447a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf4s_10.png"
+}

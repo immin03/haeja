@@ -1,0 +1,33 @@
+{
+ "id": "lf4s_07",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 60 with greying short hair walking home alone on a quiet residential street at dusk after a dinner, thoughtful heavy expression, warm street lights. Photorealistic cinematic film still, bright warm natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame, contemporary Korea. No ancient or Roman elements, no text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23933-67d7-7c94-a260-3eb93f7d107b",
+  "status_url": "https://api.higgsfield.ai/requests/01a23933-67d7-7c94-a260-3eb93f7d107b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23933-67d7-7c94-a260-3eb93f7d107b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23933-67d7-7c94-a260-3eb93f7d107b",
+  "status_url": "https://api.higgsfield.ai/requests/01a23933-67d7-7c94-a260-3eb93f7d107b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23933-67d7-7c94-a260-3eb93f7d107b/cancel",
+  "expires_at": "2026-12-10T00:00:09.611750+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23933-67d7-7c94-a260-3eb93f7d107b/0ee8a9d3-61ac-4464-8d63-aa971030f94b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf4s_07.png"
+}

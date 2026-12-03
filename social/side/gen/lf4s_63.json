@@ -1,0 +1,33 @@
+{
+ "id": "lf4s_63",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 60 with greying short hair smiling while making a phone call on a sunny apartment balcony with potted plants. Photorealistic cinematic film still, bright warm natural light, gentle amber and cream tones, clear faces, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame, contemporary Korea. No ancient or Roman elements, no text, no letters, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23935-b183-7c32-8d76-4afdf845e995",
+  "status_url": "https://api.higgsfield.ai/requests/01a23935-b183-7c32-8d76-4afdf845e995/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23935-b183-7c32-8d76-4afdf845e995/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23935-b183-7c32-8d76-4afdf845e995",
+  "status_url": "https://api.higgsfield.ai/requests/01a23935-b183-7c32-8d76-4afdf845e995/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23935-b183-7c32-8d76-4afdf845e995/cancel",
+  "expires_at": "2026-12-10T00:02:40.292152+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23935-b183-7c32-8d76-4afdf845e995/f8b0b691-6feb-4e1a-984a-05b396fc322f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf4s_63.png"
+}
