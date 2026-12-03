@@ -42,12 +42,12 @@ def put(im, lines, out, x=60, bot=62):
     im.save(O + out, quality=94); return out
 
 
-T1, T2, T3 = os.environ.get('T1', 'lf4m_04'), os.environ.get('T2', 'lf4m_33'), os.environ.get('T3', 'lf4m_15')
+T1, T2, T3 = os.environ.get('T1', 'lf4m_64'), os.environ.get('T2', 'lf4n_38'), os.environ.get('T3', 'lf4m_40')
 def ext(n): return n + ('.jpeg' if os.path.exists(G + n + '.jpeg') else '.png')
 o = []
 o.append(put(bg(ext(T1), push=500, scale=1.05), [('나이 들수록', SU(96), IVO), ('곁에 두면 안 되는', SU(104), IVO), ('사람 7가지', SU(150), GOLD)], 'lf04_t1.jpg'))
 o.append(put(bg(ext(T2), push=440, scale=1.1), [('이런 사람은', SU(110), IVO), ('멀리하세요', SU(150), GOLD), ('나이 들수록 더 조심할 일곱 가지', SU(52, 'Bold'), SUB)], 'lf04_t2.jpg'))
-o.append(put(bg(ext(T3), push=470, scale=1.0, cy=.1), [('사람을 줄이면', SU(108), IVO), ('마음이 편해진다', SU(118), GOLD), ('로마 황제의 사람 고르는 법', SU(54, 'Bold'), SUB)], 'lf04_t3.jpg'))
+o.append(put(bg(ext(T3), push=330, scale=1.25, cy=.1), [('사람을 줄이면', SU(100), IVO), ('마음이 편해진다', SU(106), GOLD), ('로마 황제의 사람 고르는 법', SU(54, 'Bold'), SUB)], 'lf04_t3.jpg'))
 s = Image.new('RGB', (3 * 644 + 4, 364 + 150), (22, 22, 22))
 for i, n in enumerate(o):
     t = Image.open(O + n); s.paste(t.resize((640, 360), Image.LANCZOS), (4 + i * 644, 4)); s.paste(t.resize((246, 138), Image.LANCZOS), (4 + i * 644, 372))
