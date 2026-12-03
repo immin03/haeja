@@ -1,0 +1,188 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 워렌 버핏은 왜 한 주 10억 원짜리 버크셔 주식을 끝까지 안 쪼갰을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">거장의 투자</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">워렌 버핏은 왜 한 주 10억 원짜리 버크셔 주식을 끝까지 안 쪼갰을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261203w/01.jpg" alt="미국 네브래스카주 오마하 시내의 사무실 건물" width="720"></p>
+<p><br></p>
+<p><b><span style="color:#000000">요약</span></b></p><p><span style="color:#000000">· 2021년 미국 나스닥 컴퓨터가 값을 적지 못해 멈춰 선 주식이 있습니다. 그 주식의 주인은 워렌 버핏이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2021년 5월 4일, 미국 나스닥 거래소의 시세 화면에서 주식 하나의 값이 사라졌습니다. 그 자리에는 지금은 데이터가 없다는 안내만 떠 있었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">사라진 주식은 워렌 버핏의 버크셔 해서웨이 A주였습니다. 고장 난 이유가 황당했어요. 주가가 너무 높았던 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">나스닥의 오래된 시스템은 한 주 값을 약 43만 달러까지만 적을 수 있었습니다. 그 선을 넘으면 숫자가 넘쳐서 엉뚱한 값이 찍혀요. 버크셔 A주가 바로 그 선을 넘어서고 있었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">나스닥은 더 큰 숫자를 담는 방식으로 시스템을 서둘러 고쳤습니다. 회사가 주식을 쪼개기만 했어도 없었을 소동이죠. 지금 이 주식은 한 주에 10억 원이 넘습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데도 워렌 버핏은 끝내 이 주식을 쪼개지 않았습니다. 지난 12월 1일 아흔여섯 살로 세상을 떠날 때까지요. 그는 왜 그랬을까요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">19달러짜리 섬유 회사 주식에서 시작됐다</span></b></span></p>
+
+<p><span style="color:#000000">워렌 버핏이 버크셔 해서웨이를 손에 넣던 1960년대 중반, 이 회사 주식은 한 주에 19달러 안팎이었습니다. 미국 동부의 기울어 가던 섬유 회사였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그는 이 회사를 통해 보험사와 다른 회사들을 차례로 사들였습니다. 이익이 쌓이자 주가도 해마다 올랐어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">보통 회사라면 주가가 높아질 때 주식을 쪼갭니다. 이걸 주식 분할이라고 해요. 한 주를 열 주로 나누면 한 주 값은 10분의 1이 되고 주주가 가진 주식 수는 열 배가 됩니다. 회사의 가치는 그대로고요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그는 1983년 주주 편지에 왜 쪼개지 않는지 직접 적었습니다. 한 주 값을 싸게 만들면 회사를 오래 들고 갈 사람 대신 빨리 사고팔 사람이 들어온다는 거예요. 그는 그런 주주를 원하지 않았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그 편지에서 가장 유명한 문장은 이겁니다. 가치가 아닌 이유로 산 사람은 가치가 아닌 이유로 판다. 그는 전기 작가에게도 버크셔를 사서 금방 큰돈을 벌 생각인 사람은 원하지 않는다고 말했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그렇게 쪼개지 않고 버티는 사이 1995년 한 주 값은 2만 달러를 넘었습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">1996년, 워렌 버핏은 자기 회사 주식을 지금 값엔 사지 말라고 적었다</span></b></span></p>
+
+<p><span style="color:#000000">버크셔 주식이 너무 비싸지자 엉뚱한 사람들이 나타났습니다. 1990년대 중반 몇몇 금융회사가 버크셔 주식을 사들여 잘게 나눠 파는 상품을 만들겠다고 나섰어요. 소액 투자자에게 높은 수수료를 받는 구조였습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그는 이걸 막으려고 1996년 5월 B주라는 주식을 새로 찍었습니다. A주의 30분의 1 값으로 살 수 있는 주식이었어요. 남이 수수료를 붙여 쪼개 파느니 회사가 직접 싸게 내놓기로 한 거죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 공모에는 보기 드문 문구가 들어갔습니다. 투자 설명서에 워렌 버핏과 찰리 멍거는 지금 이 값이면 버크셔를 사지 않겠고, 가족이나 친구에게도 권하지 않겠다고 적었어요. 그것도 영어에서 소리치듯 강조할 때 쓰는 대문자로요. 주식을 파는 회사가 사지 말라고 써 붙인 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">사람들은 그래도 몰려왔습니다. 버크셔는 처음 계획보다 다섯 배 넘게 물량을 늘려야 했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">B주는 2010년에 한 번 더 쪼개졌습니다. 미국 철도 회사 벌링턴 노던 산타페를 사면서 그 회사 주주들에게 버크셔 주식을 나눠 줘야 했거든요. B주를 다시 쉰 주로 나누자 A주 한 주 값이면 B주를 1,500주 살 수 있게 됐습니다. A주만은 끝까지 그대로 뒀어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">삼성전자는 265만 원짜리 주식을 50개로 나눴다</span></b></span></p>
+
+<p><span style="color:#000000">세계의 다른 큰 회사들은 반대 방향으로 갔습니다. 엔비디아는 2024년 6월 한 주 값이 1,209달러에 이르자 한 주를 열 주로 나눴어요. 애플과 테슬라도 몇 차례 주식을 쪼갰습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이유는 대체로 같습니다. 한 주 값이 낮아야 소액 투자자도 쉽게 사고 거래도 늘어난다는 거예요. 요즘은 한 주를 잘게 나눠 사는 소수점 거래까지 생겼죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국에도 같은 장면이 있었습니다. 2018년 5월 4일 삼성전자가 한 주를 쉰 주로 나눠 거래를 다시 시작했어요. 직전에 265만 원이던 주식이 그날 5만 3천 원에 출발했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">거래가 다시 열린 그날 아침 개인 투자자들이 대거 사들였고, 하루 거래량 최고 기록이 20년 만에 깨졌습니다. 워렌 버핏이 걱정한 게 바로 이런 장면이에요. 쪼개는 순간 주식을 사는 사람이 바뀐다는 겁니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">워렌 버핏의 부고에도 버크셔 주주들은 팔지 않았다</span></b></span></p>
+
+<p><span style="color:#000000">지난 11월 12일, 버크셔 해서웨이의 최고재무책임자 찰스 창이 자기 회사 A주 두 주를 샀습니다. 회사 돈을 관리하는 사람이 자기 돈으로 산 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이튿날 A주는 약 89만 달러로 마감하며 역대 최고 기록을 세웠습니다. 그리고 얼마 지나지 않은 12월 1일 워렌 버핏이 세상을 떠났어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">시장의 반응은 생각보다 조용했습니다. 부고가 장이 끝날 무렵 전해지자 B주가 장 마감 뒤 거래에서 1%쯤 떨어졌습니다. 그런데 다음 날에는 거의 제자리였다고 외신들은 전했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">창업자의 부고는 보통 주가를 크게 흔들 만한 뉴스입니다. 회사를 세운 사람이 사라지니까요. 그런데 버크셔 주주들은 주식을 던지지 않았습니다. 저는 이게 그가 받은 마지막 성적표라고 생각해요. 평생 지키려 한 주주가 바로 이런 사람들이었거든요.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261203w/02.png" alt="버크셔 해서웨이 A주 한 주 값" width="720"></p><p><span style="color:#555555;font-size:14px">버크셔 해서웨이 A주 한 주 값</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">비싼 한 주가 평범한 투자자를 막았다는 비판</span></b></span></p>
+
+<p><span style="color:#000000">물론 반대 의견도 있습니다. 주식 분할은 회사 가치를 바꾸지 않아요. 그런데 한 주가 10억 원이 넘으면 평범한 사람은 A주를 아예 살 수 없습니다. 이걸 주주를 고르는 일로 볼지 막는 일로 볼지는 보는 사람마다 다르죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">B주의 성적도 반론의 근거입니다. 미국 경제지 배런스는 1996년에 나온 B주가 A주와 다름없는 수익을 냈다고 짚었어요. 싼 B주를 산 소액 주주들도 A주 주주만큼 벌었다는 얘기죠. 주주들을 붙잡아 둔 건 비싼 주가보다 워렌 버핏이라는 사람이었다는 해석도 충분히 가능합니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">쪼개기 전과 후, 곱해 보면 같은 값이다</span></b></span></p>
+
+<p><span style="color:#000000">주식 분할 뉴스를 볼 때 써먹을 계산이 하나 있습니다. 한 주 값에 주식 수를 곱하는 거예요. 이 값을 시가총액이라고 부릅니다. 회사 전체를 지금 시장 값으로 사려면 드는 돈이죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">삼성전자로 해 보면 첫날 시작 값 5만 3천 원에 쉰을 곱한 값이 쪼개기 전 한 주 값 265만 원과 똑같습니다. 회사 전체의 값은 그날 아침 그대로였던 거죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 저는 주식을 쪼갠다는 소식이 나오면 곱셈부터 해 봅니다. 곱한 값이 그대로라면 바뀐 건 회사가 아니라 그 주식을 사는 사람들이에요. 워렌 버핏이 평생 신경 쓴 것도 그 사람들이었고요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">그렉 에이블은 A주를 쪼갤까</span></b></span></p>
+
+<p><span style="color:#000000">이제 이 질문은 워렌 버핏의 후계자인 최고경영자 그렉 에이블에게 넘어갔습니다. 버크셔는 아직 A주를 쪼개겠다는 말을 하지 않았어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">눈여겨볼 숫자는 두 가지입니다. 하나는 A주 한 주 값이에요. 미국 언론은 A주가 100만 달러에 다가서고 있다고 씁니다. 미국 증시에서 보기 힘든 일곱 자리 주가예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다른 하나는 그가 남긴 A주입니다. 워렌 버핏은 재산 대부분을 기부하기로 약속하고, 기부할 때마다 A주를 B주로 바꿔 가족 재단에 넘겨 왔어요. 지난 11월 기부를 하고 나서도 A주가 18만 주 넘게 남았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 주식도 결국 재단으로 넘어가며 B주로 바뀌게 됩니다. 그가 끝까지 쪼개지 않은 주식이 그가 떠난 뒤에 조금씩 잘게 나뉘는 거죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2021년 나스닥 컴퓨터는 버크셔 주가를 다 적지 못해 멈췄습니다. 컴퓨터는 고치면 그만이었어요. 워렌 버핏은 그때도 주식을 쪼개지 않았고, 이제 그 값은 컴퓨터가 멈췄던 선의 두 배를 넘었습니다. 그가 남긴 건 비싼 숫자가 아니라, 그 숫자를 보고도 팔지 않는 주주들이었는지도 모르겠습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">버크셔 해서웨이 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/c/brk-b?utm_source=naver&amp;utm_campaign=b261203w">버크셔 해서웨이 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#워렌버핏 #버크셔해서웨이 #버크셔A주 #버크셔B주 #주식분할 #삼성전자 #엔비디아 #나스닥 #그렉에이블 #시가총액</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 나스닥 시스템 한도는 더 레지스터(2021년 5월 7일), B주 발행과 투자 설명서 문구는 레이셔널 워크(2023년 8월)와 야후 파이낸스(2016년 4월), 주식 분할에 대한 생각은 버크셔 해서웨이 1983년 주주 서한, 삼성전자 분할은 뉴시스(2018년 5월 4일), 엔비디아 분할은 포춘(2024년 6월 7일), 최고가와 임원 매수는 TIKR·24/7 월스트리트(2026년 11월), 별세 뒤 주가는 오인베스트·비인크립토(2026년 12월 1~2일)를 참고했습니다. 맨 위 사진은 위키미디어 공용(JonClee86, CC BY-SA 3.0)입니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261203w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261203w/01.jpg" download="valuenote-b261203w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261203w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261203w/02.png" download="valuenote-b261203w-2.png"><img src="https://www.valuenote.co.kr/naver/b261203w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-03 10:08</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-03 10:08</b> · 수정: 검토 결과 기록</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 미국 네브래스카주 오마하 시내의 사무실 건물]\n\n요약\n· 2021년 미국 나스닥 컴퓨터가 값을 적지 못해 멈춰 선 주식이 있습니다. 그 주식의 주인은 워렌 버핏이었어요.\n\n2021년 5월 4일, 미국 나스닥 거래소의 시세 화면에서 주식 하나의 값이 사라졌습니다. 그 자리에는 지금은 데이터가 없다는 안내만 떠 있었어요.\n\n사라진 주식은 워렌 버핏의 버크셔 해서웨이 A주였습니다. 고장 난 이유가 황당했어요. 주가가 너무 높았던 겁니다.\n\n나스닥의 오래된 시스템은 한 주 값을 약 43만 달러까지만 적을 수 있었습니다. 그 선을 넘으면 숫자가 넘쳐서 엉뚱한 값이 찍혀요. 버크셔 A주가 바로 그 선을 넘어서고 있었습니다.\n\n나스닥은 더 큰 숫자를 담는 방식으로 시스템을 서둘러 고쳤습니다. 회사가 주식을 쪼개기만 했어도 없었을 소동이죠. 지금 이 주식은 한 주에 10억 원이 넘습니다.\n\n그런데도 워렌 버핏은 끝내 이 주식을 쪼개지 않았습니다. 지난 12월 1일 아흔여섯 살로 세상을 떠날 때까지요. 그는 왜 그랬을까요.\n\n■ 19달러짜리 섬유 회사 주식에서 시작됐다\n\n워렌 버핏이 버크셔 해서웨이를 손에 넣던 1960년대 중반, 이 회사 주식은 한 주에 19달러 안팎이었습니다. 미국 동부의 기울어 가던 섬유 회사였어요.\n\n그는 이 회사를 통해 보험사와 다른 회사들을 차례로 사들였습니다. 이익이 쌓이자 주가도 해마다 올랐어요.\n\n보통 회사라면 주가가 높아질 때 주식을 쪼갭니다. 이걸 주식 분할이라고 해요. 한 주를 열 주로 나누면 한 주 값은 10분의 1이 되고 주주가 가진 주식 수는 열 배가 됩니다. 회사의 가치는 그대로고요.\n\n그는 1983년 주주 편지에 왜 쪼개지 않는지 직접 적었습니다. 한 주 값을 싸게 만들면 회사를 오래 들고 갈 사람 대신 빨리 사고팔 사람이 들어온다는 거예요. 그는 그런 주주를 원하지 않았습니다.\n\n그 편지에서 가장 유명한 문장은 이겁니다. 가치가 아닌 이유로 산 사람은 가치가 아닌 이유로 판다. 그는 전기 작가에게도 버크셔를 사서 금방 큰돈을 벌 생각인 사람은 원하지 않는다고 말했어요.\n\n그렇게 쪼개지 않고 버티는 사이 1995년 한 주 값은 2만 달러를 넘었습니다.\n\n■ 1996년, 워렌 버핏은 자기 회사 주식을 지금 값엔 사지 말라고 적었다\n\n버크셔 주식이 너무 비싸지자 엉뚱한 사람들이 나타났습니다. 1990년대 중반 몇몇 금융회사가 버크셔 주식을 사들여 잘게 나눠 파는 상품을 만들겠다고 나섰어요. 소액 투자자에게 높은 수수료를 받는 구조였습니다.\n\n그는 이걸 막으려고 1996년 5월 B주라는 주식을 새로 찍었습니다. A주의 30분의 1 값으로 살 수 있는 주식이었어요. 남이 수수료를 붙여 쪼개 파느니 회사가 직접 싸게 내놓기로 한 거죠.\n\n이 공모에는 보기 드문 문구가 들어갔습니다. 투자 설명서에 워렌 버핏과 찰리 멍거는 지금 이 값이면 버크셔를 사지 않겠고, 가족이나 친구에게도 권하지 않겠다고 적었어요. 그것도 영어에서 소리치듯 강조할 때 쓰는 대문자로요. 주식을 파는 회사가 사지 말라고 써 붙인 겁니다.\n\n사람들은 그래도 몰려왔습니다. 버크셔는 처음 계획보다 다섯 배 넘게 물량을 늘려야 했어요.\n\nB주는 2010년에 한 번 더 쪼개졌습니다. 미국 철도 회사 벌링턴 노던 산타페를 사면서 그 회사 주주들에게 버크셔 주식을 나눠 줘야 했거든요. B주를 다시 쉰 주로 나누자 A주 한 주 값이면 B주를 1,500주 살 수 있게 됐습니다. A주만은 끝까지 그대로 뒀어요.\n\n■ 삼성전자는 265만 원짜리 주식을 50개로 나눴다\n\n세계의 다른 큰 회사들은 반대 방향으로 갔습니다. 엔비디아는 2024년 6월 한 주 값이 1,209달러에 이르자 한 주를 열 주로 나눴어요. 애플과 테슬라도 몇 차례 주식을 쪼갰습니다.\n\n이유는 대체로 같습니다. 한 주 값이 낮아야 소액 투자자도 쉽게 사고 거래도 늘어난다는 거예요. 요즘은 한 주를 잘게 나눠 사는 소수점 거래까지 생겼죠.\n\n한국에도 같은 장면이 있었습니다. 2018년 5월 4일 삼성전자가 한 주를 쉰 주로 나눠 거래를 다시 시작했어요. 직전에 265만 원이던 주식이 그날 5만 3천 원에 출발했습니다.\n\n거래가 다시 열린 그날 아침 개인 투자자들이 대거 사들였고, 하루 거래량 최고 기록이 20년 만에 깨졌습니다. 워렌 버핏이 걱정한 게 바로 이런 장면이에요. 쪼개는 순간 주식을 사는 사람이 바뀐다는 겁니다.\n\n■ 워렌 버핏의 부고에도 버크셔 주주들은 팔지 않았다\n\n지난 11월 12일, 버크셔 해서웨이의 최고재무책임자 찰스 창이 자기 회사 A주 두 주를 샀습니다. 회사 돈을 관리하는 사람이 자기 돈으로 산 거예요.\n\n이튿날 A주는 약 89만 달러로 마감하며 역대 최고 기록을 세웠습니다. 그리고 얼마 지나지 않은 12월 1일 워렌 버핏이 세상을 떠났어요.\n\n시장의 반응은 생각보다 조용했습니다. 부고가 장이 끝날 무렵 전해지자 B주가 장 마감 뒤 거래에서 1%쯤 떨어졌습니다. 그런데 다음 날에는 거의 제자리였다고 외신들은 전했어요.\n\n창업자의 부고는 보통 주가를 크게 흔들 만한 뉴스입니다. 회사를 세운 사람이 사라지니까요. 그런데 버크셔 주주들은 주식을 던지지 않았습니다. 저는 이게 그가 받은 마지막 성적표라고 생각해요. 평생 지키려 한 주주가 바로 이런 사람들이었거든요.\n\n[사진: 버크셔 해서웨이 A주 한 주 값]\n\n■ 비싼 한 주가 평범한 투자자를 막았다는 비판\n\n물론 반대 의견도 있습니다. 주식 분할은 회사 가치를 바꾸지 않아요. 그런데 한 주가 10억 원이 넘으면 평범한 사람은 A주를 아예 살 수 없습니다. 이걸 주주를 고르는 일로 볼지 막는 일로 볼지는 보는 사람마다 다르죠.\n\nB주의 성적도 반론의 근거입니다. 미국 경제지 배런스는 1996년에 나온 B주가 A주와 다름없는 수익을 냈다고 짚었어요. 싼 B주를 산 소액 주주들도 A주 주주만큼 벌었다는 얘기죠. 주주들을 붙잡아 둔 건 비싼 주가보다 워렌 버핏이라는 사람이었다는 해석도 충분히 가능합니다.\n\n■ 쪼개기 전과 후, 곱해 보면 같은 값이다\n\n주식 분할 뉴스를 볼 때 써먹을 계산이 하나 있습니다. 한 주 값에 주식 수를 곱하는 거예요. 이 값을 시가총액이라고 부릅니다. 회사 전체를 지금 시장 값으로 사려면 드는 돈이죠.\n\n삼성전자로 해 보면 첫날 시작 값 5만 3천 원에 쉰을 곱한 값이 쪼개기 전 한 주 값 265만 원과 똑같습니다. 회사 전체의 값은 그날 아침 그대로였던 거죠.\n\n그래서 저는 주식을 쪼갠다는 소식이 나오면 곱셈부터 해 봅니다. 곱한 값이 그대로라면 바뀐 건 회사가 아니라 그 주식을 사는 사람들이에요. 워렌 버핏이 평생 신경 쓴 것도 그 사람들이었고요.\n\n■ 그렉 에이블은 A주를 쪼갤까\n\n이제 이 질문은 워렌 버핏의 후계자인 최고경영자 그렉 에이블에게 넘어갔습니다. 버크셔는 아직 A주를 쪼개겠다는 말을 하지 않았어요.\n\n눈여겨볼 숫자는 두 가지입니다. 하나는 A주 한 주 값이에요. 미국 언론은 A주가 100만 달러에 다가서고 있다고 씁니다. 미국 증시에서 보기 힘든 일곱 자리 주가예요.\n\n다른 하나는 그가 남긴 A주입니다. 워렌 버핏은 재산 대부분을 기부하기로 약속하고, 기부할 때마다 A주를 B주로 바꿔 가족 재단에 넘겨 왔어요. 지난 11월 기부를 하고 나서도 A주가 18만 주 넘게 남았습니다.\n\n이 주식도 결국 재단으로 넘어가며 B주로 바뀌게 됩니다. 그가 끝까지 쪼개지 않은 주식이 그가 떠난 뒤에 조금씩 잘게 나뉘는 거죠.\n\n2021년 나스닥 컴퓨터는 버크셔 주가를 다 적지 못해 멈췄습니다. 컴퓨터는 고치면 그만이었어요. 워렌 버핏은 그때도 주식을 쪼개지 않았고, 이제 그 값은 컴퓨터가 멈췄던 선의 두 배를 넘었습니다. 그가 남긴 건 비싼 숫자가 아니라, 그 숫자를 보고도 팔지 않는 주주들이었는지도 모르겠습니다.\n\n버크셔 해서웨이 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n버크셔 해서웨이 더 보기 https://www.valuenote.co.kr/c/brk-b?utm_source=naver&utm_campaign=b261203w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 나스닥 시스템 한도는 더 레지스터(2021년 5월 7일), B주 발행과 투자 설명서 문구는 레이셔널 워크(2023년 8월)와 야후 파이낸스(2016년 4월), 주식 분할에 대한 생각은 버크셔 해서웨이 1983년 주주 서한, 삼성전자 분할은 뉴시스(2018년 5월 4일), 엔비디아 분할은 포춘(2024년 6월 7일), 최고가와 임원 매수는 TIKR·24/7 월스트리트(2026년 11월), 별세 뒤 주가는 오인베스트·비인크립토(2026년 12월 1~2일)를 참고했습니다. 맨 위 사진은 위키미디어 공용(JonClee86, CC BY-SA 3.0)입니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#워렌버핏 #버크셔해서웨이 #버크셔A주 #버크셔B주 #주식분할 #삼성전자 #엔비디아 #나스닥 #그렉에이블 #시가총액";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261203w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
