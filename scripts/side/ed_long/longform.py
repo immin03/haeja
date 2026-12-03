@@ -1058,7 +1058,7 @@ def mix_audio(S, plan, total, t_from, t_to, vfile, P, out_dir, tag):
     mono = set(S.get("monologue_voices", []))
     for p in plan:
         for v, at, d in p["voices"]:
-            fx = S.get("monologue_fx", "highpass=f=60,") if v in mono else "highpass=f=60,"   # 2026-11-03 대표: 황제(명일)는 생 목소리 그대로
+            fx = S.get("monologue_fx", "highpass=f=60,") if v in mono else S.get("narr_fx", "highpass=f=60,")   # 12/3: 건석처럼 낮은 목소리는 60Hz 고역 통과가 음성 관문 대조(상관 0.80)를 깎는다 → spec narr_fx 로 끌 수 있게   # 2026-11-03 대표: 황제(명일)는 생 목소리 그대로
             lab = add(vfile(v), at, S.get("voice_vol", 1.0) * (S.get("voice_gain", {}).get("mono", 1.1) if v in mono else (S.get("voice_gain", {}).get("cast", 1.0) if v in S.get("cast_voices", []) else S.get("voice_gain", {}).get("narr", 1.0))), fx)
             if lab: vo.append(lab)
         s = p["s"]

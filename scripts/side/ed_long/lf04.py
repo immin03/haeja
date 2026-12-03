@@ -16,7 +16,8 @@ NARR = "tc_6731b2e0855f351b98d30c48"   # 건석(해설)
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 명상록 인용 줄
 TEMPO = 0.86
 RETAKE = {k: 2 for k in "d006 d007 d008 d009 d012 d042 d046 d066 d072 d085 d092 d093 d097 d098 d110 d117 d125 d126".split()}
-RETAKE.update({k: 3 for k in "d007 d072 d098 d110 d117".split()})   # 2·3차 검사에도 남은 5줄 → 문장을 바꿔 새로 녹음   # 12/3 녹음 직후 음성 관문 조각 검사: 소리 끌림·끝소리 끌기 18줄 → 새 테이크, 이 줄만 0.9
+RETAKE.update({k: 3 for k in "d007 d072 d098 d110 d117".split()})
+RETAKE.update({"d029": 2, "d115": 2})   # 12/3 완성본 음성 관문: 완성본 대조 상관 0.797·0.799(기준 0.80) → 새 테이크   # 2·3차 검사에도 남은 5줄 → 문장을 바꿔 새로 녹음   # 12/3 녹음 직후 음성 관문 조각 검사: 소리 끌림·끝소리 끌기 18줄 → 새 테이크, 이 줄만 0.9
 TITLE = "나이 들수록 곁에 두면 안 되는 사람 7가지 | 명상록"
 
 ROMAN = ("Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, "
@@ -311,7 +312,7 @@ def gen():
         rt = r["k"] in RETAKE
         V.append({"name": r["k"], "id": EMPV if r["emp"] else NARR, "line": r["text"], "emotion": "tonedown",
                   "tempo": 0.9 if rt else TEMPO, **({"take": RETAKE[r["k"]]} if rt else {})})
-    json.dump({"requested": "2026-12-03T09:50", "note": "lf04 목록형 — 해설 건석 0.86 + 인용 명일 0.86", "tag": TAG, "keep": True,
+    json.dump({"requested": "2026-12-03T11:55", "note": "lf04 목록형 — 해설 건석 0.86 + 인용 명일 0.86", "tag": TAG, "keep": True,
                "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
               open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(M_)}장 · 그 밖 {len(S_)}장 · 녹음 {len(V)}줄(황제 {sum(r['emp'] for r in R_)}) · 글자 {sum(len(v['line']) for v in V)}")
@@ -357,10 +358,10 @@ def spec():
     shots.append({"type": "finale", "dur": 12.0, "voice": ["o1", "o2"], "pre": 0.8, "gap": 0.8, "post": 1.0, "nocap": True, "tin": "black",
                   "slogan": "매일 밤, 황제처럼 생각하라", "prev_kicker": "다른 이야기  ·  황제의 일기", "amb": ["wind_2.mp3", 0.15], "sfx": []})
     n = len(shots); q = n // 3
-    mus = [{"file": f, "at_shot": a, "offset": 0.3, "start": 0, "until_shot": b, "vol": 0.10, "fin": 4, "fout": 4}
+    mus = [{"file": f, "at_shot": a, "offset": 0.3, "start": 0, "until_shot": b, "vol": 0.08, "fin": 4, "fout": 4}
            for f, a, b in [("cinematic_0.mp3", 1, q), ("sad_3.mp3", q, 2 * q), ("cinematic_5.mp3", 2 * q, n)]]
     S = {"root": "../../..", "gen_dir": "social/side/gen", "sfx_dir": "social/side/ed_long/sfx", "music_dir": "social/side/ed_long/music", "out_dir": "_long",
-         "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 0.85},
+         "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,", "narr_fx": "", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 0.85},
          "cap_scale": 1.35, "corner_logo": "scripts/side/ed_long/corner_logo.png",
          "id": "edl_lf04", "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
          "monologue_voices": [r["k"] for r in R_ if r["emp"]], "music": mus, "shots": shots, "cast_voices": []}
