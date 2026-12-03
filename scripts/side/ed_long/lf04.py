@@ -257,6 +257,13 @@ G = [
   "M|매일 밤, 황제처럼 생각하라."]),
 ]
 
+# 12/3 격자 점검: 로마 장면에 현대 물건(주전자 2·연필 같은 펜·유리 모래시계·유리 등잔) 보인 5장 → 다시 만든다(lf4n_)
+REDO = {4: f"{EMP} writing on a papyrus scroll with a thin reed pen by a small terracotta clay oil lamp inside a military leather tent at night, warm lamplight on his face, only ancient objects",
+        10: "a stone sundial on a pedestal in a sunny ancient Roman courtyard with cypress trees, long soft shadow" + NOP,
+        38: f"{EMP} smiling wryly and shaking his head gently, seated in a plain Roman villa study with rough stone walls, a terracotta clay oil lamp and rolled scrolls on a wooden shelf, no metal pots, no kettle, no teapot",
+        46: f"{EMP} looking out from a Roman stone balcony at morning clouds over green hills, calm clear eyes, a plain stone balustrade, no pots, no kettle, no teapot",
+        59: "Seneca, a balding Roman philosopher about 65 with a short white beard and a plain wool toga, writing on a wax tablet with a stylus at a rough wooden table in a bright ancient Roman room, a small terracotta clay oil lamp with an open flame, stone walls, no lantern"}
+
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
@@ -266,6 +273,7 @@ def rows():
         if kind == "c": img = scene
         else:
             ng += 1; img = f"lf4{'m' if kind == 'e' else 's'}_{g:02d}"
+            if g in REDO: img, scene = f"lf4n_{g:02d}", REDO[g]
         for t in lines:
             n += 1
             emp = t.startswith("M|"); t = t[2:] if emp else t
@@ -290,6 +298,9 @@ def gen():
             assert len(p) <= 780, (r["img"], len(p))
             S_.append({"id": r["img"], "kind": "image", "endpoint": "z-image/turbo", "raw_prompt": True, "body": {"prompt": p, "aspect_ratio": "16:9"}})
     gd = os.path.join(ROOT, "scripts/side/gen")
+    if len(sys.argv) > 2 and sys.argv[2] == "redo":
+        J = [j for j in M_ + S_ if j["id"].startswith("lf4n_")]
+        json.dump(J, open(os.path.join(gd, "EDL261203-lf04n.json"), "w"), ensure_ascii=False, indent=1); print(f"다시 만들 그림 {len(J)}장"); return
     json.dump(M_, open(os.path.join(gd, "EDL261203-lf04m.json"), "w"), ensure_ascii=False, indent=1)
     h = (len(S_) + 1) // 2
     json.dump(S_[:h], open(os.path.join(gd, "EDL261203-lf04a.json"), "w"), ensure_ascii=False, indent=1)

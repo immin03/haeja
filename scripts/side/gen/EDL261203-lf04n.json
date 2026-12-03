@@ -1,0 +1,58 @@
+[
+ {
+  "id": "lf4n_04",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) writing on a papyrus scroll with a thin reed pen by a small terracotta clay oil lamp inside a military leather tent at night, warm lamplight on his face, only ancient objects. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "lf4n_38",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) smiling wryly and shaking his head gently, seated in a plain Roman villa study with rough stone walls, a terracotta clay oil lamp and rolled scrolls on a wooden shelf, no metal pots, no kettle, no teapot. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "lf4n_46",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) looking out from a Roman stone balcony at morning clouds over green hills, calm clear eyes, a plain stone balustrade, no pots, no kettle, no teapot. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "lf4n_10",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a stone sundial on a pedestal in a sunny ancient Roman courtyard with cypress trees, long soft shadow Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf4n_59",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "Seneca, a balding Roman philosopher about 65 with a short white beard and a plain wool toga, writing on a wax tablet with a stylus at a rough wooden table in a bright ancient Roman room, a small terracotta clay oil lamp with an open flame, stone walls, no lantern. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ }
+]
