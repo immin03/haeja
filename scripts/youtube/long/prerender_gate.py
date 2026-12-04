@@ -246,6 +246,49 @@ def check(spec, spec_path, use_db=True):
     if body < 480: fail("⑧", f"추정 길이 {int(body // 60)}:{int(body % 60):02d} — 8:00 이상 (이야기 장면 추가)")
     if "+faststart" not in r2.split("def finish", 1)[-1][:1500]: fail("⑧", "최종 mp4 faststart 설정 없음")
 
+    # ⑩ 화면·말 일치 (2026-12-05 대표 07:02·07:08·07:11 — 비트코인·젠슨 황 편: 내용과 무관한 원음 영상이 20초씩 깔림, 보지 않고 고른 어색한 AI 인물 사진, 답을 미리 말한 훅, 그래픽이 말보다 먼저 넘어감)
+    #   시간이 모자라도 이 검사를 건너뛰지 않는다. 못 맞추면 gate_waive 가 아니라 공개 시각을 옮겨 달라고 대표에게 요청한다.
+    if str(spec.get("scheduled_at", "")) >= "2026-12-05":
+        vr = spec.get("visual_review") or {}
+        base = lambda n: re.sub(r"__\d+(?:\.\d+)?_\d+(?:\.\d+)?(?=\.\w+$)", "", n or "")
+        is_vid = lambda n: bool(n) and n.endswith(".mp4") and not re.match(r"globe_|app_|puzzle_|pres\d", n) and "_fx_" not in n
+        run_b, run_t = None, 0.0
+        for i, sc in enumerate(scenes):
+            v = sc.get("v") or {}
+            cuts = [c.get("lib") if isinstance(c, dict) else c for c in (v.get("cuts") or [])]
+            if sc.get("sot") or sc.get("dub") or not cuts: run_b, run_t = None, 0.0; continue
+            per = tl[i][1] / len(cuts); cnt = {}
+            for n in cuts:
+                b = base(n) if is_vid(n) else None
+                if b: cnt[b] = cnt.get(b, 0) + 1
+                if b and b == run_b: run_t += per
+                else: run_b, run_t = b, (per if b else 0.0)
+                if b and run_t > 8.05: fail("⑩", f"장면 {i}: 같은 원본 영상 {b} 이 {run_t:.0f}초 이어짐 — 8초 이하 (말과 맞는 화면으로 교체)"); run_t = -999
+            for b, c in cnt.items():
+                if c > 2: fail("⑩", f"장면 {i}: 같은 원본 영상 {b} 조각 {c}개 — 한 장면 2개 이하 (자동 채움 금지, 문장마다 화면 지정)")
+            # 코드 그래픽은 마지막 말 뒤 1초 여유
+            if any(n and "_fx_" in n for n in cuts) and sc.get("lines"):
+                pa = (sc.get("pause_after") or {}).get(str(len(sc["lines"]) - 1), 0)
+                if float(pa or 0) < 0.9: fail("⑩", f"장면 {i}: 코드 그래픽 뒤 여유 {pa}초 — 마지막 문장 pause_after 1초 이상")
+        # AI 인물 사진: 한 장씩 눈으로 보고 표정이 문장과 맞는 것만 (visual_review.ai_person_ok 에 파일명)
+        okp = set(vr.get("ai_person_ok") or [])
+        for i, sc in enumerate(scenes):
+            for c in ((sc.get("v") or {}).get("cuts") or []):
+                n = c.get("lib") if isinstance(c, dict) else c
+                if n and re.match(r"ai_(p\d+_)?[a-z]+_", n) and not n.endswith(".mp4") and n not in okp:
+                    fail("⑩", f"장면 {i}: AI 인물 사진 {n} — 직접 보고 표정·상황이 문장과 맞을 때만 visual_review.ai_person_ok 에 올린다 (어색하면 빼기)")
+        if not vr.get("photos_viewed"): fail("⑩", "visual_review.photos_viewed 없음 — 쓰는 사진 전부를 모음 시트로 직접 본 날짜·시각을 적는다")
+        if not vr.get("line_map"): fail("⑩", "visual_review.line_map 없음 — 문장마다 화면을 지정했는지(자동 채움 없음) 확인한 날짜·시각을 적는다")
+        # 훅: 답을 미리 말하지 않는다
+        hide = spec.get("hook_hide")
+        if hide is None: fail("⑩", "hook_hide 없음 — 훅에서 가릴 답(단어 목록, 없으면 빈 목록과 hook_hide_note)을 정한다")
+        else:
+            idn = next((i for i, sc in enumerate(scenes) if (sc.get("v") or {}).get("ident")), min(6, len(scenes)))
+            pre_txt = " ".join(alltxt[:idn]) + " " + " ".join(json.dumps(sc.get("sketch") or [], ensure_ascii=False) for sc in scenes[:idn])
+            for w in hide:
+                if w and w in pre_txt: fail("⑩", f"훅(로고 인트로 전)에 가려야 할 답 '{w}' 이 나옴")
+            if pre_txt.count("?") > 2: fail("⑩", f"훅에 질문 {pre_txt.count('?')}개 — 질문은 하나로 모은다(최대 2)")
+
     # render2.preflight
     try:
         sys.path.insert(0, HERE); import render2

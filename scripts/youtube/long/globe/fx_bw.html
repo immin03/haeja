@@ -225,7 +225,7 @@ function board(C,t){
   const T=C.tiles||[], cols=C.cols||4, X0=150, X1=W-150, Y0=C.y0||250, gap=24, tw=(X1-X0-gap*(cols-1))/cols, th=C.th||170, st=C.step||0.45;
   T.forEach((q,i)=>{ const a=ease(cl((t-0.7-i*st)/0.4)); if(a<=0) return; const r=Math.floor(i/cols), c=i%cols, x=X0+c*(tw+gap), y=Y0+r*(th+gap)+(1-a)*30;
     const col=q.up?'#3df5a0':RED; g.save(); g.globalAlpha=a; g.fillStyle=q.up?'rgba(61,245,160,0.16)':'rgba(255,77,109,0.16)'; g.strokeStyle=col; g.lineWidth=q.up?5:2.5; if(q.up){g.shadowColor=col; g.shadowBlur=26;} g.beginPath(); g.roundRect(x,y,tw,th,16); g.fill(); g.stroke(); g.restore();
-    txt(q.name,x+28,y+44,34,IVORY,800,'left',a); if(q.sub) txtS(q.sub,x+28,y+86,22,GRAY,600,'left',a); txt(q.v,x+tw-28,y+th-40,58,col,800,'right',a); });
+    txt(q.name,x+28,y+44,34,IVORY,800,'left',a); if(q.sub) txtS(q.sub,x+28,y+86,22,GRAY,600,'left',a); txt(q.v,x+tw-28,y+th-40*Math.max(1,window.FS||1),58,col,800,'right',a); }); /* 2026-12-05: 글자 배율이 클 때 숫자가 아래 테두리에 닿던 문제 */
   if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 
@@ -461,7 +461,7 @@ function ratio(C,t){
 }
 function chain(C,t){
   bg(); kicker(C,t);
-  const N=C.nodes||[], n=N.length, X0=W*0.5-(n-1)*(C.dx||380)/2, cy=C.cy||560, st=C.step||1.1, dx=C.dx||380, cw=Math.min(320,dx-60), chh=150;
+  const N=C.nodes||[], n=N.length, X0=W*0.5-(n-1)*(C.dx||380)/2, cy=C.cy||560, st=C.step||1.1, dx=C.dx||380, cw=C.cw||Math.min(320,dx-60), chh=C.chh||150; /* 2026-12-05: 상자 크기 지정 가능(작게 떠 보이던 사슬) */
   if(C.wave){ const aw=ease(cl((t-0.6)/0.6)); const head=X0-cw/2+(cl((t-0.6)/(st*(n-1)+0.6)))*((n-1)*dx+cw);
     g.save(); g.globalAlpha=aw; for(let L=0;L<3;L++){ g.beginPath(); for(let x=X0-cw/2;x<=head;x+=6){ const k=(head-x)/220, amp=(18+L*10)*Math.exp(-k*0.35); const y=cy+150+L*34+Math.sin(x/38-t*5+L)*amp; x===X0-cw/2?g.moveTo(x,y):g.lineTo(x,y); }
       g.strokeStyle=L?'rgba(225,225,228,'+(0.22-L*0.06)+')':PINK; g.lineWidth=L?2:3.5; g.stroke(); } g.restore(); }
