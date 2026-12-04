@@ -149,7 +149,7 @@ def FX(name, mode, cfg, lines, src="", note="", hl=None, at=None, sketch=None, a
             "sketch_add": [], "asof": False, "src": src, "sketch": sketch or [], "lines": lines, "note": note}
 
 
-OATH = "jt_oath"; SOP = "jt_scott_open"; REED = "jt_reed"; RIC = "jt_ricketts"; CLO = "jt_close"; TIL = "jt_tillis1"; FRP = "jt_frontpage"; ALS = "jt_alsobrooks"; SPR = "jt_scottpres"
+OATH = "jt_oath"; SOP = "jt_scott_open"; REED = "jt_reed"; RIC = "jt_ricketts"; CLO = "jt_close"; TIL = "jt_tillis1"; FRP = "jt_frontpage"; ALS = "jt_alsobrooks"; SPR = "jt_scottpres"; WNK = "jt_warnock"
 SRC = "미 상원 은행위원회 청문회 2026-12-03"
 N_W = "엘리자베스 워런"; S_W = "상원 은행위 민주당 간사 · 2026.12.3 청문회"
 N_H = "젠슨 황"
@@ -261,9 +261,9 @@ sc.append(S(["ai_p1117_huang_table_lamp.jpeg", "il_L261202b_signing.png", "il_L2
     [P("2,500만 달러", s="엔비디아 · 백악관 연회장 건설 기부", line=1, at=0.5)],
     SRC + "(밴 홀런·워녹 의원 문답)", "[돈] 부인한 것, 인정한 것", pool=["white", "gov"], v={"cut_by_line": True}))
 sc.append(SOT("warnock1", "라파엘 워녹 · 젠슨 황", "상원의원(민주·조지아) · 엔비디아 대표", SRC, "[돈] 원음⑧ 거래는 없었다"))
-sc.append(S(["il_L261202b_door_corridor.png"],
+sc.append(S([VX(WNK, 44, 6)],
     ["젠슨 황의 답은 거래는 없었다는 것. 그러자 워녹 의원이 연회장 기부금을 꺼냅니다."],
-    [], SRC, "[돈] 연회장으로", pool=["white"]))
+    [], SRC, "[돈] 연회장으로", pool=["white"], br=["jt_warnock"]))
 sc.append(SOT("warnock2", "라파엘 워녹 · 젠슨 황", "상원의원(민주·조지아) · 엔비디아 대표", SRC, "[돈] 원음⑨ 미국의 연회장"))
 sc.append(FX("money", "timeline", {"kicker": "공개된 사실만 놓은 순서", "title": "기부, 허가, 그리고 복귀", "fs": 1.2, "ky": 190, "points": [
         {"date": "2025.1", "v": 1, "big": "취임식 100만 달러", "up": True},
@@ -278,7 +278,7 @@ sc.append(FX("money", "timeline", {"kicker": "공개된 사실만 놓은 순서"
      "그 뒤 엔비디아의 H200 칩 중국 판매가 허가됩니다.",
      "그리고 올해 11월, 사임과 복귀입니다."],
     SRC + " · NPR 2026-12-01", "[돈] 순서",
-    at=[("2025년 1월", 0), ("그해 가을", 1), ("그 뒤", 2), ("올해 11월", 3), ("복귀입니다", 4)]))
+    at=[("2025년 1월", 0), ("그해 가을", 1), ("그 뒤", 2), ("올해 11월", 3), ("사임과", 4)]))
 sc.append(S(["il_L261113a_chip_wafer_gold.jpeg", "il_L261113g_beijing_dusk.jpeg", "ai_p1117_huang_window_city.jpeg", "il_L261117n_night_desk_lamp.png"],
     ["이 판매 허가를 두고 새로운 이야기가 하나 더 나왔습니다. 12월 1일 하원 비공개 증언에 들어갔던 그레고리 믹스 의원의 설명입니다.",
      "트럼프 대통령이 처음에는 중국 판매액의 50%를 정부에 내라고 요구했고 젠슨 황이 협상해서 25%로 낮췄다는 겁니다.",
@@ -308,7 +308,7 @@ sc.append(S(["il_L261202b_phone_night.png", "il_L261203d_window_night.png", VX(A
 sc.append(SOT("sec", "앤절라 올소브룩스 · 젠슨 황", "상원의원(민주·메릴랜드) · 엔비디아 대표", SRC, "[문자] 원음⑪ 보호 약속이 있었나"))
 sc.append(S([VX(ALS, 2, 6)],
     ["젠슨 황의 답은 한마디였습니다. 약속은 없었다는 겁니다."],
-    [], SRC, "[문자] 없었다", pool=["gov"]))
+    [], SRC, "[문자] 없었다", pool=["gov"], br=["jt_alsobrooks"]))
 
 # ───────── 공화당이 부른 사람 ─────────
 DEFAULT_BR[0] = ["jt_kennedy", "jt_tillis1", "jt_vote", "jt_close", "jt_dilemma"]
@@ -344,14 +344,14 @@ sc.append(S(["il_L261202b_glass_meeting.png", VX(CLO, 16, 6), VX(RIC, 16, 6)],
     ["젠슨 황은 스스로 말했습니다. 정부가 이사회에 보증을 해 줬다고요. 워런 의원은 그 보증의 내용을 반드시 묻겠다고 했습니다.",
      "이 말에는 무게가 있습니다. 내년 1월부터 상원은 민주당이 다수당이 되고 워런 의원이 이 위원회의 위원장을 맡을 것으로 예상됩니다.",
      "소환장을 낼 권한이 넘어갑니다. 공화당의 리케츠 의원은 이미 엔비디아 이사들을 직접 부르자고 제안했습니다."],
-    [P("2027년 1월", s="상원 은행위원장 교체 예정 · 엘리자베스 워런", line=1, at=0.3)],
+    [P("내년 1월", s="상원 은행위원장 교체 예정 · 엘리자베스 워런", line=1, at=0.3)],
     SRC + " · US뉴스 2026-12-03", "[결] 1월 위원장 교체", pool=["board", "gov"], v={"cut_by_line": True}))
 sc.append(S(["commons_nvidiahq_2.jpg", "ai_huang_dark_169.png"],
     ["투자자가 놓치면 안 되는 문답이 하나 더 있습니다.",
      "테네시주의 공화당 의원 빌 해거티가 엔비디아의 승계 계획을 묻자, 이런 대화가 오갔습니다."],
     [], SRC, "[R8] [결] 투자자가 놓치면 안 되는 문답", pool=["china"], v={"cut_by_line": True}))
 sc.append(SOT("hagerty", "젠슨 황 · 빌 해거티", "엔비디아 대표 · 상원의원(공화·테네시)", SRC, "[결] 원음⑮ 핵심 인물 위험"))
-sc.append(S(["il_L261118a_office_tower_lights.png", "il_L261121j_storm_skyline.png", "il_L261123s_tower_night.png"],
+sc.append(S(["il_L261118a_office_tower_lights.png", "il_L261121j_storm_skyline.png", "il_L261116p_dc_aerial_night.png"],
     ["대표가 물러난 11일 동안 이사회의 결정이 뒤집혔고 그 과정에 정부가 등장했습니다.",
      "그런데 다음 대표는 정해져 있지 않습니다. 시가총액이 4조 달러에 가까운 회사의 현재 상태입니다.",
      "청문회 다음 날, 엔비디아 주가는 개장 전 거래에서 약 4% 내렸습니다."],
@@ -360,10 +360,10 @@ sc.append(S(["il_L261118a_office_tower_lights.png", "il_L261121j_storm_skyline.p
 
 # ───────── 반대쪽 설명 ─────────
 DEFAULT_BR[0] = ["jt_return", "jt_frontpage", "jt_reed"]
-sc.append(CH(FX("counter", "docs", {"kicker": "같은 사실을 다르게 보는 쪽", "title": "반대쪽 설명", "cols": 3, "cw": 470, "ch": 180, "y0": 400, "fs": 1.6,
-    "docs": [{"tag": "트럼프 대통령", "title": "범죄는 보지 못했다", "date": "의회는 청문회를 마무리해야"},
-             {"tag": "젠슨 황", "title": "거래는 없었다", "date": "직원·협력사·업계의 요청으로 복귀"},
-             {"tag": "러트닉 장관", "title": "숨길 것이 없다", "date": "12월 17일 공개 증언 예정"}],
+sc.append(CH(FX("counter", "docs", {"kicker": "같은 사실을 다르게 보는 쪽", "title": "반대쪽 설명", "cols": 1, "cw": 1240, "ch": 92, "y0": 290, "fs": 2.0,
+    "docs": [{"tag": "트럼프 대통령", "title": "범죄는 보지 못했다 · 청문회 마무리해야", "date": ""},
+             {"tag": "젠슨 황", "title": "거래는 없었다 · 업계 요청으로 복귀", "date": ""},
+             {"tag": "러트닉 장관", "title": "숨길 것이 없다 · 12월 17일 공개 증언", "date": ""}],
     "note": "자료: CNBC 2026-12-04 · 상원 청문회 2026-12-03 · 뉴스네이션 2026-12-03"},
     ["반대쪽 설명도 그대로 전하겠습니다.",
      "트럼프 대통령은 청문회 다음 날, 증언에서 범죄는 보지 못했다며 의회가 청문회를 마무리해야 한다고 했습니다.",
@@ -384,10 +384,10 @@ sc.append(CH(S(["il_L261202b_tower_night.png", "il_L261202b_hearing.png", "il_L2
      "엔비디아나 반도체 ETF를 가진 분이라면, 실적 발표일만큼 워싱턴의 일정도 함께 보셔야 하는 이유입니다."],
     [quote(["“생각을 아주 쉽게", "바꿀 수도 있다”"], "도널드 트럼프 대통령 · 2026.12.3 뉴욕타임스 통화", line=3, at=0.35)],
     "ABC 2026-12-03(뉴욕타임스 인터뷰 인용) · " + SRC, "[해석] 사실과 해석 분리 · 조건이 붙은 보증", pool=["story"], v={"cut_by_line": True}, pause_after={"0": 0.6}), "밸류노트의 해석"))
-sc.append(FX("watch", "docs", {"kicker": "앞으로 밸류노트가 볼 것", "title": "확인할 날짜와 신호", "cols": 3, "cw": 470, "ch": 180, "y0": 400, "fs": 1.6,
-    "docs": [{"tag": "12월 17일", "title": "러트닉 장관 증언", "date": "수출 허가 · 조사 중단 의혹"},
-             {"tag": "2027년 1월", "title": "엔비디아 이사회 소환", "date": "정부 보증의 내용 공개 여부"},
-             {"tag": "수시", "title": "H200 중국 판매 허가", "date": "유지되는지, 다시 조여지는지"}],
+sc.append(FX("watch", "docs", {"kicker": "앞으로 밸류노트가 볼 것", "title": "확인할 날짜와 신호", "cols": 1, "cw": 1240, "ch": 92, "y0": 290, "fs": 2.0,
+    "docs": [{"tag": "12월 17일", "title": "러트닉 장관 증언 · 조사 중단 의혹", "date": ""},
+             {"tag": "내년 1월", "title": "이사회 소환 · 정부 보증 내용 공개", "date": ""},
+             {"tag": "수시", "title": "H200 중국 판매 허가 유지 여부", "date": ""}],
     "note": "밸류노트의 해석 · 매수·매도 권유가 아닙니다"},
     ["그래서 앞으로 확인할 것은 세 가지입니다.",
      "첫째, 12월 17일. 러트닉 장관이 수출 허가와 조사 중단 의혹에 무엇이라고 답하는지입니다.",
