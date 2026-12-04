@@ -1,7 +1,7 @@
 {
- "requested": "2026-12-04T10:08",
- "note": "lf05 문답 대화극 — 현대인 지선 0.86 + 황제 명일 0.86",
- "tag": "lf05",
+ "requested": "2026-12-05T05:20",
+ "note": "ep63 데일리 19:30 history — 해설 건석 1.0 + 인용 황제 명일 0.9, 묶음별 A·B",
+ "tag": "d261205",
  "keep": true,
  "lang": "kor",
  "model": "ssfm-v30",
@@ -9,856 +9,116 @@
  "tempo": 1.0,
  "voices": [
   {
-   "name": "q001",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "저는 평생 착하게 살았습니다. 부탁은 거절한 적이 없고, 싫은 소리 한 번 못 했어요.",
+   "name": "ep63_n1_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "뒤에서 나를 욕하는 사람이 있을 때, 황제가 한 일. 황제도 등 뒤에서, 조롱을 들은 적이 있습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q002",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "그런데 쉰다섯이 된 지금, 남은 건 서운함뿐입니다. 왜 착한 사람은, 늘 손해를 볼까요?",
+   "name": "ep63_n1_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "뒤에서 나를 욕하는 사람이 있을 때, 황제가 한 일. 황제도 등 뒤에서, 조롱을 들은 적이 있습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q003",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "착해서 손해를 보는 것이 아닙니다. 당신의 착함을, 남의 손에 맡겨 두었기 때문입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q004",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 로마의 황제, 마르쿠스 아우렐리우스입니다. 이천 년 전, 나도 같은 질문을 밤마다 나에게 던졌습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q005",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 밤의 글을, 사람들은 명상록이라 부릅니다. 오늘은 당신의 질문에, 그 글로 답하겠습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q006",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "첫 번째로 묻고 싶어요. 부탁을 거절하면, 제가 나쁜 사람이 되는 걸까요?",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q007",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "친구는 돈을 빌려 달라고 하고, 동생은 아이를 좀 봐 달라고 해요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q008",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "몸이 힘든 날에도, 싫다는 말이 목에서 안 나옵니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q009",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "어쩌다 거절이라도 하면, 밤새 마음이 불편해요. 내가 못된 사람이 된 것 같아서요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q010",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "황제에게도 부탁은 끝이 없었습니다. 하루에도 수십 명이, 무언가를 바라며 나를 찾아왔지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q011",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그런데 모든 부탁을 들어주는 마음은, 착함이 아니라 두려움일 때가 많습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q012",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "미움받을까 봐, 좋은 사람이라는 이름을 잃을까 봐 두려운 마음이지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q013",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 이 마음을 이렇게 적었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q014",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "사람은 누구나 자기 자신을 가장 사랑하면서, 왜 자기에 대한 자기 생각보다, 남의 생각을 더 무겁게 여기는가.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q015",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "거절은 관계를 끊는 일이 아닙니다. 내가 줄 수 있는 만큼을, 정직하게 말하는 일입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q016",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "그래도 제가 거절하면, 상대가 서운해하잖아요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q017",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "저를 뒤에서 나쁘게 말하고 다닐까 봐, 사실 그게 제일 무서워요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q018",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 서운함은, 그 사람이 다스릴 몫입니다. 나는 이렇게도 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q019",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남의 마음속에서 일어나는 일을 살피지 않는다고, 불행해진 사람은 드물다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q020",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러나 자기 마음의 움직임을 살피지 않는 사람은, 반드시 불행해진다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "x01",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남의 마음을 다 책임지려 하면, 정작 당신 마음은 아무도 돌보지 않게 됩니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q021",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "거절이 서툴다면, 이렇게 시작해 보십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q022",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "이번에는 어렵겠어요. 그 한마디는 상대를 해치지 않습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q023",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "오히려, 다음에 진심으로 도울 힘을 당신에게 남겨 줍니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q024",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "두 번째 질문이요. 제가 잘해 줄수록, 사람들은 왜 저를 만만하게 볼까요?",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q025",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "명절이면 설거지는 늘 제 차지예요. 회사에서도 궂은일은 결국 제게 옵니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q026",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "처음엔 고맙다던 사람들이, 이젠 당연하게 여겨요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q027",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "제가 더 잘해 줄수록, 오히려 더 쉽게 대하는 것 같아요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q028",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "베푼 것을 마음속 장부에 적어 두면, 상대의 무심함이 더 크게 보입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q029",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 사람을 세 가지로 나누어 보았습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q030",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "어떤 사람은 남에게 좋은 일을 하고 나면, 곧바로 그것을 빚으로 적어 둔다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q031",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러나 또 어떤 사람은, 포도송이를 맺은 포도나무와 같다. 열매를 맺고 나면, 그 밖에 아무것도 바라지 않는다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q032",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "포도나무는 누가 고맙다고 말해 주어서, 다음 해에 열매를 맺는 것이 아닙니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q033",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다만, 포도나무가 되라는 말이 아무에게나 다 내주라는 뜻은 아닙니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q034",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당연하게 여기는 사람에게는, 당연하지 않다고 말해야 합니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q035",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "이 일은 이제 나누어서 합시다. 이 말은 화가 아니라, 공정함입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q036",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 평생 정의를 가장 귀한 덕으로 여겼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q037",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그런데 정의는 남에게만 베푸는 것이 아닙니다. 당신도, 공정하게 대접받아야 할 사람입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "x02",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "공정함을 말하는 데에는, 미안해할 이유가 없습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q038",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "올해는 설거지, 다 같이 나눠서 하자. 그렇게 한번 말해 볼게요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q039",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "세 번째예요. 착하게 살면, 언젠가는 보상받는 거 아닌가요?",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q040",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "어릴 때부터, 착하게 살면 복을 받는다고 배웠어요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q041",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "그런데 둘러보면, 얌체처럼 사는 사람들이 더 잘 사는 것 같아요. 그럴 때면 정말 억울합니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q042",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "누가 알아주기라도 하면 좋겠는데, 아무도 몰라요.",
-   "emotion": "tonedown",
-   "tempo": 0.9,
-   "take": 2
-  },
-  {
-   "name": "q043",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "선한 행동의 보상은, 바깥에서 오지 않습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q044",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "좋은 일을 했고 상대가 그것을 받았다면, 어리석은 사람처럼 왜 그 밖의 세 번째 것을 찾는가. 칭찬이든, 보답이든.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q045",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "눈이 본다고 품삯을 바라지 않고, 발이 걷는다고 대가를 바라지 않는다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q046",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "알아주는 사람이 없어도, 해는 매일 뜹니다. 해는 박수를 받으려고 뜨는 것이 아닙니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q047",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "선한 일은, 선한 사람이 자기 본성대로 산 것입니다. 그것으로 이미 다 받은 셈이지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q048",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "얌체처럼 사는 사람이 얻는 것은 눈앞의 이익일지 모르지만, 잃는 것은 자기 자신입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q049",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남의 셈법을 내 마음에 들이지 마십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q050",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다른 사람의 잘못은, 그 잘못이 있는 자리에 그대로 두어라.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q051",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 사람이 어떻게 사는지는, 그 사람의 일입니다. 당신이 어떻게 사는지가, 당신의 일입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "x03",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남과 견주는 저울을 내려놓으면, 억울함도 조금씩 가벼워집니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q052",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "네 번째로요. 저를 이용한 사람을, 어떻게 용서할 수 있을까요?",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q053",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "이십 년 넘게 믿었던 친구에게 큰돈을 빌려줬어요. 그 뒤로 연락이 끊겼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q054",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "그 친구 생각만 하면, 지금도 잠이 안 와요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q055",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나에게도 그런 사람이 있었습니다. 가장 믿었던 장군 카시우스가, 나를 배신하고 스스로 황제라 칭했지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q056",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그때 나는 복수보다 먼저, 나 자신에게 물었습니다. 이 일로 내가 더 나쁜 사람이 될 것인가.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q057",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "반란이 끝난 뒤, 나는 그와 주고받은 편지들을 읽지 않고 불태웠습니다. 누가 그의 편이었는지 알면, 미워하게 될 것 같았으니까요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q058",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그리고 이렇게 적었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q059",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "가장 좋은 복수는, 그와 같은 사람이 되지 않는 것이다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q060",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "해를 입었다는 생각을 버려라. 그러면 해를 입었다는 느낌도 사라진다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q061",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "용서는 그 사람을 위한 일이 아닙니다. 그 사람이, 당신 마음에 세 들어 살지 못하게 하는 일입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q062",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "돈은 돌려받지 못할 수도 있습니다. 하지만 그 사람이, 당신의 잠까지 가져가게 두지는 마십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "x04",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "미움은 상대보다, 미워하는 사람을 먼저 지치게 합니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q063",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그리고 다음에는, 돌려받지 못해도 괜찮은 만큼만 빌려주십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q064",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그것은 의심이 아니라, 착함을 오래 지키는 지혜입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q065",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "잊으려고 애쓰지 않고, 그냥 그 자리에 두어 볼게요. 오늘은, 좀 자고 싶어요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q066",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "다섯 번째 질문이에요. 남이라면 몰라도, 가족에게도 선을 그어야 하나요?",
-   "emotion": "tonedown",
-   "tempo": 0.9,
-   "take": 2
-  },
-  {
-   "name": "q067",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "자식이 힘들다는데, 다 해 주고 싶은 게 부모 마음이잖아요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q068",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "모아 둔 돈도 보태 주고, 손주도 봐 주고. 그런데 요즘은 저도 지칩니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q069",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "이런 마음이 드는 것조차, 엄마로서 미안해요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q070",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나에게도 아이가 많았습니다. 그리고 그 가운데 여럿을, 먼저 떠나보냈지요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q071",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그래서 압니다. 다 해 주고 싶은 마음이, 얼마나 큰지.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q072",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 명상록 첫 권에, 어머니에게서 배운 것을 적었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q073",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "어머니에게서는, 나쁜 일을 하지 않을 뿐 아니라 생각조차 하지 않는 법과, 부자들의 습관과는 먼 소박한 삶을 배웠다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q074",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "어머니는 나에게 모든 것을 다 해 주신 분이 아니라, 어떻게 살아야 하는지를 보여 주신 분이었습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q075",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "다 해 주는 사랑은, 자식이 스스로 설 자리를 빼앗기도 합니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q076",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "부모가 지쳐 쓰러지면, 자식은 기댈 곳을 잃습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q077",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신을 돌보는 것도, 가족을 위한 일입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q078",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "큰 나무가 제 뿌리를 지켜야, 어린 나무도 그 그늘에서 자랍니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q079",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "도와줄 것과 맡길 것을 나누십시오. 그것은 사랑을 줄이는 일이 아니라, 사랑을 오래 하는 방법입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q080",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "이번 달부터 손주는 일주일에 두 번만 봐 줄게. 미안해하지 않고, 그렇게 말해 볼게요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "x05",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "그래도 손주 얼굴은 자주 보고 싶어요. 그건 제가 좋아서 하는 일이니까요.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q081",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "여섯 번째요. 가끔은, 착하게 살아온 제가 바보 같아요.",
-   "emotion": "tonedown",
-   "tempo": 0.9,
-   "take": 2
-  },
-  {
-   "name": "q082",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "남들은 영리하게 사는데, 나만 바보처럼 산 것 같아요.",
-   "emotion": "tonedown",
-   "tempo": 0.9,
-   "take": 2
-  },
-  {
-   "name": "q083",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "이제라도 독하게 살아야 하나, 그런 생각까지 듭니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q084",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "착함은 어리석음이 아닙니다. 다만 착함에도, 눈이 있어야 합니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q085",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "누가 무엇을 하든, 무슨 말을 하든, 나는 선해야 한다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q086",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "에메랄드가 늘 이렇게 말하는 것처럼. 누가 무엇을 하든, 나는 에메랄드로서 내 빛깔을 지킨다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q087",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남이 알아주지 않아도, 에메랄드는 에메랄드입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q088",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "독해질 필요는 없습니다. 당신의 착함은 버릴 것이 아니라, 당신의 빛깔입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q089",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "나는 이렇게도 썼습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q090",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "친절은, 그것이 진실하고 꾸밈이 없을 때 누구도 이길 수 없다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q091",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "억지로 웃는 착함은 지치지만, 진심에서 나온 착함은 꺾이지 않습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "x06",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "화를 내는 사람 앞에서도 나는 온화함을 지키려 했습니다. 약해서가 아니라, 그것이 가장 강한 것이기 때문입니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q092",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "좋은 사람이란 어떤 사람인가를, 더 이상 논하지 마라. 그런 사람이 되어라.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q093",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "당신은 이미 그런 사람이 되려고 평생을 살았습니다. 이제는 그 사람을, 당신 자신도 아껴 주십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q094",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "마지막으로 묻고 싶어요. 그럼 저는, 이제 어떻게 살아야 할까요?",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q095",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "착함을 버리고 싶지는 않아요. 그런데 더는 손해 보며 살고 싶지도 않습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.9,
-   "take": 2
-  },
-  {
-   "name": "q096",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "내가 젊을 때 배운 철학자, 에픽테토스는 이렇게 가르쳤습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q097",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "어떤 것은 우리에게 달려 있고, 어떤 것은 우리에게 달려 있지 않다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q098",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "남이 고마워하는지는, 당신에게 달려 있지 않습니다. 당신이 어떤 사람으로 사는지는, 당신에게 달려 있습니다.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q099",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그러니 세 가지만 기억하십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q100",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "첫째, 부탁을 받으면 바로 대답하지 말고, 하루를 두고 생각하십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q101",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "둘째, 베푼 것은 장부에 적지 마십시오. 대신 줄 수 있는 만큼만 주십시오.",
-   "emotion": "tonedown",
-   "tempo": 0.86
-  },
-  {
-   "name": "q102",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "셋째, 하루에 한 번은, 당신 자신에게도 착하게 대하십시오.",
+   "name": "ep63_n2_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "앞에서는 웃던 동료가, 뒤에서 내 흉을 보고 다닌다면.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q103",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "셋 가운데 하나만 지켜도, 내일의 당신은 오늘보다 조금 덜 지칠 겁니다.",
+   "name": "ep63_n2_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "앞에서는 웃던 동료가, 뒤에서 내 흉을 보고 다닌다면.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q104",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "착함을 버리는 것이 아닙니다. 착함에, 울타리를 치는 것입니다.",
+   "name": "ep63_n3_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "서기 160년대, 동방 전쟁터에서, 동생 루키우스가 편지를 보냈습니다. 장군 카시우스가 뒤에서, 형님을 이렇게 부른다는 겁니다. 철학이나 하는, 늙은 할멈.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q105",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "울타리가 있는 정원이라야, 꽃이 오래 핍니다.",
+   "name": "ep63_n3_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "서기 160년대, 동방 전쟁터에서, 동생 루키우스가 편지를 보냈습니다. 장군 카시우스가 뒤에서, 형님을 이렇게 부른다는 겁니다. 철학이나 하는, 늙은 할멈.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q106",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "황제님, 이제 조금 알 것 같아요.",
+   "name": "ep63_n4_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "병사들이 따르는 그 장군을, 잘 감시하라는 충고도 붙어 있었습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q107",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "착한 게 잘못이 아니었네요. 제 착함을, 남에게만 쓰고 저에게는 한 번도 안 쓴 게 문제였어요.",
+   "name": "ep63_n4_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "병사들이 따르는 그 장군을, 잘 감시하라는 충고도 붙어 있었습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q108",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "그동안 참 애썼다고, 저 자신에게 처음으로 말해 주고 싶어요.",
+   "name": "ep63_n5_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제의 답장은, 담담했습니다. 아무도 고발하지 않은 사람을, 말만 듣고 벌할 수는 없다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q109",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그렇습니다. 나는 매일 나에게 이렇게 일렀습니다.",
+   "name": "ep63_n5_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제의 답장은, 담담했습니다. 아무도 고발하지 않은 사람을, 말만 듣고 벌할 수는 없다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q110",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "단순하고, 선하고, 순수하고, 진지하며, 꾸밈없고, 정의를 사랑하고, 친절하고, 다정하게. 그렇게 너 자신을 지켜라.",
+   "name": "ep63_n6_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제는 그 장군을 내치지 않고, 오히려 동방 전체를 맡겼습니다. 훗날 그가 반란을 일으켰을 때조차, 황제는 그를 용서하려 했습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q111",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "그 다정함의 목록에, 오늘부터는 당신 자신의 이름도 적어 두십시오.",
+   "name": "ep63_n6_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제는 그 장군을 내치지 않고, 오히려 동방 전체를 맡겼습니다. 훗날 그가 반란을 일으켰을 때조차, 황제는 그를 용서하려 했습니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q112",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "부탁은 하루 두고 생각하고, 베푼 건 잊고, 하루 한 번은 나에게 착하게.",
+   "name": "ep63_n7_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제가 일기에 남긴, 남의 말을 대하는 기준입니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q113",
-   "id": "tc_6a4f2130d153a5cac8e19996",
-   "line": "오늘 밤에는, 저 자신에게 먼저 따뜻한 차 한 잔을 타 줄게요.",
+   "name": "ep63_n7_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "황제가 일기에 남긴, 남의 말을 대하는 기준입니다.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 1.0
   },
   {
-   "name": "q114",
+   "name": "ep63_e8_A",
    "id": "tc_62d66c2d1523be99355fda02",
-   "line": "착한 사람이 손해를 보는 세상이 아니라, 착한 사람이 자신을 지키는 세상이기를.",
+   "line": "네가 인정받고 싶은 사람들이 누구인지, 그들의 생각이 어디서 오는지 늘 살펴라. 그러면 모르고 잘못하는 이를 탓하지도, 그들의 인정을 바라지도 않게 되리라.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 0.9
   },
   {
-   "name": "q115",
+   "name": "ep63_e8_B",
    "id": "tc_62d66c2d1523be99355fda02",
-   "line": "매일 밤, 황제처럼 생각하십시오.",
+   "line": "네가 인정받고 싶은 사람들이 누구인지, 그들의 생각이 어디서 오는지 늘 살펴라. 그러면 모르고 잘못하는 이를 탓하지도, 그들의 인정을 바라지도 않게 되리라.",
    "emotion": "tonedown",
-   "tempo": 0.86
+   "tempo": 0.9
   }
  ]
 }
