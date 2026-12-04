@@ -1,0 +1,33 @@
+{
+ "id": "il_L261205b_vault_intact",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, moody deep navy blue color grade with warm amber-gold highlights, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable signs or screens, no watermark, no recognizable faces, no flags. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: A massive closed steel bank vault door, perfectly intact and locked, cold blue light, empty corridor, nobody around.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24321-3ed7-7cb6-a27a-00143ed0bfff",
+  "status_url": "https://api.higgsfield.ai/requests/01a24321-3ed7-7cb6-a27a-00143ed0bfff/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24321-3ed7-7cb6-a27a-00143ed0bfff/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24321-3ed7-7cb6-a27a-00143ed0bfff",
+  "status_url": "https://api.higgsfield.ai/requests/01a24321-3ed7-7cb6-a27a-00143ed0bfff/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24321-3ed7-7cb6-a27a-00143ed0bfff/cancel",
+  "expires_at": "2026-12-11T22:16:30.811712+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24321-3ed7-7cb6-a27a-00143ed0bfff/de426998-718f-4e36-95db-67db8393b8ac.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261205b_vault_intact.png"
+}
