@@ -1,0 +1,33 @@
+{
+ "id": "il_L261205j_two_chairs",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, moody deep navy blue color grade with warm amber-gold highlights, shallow depth of field, film grain, rich detail. Absolutely no text, no letters, no numbers, no logos, no brand names, no readable signs or screens, no watermark, no recognizable faces, no flags. Wide 16:9 composition, keep the lower fifth of the frame dark and uncluttered. Scene: Two empty leather armchairs facing each other in a dark formal office, a small table with a single telephone between them, warm lamp light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24353-5e1f-7124-9f09-44a0fac157a9",
+  "status_url": "https://api.higgsfield.ai/requests/01a24353-5e1f-7124-9f09-44a0fac157a9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24353-5e1f-7124-9f09-44a0fac157a9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24353-5e1f-7124-9f09-44a0fac157a9",
+  "status_url": "https://api.higgsfield.ai/requests/01a24353-5e1f-7124-9f09-44a0fac157a9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24353-5e1f-7124-9f09-44a0fac157a9/cancel",
+  "expires_at": "2026-12-11T23:11:16.770138+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24353-5e1f-7124-9f09-44a0fac157a9/cd828d16-6028-4f36-8fac-adfe50f985ff.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261205j_two_chairs.png"
+}
