@@ -203,10 +203,12 @@ sc.append(S(["commons_musk_3_wide.jpg", NP("paper_stack"), NP("musk_like_stage")
     "바이라인네트워크 2026-12 · 에어위클리 2026-11-30 · 로이터(MSCI 편입)", "[달력] 머스크 · 11/30 논문", v={"cut_by_line": True}))
 sc.append(S([NP("agency_dusk"), NP("alarm_corridor"), NP("rate_building")],
     ["12월 2일. 미국 국가안보국과 백악관, 사이버보안청이 성명을 냅니다.",
-     "AI 기업들이 알려 온 발견이 양자 기술과 결합하면, 암호 체계에 중대한 위협이 될 수 있다. 새 암호로 서둘러 옮겨라.",
-     "그런데 같은 정부에서 엇갈린 메시지도 함께 나왔습니다. 미국 투자사 반에크의 분석가가 CNBC에서 이렇게 정리했습니다."],
-    [quote(["AI 기업들이 알려 온 발견,", "암호 체계에 중대한 위협"], "미 국가안보국 등 공동 성명 · 2026.12.2", line=1, at=0.1, hold=6.6)],
+     "AI 기업들이 알려 온 발견이 양자 기술과 결합하면, 암호 체계에 중대한 위협이 될 수 있다. 새 암호로 서둘러 옮겨라."],
+    [quote(["AI 기업들이 알려 온 발견,", "암호 체계에 중대한 위협"], "미 국가안보국 등 공동 성명 · 2026.12.2", line=1, at=0.1)],
     "CBS·NBC·포춘 2026-12-02~03", "[달력] 12/2 NSA", v={"cut_by_line": True}))
+sc.append(S([NP("rate_building")],   # 인용 카드가 다음 말까지 남지 않게 장면을 나눔 (2026-12-05 검수)
+    ["그런데 같은 정부에서 엇갈린 메시지도 함께 나왔습니다. 미국 투자사 반에크의 분석가가 CNBC에서 이렇게 정리했습니다."],
+    [], "CNBC 2026-12-03", "[달력] 엇갈린 발표 예고"))
 sc.append(SOT("prince1", "매튜 시겔", "반에크 디지털자산 리서치 총괄 · CNBC 2026.12.3", "CNBC 2026-12-03", "[달력] 원음③ 엇갈린 메시지"))
 sc.append(S([V(PRN, 32, 6), NP("phone_delete")],
     ["그리고 그날 밤, 인터넷 보안 회사 클라우드플레어의 CEO 매튜 프린스가 글을 하나 올립니다.",
@@ -236,7 +238,8 @@ sc.append(CH(S(["ai_p1117_amodei_arms_smile.jpeg", NP("frosted_figure")],
 sc.append(SOT("sacks", "데이비드 색스", "전 백악관 AI·가상자산 차르 · 블룸버그 2026.12.1", "블룸버그 테크 2026-12-01", "[공포] 원음⑥ 색스"))
 sc.append(S([NP("shield_light"), "ai_amodei_steeple_right.jpeg"],
     ["위험을 가장 먼저, 가장 크게 말하는 회사. 그리고 그 위험을 막을 수 있는 회사도 자신이라고 말하는 회사.",
-     "비판하는 쪽은 이걸 공포 마케팅이라고 부릅니다. 다리오 아모데이 대표의 생각은 이렇습니다."],
+     "비판하는 쪽은 이걸 공포 마케팅이라고 부릅니다.",
+     "다리오 아모데이 대표의 생각은 이렇습니다."],
     [], "블룸버그 2025-10(색스 'fear-mongering') · 포춘 2026-08-18", "[공포] 공포 마케팅이란", v={"cut_by_line": True}))
 sc.append(SOT("amodei1", "다리오 아모데이", "앤트로픽 대표 · CBS 「60분」", "CBS 「60 Minutes」", "[공포] 원음⑦ 담배 회사처럼"))
 sc.append(SOT("amodei2", "앤더슨 쿠퍼 · 다리오 아모데이", "CBS 「60분」 진행자 · 앤트로픽 대표", "CBS 「60 Minutes」", "[공포] 원음⑧ 안전 연극?"))
@@ -395,10 +398,11 @@ CUTS = {
  "11/16": [["L261119u_calendar_pin.png"], [N_("sealed_folder"), "L261114t_capitol_night.png", "L261114t_pentagon.png"]],
  "11/19 상장": [["il_L261205b_bell_crop.png", "L261113a3_s29_wallstreet.jpeg"], [N_("night_laptop"), "L261117n_late_office_light.png"]],
  "머스크": [["commons_musk_3_wide.jpg", "L261123s_phone_red_night.png"], [N_("paper_stack"), "L261108p_analyst_desk.jpeg"], ["L261123s_magnifier_chart.png"]],
- "12/2 NSA": [[N_("agency_dusk"), "L261121j_white_mansion_night.png"], [N_("alarm_corridor"), "L261119u_dc_night_aerial.png"], ["L261113a3_s48_capitol.png", C_("podium_empty")]],
+ "12/2 NSA": [[N_("agency_dusk"), "L261121j_white_mansion_night.png"], [N_("alarm_corridor"), "L261119u_dc_night_aerial.png"]],
+ "엇갈린 발표 예고": [["L261113a3_s48_capitol.png", C_("podium_empty")]],
  "[달력] 프린스": [["L261117n_developer_night.png", "L261118a_office_tower_lights.png"], [N_("phone_delete"), "ab_sigel_prince__32_6.mp4"]],
  "꼬리표": [[N_("frosted_figure")], [C_("tv_studio_empty"), N_("rate_building")]],
- "공포 마케팅이란": [[N_("musk_like_stage"), N_("shield_light")], ["L261123s_tower_night.png", "ai_amodei_steeple_right.jpeg"]],
+ "공포 마케팅이란": [[N_("musk_like_stage"), N_("shield_light")], ["L261119u_capitol_crowd.png"], ["ai_amodei_steeple_right.jpeg"]],
  "6주": [["L261117n_night_desk_lamp.png", "datacenter_23282__4_6.mp4", "L261121j_padlock_shatter.png"]],
  "얻은 것": [[N_("soc_room"), N_("contract_sign")], ["L261113a_trader_gold.jpeg", "L261119u_trader_calm.png"]],
  "새 가치": [["L261121j_vault_crack.png", "L261119u_padlock_crack.png"], [C_("wafer_light"), C_("battery_road")], ["L261119u_vault_ai.png"]],
