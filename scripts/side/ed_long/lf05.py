@@ -227,7 +227,7 @@ G = [
 ]
 
 # 12/4 격자 점검 뒤 다시 만들 장면: {그룹 번호: 새 장면}
-REDO = {13: f"{EMP} writing on a papyrus sheet with a thin hollow reed pen dipped in a small clay ink pot, at a rough wooden desk in a Roman study, light from a small window, no pencil",
+REDO = {13: f"{EMP} sitting at a rough wooden desk holding an unrolled papyrus scroll in both hands, reading thoughtfully, plain Roman study with stone walls, light from a small window, no kettle, no teapot, no pen",
         45: f"{EMP} explaining earnestly with one open hand raised palm up, seated in a sunny Roman villa room with stone walls, kind face, no hand gestures with fingers"}   # 12/4 격자: 13 연필 같은 펜, 45 브이 손짓
 
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
@@ -239,7 +239,7 @@ def rows():
         if kind == "c": img = scene
         else:
             img = f"lf5{ {'e': 'e', 'w': 'w'}.get(kind, 's') }_{g:02d}"
-            if g in REDO: img, scene = f"lf5n_{g:02d}", REDO[g]
+            if g in REDO: img, scene = f"lf5{'m' if g == 13 else 'n'}_{g:02d}", REDO[g]   # 13 은 두 번째 다시 만들기(lf5m_)
         for t in lines:
             n += 1
             m = SRC_RE.search(t); src = m.group(1) if m else None
@@ -268,7 +268,7 @@ def jobs():
 def gen():
     E_, W_, S_ = jobs(); R_ = rows(); gd = os.path.join(ROOT, "scripts/side/gen")
     if len(sys.argv) > 2 and sys.argv[2] == "redo":
-        J = [j for j in E_ + W_ + S_ if j["id"].startswith("lf5n_")]
+        J = [j for j in E_ + W_ + S_ if j["id"].startswith("lf5m_")]
         json.dump(J, open(os.path.join(gd, "EDL261204-lf05n.json"), "w"), ensure_ascii=False, indent=1); print(f"다시 만들 그림 {len(J)}장"); return
     if len(sys.argv) <= 2 or sys.argv[2] == "img":
         json.dump(E_, open(os.path.join(gd, "EDL261204-lf05e.json"), "w"), ensure_ascii=False, indent=1)
