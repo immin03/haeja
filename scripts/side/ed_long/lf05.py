@@ -227,7 +227,8 @@ G = [
 ]
 
 # 12/4 격자 점검 뒤 다시 만들 장면: {그룹 번호: 새 장면}
-REDO = {}
+REDO = {13: f"{EMP} writing on a papyrus sheet with a thin hollow reed pen dipped in a small clay ink pot, at a rough wooden desk in a Roman study, light from a small window, no pencil",
+        45: f"{EMP} explaining earnestly with one open hand raised palm up, seated in a sunny Roman villa room with stone walls, kind face, no hand gestures with fingers"}   # 12/4 격자: 13 연필 같은 펜, 45 브이 손짓
 
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
