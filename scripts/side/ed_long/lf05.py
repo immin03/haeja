@@ -79,7 +79,8 @@ G = [
  (f"{EMP} standing calmly in a sunlit Roman courtyard with cypress trees, speaking with an open palm, gentle steady face", "e", [
   "그 서운함은, 그 사람이 다스릴 몫입니다. 나는 이렇게도 썼습니다.",
   "남의 마음속에서 일어나는 일을 살피지 않는다고, 불행해진 사람은 드물다. [2.8]",
-  "그러나 자기 마음의 움직임을 살피지 않는 사람은, 반드시 불행해진다. [2.8]"]),
+  "그러나 자기 마음의 움직임을 살피지 않는 사람은, 반드시 불행해진다. [2.8]",
+  "+|남의 마음을 다 책임지려 하면, 정작 당신 마음은 아무도 돌보지 않게 됩니다."]),
  ("a stone sundial on a pedestal in a sunny ancient Roman courtyard with cypress trees, long soft shadow" + NOP, "r", [
   "거절이 서툴다면, 이렇게 시작해 보십시오.",
   "이번에는 어렵겠어요. 그 한마디는 상대를 해치지 않습니다.",
@@ -104,7 +105,8 @@ G = [
   "이 일은 이제 나누어서 합시다. 이 말은 화가 아니라, 공정함입니다."]),
  (f"{EMP} standing in a bright Roman law court basilica with stone columns, listening fairly to two Roman citizens, calm just face", "e", [
   "나는 평생 정의를 가장 귀한 덕으로 여겼습니다.",
-  "그런데 정의는 남에게만 베푸는 것이 아닙니다. 당신도, 공정하게 대접받아야 할 사람입니다."]),
+  "그런데 정의는 남에게만 베푸는 것이 아닙니다. 당신도, 공정하게 대접받아야 할 사람입니다.",
+  "+|공정함을 말하는 데에는, 미안해할 이유가 없습니다."]),
  (f"{W} calmly speaking to her grown son and daughter at a family table, raising one hand gently, the adult children listening and nodding", "w", [
   "올해는 설거지, 다 같이 나눠서 하자. 그렇게 한번 말해 볼게요."]),
 
@@ -125,7 +127,8 @@ G = [
  (f"{EMP} looking out from a Roman stone balcony at morning clouds over green hills, calm clear eyes, a plain stone balustrade, no pots, no kettle", "e", [
   "남의 셈법을 내 마음에 들이지 마십시오.",
   "다른 사람의 잘못은, 그 잘못이 있는 자리에 그대로 두어라. [9.20]",
-  "그 사람이 어떻게 사는지는, 그 사람의 일입니다. 당신이 어떻게 사는지가, 당신의 일입니다."]),
+  "그 사람이 어떻게 사는지는, 그 사람의 일입니다. 당신이 어떻게 사는지가, 당신의 일입니다.",
+  "+|남과 견주는 저울을 내려놓으면, 억울함도 조금씩 가벼워집니다."]),
 
  # Q4 용서 [6.6][4.7]
  ("c4", "c", ["네 번째로요. 저를 이용한 사람을, 어떻게 용서할 수 있을까요?"]),
@@ -142,7 +145,8 @@ G = [
   "해를 입었다는 생각을 버려라. 그러면 해를 입었다는 느낌도 사라진다. [4.7]"]),
  ("a calm wide lake at sunrise reflecting mountains, perfectly still water" + NOP, "n", [
   "용서는 그 사람을 위한 일이 아닙니다. 그 사람이, 당신 마음에 세 들어 살지 못하게 하는 일입니다.",
-  "돈은 돌려받지 못할 수도 있습니다. 하지만 그 사람이, 당신의 잠까지 가져가게 두지는 마십시오."]),
+  "돈은 돌려받지 못할 수도 있습니다. 하지만 그 사람이, 당신의 잠까지 가져가게 두지는 마십시오.",
+  "+|미움은 상대보다, 미워하는 사람을 먼저 지치게 합니다."]),
  (f"{EMP} walking alone in a quiet sunlit Roman garden with cypress trees, calm content face", "e", [
   "그리고 다음에는, 돌려받지 못해도 괜찮은 만큼만 빌려주십시오.",
   "그것은 의심이 아니라, 착함을 오래 지키는 지혜입니다."]),
@@ -169,7 +173,8 @@ G = [
   "큰 나무가 제 뿌리를 지켜야, 어린 나무도 그 그늘에서 자랍니다.",
   "도와줄 것과 맡길 것을 나누십시오. 그것은 사랑을 줄이는 일이 아니라, 사랑을 오래 하는 방법입니다."]),
  (f"{W} and her grown son sitting side by side on a park bench, talking calmly, warm autumn sunlight", "w", [
-  "이번 달부터 손주는 일주일에 두 번만 봐 줄게. 미안해하지 않고, 그렇게 말해 볼게요."]),
+  "이번 달부터 손주는 일주일에 두 번만 봐 줄게. 미안해하지 않고, 그렇게 말해 볼게요.",
+  "+|그래도 손주 얼굴은 자주 보고 싶어요. 그건 제가 좋아서 하는 일이니까요."]),
 
  # Q6 바보 같다 [10.16][7.15][11.18]
  ("c6", "c", ["여섯 번째요. 가끔은, 착하게 살아온 제가 바보 같아요."]),
@@ -186,7 +191,8 @@ G = [
  (f"{EMP} standing calmly with a gentle face while an angry Roman senator gestures at him in a marble hall", "e", [
   "나는 이렇게도 썼습니다.",
   "친절은, 그것이 진실하고 꾸밈이 없을 때 누구도 이길 수 없다. [11.18]",
-  "억지로 웃는 착함은 지치지만, 진심에서 나온 착함은 꺾이지 않습니다."]),
+  "억지로 웃는 착함은 지치지만, 진심에서 나온 착함은 꺾이지 않습니다.",
+  "+|화를 내는 사람 앞에서도 나는 온화함을 지키려 했습니다. 약해서가 아니라, 그것이 가장 강한 것이기 때문입니다."]),
  (f"{EMP} looking straight ahead with a warm encouraging face in golden light, Roman garden", "e", [
   "좋은 사람이란 어떤 사람인가를, 더 이상 논하지 마라. 그런 사람이 되어라. [10.16]",
   "당신은 이미 그런 사람이 되려고 평생을 살았습니다. 이제는 그 사람을, 당신 자신도 아껴 주십시오."]),
@@ -234,7 +240,7 @@ SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
 def rows():
-    out = []; n = 0
+    out = []; n = 0; m0 = 0; x = 0   # 12/4: 길이 보충 줄("+|")은 x01~ 키 — 기존 줄 키(q001~)와 재녹음 표시가 밀리지 않게
     for g, (scene, kind, lines) in enumerate(G, 1):
         if kind == "c": img = scene
         else:
@@ -242,8 +248,10 @@ def rows():
             if g in REDO: img, scene = f"lf5{'m' if g == 13 else 'n'}_{g:02d}", REDO[g]   # 13 은 두 번째 다시 만들기(lf5m_)
         for t in lines:
             n += 1
+            if t.startswith("+|"): t = t[2:]; x += 1; key = f"x{x:02d}"
+            else: m0 += 1; key = f"q{m0:03d}"
             m = SRC_RE.search(t); src = m.group(1) if m else None
-            out.append({"k": f"q{n:03d}", "n": n, "g": g, "img": img, "scene": scene, "kind": kind, "emp": kind in EV,
+            out.append({"k": key, "n": n, "g": g, "img": img, "scene": scene, "kind": kind, "emp": kind in EV,
                         "text": SRC_RE.sub("", t).strip(), "src": src})
     return out
 
