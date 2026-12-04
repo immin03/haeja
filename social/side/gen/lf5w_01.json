@@ -1,0 +1,36 @@
+{
+ "id": "lf5w_01",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The woman is exactly the person in the reference image: the same face, the same shoulder-length black hair with a few grey strands, about 55 years old, Korean. Keep her face identical to the reference. She is the only main person; no Roman or ancient people. the same woman as the reference image sitting alone at her kitchen table in the late afternoon, hands around a mug of tea, a tired wistful face, looking down. Photorealistic cinematic film still, bright warm natural light, gentle amber and cream tones, clear face, medium contrast, not dark, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9, subject in the middle of the frame, contemporary Korea. No ancient or Roman elements, no other famous people, no text, no letters, no readable screens, no logos.",
+  "image_urls": [
+   "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23e58-552e-77e0-b001-3ffe0ca8201c/5ec642f4-7aee-41fe-b0df-0e7c8d244c8b.png"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f",
+  "status_url": "https://api.higgsfield.ai/requests/01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f",
+  "status_url": "https://api.higgsfield.ai/requests/01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f/cancel",
+  "expires_at": "2026-12-11T00:18:33.155426+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23e6a-4c91-7bfd-92dc-8e1388aaaa4f/5013dcdf-2a2b-464b-b62c-fa88a033ee86.jpeg"
+   }
+  ]
+ },
+ "seconds": 31,
+ "file": "social/side/gen/lf5w_01.jpeg"
+}
