@@ -63,7 +63,7 @@
  "no_data": true,
  "series": "",
  "plan": "P261205-jensen",
- "scheduled_at": "2026-12-05T11:30:00+09:00",
+ "scheduled_at": "2026-12-05T19:30:00+09:00",
  "manual": true,
  "qa_rev": 22,
  "opening": "워런 원음(누가 진실을 말하나) → 조사는 진행 중인데 대통령은 이미 결론 → 무엇을 근거로 보증했나 → 보증·2,500만 달러·지워진 문자",
@@ -81,6 +81,29 @@
   "2,500만 달러",
   "지워진 문자"
  ],
+ "hook_hide": [
+  "딜레마",
+  "조건이 붙",
+  "불이익"
+ ],
+ "visual_review": {
+  "photos_viewed": "2026-12-05 08:50: 새 사진 40장(L261205j 24, L261205k 16)과 기존 사진 55장을 모음 시트로 직접 확인. 글자가 보이는 news_stack은 빼고 empty_witness_chair는 이름판을 잘라 씀",
+  "line_map": "2026-12-05 08:50: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움(BR) 없음. 청문회 화면 43조각은 이름판으로 의원 확인",
+  "ai_person_ok": [
+   "ai_p1117_trump_steeple.jpeg",
+   "ai_p1117_huang_window_city.jpeg",
+   "ai_p1117_huang_steeple_dark.jpeg",
+   "ai_p1117_huang_spotlight_full.jpeg"
+  ],
+  "ai_person_removed": [
+   "ai_p1117_huang_corridor_light.jpeg(물러났다는 말에 웃는 표정)",
+   "ai_p1117_huang_table_lamp.jpeg(웃음)",
+   "ai_huang_dark_169.png(웃음)",
+   "ai_p1117_huang_closeup.jpeg",
+   "ai_p1117_huang_papers_worry.jpeg",
+   "ai_p1117_trump_arms_red_tie.jpeg(웃음)"
+  ]
+ },
  "viewer_question": "수사가 끝나기 전에, 트럼프는 왜 젠슨 황의 복귀를 보증했나",
  "tags": [
   "젠슨 황",
@@ -196,35 +219,31 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_oath__2_6.mp4",
-      "d": 3.83
+      "lib": "jt_truth__8_7.mp4",
+      "d": 5.3
      },
      {
-      "lib": "jt_oath__30_6.mp4",
-      "d": 3.83
+      "lib": "jt_frontpage__60_7.mp4",
+      "d": 5.3
      },
      {
-      "lib": "ai_p1117_trump_steeple.jpeg",
-      "d": 3.83
+      "lib": "il_L261118a_chip_crate.png",
+      "d": 3.75
      },
      {
-      "lib": "jt_oath__16_6.mp4",
-      "d": 3.83
+      "lib": "jt_smuggle__10_5.mp4",
+      "d": 3.75
      },
      {
-      "lib": "jt_oath__23_6.mp4",
-      "d": 3.83
+      "lib": "jt_yesno__40_5.mp4",
+      "d": 3.75
      },
      {
-      "lib": "jt_oath__37_6.mp4",
-      "d": 3.83
+      "lib": "il_L261121j_white_mansion_night.png",
+      "d": 4.48
      },
      {
-      "lib": "jt_oath__51_6.mp4",
-      "d": 3.83
-     },
-     {
-      "lib": "jt_truth__2_6.mp4"
+      "lib": "il_L261205j_return_lobby.png"
      }
     ],
     "wash_amt": 0.85,
@@ -237,7 +256,7 @@
    "sketch": [],
    "lines": [
     "방금 들으신 건, 12월 3일 미국 상원 청문회의 마지막 질의입니다. 질문한 사람은 엘리자베스 워런 상원의원, 답한 사람은 엔비디아 대표 젠슨 황입니다.",
-    "그런데 이상하지 않으세요? 엔비디아는 칩이 중국으로 새어 나간 일을 아직 조사하고 있습니다. 젠슨 황도 이날 모른다, 기억나지 않는다는 답을 여러 번 했습니다.",
+    "그런데 이상한 점이 있습니다. 엔비디아는 칩이 중국으로 새어 나간 일을 아직 조사하고 있습니다. 젠슨 황도 이날 모른다, 기억나지 않는다는 답을 여러 번 했습니다.",
     "그런데 도널드 트럼프 대통령은 11월 23일에 이미 결론을 내렸습니다. 불법 행위의 증거는 없고 그의 복귀는 안전하다고요."
    ],
    "note": "[훅] 이상한 점"
@@ -249,23 +268,23 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ai_p1117_huang_papers_worry.jpeg",
-      "d": 4.05
+      "lib": "il_L261205j_investigation_boxes.png",
+      "d": 4.12
      },
      {
-      "lib": "il_L261118a_hook_phone_night.png",
-      "d": 4.05
+      "lib": "il_L261117n_board_minutes.png",
+      "d": 4.12
+     },
+     {
+      "lib": "jt_oath__12_8.mp4",
+      "d": 6.34
      },
      {
       "lib": "il_L261121j_chandelier.png",
-      "d": 4.05
+      "d": 2.43
      },
      {
-      "lib": "jt_truth__9_6.mp4",
-      "d": 4.05
-     },
-     {
-      "lib": "jt_truth__16_6.mp4"
+      "lib": "il_L261123s_phone_red_night.png"
      }
     ],
     "wash_amt": 0.85,
@@ -287,7 +306,7 @@
     }
    ],
    "lines": [
-    "수사가 끝나지도 않았는데, 대통령은 무엇을 근거로 보증했을까요? 그리고 왜 그렇게까지 젠슨 황을 되살리려 했을까요?",
+    "수사가 끝나지도 않았는데 대통령은 무엇을 근거로 보증했고, 왜 그렇게까지 젠슨 황을 되살리려 했을까요?",
     "청문회 3시간 원본을 끝까지 따라가면, 답의 실마리가 젠슨 황 본인의 입에서 나옵니다.",
     "이사회가 받은 보증, 2,500만 달러, 그리고 지워진 문자입니다."
    ],
@@ -327,47 +346,15 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_scott_open__2_6.mp4",
-      "d": 3.97
+      "lib": "il_L261205j_hearing_wide.png",
+      "d": 4.04
      },
      {
-      "lib": "ai_p1117_huang_corridor_light.jpeg",
-      "d": 3.97
+      "lib": "il_L261205j_resign_lobby.png",
+      "d": 5.38
      },
      {
-      "lib": "il_L261114t_shanghai_night.png",
-      "d": 3.97
-     },
-     {
-      "lib": "il_L261118a_chip_crate.png",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_scott_open__9_6.mp4",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_scott_open__16_6.mp4",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_scott_open__30_6.mp4",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_scott_open__37_6.mp4",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_scott_open__44_6.mp4",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_scott_open__51_6.mp4",
-      "d": 3.97
-     },
-     {
-      "lib": "jt_smuggle__2_6.mp4"
+      "lib": "il_L261113g_beijing_dusk.jpeg"
      }
     ],
     "wash_amt": 0.85,
@@ -377,25 +364,12 @@
    "sketch_add": [],
    "asof": false,
    "src": "미 상원 은행위원회 청문회 2026-12-03(워런·코테즈 매스토·리케츠 의원 발언) · 엔비디아 2026-11-12 공시",
-   "sketch": [
-    {
-     "kind": "punch",
-     "text": "46억 달러",
-     "sub": "메가스피드가 사 간 엔비디아 칩 · 청문회 발언 기준",
-     "line": 2,
-     "at": 0.2,
-     "color": "red",
-     "hold": 2.6
-    }
-   ],
+   "sketch": [],
    "lines": [
     "먼저 이 청문회가 어떤 자리였는지부터 보겠습니다.",
-    "젠슨 황은 11월 12일 엔비디아 대표 자리에서 물러났습니다. 중국 정보기관과 연결됐다는 의심을 받는 여성, 앨리스 황과의 관계가 드러난 뒤였습니다.",
-    "앨리스 황이 이끌던 싱가포르 회사 메가스피드는 엔비디아 칩을 46억 달러 넘게 사 간 큰 고객입니다. 이 회사는 그 칩을 중국으로 빼돌렸다는 의혹으로 2024년부터 미국 상무부 조사를 받고 있습니다.",
-    "엔비디아는 2025년 6월 이 회사를 판매 금지 명단에 올렸습니다. 그런데 젠슨 황과 앨리스 황의 관계는 올해 초까지 이어졌습니다.",
-    "그리고 11일 뒤인 11월 23일, 젠슨 황은 대표 자리로 돌아왔습니다."
+    "젠슨 황은 11월 12일 엔비디아 대표 자리에서 물러났습니다. 중국 정보기관과 연결됐다는 의심을 받는 여성, 앨리스 황과의 관계가 드러난 뒤였습니다."
    ],
-   "note": "[배경] 사임과 복귀",
+   "note": "[배경] 사임",
    "chapter": "3시간의 추궁"
   },
   {
@@ -405,19 +379,45 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_scott_open__23_6.mp4",
-      "d": 3.17
+      "lib": "globe_L261205j_fx_bg.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "미 상원 은행위원회 청문회 2026-12-03(워런·코테즈 매스토·리케츠 의원 발언) · 엔비디아 2026-11-12 공시",
+   "sketch": [],
+   "lines": [
+    "앨리스 황이 이끌던 싱가포르 회사 메가스피드는 엔비디아 칩을 46억 달러 넘게 사 간 큰 고객입니다.",
+    "이 회사는 그 칩을 중국으로 빼돌렸다는 의혹으로 2024년부터 미국 상무부 조사를 받고 있습니다.",
+    "엔비디아는 2025년 6월 이 회사를 판매 금지 명단에 올렸습니다.",
+    "그런데 젠슨 황과 앨리스 황의 관계는 올해 초까지 이어졌습니다.",
+    "그리고 11월 12일 사임. 11일 뒤인 11월 23일, 젠슨 황은 대표 자리로 돌아왔습니다."
+   ],
+   "note": "[배경] 연표",
+   "pause_after": {
+    "4": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "jt_oath__7_6.mp4",
+      "d": 4.23
      },
      {
-      "lib": "jt_oath__9_6.mp4",
-      "d": 3.17
+      "lib": "jt_smuggle__2_6.mp4",
+      "d": 4.23
      },
      {
-      "lib": "jt_smuggle__9_6.mp4",
-      "d": 3.17
-     },
-     {
-      "lib": "jt_smuggle__16_6.mp4"
+      "lib": "jt_scott_open__40_6.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -497,19 +497,19 @@
     "wash": "none",
     "cuts": [
      {
+      "lib": "jt_smuggle__50_5.mp4",
+      "d": 3.58
+     },
+     {
+      "lib": "il_L261114t_shanghai_night.png",
+      "d": 3.58
+     },
+     {
       "lib": "jt_frontpage__2_6.mp4",
-      "d": 3.91
+      "d": 4.23
      },
      {
-      "lib": "jt_frontpage__30_6.mp4",
-      "d": 3.91
-     },
-     {
-      "lib": "ai_p1117_huang_closeup.jpeg",
-      "d": 3.91
-     },
-     {
-      "lib": "jt_smuggle__51_6.mp4"
+      "lib": "il_L261205k_interview_tv.png"
      }
     ],
     "wash_amt": 0.85,
@@ -594,23 +594,19 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_reed__2_6.mp4",
-      "d": 3.57
+      "lib": "jt_yesno__56_8.mp4",
+      "d": 6.01
      },
      {
-      "lib": "jt_reed__37_6.mp4",
-      "d": 3.57
+      "lib": "il_L261205k_newsroom.png",
+      "d": 4.21
      },
      {
-      "lib": "il_L261118a_conspiracy_wall.png",
-      "d": 3.57
+      "lib": "il_L261119u_dc_night_aerial.png",
+      "d": 3.82
      },
      {
-      "lib": "jt_frontpage__9_6.mp4",
-      "d": 3.57
-     },
-     {
-      "lib": "jt_frontpage__16_6.mp4"
+      "lib": "ai_p1117_trump_steeple.jpeg"
      }
     ],
     "wash_amt": 0.85,
@@ -657,7 +653,10 @@
     "그리고 다음 날, 이사회는 만장일치로 그를 복귀시켰습니다."
    ],
    "note": "[11일] 날짜순",
-   "chapter": "11일"
+   "chapter": "11일",
+   "pause_after": {
+    "4": 1.0
+   }
   },
   {
    "v": {
@@ -666,12 +665,12 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261109p_boardroom_empty.jpeg",
-      "d": 3.35
+      "lib": "il_L261205j_board_vote.png",
+      "d": 3.0
      },
      {
-      "lib": "il_L261118a_glass_boardroom.png",
-      "d": 3.35
+      "lib": "il_L261111h_boardroom.jpeg",
+      "d": 3.0
      },
      {
       "lib": "jt_calls__2_6.mp4"
@@ -759,16 +758,16 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ai_p1117_trump_arms_red_tie.jpeg"
+      "lib": "il_L261117n_phone_night_office.png",
+      "d": 3.06
      },
      {
-      "lib": "il_L261117n_phone_night_office.png"
+      "lib": "jt_vance__3_7.mp4"
      }
     ],
     "wash_amt": 0.85,
     "cine": true,
-    "doc_cine": true,
-    "cut_by_line": true
+    "doc_cine": true
    },
    "sketch_add": [],
    "asof": false,
@@ -858,23 +857,23 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261121j_white_mansion_night.png",
-      "d": 4.06
+      "lib": "il_L261205j_vp_phone.png",
+      "d": 3.91
      },
      {
-      "lib": "il_L261111h_boardroom.jpeg",
-      "d": 4.06
+      "lib": "il_L261114t_conf_phone.png",
+      "d": 3.91
      },
      {
-      "lib": "il_L261117n_board_minutes.png",
-      "d": 4.06
+      "lib": "jt_return__19_6.mp4",
+      "d": 4.81
      },
      {
-      "lib": "il_L261119u_dc_night_aerial.png",
-      "d": 4.06
+      "lib": "jt_calls__53_6.mp4",
+      "d": 4.81
      },
      {
-      "lib": "jt_calls__51_6.mp4"
+      "lib": "il_L261118a_boardroom_seven.png"
      }
     ],
     "wash_amt": 0.85,
@@ -909,35 +908,31 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_reed__16_6.mp4",
-      "d": 4.13
-     },
-     {
-      "lib": "jt_reed__9_6.mp4",
-      "d": 4.13
-     },
-     {
-      "lib": "jt_reed__23_6.mp4",
-      "d": 4.13
-     },
-     {
-      "lib": "il_L261123s_tower_night.png",
-      "d": 4.13
-     },
-     {
       "lib": "jt_reed__30_6.mp4",
-      "d": 4.13
+      "d": 4.45
      },
      {
-      "lib": "jt_reed__44_6.mp4",
-      "d": 4.13
+      "lib": "il_L261205k_secret_briefing.png",
+      "d": 4.45
      },
      {
-      "lib": "jt_reed__51_6.mp4",
-      "d": 4.13
+      "lib": "jt_reed__52_6.mp4",
+      "d": 4.45
      },
      {
-      "lib": "jt_reed__58_6.mp4"
+      "lib": "il_L261117n_late_office_light.png",
+      "d": 4.45
+     },
+     {
+      "lib": "jt_return__2_7.mp4",
+      "d": 5.06
+     },
+     {
+      "lib": "il_L261118a_hook_phone_night.png",
+      "d": 5.06
+     },
+     {
+      "lib": "il_L261205j_stock_green.png"
      }
     ],
     "wash_amt": 0.85,
@@ -961,15 +956,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_tillis1__44_6.mp4",
-      "d": 3.1
+      "lib": "jt_tillis1__18_6.mp4",
+      "d": 4.64
      },
      {
-      "lib": "jt_dilemma__2_6.mp4",
-      "d": 3.1
-     },
-     {
-      "lib": "jt_dilemma__9_6.mp4"
+      "lib": "jt_dilemma__4_6.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1048,23 +1039,19 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261118a_boardroom_seven.png",
-      "d": 3.71
-     },
-     {
-      "lib": "il_L261116p_bank_boardroom.png",
-      "d": 3.71
-     },
-     {
       "lib": "il_L261118a_hook_chess_night.png",
-      "d": 3.71
+      "d": 3.5
      },
      {
-      "lib": "jt_vance__2_6.mp4",
-      "d": 3.71
+      "lib": "il_L261205j_two_doors.png",
+      "d": 3.5
      },
      {
-      "lib": "jt_return__2_6.mp4"
+      "lib": "jt_dilemma__28_8.mp4",
+      "d": 6.02
+     },
+     {
+      "lib": "il_L261113a3_s48_capitol.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1092,11 +1079,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_scottpres__2_6.mp4",
+      "lib": "il_L261205j_donation_check.png",
       "d": 3.33
      },
      {
-      "lib": "il_L261121i_signing_desk.png"
+      "lib": "jt_warren_open__4_5.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1181,27 +1168,23 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ai_p1117_huang_table_lamp.jpeg",
-      "d": 3.72
+      "lib": "il_L261205j_gala_table.png",
+      "d": 4.56
+     },
+     {
+      "lib": "il_L261205k_resort_night.png",
+      "d": 4.56
      },
      {
       "lib": "il_L261202b_signing.png",
-      "d": 3.72
+      "d": 3.82
      },
      {
-      "lib": "il_L261114t_capitol_night.png",
-      "d": 3.72
+      "lib": "il_L261121i_signing_desk.png",
+      "d": 3.82
      },
      {
-      "lib": "jt_warren_open__2_6.mp4",
-      "d": 3.72
-     },
-     {
-      "lib": "jt_warren_open__9_6.mp4",
-      "d": 3.72
-     },
-     {
-      "lib": "jt_warren_open__58_6.mp4"
+      "lib": "jt_warnock__38_7.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1292,11 +1275,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_warnock__44_6.mp4",
+      "lib": "jt_warnock__46_5.mp4",
       "d": 3.0
      },
      {
-      "lib": "jt_warnock__37_6.mp4"
+      "lib": "jt_warnock__58_5.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1393,77 +1376,9 @@
     "그 뒤 엔비디아의 H200 칩 중국 판매가 허가됩니다.",
     "그리고 올해 11월, 사임과 복귀입니다."
    ],
-   "note": "[돈] 순서"
-  },
-  {
-   "v": {
-    "type": "media",
-    "full": true,
-    "wash": "none",
-    "cuts": [
-     {
-      "lib": "il_L261113a_chip_wafer_gold.jpeg",
-      "d": 3.93
-     },
-     {
-      "lib": "il_L261113g_beijing_dusk.jpeg",
-      "d": 3.93
-     },
-     {
-      "lib": "ai_p1117_huang_window_city.jpeg",
-      "d": 3.93
-     },
-     {
-      "lib": "il_L261117n_night_desk_lamp.png",
-      "d": 3.93
-     },
-     {
-      "lib": "jt_warren_open__65_6.mp4",
-      "d": 3.93
-     },
-     {
-      "lib": "jt_warnock__51_6.mp4",
-      "d": 3.93
-     },
-     {
-      "lib": "il_L261202b_door_corridor.png",
-      "d": 3.93
-     },
-     {
-      "lib": "jt_warnock__58_6.mp4",
-      "d": 3.93
-     },
-     {
-      "lib": "jt_alsobrooks__9_6.mp4"
-     }
-    ],
-    "wash_amt": 0.85,
-    "cine": true,
-    "doc_cine": true
-   },
-   "sketch_add": [],
-   "asof": false,
-   "src": "뉴리퍼블릭 2026-12-03 · NPR 2026-12-01(그레고리 믹스 하원 외교위 민주당 간사 브리핑)",
-   "sketch": [
-    {
-     "kind": "punch",
-     "text": "50% → 25%",
-     "sub": "H200 중국 판매액 중 정부 요구분 · 믹스 의원 설명",
-     "line": 1,
-     "at": 0.3,
-     "color": "red",
-     "hold": 2.6
-    }
-   ],
-   "lines": [
-    "이 판매 허가를 두고 새로운 이야기가 하나 더 나왔습니다. 12월 1일 하원 비공개 증언에 들어갔던 그레고리 믹스 의원의 설명입니다.",
-    "트럼프 대통령이 처음에는 중국 판매액의 50%를 정부에 내라고 요구했고 젠슨 황이 협상해서 25%로 낮췄다는 겁니다.",
-    "이 대목은 젠슨 황의 공개 발언이 아닙니다. 비공개 증언을 들은 민주당 의원이 전한 내용입니다.",
-    "기부와 허가, 그리고 정부가 가져가는 비율. 대통령과 기업 대표가 이런 숫자를 직접 주고받는 사이였다면, 두 사람은 평소에 어떻게 연락했을까요?"
-   ],
-   "note": "[돈] 50%에서 25% · [R4] 어떻게 연락했나",
+   "note": "[돈] 순서",
    "pause_after": {
-    "2": 0.5
+    "4": 1.0
    }
   },
   {
@@ -1473,31 +1388,116 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261123s_phone_red_night.png",
-      "d": 4.17
+      "lib": "il_L261202b_door_corridor.png",
+      "d": 4.73
      },
      {
-      "lib": "il_L261114t_conf_phone.png",
-      "d": 4.17
+      "lib": "il_L261205j_two_chairs.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴리퍼블릭 2026-12-03 · NPR 2026-12-01(그레고리 믹스 하원 외교위 민주당 간사 브리핑)",
+   "sketch": [],
+   "lines": [
+    "이 판매 허가를 두고 새로운 이야기가 하나 더 나왔습니다. 12월 1일 하원 비공개 증언에 들어갔던 그레고리 믹스 의원의 설명입니다."
+   ],
+   "note": "[돈] 50%에서 25%"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261205j_fx_cut.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴리퍼블릭 2026-12-03 · NPR 2026-12-01",
+   "sketch": [],
+   "lines": [
+    "트럼프 대통령이 처음에는 중국 판매액의 50%를 정부에 내라고 요구했고 젠슨 황이 협상해서 25%로 낮췄다는 겁니다.",
+    "이 대목은 젠슨 황의 공개 발언이 아닙니다. 비공개 증언을 들은 민주당 의원이 전한 내용입니다."
+   ],
+   "note": "[돈] 50%→25% 카드",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261113a_chip_wafer_gold.jpeg",
+      "d": 3.37
+     },
+     {
+      "lib": "ai_p1117_huang_window_city.jpeg",
+      "d": 3.37
+     },
+     {
+      "lib": "il_L261202b_phone_night.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "기부와 허가, 그리고 정부가 가져가는 비율. 대통령과 기업 대표가 이런 숫자를 직접 주고받는 사이였다면, 두 사람은 평소에 어떻게 연락했을까요?"
+   ],
+   "note": "[R4] 어떻게 연락했나"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261117n_night_desk_lamp.png",
+      "d": 5.05
+     },
+     {
+      "lib": "il_L261205k_empty_notebook.png",
+      "d": 5.05
      },
      {
       "lib": "ai_p1117_huang_steeple_dark.jpeg",
-      "d": 4.17
+      "d": 3.86
      },
      {
-      "lib": "il_L261116p_phone_blue.png",
-      "d": 4.17
+      "lib": "il_L261205j_empty_chat.png",
+      "d": 3.86
      },
      {
-      "lib": "jt_preserve__2_6.mp4",
-      "d": 4.17
+      "lib": "il_L261205j_shredded.png",
+      "d": 3.86
      },
      {
-      "lib": "jt_ricketts__9_6.mp4",
-      "d": 4.17
+      "lib": "il_L261205j_archive_boxes.png",
+      "d": 3.74
      },
      {
-      "lib": "jt_ricketts__30_6.mp4"
+      "lib": "il_L261205k_dark_phone_drawer.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1517,7 +1517,8 @@
      ],
      "by": "그레고리 믹스 하원 외교위 민주당 간사 · 2026.12.1 브리핑",
      "line": 1,
-     "at": 0.15
+     "at": 0.15,
+     "hold": 10.0
     }
    ],
    "lines": [
@@ -1535,15 +1536,15 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_ricketts__2_6.mp4",
-      "d": 3.19
+      "lib": "il_L261205k_row_chairs.png",
+      "d": 2.84
      },
      {
-      "lib": "jt_ricketts__23_6.mp4",
-      "d": 3.19
+      "lib": "il_L261121j_hearing_room.png",
+      "d": 2.84
      },
      {
-      "lib": "jt_alsobrooks__23_6.mp4"
+      "lib": "jt_ricketts__2_5.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1623,27 +1624,23 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261202b_phone_night.png",
-      "d": 3.52
-     },
-     {
       "lib": "il_L261203d_window_night.png",
-      "d": 3.52
+      "d": 4.32
      },
      {
-      "lib": "jt_alsobrooks__16_6.mp4",
-      "d": 3.52
+      "lib": "il_L261205k_notebook_pen.png",
+      "d": 4.32
      },
      {
-      "lib": "il_L261107m_capitol_dawn.jpeg",
-      "d": 3.52
+      "lib": "il_L261202b_glass_meeting.png",
+      "d": 3.41
      },
      {
-      "lib": "jt_scottpres__9_6.mp4",
-      "d": 3.52
+      "lib": "il_L261205k_handshake_dark.png",
+      "d": 3.41
      },
      {
-      "lib": "jt_scottpres__16_6.mp4"
+      "lib": "jt_alsobrooks__16_7.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1719,7 +1716,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_alsobrooks__2_6.mp4"
+      "lib": "jt_alsobrooks__23_6.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1742,39 +1739,39 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_tillis1__2_6.mp4",
-      "d": 4.07
+      "lib": "il_L261202k_hearing_mic.png",
+      "d": 3.7
      },
      {
-      "lib": "il_L261119u_capitol_crowd.png",
-      "d": 4.07
+      "lib": "il_L261202b_hearing.png",
+      "d": 3.7
      },
      {
-      "lib": "commons_nvidiahq_1.jpg",
-      "d": 4.07
+      "lib": "il_L261205k_witness_crop.png",
+      "d": 3.7
      },
      {
-      "lib": "il_L261113a3_s48_capitol.png",
-      "d": 4.07
+      "lib": "il_L261205j_commerce_building.png",
+      "d": 3.92
      },
      {
-      "lib": "jt_kennedy__2_6.mp4",
-      "d": 4.07
+      "lib": "il_L261205k_printing_press.png",
+      "d": 3.92
      },
      {
-      "lib": "jt_tillis1__9_6.mp4",
-      "d": 4.07
+      "lib": "il_L261205k_export_papers.png",
+      "d": 3.92
      },
      {
-      "lib": "jt_tillis1__23_6.mp4",
-      "d": 4.07
+      "lib": "il_L261118a_office_tower_lights.png",
+      "d": 3.55
      },
      {
-      "lib": "jt_tillis1__37_6.mp4",
-      "d": 4.07
+      "lib": "jt_kennedy__2_7.mp4",
+      "d": 5.14
      },
      {
-      "lib": "jt_vote__2_6.mp4"
+      "lib": "il_L261118a_conspiracy_wall.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1882,23 +1879,23 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_tillis1__16_6.mp4",
-      "d": 3.9
+      "lib": "jt_hagerty__30_7.mp4",
+      "d": 5.52
      },
      {
-      "lib": "jt_tillis1__30_6.mp4",
-      "d": 3.9
+      "lib": "jt_tillis1__20_5.mp4",
+      "d": 3.53
      },
      {
-      "lib": "jt_close__37_6.mp4",
-      "d": 3.9
+      "lib": "il_L261205j_subpoena_paper.png",
+      "d": 3.53
      },
      {
-      "lib": "jt_vote__9_6.mp4",
-      "d": 3.9
+      "lib": "jt_dilemma__10_5.mp4",
+      "d": 3.53
      },
      {
-      "lib": "jt_vote__16_6.mp4"
+      "lib": "jt_vote__8_5.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1975,22 +1972,18 @@
     "cuts": [
      {
       "lib": "il_L261129s_calendar_desk.png",
-      "d": 3.77
+      "d": 4.73
      },
      {
-      "lib": "il_L261121j_hearing_room.png",
-      "d": 3.77
+      "lib": "jt_vote__22_6.mp4",
+      "d": 4.73
      },
      {
-      "lib": "il_L261202k_hearing_mic.png",
-      "d": 3.77
+      "lib": "il_L261205j_gavel_dais.png",
+      "d": 5.03
      },
      {
-      "lib": "jt_vote__23_6.mp4",
-      "d": 3.77
-     },
-     {
-      "lib": "jt_vote__30_6.mp4"
+      "lib": "il_L261119u_capitol_crowd.png"
      }
     ],
     "wash_amt": 0.85,
@@ -2008,7 +2001,9 @@
      "line": 0,
      "at": 0.35,
      "color": "red",
-     "hold": 2.6
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
     }
    ],
    "lines": [
@@ -2025,15 +2020,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_close__2_6.mp4",
-      "d": 2.91
+      "lib": "jt_truth__2_6.mp4",
+      "d": 4.86
      },
      {
-      "lib": "ai_p1117_huang_spotlight_full.jpeg",
-      "d": 2.91
-     },
-     {
-      "lib": "jt_truth__23_6.mp4"
+      "lib": "jt_close__14_5.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -2114,31 +2105,27 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261202b_glass_meeting.png",
-      "d": 3.75
+      "lib": "jt_close__6_6.mp4",
+      "d": 4.4
      },
      {
-      "lib": "jt_close__16_6.mp4",
-      "d": 3.75
+      "lib": "jt_frontpage__20_6.mp4",
+      "d": 4.4
      },
      {
-      "lib": "jt_ricketts__16_6.mp4",
-      "d": 3.75
+      "lib": "il_L261114t_capitol_night.png",
+      "d": 4.73
      },
      {
-      "lib": "jt_truth__86_6.mp4",
-      "d": 3.75
+      "lib": "il_L261107m_capitol_dawn.jpeg",
+      "d": 4.73
      },
      {
-      "lib": "jt_truth__93_6.mp4",
-      "d": 3.75
+      "lib": "jt_ricketts__24_5.mp4",
+      "d": 3.99
      },
      {
-      "lib": "jt_truth__100_6.mp4",
-      "d": 3.75
-     },
-     {
-      "lib": "jt_close__9_6.mp4"
+      "lib": "il_L261109p_boardroom_empty.jpeg"
      }
     ],
     "wash_amt": 0.85,
@@ -2156,7 +2143,9 @@
      "line": 1,
      "at": 0.3,
      "color": "red",
-     "hold": 2.6
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
     }
    ],
    "lines": [
@@ -2174,14 +2163,10 @@
     "cuts": [
      {
       "lib": "commons_nvidiahq_2.jpg",
-      "d": 3.51
+      "d": 3.88
      },
      {
-      "lib": "ai_huang_dark_169.png",
-      "d": 3.51
-     },
-     {
-      "lib": "jt_close__23_6.mp4"
+      "lib": "jt_hagerty__3_8.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -2261,23 +2246,23 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261118a_office_tower_lights.png",
-      "d": 3.7
+      "lib": "il_L261202b_tower_night.png",
+      "d": 3.17
      },
      {
-      "lib": "il_L261121j_storm_skyline.png",
-      "d": 3.7
+      "lib": "il_L261123s_tower_night.png",
+      "d": 3.17
      },
      {
-      "lib": "il_L261116p_dc_aerial_night.png",
-      "d": 3.7
+      "lib": "commons_nvidiahq_1.jpg",
+      "d": 3.58
      },
      {
-      "lib": "jt_close__30_6.mp4",
-      "d": 3.7
+      "lib": "il_L261205j_empty_ceo_chair.png",
+      "d": 3.58
      },
      {
-      "lib": "jt_close__44_6.mp4"
+      "lib": "il_L261121j_storm_skyline.png"
      }
     ],
     "wash_amt": 0.85,
@@ -2330,7 +2315,10 @@
     "러트닉 장관은 숨길 것이 없다며 12월 17일 공개 증언을 약속했습니다."
    ],
    "note": "[반대] 세 사람의 설명",
-   "chapter": "반대쪽 설명"
+   "chapter": "반대쪽 설명",
+   "pause_after": {
+    "3": 1.0
+   }
   },
   {
    "v": {
@@ -2339,63 +2327,67 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261202b_tower_night.png",
-      "d": 4.19
+      "lib": "il_L261205j_etf_screen.png",
+      "d": 3.82
      },
      {
-      "lib": "il_L261202b_hearing.png",
-      "d": 4.19
+      "lib": "il_L261118a_glass_boardroom.png",
+      "d": 3.75
+     },
+     {
+      "lib": "il_L261205j_assurance_letter.png",
+      "d": 3.75
+     },
+     {
+      "lib": "il_L261116p_dc_aerial_night.png",
+      "d": 3.75
+     },
+     {
+      "lib": "ai_p1117_huang_spotlight_full.jpeg",
+      "d": 3.5
+     },
+     {
+      "lib": "il_L261118a_storm_city.png",
+      "d": 3.5
+     },
+     {
+      "lib": "il_L261205j_phone_newspaper.png",
+      "d": 4.81
+     },
+     {
+      "lib": "il_L261205k_oval_desk_empty.png",
+      "d": 4.81
      },
      {
       "lib": "il_L261118a_deadline_clock.png",
-      "d": 4.19
+      "d": 3.15
      },
      {
-      "lib": "jt_hagerty__2_6.mp4",
-      "d": 4.19
+      "lib": "il_L261205j_chart_capitol.png",
+      "d": 3.15
      },
      {
-      "lib": "jt_hagerty__9_6.mp4",
-      "d": 4.19
+      "lib": "il_L261119t_calendar_january.png",
+      "d": 3.15
      },
      {
-      "lib": "jt_hagerty__16_6.mp4",
-      "d": 4.19
+      "lib": "jt_dilemma__20_6.mp4",
+      "d": 4.63
      },
      {
-      "lib": "jt_hagerty__23_6.mp4",
-      "d": 4.19
+      "lib": "il_L261205k_tracking_chip.png",
+      "d": 4.63
      },
      {
-      "lib": "jt_hagerty__30_6.mp4",
-      "d": 4.19
+      "lib": "jt_frontpage__42_6.mp4",
+      "d": 4.63
      },
      {
-      "lib": "jt_hagerty__37_6.mp4",
-      "d": 4.19
+      "lib": "il_L261205k_investor_phone.png",
+      "d": 3.91
      },
      {
-      "lib": "jt_hagerty__44_6.mp4",
-      "d": 4.19
-     },
-     {
-      "lib": "jt_frontpage__23_6.mp4",
-      "d": 4.19
-     },
-     {
-      "lib": "jt_frontpage__37_6.mp4",
-      "d": 4.19
-     },
-     {
-      "lib": "jt_frontpage__44_6.mp4",
-      "d": 4.19
-     },
-     {
-      "lib": "jt_frontpage__51_6.mp4",
-      "d": 4.19
-     },
-     {
-      "lib": "jt_frontpage__58_6.mp4"
+      "lib": "il_L261119u_calendar_pin.png"
      }
     ],
     "wash_amt": 0.85,
@@ -2414,7 +2406,8 @@
      ],
      "by": "도널드 트럼프 대통령 · 2026.12.3 뉴욕타임스 통화",
      "line": 3,
-     "at": 0.35
+     "at": 0.35,
+     "hold": 8.5
     }
    ],
    "lines": [
@@ -2456,7 +2449,10 @@
     "둘째, 내년 1월. 위원장이 바뀐 뒤 엔비디아 이사회가 소환되는지, 그리고 정부가 한 보증의 내용이 공개되는지입니다.",
     "셋째, H200 중국 판매 허가가 그대로 유지되는지입니다. 이 허가가 흔들리면 엔비디아의 중국 매출뿐 아니라, 그 칩에 들어가는 메모리를 공급하는 한국 반도체 기업의 물량 전망에도 영향을 줄 수 있습니다."
    ],
-   "note": "[볼 것] 날짜와 신호"
+   "note": "[볼 것] 날짜와 신호",
+   "pause_after": {
+    "3": 1.0
+   }
   },
   {
    "v": {
@@ -2465,23 +2461,19 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_oath__44_6.mp4",
-      "d": 3.75
+      "lib": "il_L261205j_chip_port.png",
+      "d": 4.58
      },
      {
-      "lib": "il_L261119u_calendar_pin.png",
-      "d": 3.75
+      "lib": "il_L261116p_phone_blue.png",
+      "d": 4.58
      },
      {
-      "lib": "jt_yesno__37_6.mp4",
-      "d": 3.75
+      "lib": "jt_yesno__48_7.mp4",
+      "d": 5.35
      },
      {
-      "lib": "jt_yesno__44_6.mp4",
-      "d": 3.75
-     },
-     {
-      "lib": "jt_yesno__51_6.mp4"
+      "lib": "il_L261205k_senate_steps.png"
      }
     ],
     "wash_amt": 0.85,
