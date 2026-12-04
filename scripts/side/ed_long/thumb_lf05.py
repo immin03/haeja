@@ -42,7 +42,7 @@ def put(im, lines, out, x=60, bot=62):
     im.save(O + out, quality=94); return out
 
 
-T1, T2, T3 = os.environ.get('T1', 'lf5e_02'), os.environ.get('T2', 'lf5e_39'), os.environ.get('T3', 'lf5e_27')
+T1, T2, T3 = os.environ.get('T1', 'lf5e_02'), os.environ.get('T2', 'lf5e_07'), os.environ.get('T3', 'lf5e_28')
 def ext(n): return n + ('.jpeg' if os.path.exists(G + n + '.jpeg') else '.png')
 o = []
 o.append(put(bg(ext(T1), push=500, scale=1.05), [('착한 사람은', SU(104), IVO), ('왜 늘 손해를', SU(112), IVO), ('볼까?', SU(150), GOLD)], 'lf05_t1.jpg'))
