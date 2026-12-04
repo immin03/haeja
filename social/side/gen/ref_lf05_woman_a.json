@@ -1,0 +1,33 @@
+{
+ "id": "ref_lf05_woman_a",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "Photorealistic cinematic portrait photo of a Korean woman about 55 years old, shoulder-length black hair with a few grey strands, kind gentle face with soft smile lines, wearing a beige knit cardigan over a white blouse, sitting at a sunny kitchen table at home, looking slightly toward the camera, bright warm natural window light, clear face, 35mm film look, horizontal 16:9, face in the middle of the frame. No text, no logos."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a23e58-5551-7649-8cc5-4c4738338760",
+  "status_url": "https://api.higgsfield.ai/requests/01a23e58-5551-7649-8cc5-4c4738338760/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23e58-5551-7649-8cc5-4c4738338760/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a23e58-5551-7649-8cc5-4c4738338760",
+  "status_url": "https://api.higgsfield.ai/requests/01a23e58-5551-7649-8cc5-4c4738338760/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a23e58-5551-7649-8cc5-4c4738338760/cancel",
+  "expires_at": "2026-12-10T23:58:33.270922+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a23e58-5551-7649-8cc5-4c4738338760/b3b71eb7-33d6-491b-b0c1-a634b06278b9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/ref_lf05_woman_a.png"
+}
