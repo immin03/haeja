@@ -77,12 +77,13 @@ def CH(scene, chapter):
     scene["chapter"] = chapter; return scene
 
 SOTS = json.load(open(os.path.join(HERE, f'{ID}_sots.json')))
+SOT_CROP = {"ab_saylor.mp4": "crop=iw*0.74:ih*0.74:iw*0.13:0,scale=1280:720"}   # 2026-12-05 검수: 원본 예고편의 'Coming Up...' 띠 제거
 def SOT(key, name, sub, src, note):
     c = SOTS[key]; src_clip = c['clip']; clip = src_clip.rsplit('.', 1)[0] + f"_{key}.mp4"
     if not os.path.exists(LIB + clip):
         if not os.path.exists(LIB + src_clip): PENDING.add(src_clip); PENDING.add(clip)
         else: subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c['start']), "-i", LIB + src_clip, "-t", str(c['dur'] + 0.4),
-                              "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", LIB + clip], check=True)
+                              *(["-vf", SOT_CROP[src_clip]] if src_clip in SOT_CROP else []), "-c:v", "libx264", "-crf", "19", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", LIB + clip], check=True)
     s = {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip, "start": 0}], "wash_amt": 0.85, "cine": True, "doc_cine": True, "news_scale": 0.66},
          "sketch_add": [], "asof": False, "src": src,
          "sketch": [{"kind": "lower", "text": name, "sub": sub, "line": 0, "at": 0.3}],
@@ -95,8 +96,8 @@ def PRES(clip, line, note):
     return {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip}], "wash_amt": 0.85, "cine": False},
             "sketch_add": [], "asof": False, "src": "", "sketch": [], "lines": [line], "note": note}
 
-def P(t, s="", line=0, at=0.4, color="red"): return {"kind": "punch", "text": t, "sub": s, "line": line, "at": at, "color": color, "hold": 2.6}
-def quote(rows, by, line=0, at=0.2): return {"kind": "quote", "rows": rows, "by": by, "line": line, "at": at}
+def P(t, s="", line=0, at=0.4, color="red", **kw): return dict({"kind": "punch", "text": t, "sub": s, "line": line, "at": at, "color": color, "hold": 2.6}, **kw)
+def quote(rows, by, line=0, at=0.2, **kw): return dict({"kind": "quote", "rows": rows, "by": by, "line": line, "at": at}, **kw)
 def INS(img=None, head=None, src="", cap="", line=0, at=0.1, pos="right", w=600, rot=-1.5, dur=4.0, y="low"):
     if img and not os.path.exists(LIB + img): PENDING.add(img)
     b = {"kind": "inset", "line": line, "at": at, "pos": pos, "w": w, "rot": rot, "dur": dur, "y": y}
@@ -144,7 +145,7 @@ sc.append(SOT("hook", "마이클 세일러", "스트래티지 회장 · RiskReve
 sc.append(S([NP("crash_desk"), NP("coin_fall")],
     ["세계에서 비트코인을 가장 많이 가진 회사의 회장, 마이클 세일러의 말입니다. 이 말이 나온 12월 3일, 비트코인은 하루 만에 14% 넘게 빠졌습니다.",
      "그리고 다음 날인 12월 4일, 5만 달러 선마저 무너졌습니다. 2년 4개월 만에 가장 낮은 가격입니다."],
-    [P("5만 달러 붕괴", s="12월 4일 · 장중 4만 8천 달러대", line=1, at=0.15)],
+    [P("5만 달러 붕괴", s="12월 4일", line=1, at=0.3, sync=False, clock=True)],
     "CNBC·야후 파이낸스 2026-12-04 · 블록미디어 2026-12-05", "[훅] 연속 급락", v={"cut_by_line": True}))
 sc.append(S([NP("vault_intact"), NP("chip_red")],
     ["이상한 점이 두 가지 있습니다. 첫째, 비트코인은 해킹당하지 않았습니다. 뚫린 지갑도 도난당한 코인도 없습니다.",
@@ -160,7 +161,7 @@ sc.append(HOLD(FX("split", "vs2", {"hl_style": "pop", "kicker": "2026년 12월 3
 sc.append(S([NP("empty_drawer"), NP("calendar_circle")],
     ["돈이 말라 버린 시장에서 비트코인을 내주고 누가 무엇을 얻었을까요?",
      "답은 달력 한 장에 있습니다. 지금부터 10일 뒤, 앤트로픽에는 아주 큰 날짜가 하나 잡혀 있습니다."],
-    [P("12월 15일", s="앤트로픽 ■■■ ■■■", line=1, at=0.45)],
+    [P("12월 15일", s="앤트로픽 ■■■ ■■■", line=1, at=0.5, sync=False, clock=True)],
     "앤트로픽 최종 투자설명서(424B4, 2026-11)", "[훅] 질문 · [약속]", v={"cut_by_line": True}, pause_after={"0": 0.6}))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": "il_L261116p_wallst_red.png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
@@ -186,7 +187,7 @@ sc.append(S([NP("floor_dawn"), NP("cash_slide"), NP("fear_crowd")],
 sc.append(CH(S([NP("tower_fog"), "ai_amodei_arms_right.jpeg", NP("sealed_folder")],
     ["앤트로픽의 지난 3주를 달력에 놓아 보겠습니다.",
      "11월 16일. 앤트로픽은 암호 연구 초안을 외부 암호학자들과 미국 정부 관계자들에게 먼저 보여 줍니다. 대중에게 공개하기 2주 전입니다. 공개 전에 전문가 검토를 받는 절차이기도 합니다."],
-    [P("앤트로픽", s="11월 19일 나스닥 상장 · 역대 최대 규모", line=0, at=0.45), P("11월 16일", s="암호 연구 초안 · 정부에 먼저", line=2, at=0.05)],
+    [P("11월 16일", s="암호 연구 초안 · 정부에 먼저", line=1, at=0.05, sync=False, clock=True)],
     "에어위클리 2026-11-30(앤트로픽 발표)", "[달력] 이름 공개 · 11/16", v={"cut_by_line": True}), "달력 하나"))
 sc.append(S([NP("bell_confetti"), NP("night_laptop")],
     ["11월 19일. 앤트로픽이 나스닥에 상장합니다. 공모가 83달러, 역사상 가장 큰 상장이었습니다.",
@@ -204,7 +205,7 @@ sc.append(S([NP("agency_dusk"), NP("alarm_corridor"), NP("rate_building")],
     ["12월 2일. 미국 국가안보국과 백악관, 사이버보안청이 성명을 냅니다.",
      "AI 기업들이 알려 온 발견이 양자 기술과 결합하면, 암호 체계에 중대한 위협이 될 수 있다. 새 암호로 서둘러 옮겨라.",
      "그런데 같은 정부에서 엇갈린 메시지도 함께 나왔습니다. 미국 투자사 반에크의 분석가가 CNBC에서 이렇게 정리했습니다."],
-    [quote(["AI 기업들이 알려 온 발견,", "암호 체계에 중대한 위협"], "미 국가안보국 등 공동 성명 · 2026.12.2", line=1, at=0.1)],
+    [quote(["AI 기업들이 알려 온 발견,", "암호 체계에 중대한 위협"], "미 국가안보국 등 공동 성명 · 2026.12.2", line=1, at=0.1, hold=6.6)],
     "CBS·NBC·포춘 2026-12-02~03", "[달력] 12/2 NSA", v={"cut_by_line": True}))
 sc.append(SOT("prince1", "매튜 시겔", "반에크 디지털자산 리서치 총괄 · CNBC 2026.12.3", "CNBC 2026-12-03", "[달력] 원음③ 엇갈린 메시지"))
 sc.append(S([V(PRN, 32, 6), NP("phone_delete")],
@@ -224,7 +225,8 @@ sc.append(HOLD(FX("calendar", "timeline", {"kicker": "앤트로픽의 3주", "ti
     ["12월 3일 아침, 8개 빅테크가 이 경고를 지지하는 공동 성명을 냈고 비트코인이 무너졌습니다. 다음 날에는 5만 달러까지 내줬습니다. 같은 기간 앤트로픽은 상장 이후 최고가를 기록합니다.",
      "이 달력의 마지막 칸이 처음에 말씀드린 그 날짜입니다. 12월 15일, 상장 전부터 앤트로픽 주식을 가진 대주주들의 물량 3억 300만 주가 처음으로 팔 수 있게 풀립니다.",
      "우연일 수도 있습니다. 그런데 간격이 너무 촘촘하지 않습니까?"],
-    "CNBC 2026-12-03(공동 성명 8곳) · 크립토브리핑(424B4 보호예수 일정)", "[달력] 정리 · [콜백] 12월 15일 · [R2] 촘촘한 간격"), 1.2))
+    "CNBC 2026-12-03(공동 성명 8곳) · 크립토브리핑(424B4 보호예수 일정)", "[달력] 정리 · [콜백] 12월 15일 · [R2] 촘촘한 간격",
+    at=[("12월 3일 아침", 0), ("8개 빅테크", 1), ("이 경고를", 2), ("지지하는", 3), ("비트코인이 무너졌습니다", 4), ("12월 15일, 상장", 5)]), 1.2))
 
 # ───────── 공포를 파는 회사 ─────────
 sc.append(CH(S(["ai_p1117_amodei_arms_smile.jpeg", NP("frosted_figure")],
@@ -396,12 +398,12 @@ CUTS = {
  "12/2 NSA": [[N_("agency_dusk"), "L261121j_white_mansion_night.png"], [N_("alarm_corridor"), "L261119u_dc_night_aerial.png"], ["L261113a3_s48_capitol.png", C_("podium_empty")]],
  "[달력] 프린스": [["L261117n_developer_night.png", "L261118a_office_tower_lights.png"], [N_("phone_delete"), "ab_sigel_prince__32_6.mp4"]],
  "꼬리표": [[N_("frosted_figure")], [C_("tv_studio_empty"), N_("rate_building")]],
- "공포 마케팅이란": [[N_("musk_like_stage"), N_("shield_light")], ["L261117n_night_desk_lamp.png", "ai_amodei_steeple_right.jpeg"]],
- "6주": [["ai_amodei_steeple2_169.png", "datacenter_23282__4_6.mp4", "L261121j_padlock_shatter.png"]],
+ "공포 마케팅이란": [[N_("musk_like_stage"), N_("shield_light")], ["L261123s_tower_night.png", "ai_amodei_steeple_right.jpeg"]],
+ "6주": [["L261117n_night_desk_lamp.png", "datacenter_23282__4_6.mp4", "L261121j_padlock_shatter.png"]],
  "얻은 것": [[N_("soc_room"), N_("contract_sign")], ["L261113a_trader_gold.jpeg", "L261119u_trader_calm.png"]],
  "새 가치": [["L261121j_vault_crack.png", "L261119u_padlock_crack.png"], [C_("wafer_light"), C_("battery_road")], ["L261119u_vault_ai.png"]],
- "[보안] 이야기": [[N_("gate_open"), C_("moving_crates")], ["L261109p_contract_cash.jpeg", "L261118a_hook_chips_cash.png"], [N_("dominoes"), "L261119u_two_faces_coin.png"]],
- "[비트코인] 구조": [[N_("three_locks"), "L261113g3_coin_jar.jpeg"]],
+ "[보안] 이야기": [[N_("gate_open"), C_("moving_crates")], ["L261109p_contract_cash.jpeg", "L261118a_hook_chips_cash.png"], [N_("dominoes")]],
+ "[비트코인] 구조": [[N_("three_locks"), "L261119u_two_faces_coin.png"]],
  "극적인": [["L261117n_server_close.png", N_("empty_head_chair"), "il_L261205b_hourglass_crop.png"], ["L261119u_split_coins.png", "L261119t_empty_wallet.png"], [N_("stage_coin")]],
  "[돈] 정리": [[C_("two_paths")], ["L261113g_coin_hand.jpeg"]],
  "[12/4] AI주 급락": [["L261203d_window_night.png", C_("quiet_close")], [C_("result_papers"), "L261114t_trading_2008.png", "L261110a_exchange_night.jpeg"]],
@@ -458,10 +460,11 @@ spec.update({
  "pinned_comment": "앤트로픽 보호예수 해제 일정: 12월 15일 3억 300만 주 → 1월 5일 → 1월 19일 → 2월 2일.\n비트코인은 제물이었을까요, 그냥 약했던 걸까요?\n더 보기 👉 www.valuenote.co.kr\n\n※ 원음: CNBC 2026.12.3, 블룸버그 테크 2026.12.1, CBS 60분, The Pretrained Pod 2026.12.2, RiskReversal 2026.12.3. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
  "hook_promises": ["누가 무엇을 얻었나", "12월 15일에 무슨 일이 있나"],
  "hook_hide": ["3억", "보호예수", "물량", "제물", "공포 마케팅"],
- "visual_review": {"photos_viewed": "2026-12-05 07:53 — 새 사진 46장(L261205b 34·L261205c 12)과 기존 사진 전부를 모음 시트로 직접 확인. 글자가 보이는 bell_confetti는 윗부분을 잘라 씀, chip_red·hourglass_gold는 뺌",
-   "line_map": "2026-12-05 07:53 — 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
-   "ai_person_ok": ["ai_amodei_steeple_right.jpeg", "ai_amodei_steeple2_169.png"],
-   "ai_person_removed": ["ai_amodei_arms_right.jpeg(웃는 표정)", "ai_p1117_amodei_arms_smile.jpeg(웃는 표정)"]},
+ "visual_review": {"photos_viewed": "2026-12-05 07:53: 새 사진 46장(L261205b 34·L261205c 12)과 기존 사진 전부를 모음 시트로 직접 확인. 글자가 보이는 bell_confetti는 윗부분을 잘라 씀, chip_red·hourglass_gold는 뺌",
+   "line_map": "2026-12-05 07:53: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
+   "ai_person_ok": ["ai_amodei_steeple_right.jpeg"],
+   "ai_person_removed": ["ai_amodei_arms_right.jpeg(웃는 표정)", "ai_p1117_amodei_arms_smile.jpeg(웃는 표정)", "ai_amodei_steeple2_169.png(렌더 뒤 검수: 옅은 웃음)"],
+   "render_qa": "2026-12-05 1차 렌더 연속 검수(첫 90초 2초 간격, 이후 4초 간격): 세일러 원음의 Coming Up 띠, 숫자 강조 시점·날짜 세어 올라감, 달력 마지막 칸 미리 공개, 인용 카드 잔상 수정"},
  "viewer_question": "돈이 없는 시장에서 비트코인을 내주고 누가 무엇을 얻었나",
  "tags": ["앤트로픽", "비트코인", "비트코인 폭락", "다리오 아모데이", "양자내성암호", "NSA", "보호예수", "앤트로픽 주가", "사이버 보안주", "마이클 세일러", "AI 암호 해독"],
  "search_keywords": ["앤트로픽 주가", "비트코인 폭락 이유", "AI 암호 해독", "앤트로픽 보호예수", "양자내성암호"],

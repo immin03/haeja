@@ -87,16 +87,17 @@
   "공포 마케팅"
  ],
  "visual_review": {
-  "photos_viewed": "2026-12-05 07:53 — 새 사진 46장(L261205b 34·L261205c 12)과 기존 사진 전부를 모음 시트로 직접 확인. 글자가 보이는 bell_confetti는 윗부분을 잘라 씀, chip_red·hourglass_gold는 뺌",
-  "line_map": "2026-12-05 07:53 — 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
+  "photos_viewed": "2026-12-05 07:53: 새 사진 46장(L261205b 34·L261205c 12)과 기존 사진 전부를 모음 시트로 직접 확인. 글자가 보이는 bell_confetti는 윗부분을 잘라 씀, chip_red·hourglass_gold는 뺌",
+  "line_map": "2026-12-05 07:53: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
   "ai_person_ok": [
-   "ai_amodei_steeple_right.jpeg",
-   "ai_amodei_steeple2_169.png"
+   "ai_amodei_steeple_right.jpeg"
   ],
   "ai_person_removed": [
    "ai_amodei_arms_right.jpeg(웃는 표정)",
-   "ai_p1117_amodei_arms_smile.jpeg(웃는 표정)"
-  ]
+   "ai_p1117_amodei_arms_smile.jpeg(웃는 표정)",
+   "ai_amodei_steeple2_169.png(렌더 뒤 검수: 옅은 웃음)"
+  ],
+  "render_qa": "2026-12-05 1차 렌더 연속 검수(첫 90초 2초 간격, 이후 4초 간격): 세일러 원음의 Coming Up 띠, 숫자 강조 시점·날짜 세어 올라감, 달력 마지막 칸 미리 공개, 인용 카드 잔상 수정"
  },
  "viewer_question": "돈이 없는 시장에서 비트코인을 내주고 누가 무엇을 얻었나",
  "tags": [
@@ -239,11 +240,13 @@
     {
      "kind": "punch",
      "text": "5만 달러 붕괴",
-     "sub": "12월 4일 · 장중 4만 8천 달러대",
+     "sub": "12월 4일",
      "line": 1,
-     "at": 0.15,
+     "at": 0.3,
      "color": "red",
-     "hold": 2.6
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
     }
    ],
    "lines": [
@@ -354,9 +357,11 @@
      "text": "12월 15일",
      "sub": "앤트로픽 ■■■ ■■■",
      "line": 1,
-     "at": 0.45,
+     "at": 0.5,
      "color": "red",
-     "hold": 2.6
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
     }
    ],
    "lines": [
@@ -515,21 +520,14 @@
    "sketch": [
     {
      "kind": "punch",
-     "text": "앤트로픽",
-     "sub": "11월 19일 나스닥 상장 · 역대 최대 규모",
-     "line": 0,
-     "at": 0.45,
-     "color": "red",
-     "hold": 2.6
-    },
-    {
-     "kind": "punch",
      "text": "11월 16일",
      "sub": "암호 연구 초안 · 정부에 먼저",
-     "line": 2,
+     "line": 1,
      "at": 0.05,
      "color": "red",
-     "hold": 2.6
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
     }
    ],
    "lines": [
@@ -739,7 +737,8 @@
      ],
      "by": "미 국가안보국 등 공동 성명 · 2026.12.2",
      "line": 1,
-     "at": 0.1
+     "at": 0.1,
+     "hold": 6.6
     }
    ],
    "lines": [
@@ -1070,7 +1069,7 @@
       "d": 3.66
      },
      {
-      "lib": "il_L261117n_night_desk_lamp.png",
+      "lib": "il_L261123s_tower_night.png",
       "d": 3.41
      },
      {
@@ -1210,7 +1209,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "ai_amodei_steeple2_169.png",
+      "lib": "il_L261117n_night_desk_lamp.png",
       "d": 3.7
      },
      {
@@ -1398,11 +1397,7 @@
       "d": 4.5
      },
      {
-      "lib": "il_L261205b_dominoes.png",
-      "d": 2.84
-     },
-     {
-      "lib": "il_L261119u_two_faces_coin.png"
+      "lib": "il_L261205b_dominoes.png"
      }
     ],
     "wash_amt": 0.85,
@@ -1463,7 +1458,7 @@
       "d": 3.17
      },
      {
-      "lib": "il_L261113g3_coin_jar.jpeg"
+      "lib": "il_L261119u_two_faces_coin.png"
      }
     ],
     "wash_amt": 0.85,
