@@ -15,7 +15,7 @@ TAG = "lf05"
 QV = "tc_6a4f2130d153a5cac8e19996"     # 지선(중년 여성) — 묻는 현대인
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
 TEMPO = 0.86
-RETAKE = {}
+RETAKE = {k: 2 for k in "q042 q066 q081 q082 q095".split()}   # 12/4 녹음 직후 조각 검사: 소리 끌림 5줄(지선) → take 2·0.9
 TITLE = "왜 착한 사람이 늘 손해를 볼까, 황제에게 묻다 | 명상록"
 
 ROMAN = ("Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, "
