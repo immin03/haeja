@@ -125,8 +125,9 @@ function timeline(C,t){
     txt(q.date,x,Yb+124,26,GRAY,600,'center',a);
     const up=q.up!=null?q.up:(i%2===0); const cy=up?y-90:y+90; g.save(); g.globalAlpha=a; g.fillStyle='rgba(20,20,23,0.9)'; g.strokeStyle=col; g.lineWidth=2.5;
     g.font='800 '+Math.round(34*(window.FS||1))+'px SUIT'; const w1=g.measureText(q.big).width; g.font='600 '+Math.round(24*(window.FS||1))+'px SUIT'; const w2=g.measureText(q.sub||'').width; const bw=Math.max(w1,w2)+44;
-    const bx=Math.min(Math.max(x-bw/2,40),W-40-bw); g.beginPath(); g.roundRect(bx,cy-46,bw,92,14); g.fill(); g.stroke(); g.restore();
-    txt(q.big,bx+bw/2,cy-14,34,col,800,'center',a); txt(q.sub||'',bx+bw/2,cy+22,24,IVORY,600,'center',a); });
+    const bx=Math.min(Math.max(x-bw/2,40),W-40-bw); const FS_=(window.FS||1), bh=q.sub?Math.round(34*FS_+24*FS_+46):Math.round(34*FS_+40); /* 2026-12-05 대표 09:36: 글자가 상자 위에 붙고 아래가 비던 문제 — 상자 높이를 글자에 맞추고 세로 가운데 */
+    g.beginPath(); g.roundRect(bx,cy-bh/2,bw,bh,14); g.fill(); g.stroke(); g.restore();
+    if(q.sub){ txt(q.big,bx+bw/2,cy-Math.round(15*FS_),34,col,800,'center',a); txt(q.sub,bx+bw/2,cy+Math.round(22*FS_),24,IVORY,600,'center',a); } else txt(q.big,bx+bw/2,cy+2,34,col,800,'center',a); });
   if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',ga);
 }
 
@@ -182,12 +183,13 @@ function docs(C,t){
     if(fl>0){ g.shadowColor='rgba(255,77,109,0.9)'; g.shadowBlur=60*fl; }
     g.strokeStyle=d.hl?'rgba(255,77,109,0.9)':(lk>0.5?'rgba(255,77,109,0.45)':'rgba(235,235,238,0.14)'); g.lineWidth=d.hl?3+5*fl:(lk>0.5?2.5:1.5); if(lk>0.5) g.setLineDash([14,10]); g.stroke(); g.setLineDash([]); g.shadowBlur=0;
     if(d.no){ g.font='800 '+Math.round(64*F)+'px SUIT'; g.textAlign='right'; g.textBaseline='middle'; g.fillStyle=lk>0.5?'rgba(255,77,109,0.95)':'rgba(255,77,109,0.28)'; g.fillText(d.no,x+cw-26,y+ch/2); }
-    const ty=F>1.3?y+12+Math.round(15*F):y+25; g.fillStyle='#ff4d6d'; g.fillRect(x+24,ty-3,36,5);
+    const ROW1=(cols===1&&!d.date&&!C.compact), TS=Math.round(21*F), HS=Math.round(29*F), GP=Math.round(11*F), TOP=y+(ch-(TS+GP+HS))/2;   /* 2026-12-05 대표 09:36 '여백 애매': 한 줄 카드는 꼬리표·제목 묶음을 세로 가운데 */
+    const ty=ROW1?TOP+TS/2:(F>1.3?y+12+Math.round(15*F):y+25); g.fillStyle='#ff4d6d'; g.fillRect(x+24,ty-3,36,5);
     g.textBaseline='middle'; g.textAlign='left';
     g.font='800 '+Math.round(21*F)+'px SUIT'; g.fillStyle='#ff4d6d'; g.fillText(lk>0.5?(d.hint||'???'):(d.tag||''),x+72,ty);
     if(lk>0.02) g.filter='blur('+Math.round(22*lk)+'px)';
     g.fillStyle='#ffffff'; g.font='800 '+Math.round(29*F)+'px SUIT';
-    const words=(d.title||'').split(' '); let line='', ly=y+70*Math.max(1,F*0.95)+(F>1.3?10:0); const lh=Math.round(38*F);
+    const words=(d.title||'').split(' '); let line='', ly=ROW1?TOP+TS+GP+HS/2:y+70*Math.max(1,F*0.95)+(F>1.3?10:0); const lh=Math.round(38*F);
     words.forEach(wd=>{ const tst=line?line+' '+wd:wd; if(g.measureText(tst).width>cw-48){ g.fillText(line,x+24,ly); line=wd; ly+=lh; } else line=tst; }); if(line) g.fillText(line,x+24,ly);
     g.fillStyle='rgba(225,225,228,0.62)'; g.font='600 '+Math.round(21*F)+'px SUIT'; g.fillText(d.date||'',x+24,C.compact?ly+Math.round(46*F):y+ch-26);
     g.filter='none';
@@ -225,7 +227,9 @@ function board(C,t){
   const T=C.tiles||[], cols=C.cols||4, X0=150, X1=W-150, Y0=C.y0||250, gap=24, tw=(X1-X0-gap*(cols-1))/cols, th=C.th||170, st=C.step||0.45;
   T.forEach((q,i)=>{ const a=ease(cl((t-0.7-i*st)/0.4)); if(a<=0) return; const r=Math.floor(i/cols), c=i%cols, x=X0+c*(tw+gap), y=Y0+r*(th+gap)+(1-a)*30;
     const col=q.up?'#3df5a0':RED; g.save(); g.globalAlpha=a; g.fillStyle=q.up?'rgba(61,245,160,0.16)':'rgba(255,77,109,0.16)'; g.strokeStyle=col; g.lineWidth=q.up?5:2.5; if(q.up){g.shadowColor=col; g.shadowBlur=26;} g.beginPath(); g.roundRect(x,y,tw,th,16); g.fill(); g.stroke(); g.restore();
-    txt(q.name,x+28,y+44,34,IVORY,800,'left',a); if(q.sub) txtS(q.sub,x+28,y+86,22,GRAY,600,'left',a); txt(q.v,x+tw-28,y+th-40*Math.max(1,window.FS||1),58,col,800,'right',a); }); /* 2026-12-05: 글자 배율이 클 때 숫자가 아래 테두리에 닿던 문제 */
+    const fit=(s,base,pad)=>{ g.save(); g.font='800 '+Math.round(base*(window.FS||1))+'px SUIT'; const w=g.measureText(s).width; g.restore(); return w>tw-pad?base*(tw-pad)/w:base; };
+    if(!q.v){ txt(q.name,x+tw/2,y+th/2,fit(q.name,40,56),IVORY,800,'center',a); return; } /* 2026-12-05: 값 없이 이름만 있는 칸은 가운데 정렬(위로 붙던 여백) */
+    const FS_=window.FS||1; txt(q.name,x+30,y+26+17*FS_,34,IVORY,800,'left',a); if(q.sub) txtS(q.sub,x+30,y+26+34*FS_+22,22,GRAY,600,'left',a); txt(q.v,x+tw-30,y+th-26-29*FS_,fit(q.v,58,60),col,800,'right',a); }); /* 2026-12-05: 글자 배율이 클 때 숫자가 아래 테두리에 닿던 문제 */
   if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 
@@ -525,7 +529,7 @@ function _measure(C,fn){
 function safeDraw(C,fn,t){
   const Cb=Object.assign({},C); delete Cb.note; delete Cb.shrink; delete Cb.top;
   const key=JSON.stringify(C); if(key!==_bbKey){ _bb=C.fixed_box?{x0:C.fixed_box[0],y0:C.fixed_box[1],x1:C.fixed_box[2],y1:C.fixed_box[3]}:_measure(Cb,fn); _bbKey=key; }   // fixed_box: 클립마다 범위가 같아야 하는 화면(세로 카드 계기판)은 고정 범위로 — 클립 사이 흔들림 방지
-  const top=KY+(C.title?120:40), bw=_bb.x1-_bb.x0, bh=_bb.y1-_bb.y0;
+  const top=KY+(C.title?165:60), bw=_bb.x1-_bb.x0, bh=_bb.y1-_bb.y0;   /* 2026-12-05 대표 09:36: 제목과 본문 사이 최소 여백(카드가 제목에 붙지 않게) */
   const s=Math.min(1,(SAFE_R-SAFE_L)/bw,(SAFE_B-top)/bh);
   const cx=(_bb.x0+_bb.x1)/2, tx=W/2-cx*s, ty=top+((SAFE_B-top)-bh*s)/2-_bb.y0*s;
   window.NOBG=0; bg(); const f_=window.FS; window.FS=1; kicker0(Object.assign({},C,{ky:KY}),t); window.FS=f_;
