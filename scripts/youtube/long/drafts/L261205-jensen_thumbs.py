@@ -8,9 +8,9 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-12-05 젠슨 황 청문회 편 — 실제 청문회 화면(상원 은행위 2026-12-03), A 기본안
-    dict(kind="full", file="thumb_a.jpg", photo="jt_thumb_duel.jpg", cy=.40, top="“당신입니까, 도널드 트럼프입니까”", l1=[("트럼프와의 문자", "w")], l2=[("왜 지웠나", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="jt_thumb_huang.jpg", cy=.40, top="젠슨 황, 11일 만의 복귀", l1=[("트럼프는 무엇을", "w")], l2=[("보증했나", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="jt_thumb_warnock.jpg", cy=.40, top="젠슨 황 청문회 3시간 실제 영상", l1=[("2,500만 달러와", "w")], l2=[("지워진 문자", "pink")]),
+    dict(kind="full", file="thumb_a.jpg", photo="jt_thumb_duel.jpg", cy=.40, top="젠슨 황 청문회 실제 영상", l1=[("트럼프 × 젠슨 황", "w")], l2=[("동맹 깨지나", "pink")]),
+    dict(kind="full", file="thumb_b.jpg", photo="jt_thumb_huang.jpg", cy=.40, top="“생각을 아주 쉽게 바꿀 수도 있다”", l1=[("335억 원으로 맺은", "w")], l2=[("동맹의 끝은?", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="jt_thumb_warnock.jpg", cy=.40, top="젠슨 황 청문회 3시간 실제 영상", l1=[("엔비디아 주가는", "w")], l2=[("이 동맹에 달렸다", "pink")]),
 ]
 
 
