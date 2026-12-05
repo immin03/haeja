@@ -8,7 +8,8 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-12-05 14:24 대표 확정 — 대표가 준 사진 한 장(il_L261205u_owner_thumb) + 문구만 다른 3안, 글자 자리만 살짝 어둡게(shade)
-    dict(kind="full", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="빅테크 8곳의 성명 한 장", l1=[("AI 카르텔이", "pink")], l2=[("비트코인을 죽였다", "w")]),
+    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True,
+         lines=[[("“", "pink", 136), ("AI 카르텔", "pink", 136, -14), ("”", "pink", 136, -6), ("이", "w", 108, -10)], [("비트코인을 죽였다", "w", 108)]]),   # 14:28 대표: 머리글 빼고 핵심어만 따옴표·핑크·크게
     dict(kind="full", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="성명 3일 만에 비트코인 -26%", l1=[("AI 카르텔의 제물", "pink")], l2=[("비트코인", "w")]),
     dict(kind="full", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="시가총액 1,600조 → 1,190조 원", l1=[("AI 카르텔에 의해", "pink")], l2=[("비트코인 400조 원 증발", "w")]),
 ]
@@ -143,7 +144,25 @@ def render_cartel(t, out):
     g.convert("RGB").save(out, quality=93); print(t["file"], "글씨", z)
 
 
+def render_contrast(t, out):
+    """2026-12-05 14:28 대표: 머리글 없이, 핵심어만 따옴표+핑크로 크게, 나머지는 흰색으로 조금 작게 — 크기·색 대비"""
+    th = grade_full(t)
+    L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
+    LX = 64; COL = {"w": WHITE, "pink": (*PINK, 255)}
+    lines = t["lines"]   # [[(text, color, size), ...], ...]
+    y = TH - 64
+    for parts in reversed(lines):
+        h = max(pt[2] for pt in parts); y -= h
+        x = LX
+        for pt in parts:
+            txt, c, sz = pt[:3]; kx = pt[3] if len(pt) > 3 else 0; x += kx   # 따옴표 앞뒤 간격 좁히기
+            f = F("Heavy", sz); shadow_text(th, (x, y + (h - sz) * 0.82), txt, f, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=f)
+        y -= 10
+    th.convert("RGB").save(out, quality=93); print(t["file"], "대비형")
+
+
 def render(t, out):
+    if t.get("kind") == "contrast": return render_contrast(t, out)
     if t.get("kind") == "cartel": return render_cartel(t, out)
     if t.get("kind") == "chips": return render_chips(t, out)
     th = grade_full(t) if t.get("kind") == "full" else grade(t)
