@@ -8,8 +8,8 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-12-05 14:24 대표 확정 — 대표가 준 사진 한 장(il_L261205u_owner_thumb) + 문구만 다른 3안, 글자 자리만 살짝 어둡게(shade)
-    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
-         lines=[[("AI 카르텔", "pink", 156), ("이", "w", 92, 8)], [("비트코인을 죽였다", "w", 104)]]),   # 14:29 대표: JIT 썸네일 결(작은 따옴표 기호 + 핵심어 크게 + 붙는 말 작게)   # 14:28 대표: 머리글 빼고 핵심어만 따옴표·핑크·크게
+    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, shade_a=185, lshade=175, bottom=86, gap=22,
+         lines=[[("AI 카르텔", "w", 156, 0, "ul"), ("이", "w", 92, 10)], [("비트코인을 죽였다", "w", 104)]]),   # 14:31 대표 "JIT와 너무 똑같다 → 우리만의 방식": 따옴표 대신 밸류노트 핑크 둥근 밑줄, 음영 더   # 14:29 대표: JIT 썸네일 결(작은 따옴표 기호 + 핵심어 크게 + 붙는 말 작게)   # 14:28 대표: 머리글 빼고 핵심어만 따옴표·핑크·크게
     dict(kind="full", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="성명 3일 만에 비트코인 -26%", l1=[("AI 카르텔의 제물", "pink")], l2=[("비트코인", "w")]),
     dict(kind="full", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="시가총액 1,600조 → 1,190조 원", l1=[("AI 카르텔에 의해", "pink")], l2=[("비트코인 400조 원 증발", "w")]),
 ]
@@ -118,7 +118,7 @@ def grade_full(t):
         for y in range(TH):
             a = min(1, max(0, (y - TH * .36) / (TH * .30)))
             for x0 in range(0, TW, 8):
-                k = max(0, 1 - max(0, x0 - TW * .62) / (TW * .30)); sd.line([x0, y, x0 + 8, y], fill=(0, 0, 0, int(150 * a * k)))
+                k = max(0, 1 - max(0, x0 - TW * .62) / (TW * .30)); sd.line([x0, y, x0 + 8, y], fill=(0, 0, 0, int(t.get("shade_a", 150) * a * k)))
         g.alpha_composite(S)
     # 2026-11-30 19:25 대표: 썸네일에 "AI 생성 이미지" 글씨는 쓰지 않는다 — 영상 설명란에 밝힌다
     return g
@@ -160,7 +160,11 @@ def render_contrast(t, out):
         x = LX
         for pt in parts:
             txt, c, sz = pt[:3]; kx = pt[3] if len(pt) > 3 else 0; x += kx   # 따옴표 앞뒤 간격 좁히기
-            f = F("Heavy", sz); shadow_text(th, (x, y + (h - sz) * 0.82), txt, f, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=f)
+            f = F("Heavy", sz); ty = y + (h - sz) * 0.82; tw = ImageDraw.Draw(th).textlength(txt, font=f)
+            if len(pt) > 4 and pt[4] == "ul":   # 밸류노트 시그니처: 로고와 같은 굵은 둥근 핑크 밑줄을 글자 아래쪽에 깔고 그 위에 글자
+                bb = ImageDraw.Draw(th).textbbox((x, ty), txt, font=f); uh = int(sz * .20)
+                ImageDraw.Draw(th).rounded_rectangle([x - 6, bb[3] - uh * .55, x + tw + 6, bb[3] - uh * .55 + uh], uh // 2, fill=(*PINK, 255))
+            shadow_text(th, (x, ty), txt, f, COL[c]); x += tw
         y -= t.get("gap", 10)
     if t.get("qmark"):   # 2026-12-05 14:29 대표: JIT 결 — 큰 제목 위에 작은 핑크 따옴표 기호
         q = t["qmark"]; fq = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", q)   # 굵은 66 모양 따옴표 기호만(글자는 SUIT)
