@@ -164,16 +164,19 @@ for _m in re.finditer(r'VX\((\w+), (\d+), 6\)', open(os.path.abspath(__file__), 
 DEFAULT_BR[0] = ["jt_oath", "jt_truth", "jt_scott_open"]
 sc.append(SOT("hook", "엘리자베스 워런 · 젠슨 황", "상원 은행위 민주당 간사 · 엔비디아 대표 · 2026.12.3", SRC, "[훅] 원음① 당신입니까, 도널드 트럼프입니까"))
 sc.append(S([VX(OATH, 2, 6), VX(OATH, 30, 6), "ai_p1117_trump_steeple.jpeg"],
-    ["방금 들으신 건, 12월 3일 미국 상원 청문회의 마지막 질의입니다. 질문한 사람은 엘리자베스 워런 상원의원, 답한 사람은 엔비디아 대표 젠슨 황입니다.",
-     "그런데 이상한 점이 있습니다. 엔비디아는 칩이 중국으로 새어 나간 일을 아직 조사하고 있습니다. 젠슨 황도 이날 모른다, 기억나지 않는다는 답을 여러 번 했습니다.",
-     "그런데 도널드 트럼프 대통령은 11월 23일에 이미 결론을 내렸습니다. 불법 행위의 증거는 없고 그의 복귀는 안전하다고요."],
-    [], SRC + " · 트럼프 대통령 2026-11-23 게시글(청문회에서 낭독)", "[훅] 이상한 점", pool=["gov"], v={"cut_by_line": True}))
-sc.append(S(["ai_p1117_huang_papers_worry.jpeg", "il_L261118a_hook_phone_night.png", "il_L261121j_chandelier.png"],
-    ["수사가 끝나지도 않았는데 대통령은 무엇을 근거로 보증했고, 왜 그렇게까지 젠슨 황을 되살리려 했을까요?",
-     "청문회 3시간 원본을 끝까지 따라가면, 답의 실마리가 젠슨 황 본인의 입에서 나옵니다.",
-     "이사회가 받은 보증, 2,500만 달러, 그리고 지워진 문자입니다."],
-    [P("11일 만의 복귀", s="11월 12일 사임 → 11월 23일 복귀", line=0, at=0.5, sync=False, clock=True)],
-    SRC + "(워너·워녹 의원 문답) · NPR 2026-12-01", "[훅] 질문 · [약속]", pool=["story"], v={"cut_by_line": True}, pause_after={"0": 0.6}))
+    ["방금 들으신 건, 12월 3일 미국 상원 청문회의 마지막 질문입니다. 엘리자베스 워런 의원이 엔비디아 대표 젠슨 황에게 물었습니다.",
+     "젠슨 황은 11월 12일 대표에서 물러났다가 11일 만에 돌아왔습니다. 칩이 중국으로 새어 나간 수사는 아직 진행 중인데, 트럼프 대통령은 이미 문제없다고 결론을 냈습니다.",
+     "그 11일 동안 무슨 일이 있었는지, 3시간 청문회에서 젠슨 황 본인 입으로 나왔습니다."],
+    [P("11일 만의 복귀", s="11월 12일 사임 · 11월 23일 복귀", line=1, at=0.15, sync=False, clock=True)], SRC + " · 트럼프 대통령 2026-11-23 게시글(청문회에서 낭독)", "[훅] 이상한 점", pool=["gov"], v={"cut_by_line": True}))
+sc.append(S(["il_L261118a_hook_phone_night.png", "il_L261121j_chandelier.png", "il_L261205b_phone_delete.png", "ai_p1117_huang_papers_worry.jpeg"],
+    ["첫째, 트럼프 대통령이 두 번, 밴스 부통령이 한 번 전화했고, 부통령은 엔비디아 이사회에 정부가 보증해 주겠다고 제안했습니다.",
+     "둘째, 엔비디아가 백악관 연회장에 낸 2,500만 달러, 우리 돈 335억 원. 그 뒤 H200 칩의 중국 판매가 허가됐습니다.",
+     "셋째, 하원 비공개 증언을 들은 의원에 따르면, 젠슨 황은 대통령과 주고받은 메시지까지 정기적으로 지워 왔습니다.",
+     "이사회는 왜 그 보증을 받아들였는지, 그리고 이 모든 게 엔비디아 주주에게 어떤 위험인지, 원음으로 하나씩 확인하겠습니다."],
+    [P("통화 3번", s="트럼프 대통령 2번 · 밴스 부통령 1번", line=0, at=0.1, sync=False),
+     P("2,500만 달러", s="약 335억 원 · 백악관 연회장 기부", line=1, at=0.1),
+     P("지워진 메시지", s="대통령과 주고받은 대화 포함 · 하원 비공개 증언", line=2, at=0.3, sync=False)],
+    SRC + "(워너·워녹 의원 문답) · NPR 2026-12-01", "[훅] 질문 · [약속]", pool=["story"], v={"cut_by_line": True}, ))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": "il_L261116p_wallst_red.png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
 
@@ -434,8 +437,8 @@ J_ = lambda k: f"il_L261205j_{k}.png"
 K_ = lambda k: f"il_L261205k_{k}.png"
 b = lambda n, t: ("jt_" + n, t)
 CUTS = {
- "[훅] 이상한 점": [[b("truth", 8), b("frontpage", 60)], ["L261118a_chip_crate.png", b("smuggle", 10), b("yesno", 40)], ["L261121j_white_mansion_night.png", J_("return_lobby")]],
- "[훅] 질문": [[J_("investigation_boxes"), "L261117n_board_minutes.png"], [b("oath", 12)], ["L261121j_chandelier.png", "L261123s_phone_red_night.png"]],
+ "[훅] 이상한 점": [[b("truth", 8), b("frontpage", 60)], [J_("investigation_boxes"), "L261118a_chip_crate.png", "L261121j_white_mansion_night.png"], [J_("return_lobby"), b("oath", 12), b("yesno", 40)]],
+ "[훅] 질문": [["L261123s_phone_red_night.png", b("calls", 40)], ["L261121j_chandelier.png", "L261205b_chip_red.png"], ["L261205b_phone_delete.png", b("smuggle", 10)], ["ai_p1117_huang_papers_worry.jpeg", "L261117n_board_minutes.png"]],
  "[배경] 사임": [[J_("hearing_wide")], [J_("resign_lobby"), "L261113g_beijing_dusk.jpeg"]],
  "[배경] 첫 공개 증언": [[b("oath", 7), b("smuggle", 2)], [b("scott_open", 40)]],
  "[추궁] 뒤집힌 말": [[b("smuggle", 50), "L261114t_shanghai_night.png"], [b("frontpage", 2), K_("interview_tv")]],
@@ -535,17 +538,17 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0",
 TITLE = "“당신입니까, 도널드 트럼프입니까” | 젠슨 황은 왜 대통령과의 문자를 지웠나 | 11일 만의 복귀와 이사회가 받은 보증"
 spec.update({
  "id": ID, "company": "NVDA", "no_data": True, "series": "", "plan": "P261205-jensen",
- "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 23,
+ "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 24,
  "opening": "워런 원음(누가 진실을 말하나) → 조사는 진행 중인데 대통령은 이미 결론 → 무엇을 근거로 보증했나 → 보증·2,500만 달러·지워진 문자",
  "hook_type": "원음 콜드 오픈 + 이상한 점 + 질문",
  "endscreen_target": "L261204-ant-btc", "endscreen_also": "L261205-warsh",
  "title": TITLE,
  "doc_title": "젠슨 황은 왜 문자를 지웠나",
  "title_en": "“You or Donald Trump?” Why did Jensen Huang delete his messages with the president: the 11-day comeback and the assurances given to Nvidia's board",
- "description_head": "12월 3일 미국 상원 은행위원회 청문회 3시간 원본을 처음부터 끝까지 따라갑니다.\n젠슨 황은 11월 12일 엔비디아 대표에서 물러났다가 11일 만에 돌아왔습니다. 그 사이 도널드 트럼프 대통령이 두 번, JD 밴스 부통령이 한 번 전화했고 부통령은 엔비디아 이사회에 정부가 보증을 해 줄 수 있다고 제안했습니다. 수사는 아직 진행 중이었습니다.\n취임식 기부금 100만 달러, 백악관 연회장 기부금 2,500만 달러, H200 중국 판매 허가, 그리고 정기적으로 지워 왔다는 메신저 대화까지. 의원들의 질문과 젠슨 황의 답을 원음으로 확인하고 반대쪽 설명도 함께 전합니다.\n\n※ 문자 삭제와 50%→25% 협상은 젠슨 황의 공개 발언이 아니라 12월 1일 하원 비공개 증언을 들은 의원의 설명입니다.\n※ 썸네일과 일부 장면은 AI로 생성한 이미지입니다. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
+ "description_head": "12월 3일 미국 상원 은행위원회 청문회 3시간 원본을 처음부터 끝까지 따라갑니다.\n젠슨 황은 11월 12일 엔비디아 대표에서 물러났다가 11일 만에 돌아왔습니다. 그 사이 도널드 트럼프 대통령이 두 번, JD 밴스 부통령이 한 번 전화했고 부통령은 엔비디아 이사회에 정부가 보증을 해 줄 수 있다고 제안했습니다. 수사는 아직 진행 중이었습니다.\n취임식 기부금 100만 달러, 백악관 연회장 기부금 2,500만 달러(약 335억 원), H200 중국 판매 허가, 그리고 정기적으로 지워 왔다는 메신저 대화까지. 의원들의 질문과 젠슨 황의 답을 원음으로 확인하고 반대쪽 설명도 함께 전합니다.\n\n※ 문자 삭제와 50%→25% 협상은 젠슨 황의 공개 발언이 아니라 12월 1일 하원 비공개 증언을 들은 의원의 설명입니다.\n※ 썸네일과 일부 장면은 AI로 생성한 이미지입니다. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
  "description_en": "We follow the full three-hour Senate Banking Committee hearing of Dec 3, 2026 with Nvidia CEO Jensen Huang: the 11 days between his resignation and reinstatement, the calls from President Trump and Vice President Vance, the assurances offered to Nvidia's board, the $25 million ballroom donation, and the deleted messages described by House lawmakers. Original audio with Korean subtitles, plus the other side's account. Interpretation is ours. Not investment advice.",
  "pinned_comment": "수사가 끝나기 전에 나온 정부의 보증, 어떻게 보십니까?\n다음 날짜: 12월 17일 러트닉 상무장관 상원 청문회.\n더 보기 👉 www.valuenote.co.kr\n\n※ 원음: 미국 상원 은행위원회 청문회 2026.12.3. 문자 삭제·50%→25%는 12월 1일 하원 비공개 증언을 들은 의원의 설명입니다. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
- "hook_promises": ["대통령은 무엇을 근거로 보증했나", "2,500만 달러", "지워진 문자"],
+ "hook_promises": ["통화 3번과 정부의 보증 제안", "2,500만 달러와 H200 허가", "지워진 메시지", "주주에게 어떤 위험인가"],
  "hook_hide": ["딜레마", "조건이 붙", "불이익"],
  "visual_review": {"photos_viewed": "2026-12-05 08:50: 새 사진 40장(L261205j 24, L261205k 16)과 기존 사진 55장을 모음 시트로 직접 확인. 글자가 보이는 news_stack은 빼고 empty_witness_chair는 이름판을 잘라 씀",
    "line_map": "2026-12-05 08:50: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움(BR) 없음. 청문회 화면 43조각은 이름판으로 의원 확인",
@@ -554,7 +557,7 @@ spec.update({
  "viewer_question": "수사가 끝나기 전에, 트럼프는 왜 젠슨 황의 복귀를 보증했나",
  "tags": ["젠슨 황", "엔비디아", "젠슨 황 청문회", "도널드 트럼프", "엔비디아 주가", "엘리자베스 워런", "하워드 러트닉", "JD 밴스", "H200", "메가스피드", "SOXL", "반도체 수출 통제"],
  "search_keywords": ["젠슨 황 청문회", "엔비디아 주가", "젠슨 황 트럼프", "엔비디아 중국 수출", "러트닉 청문회"],
- "sources": ["미 상원 은행위원회 청문회 2026-12-03(중계: WSJ)", "ABC 2026-12-03(뉴욕타임스 인터뷰 인용)", "NPR 2026-12-01·12-02·12-03", "CNBC 2026-12-03·12-04", "CBS 2026-12-03", "US뉴스 2026-12-03", "악시오스 2026-12-03", "뉴스네이션 2026-12-03", "뉴리퍼블릭 2026-12-03", "포브스 2026-11-25", "로이터 일지(GMA 2026-11-24)", "ABC 2026-11-24", "야후 파이낸스 2026-12-04", "엔비디아 공시 2026-11-12"],
+ "sources": ["미 상원 은행위원회 청문회 2026.12.3(WSJ 중계)", "NPR·CNBC·ABC·CBS 보도"],
  "format_note": "2026-12-05 00:50~00:59 대표 'Just In Time 방식 그대로 — 남들이 안 다룬 각도, 원음 하나로 처음부터 끝까지, 기승전결, 자체 제작 음악' — 진행자 컷 없음, 원음 비중 약 40%",
  "orig_mode": "sot_test", "orig_mode_note": "원음+한국어 자막(더빙 없음). 구간은 유튜브 자막 시각으로 잡고 media/stt/ 받아쓰기로 확정.",
  "voice_speed": 1.0,

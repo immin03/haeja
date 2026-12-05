@@ -62,7 +62,7 @@ function histchart(C,t){
   if(C.now){ const tn=0.9+S.length*(C.gap||0.9)+0.6, a=ease(cl((t-tn)/0.6)); if(a>0){ const x=X(C.now.m), y=Y(C.now.v), pul=(t*1.2)%1;
     g.save(); g.globalAlpha=a; g.strokeStyle=`rgba(225,225,228,${1-pul})`; g.lineWidth=4; g.beginPath(); g.arc(x,y,14+50*pul,0,7); g.stroke(); g.fillStyle=GOLD; g.shadowColor=GOLD; g.shadowBlur=30; g.beginPath(); g.arc(x,y,14,0,7); g.fill(); g.restore();
     const lx=x+40, ly=Y(C.now.labv||60); g.save(); g.globalAlpha=a; g.strokeStyle='rgba(225,225,228,0.7)'; g.lineWidth=2; g.beginPath(); g.moveTo(x,y+16); g.lineTo(lx-8,ly-20); g.stroke(); g.restore(); txt(C.now.name,lx,ly-20,34,GOLD,800,'left',a); txt(C.now.sub,lx,ly+16,24,IVORY,600,'left',a); } }
-  if(C.note) txt(C.note,X0,1040,22,GRAY,600,'left',ga);
+  if(false&&C.note) txt(C.note,X0,1040,22,GRAY,600,'left',ga);
 }
 
 // ② 돈의 흐름: 평면 지도 위 출발지 → 도착 금고로 빛 알갱이, 도착 금고마다 숫자가 올라간다
@@ -80,7 +80,7 @@ function flow(C,t){
     g.save(); g.globalAlpha=a; g.fillStyle='rgba(20,20,23,0.85)'; g.strokeStyle=GOLD; g.lineWidth=3; g.beginPath(); g.roundRect(sx-170,sy-80,340,150,18); g.fill(); g.stroke(); g.restore();
     glow(sx,sy-6,120,'rgba(225,225,228,A)',0.18*a);
     txt(sk.name,sx,sy-46,28,GOLD,600,'center',a); txt(`${v.toLocaleString()}${sk.unit||''}`,sx,sy+8,64,IVORY,800,'center',a); txt(sk.sub||'',sx,sy+50,22,GRAY,600,'center',a); });
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',ma);
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',ma);
 }
 
 // ③ 저울: left/right 추가 하나씩 올라가며 기울었다 팽팽하게
@@ -128,7 +128,7 @@ function timeline(C,t){
     const bx=Math.min(Math.max(x-bw/2,40),W-40-bw); const FS_=(window.FS||1), bh=q.sub?Math.round(34*FS_+24*FS_+46):Math.round(34*FS_+40); /* 2026-12-05 대표 09:36: 글자가 상자 위에 붙고 아래가 비던 문제 — 상자 높이를 글자에 맞추고 세로 가운데 */
     g.beginPath(); g.roundRect(bx,cy-bh/2,bw,bh,14); g.fill(); g.stroke(); g.restore();
     if(q.sub){ txt(q.big,bx+bw/2,cy-Math.round(15*FS_),34,col,800,'center',a); txt(q.sub,bx+bw/2,cy+Math.round(22*FS_),24,IVORY,600,'center',a); } else txt(q.big,bx+bw/2,cy+2,34,col,800,'center',a); });
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',ga);
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',ga);
 }
 
 // ⑤ 지분 구조도: nodes [{id,name,sub,x,y,main}] · edges [{a,b,label}] — 차례로 이어지고 마지막에 '주주 몫' 강조
@@ -146,7 +146,7 @@ function stake(C,t){
     g.font='800 '+Math.round(38*(window.FS||1))+'px SUIT'; const w=Math.max(g.measureText(n.name).width,(g.font='600 '+Math.round(24*(window.FS2||1))+'px SUIT',g.measureText(n.sub||'').width))+60; const bh=n.sub?112:92; g.beginPath(); g.roundRect(-w/2,-bh/2,w,bh,20); g.fill(); g.stroke(); g.restore();
     if(n.sub){ txt(n.name,n.x,n.y-14,38,n.main?GOLD:IVORY,800,'center',a); txtS(n.sub,n.x,n.y+26,24,GRAY,600,'center',a); } else txt(n.name,n.x,n.y+2,38,n.main?GOLD:IVORY,800,'center',a); });
   if(C.result){ const t0=0.8+(C.edges||[]).length*(C.gap||1.1)+0.5, a=ease(cl((t-t0)/0.7)); if(a>0){ txt(C.result.kicker,W/2,780,30,PINK,600,'center',a); txt(C.result.big,W/2,840,60,IVORY,800,'center',a); } }
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',ease(cl(t/0.8)));
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',ease(cl(t/0.8)));
 }
 // ⑥ 순위 경주: frames [{label, vals:{이름:값}}] 사이를 부드럽게 넘기며 막대가 자리 바꿈
 function race(C,t){
@@ -159,7 +159,7 @@ function race(C,t){
   names.forEach(n=>{ const y=Y0+(ri.indexOf(n)+(rj.indexOf(n)-ri.indexOf(n))*e)*(BH+GAP), v=val(n), w=(X1-X0)*v/mx, col=(C.colors||{})[n]||GOLD;
     g.save(); const gr=g.createLinearGradient(X0,0,X0+w,0); gr.addColorStop(0,col.replace(')',',0.35)').replace('rgb','rgba')); gr.addColorStop(1,col); g.fillStyle=gr; g.shadowColor=col; g.shadowBlur=18; g.beginPath(); g.roundRect(X0,y,w,BH,14); g.fill(); g.restore();
     txt(n,X0-24,y+BH/2,40,IVORY,800,'right',1); if(C.fixmax&&v<mx*0.004) return; txt((C.fmt||'{v}').replace('{v}',v.toFixed(C.dec||1)).replace('{k}',Math.round(v*(C.fx||0)).toLocaleString()),X0+w+20,y+BH/2,40,IVORY,800,'left',1); });
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 
 // 문서 몽타주 — 2026-11-14 대표님: "공시·안건 등 문서들을 쭈루룩 보여 주고 넘어가면 좋겠다"
@@ -195,7 +195,7 @@ function docs(C,t){
     g.filter='none';
     if(sw>=0&&sw<=1){ const sx=x-120+(cw+240)*sw; g.save(); g.beginPath(); g.roundRect(x,y,cw,ch,14); g.clip(); const gr=g.createLinearGradient(sx-110,0,sx+110,0); gr.addColorStop(0,'rgba(255,255,255,0)'); gr.addColorStop(0.5,'rgba(255,200,210,0.55)'); gr.addColorStop(1,'rgba(255,255,255,0)'); g.fillStyle=gr; g.fillRect(sx-110,y,220,ch); g.restore(); }
     g.restore(); });
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 
 // ⑧ 하루 주가 롤러코스터 (2026-11-20 앤트로픽 첫날): pts [{t:'11:48', v:111.5, name:'개장', sub:'+34%', col}] · base(공모가 점선) · 주요 가격만 이은 선
@@ -217,7 +217,7 @@ function intraday(C,t){
     const up=q.dy!=null?q.dy:(q.below?70:-74);
     const ax=q.ax||'center', ox=q.dx||0; txt(q.price||(q.v.toFixed(2)+'달러'),x+ox,y+up,40,col,800,ax,a); txtS((q.name||'')+(q.sub?'  '+q.sub:''),x+ox,y+up+(q.below?44:-44),26,'#dcdcdc',600,ax,a);
     if(q.t) txtS(q.t,x,Y0+46,24,GRAY,600,'center',a); });
-  if(C.note) txt(C.note,X0,1046,22,GRAY,600,'left',ga);
+  if(false&&C.note) txt(C.note,X0,1046,22,GRAY,600,'left',ga);
 }
 
 // ⑨ 전광판(board) — 2026-11-20 대표 "다른 주식들도 많이 빠졌다는 것 보여 주고": 종목 타일이 하나씩 켜진다 (빨강 하락·초록 상승)
@@ -231,7 +231,7 @@ function board(C,t){
     if(!q.v){ if(q.blur||C.blur){ g.save(); g.filter='blur('+(q.blur>1?q.blur:13)+'px)'; txt(q.name,x+tw/2,y+th/2,fit(q.name,40,56),IVORY,800,'center',a*0.85); g.restore(); return; } /* 2026-12-05 대표: 훅에선 이름을 살짝 흐리게 가리고 뒤에서 하나씩 공개 */
       txt(q.name,x+tw/2,y+th/2,fit(q.name,40,56),IVORY,800,'center',a); return; } /* 2026-12-05: 값 없이 이름만 있는 칸은 가운데 정렬(위로 붙던 여백) */
     const FS_=window.FS||1; txt(q.name,x+30,y+26+17*FS_,34,IVORY,800,'left',a); if(q.sub) txtS(q.sub,x+30,y+26+34*FS_+22,22,GRAY,600,'left',a); txt(q.v,x+tw-30,y+th-26-29*FS_,fit(q.v,58,60),col,800,'right',a); }); /* 2026-12-05: 글자 배율이 클 때 숫자가 아래 테두리에 닿던 문제 */
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 
 // ⑩ 바닥 계기판(gauge) — 2026-11-22 대표 "새로운 전개 방식": 칸마다 꺼짐·가까워짐·켜짐, focus 칸만 밝게
@@ -462,7 +462,7 @@ function ratio(C,t){
   if(aDrop>0){ const y=ly+150; g.save(); g.globalAlpha=aDrop; g.fillStyle=RED; g.beginPath(); g.moveTo(lx-214,y-22); g.lineTo(lx-170,y-22); g.lineTo(lx-192,y+22); g.closePath(); g.fill(); g.restore(); txt(C.drop.k,lx+28,y,60,RED,800,'center',aDrop); if(C.drop.sub) txt(C.drop.sub,lx,y+62,40,'#d8d8dc',600,'center',aDrop); }
   if(aRes>0&&C.result){ const y=770, x0=160, w=W-320; g.save(); g.globalAlpha=aRes; g.fillStyle='rgba(14,14,16,0.94)'; g.strokeStyle=PINK; g.lineWidth=2.5; g.beginPath(); g.roundRect(x0,y-62+(1-aRes)*20,w,124,62); g.fill(); g.stroke(); g.restore();
     txt(C.result.k,x0+60,y,44,'#d8d8dc',700,'left',aRes); txt(C.result.big,x0+w-60,y,56,PINK,800,'right',aRes); }
-  if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
+  if(false&&C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
 function chain(C,t){
   bg(); kicker(C,t);
@@ -535,7 +535,7 @@ function safeDraw(C,fn,t){
   const cx=(_bb.x0+_bb.x1)/2, tx=W/2-cx*s, ty=top+((SAFE_B-top)-bh*s)/2-_bb.y0*s;
   window.NOBG=0; bg(); const f_=window.FS; window.FS=1; kicker0(Object.assign({},C,{ky:KY}),t); window.FS=f_;
   g.save(); g.translate(tx,ty); g.scale(s,s); window.NOBG=1; window.NOKICK=1; try{ fn(Cb,t); } finally { window.NOBG=0; window.NOKICK=0; g.restore(); }
-  if(C.note) txt(C.note,SAFE_L,1052,20,GRAY,600,'left',ease(cl(t/0.8)));
+  if(false&&C.note) txt(C.note,SAFE_L,1052,20,GRAY,600,'left',ease(cl(t/0.8)));
   window.SAFE_INFO={s,box:[tx+_bb.x0*s,ty+_bb.y0*s,tx+_bb.x1*s,ty+_bb.y1*s]};
 }
 </script></body></html>

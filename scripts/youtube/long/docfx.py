@@ -76,7 +76,7 @@ def _t0(b, lines):
     base = a + b.get("at", .05) * v
     if b.get("sync", True) and lines and len(lines[0]) >= 3:
         for tok in _key_tokens(b):
-            for (la, lv, lt, *_) in lines:
+            for (la, lv, lt, *_) in list(lines[i:]) + list(lines[:i]):   # 2026-12-05 대표 "16:05 4% 하이라이트 타이밍": 지정한 줄부터 찾는다(앞 줄 '4조'의 4에 걸려 미리 떴음)
                 plain = str(lt).replace(",", "")
                 k = plain.find(tok)
                 if k >= 0 and (len(tok) > 1 or not plain[k + 1:k + 2].isdigit()):

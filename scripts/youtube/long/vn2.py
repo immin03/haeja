@@ -138,7 +138,7 @@ def subtitle_line(im, text, a, x0=None, y=None, size=52, bg=False, box=False):  
         lay = Image.new("RGBA", (int(tw) + 4, size + 20), (0, 0, 0, 0)); ImageDraw.Draw(lay).text((0, -4), text, font=f, fill=(255, 255, 255, 255))
         _paste(im, lay, (x, y + 4), a); return
     pad = 30; lay = Image.new("RGBA", (int(tw) + pad * 2, size + pad * 2), (0, 0, 0, 0))
-    if not bg:   # 2026-12-05 검수(비트코인 편 4:14·5:58·10:22): 밝거나 복잡한 사진 위에선 그림자만으론 안 읽힘 → 뒤가 밝으면 반투명 바탕
+    if False and not bg:   # 2026-12-05 21:49 대표 "자막 뒤 음영 원래 없었는데 왜 들어갔지? 전부 빼줘" → 끔.  (이전: 2026-12-05 검수(비트코인 편 4:14·5:58·10:22): 밝거나 복잡한 사진 위에선 그림자만으론 안 읽힘 → 뒤가 밝으면 반투명 바탕
         x_ = (W - tw) / 2 if x0 is None else x0; y_ = H - 150 if y is None else y
         try:
             reg = im.crop((int(max(0, x_ - 10)), int(max(0, y_ - 6)), int(min(W, x_ + tw + 10)), int(min(H, y_ + size + 10)))).convert("L")
@@ -167,7 +167,7 @@ def nametag(im, name, desc, p, fade, y=None):
     d.rectangle([20, 14, 26, 128 if desc else 82], fill=(255, 77, 109, 255))
     d.text((46, 70), name, font=fn, fill=(255, 255, 255, 255), anchor="ls")
     if desc: d.text((48, 122), desc, font=fd, fill=(218, 220, 225, 255), anchor="ls")
-    y = (H - 370) if y is None else y
+    y = ((H - 370) if y is None else y) - 30   # 2026-12-05 대표 "사람 이름 소개가 자막과 너무 가까움 → 살짝 위로"
     _paste(im, _shadowed(lay, 10, .8), (90 + 24 * (1 - eout(p / .5)), y), a)
 
 
@@ -218,7 +218,7 @@ def number(im, text, sub, p, fade, numparts=None):
         big = bool(re.search(r"[0-9%]", tk)) or tk.strip() in ("→",)
         f = fbig if big else fsm
         d.text((xx, base), tk, font=f, fill=(255, 255, 255, int(255 * ra2)), anchor="ls"); xx += d.textlength(tk, font=f) + (4 if big else 8)
-    if src: d.text((0, 350), src, font=NS("Regular", 24), fill=(190, 190, 190, int(255 * eout((p - .4) / .5))))
+    if src: d.text((0, 346), src, font=NS("Medium", 38), fill=(235, 235, 235, int(255 * eout((p - .4) / .5))))   # 2026-12-05 대표 "왼쪽 아래 작은 글자 잘 안 보임 → 크게" (24 → 38)
     _paste(im, _shadowed(lay, 10, .5), (x, y0 + 10 * (1 - eout(p / .5))), a)
     return im
 
@@ -242,7 +242,7 @@ def phrase(im, text, sub, p, fade):
     # 2026-12-05 검수(비트코인 편 12:30): 문구가 아래 자막에 붙어 보여서 60px 올림
     _paste(im, _shadowed(lay, 10, .75, (4, 6)), (130 - 30 + 20 * (1 - r), H - 320 - th + 30), a * r)
     if src:
-        sl = Image.new("RGBA", (W - 300, 50), (0, 0, 0, 0)); ImageDraw.Draw(sl).text((10, 8), src, font=NS("Regular", 24), fill=(195, 195, 195, 255))
+        sl = Image.new("RGBA", (W - 300, 64), (0, 0, 0, 0)); ImageDraw.Draw(sl).text((10, 6), src, font=NS("Medium", 38), fill=(235, 235, 235, 255))   # 2026-12-05 대표: 24 → 38
         _paste(im, _shadowed(sl, 5, .6), (130 - 10, H - 292), a * eout((p - .4) / .5))
     return im
 
