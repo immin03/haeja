@@ -213,9 +213,8 @@ sc.append(S([VX(FRP, 2, 6), VX(FRP, 30, 6), "ai_p1117_huang_closeup.jpeg"],
 sc.append(SOT("yesno", "엘리자베스 워런 · 젠슨 황", "상원 은행위 민주당 간사 · 엔비디아 대표", SRC, "[추궁] 원음③ 예, 아니오"))
 sc.append(S([VX(REED, 2, 6), VX(REED, 37, 6), "il_L261118a_conspiracy_wall.png"],
     ["예, 아니오를 묻는 질문에 그는 끝까지 예라고도, 아니오라고도 답하지 않았습니다.",
-     "여기까지는 한국에도 많이 전해진 내용입니다.",
      "그런데 이날 3시간 동안 의원들이 가장 끈질기게 따라간 건 칩이 아니었습니다. 한 사람과의 관계였습니다."],
-    [], SRC, "[R1] 칩보다 한 사람", pool=["story"], v={"cut_by_line": True}, pause_after={"1": 0.5}))
+    [], SRC, "[R1] 칩보다 한 사람", pool=["story"], v={"cut_by_line": True}, pause_after={"0": 0.4}))
 
 # ───────── 11일 ─────────
 DEFAULT_BR[0] = ["jt_calls", "jt_vance", "jt_return", "jt_dilemma", "jt_reed"]
@@ -323,8 +322,7 @@ sc.append(S([VX(RIC, 2, 6), VX(RIC, 23, 6)],
     [], SRC, "[문자] 여당의 보존 요구", pool=["gov"], v={"cut_by_line": True}))
 sc.append(SOT("preserve", "피트 리케츠", "상원의원(공화·네브래스카)", SRC, "[문자] 원음⑩ 문자 메시지까지 전부"))
 sc.append(S(["il_L261202b_phone_night.png", "il_L261203d_window_night.png", VX(ALS, 16, 6), "il_L261107m_capitol_dawn.jpeg"],
-    ["지워진 문자에 무엇이 있었는지는 알 수 없습니다. 지운 이유도 그가 밝힌 적이 없습니다. 오래된 습관이었을 수도 있습니다.",
-     "의원들이 확인하려는 것은 하나입니다. 대통령이 복귀를 도우면서 무엇을 약속했는지입니다.",
+    ["지워진 대화는 누구도 확인할 수 없습니다. 그래서 의원들이 확인하려는 건 하나, 대통령이 복귀를 도우면서 무엇을 약속했는지입니다.",
      "메릴랜드주의 민주당 의원 앤절라 올소브룩스가 그 약속을 직접 물었습니다."],
     [], SRC, "[R6] [문자] 알 수 없는 것 · 무엇을 약속했나", pool=["phone", "gov"], v={"cut_by_line": True}))
 sc.append(SOT("sec", "앤절라 올소브룩스 · 젠슨 황", "상원의원(민주·메릴랜드) · 엔비디아 대표", SRC, "[문자] 원음⑪ 보호 약속이 있었나"))
@@ -335,10 +333,10 @@ sc.append(S([VX(ALS, 2, 6)],
 # ───────── 공화당이 부른 사람 ─────────
 DEFAULT_BR[0] = ["jt_kennedy", "jt_tillis1", "jt_vote", "jt_close", "jt_dilemma"]
 sc.append(CH(S([VX(TIL, 2, 6), "il_L261119u_capitol_crowd.png", "commons_nvidiahq_1.jpg", "il_L261113a3_s48_capitol.png"],
-    ["이제 이 청문회의 또 다른 이상한 점을 보겠습니다. 이날 가장 여러 번 불린 이름은 증인석에 없던 사람이었습니다. 트럼프 정부의 상무장관, 하워드 러트닉입니다.",
-     "칩 수출을 허가하고 단속하는 곳이 상무부입니다. 그리고 청문회 당일, 미국 CBS는 러트닉 장관이 엔비디아 칩 수출 조사를 막았다는 여러 관계자의 말을 보도했습니다.",
-     "러트닉 장관은 숨길 것이 없다는 입장입니다.",
-     "루이지애나주의 공화당 의원 존 케네디는, 스파이인 줄 몰랐다는 젠슨 황의 해명부터 믿지 않았습니다. 그리고 질문은 러트닉 장관으로 넘어갑니다."],
+    ["이날 증인석에 없었는데 가장 여러 번 불린 이름이 있습니다. 칩 수출을 허가하고 단속하는 트럼프 정부의 상무장관, 하워드 러트닉입니다.",
+     "청문회 당일 미국 CBS는 러트닉 장관이 엔비디아 칩 수출 조사를 막았다는 여러 관계자의 말을 보도했습니다. 장관은 숨길 것이 없다는 입장입니다.",
+     "그러자 여당인 공화당의 틸리스 의원이 세 번이나 나서 소환장을 요구했고, 표결 끝에 러트닉 장관이 12월 17일 청문회에 나오지 않으면 바로 소환장을 낼 수 있게 됐습니다.",
+     "여당이 자기 정부의 장관을 상대로 소환장을 준비해 둔 겁니다. 이 조사가 젠슨 황 한 사람에서 끝나지 않는다는 뜻입니다."],
     [P("하워드 러트닉", s="미국 상무장관 · 칩 수출 허가와 단속 담당", line=0, at=0.75)],
     "US뉴스 2026-12-03(CBS 보도 인용) · 뉴스네이션 2026-12-03", "[러트닉] 증인석에 없던 사람", pool=["gov"], v={"cut_by_line": True}), "공화당이 부른 사람"))
 sc.append(SOT("kennedy", "존 케네디 · 젠슨 황", "상원의원(공화·루이지애나) · 엔비디아 대표", SRC, "[러트닉] 원음⑫ 엘비스 · 러트닉에게 전화했나"))
@@ -430,6 +428,10 @@ sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:거시적", "0:거시�
            "sketch_add": [], "asof": False, "src": "", "note": "[북엔드] 끝 화면"})
 
 
+# ── 2026-12-05 22:00 대표 "최대한 보완": 한국 시청자가 모르는 의원 원음을 줄여 흐름을 '11일 → 보증 → 돈 → 문자 → 주주 위험'으로 ──
+_DROP = ["[11일] 미리 알았나", "[문자] 여당의 보존 요구", "[문자] 원음⑩", "[러트닉] 원음⑫", "[러트닉] 세 번의 요구", "[러트닉] 원음⑬", "[R7] [러트닉] 12월 17일"]
+_n0 = len(sc); sc = [x for x in sc if not any(d in x.get("note", "") for d in _DROP)]; assert _n0 - len(sc) == len(_DROP), (_n0, len(sc))
+
 # ── 2026-12-05 대표 07:08: 화면은 문장마다 직접 지정. 청문회 화면은 그 문장이 말하는 의원이 나올 때만(이름판 확인), 같은 원본 8초 이하 ──
 for _s in sc:
     if any("_fx_" in c["lib"] for c in _s["v"].get("cuts", [])): HOLD(_s)
@@ -442,11 +444,10 @@ CUTS = {
  "[배경] 사임": [[J_("hearing_wide")], [J_("resign_lobby"), "L261113g_beijing_dusk.jpeg"]],
  "[배경] 첫 공개 증언": [[b("oath", 7), b("smuggle", 2)], [b("scott_open", 40)]],
  "[추궁] 뒤집힌 말": [[b("smuggle", 50), "L261114t_shanghai_night.png"], [b("frontpage", 2), K_("interview_tv")]],
- "[R1]": [[b("yesno", 56)], [K_("newsroom")], ["L261119u_dc_night_aerial.png", "ai_p1117_trump_steeple.jpeg"]],
+ "[R1]": [[b("yesno", 56), K_("newsroom")], ["L261119u_dc_night_aerial.png", "ai_p1117_trump_steeple.jpeg"]],
  "6일 만에": [[J_("board_vote"), "L261111h_boardroom.jpeg"], [b("calls", 2)]],
  "통화 3번": [["L261117n_phone_night_office.png"], [b("vance", 3)]],
  "보증 정리": [[J_("vp_phone"), "L261114t_conf_phone.png"], [b("return", 19), b("calls", 53)], ["L261118a_boardroom_seven.png"]],
- "미리 알았나": [[b("reed", 30), K_("secret_briefing"), b("reed", 52), "L261117n_late_office_light.png"], [b("return", 2), "L261118a_hook_phone_night.png", J_("stock_green")]],
  "틸리스 소개": [[b("tillis1", 18), b("dilemma", 4)]],
  "[R3]": [["L261118a_hook_chess_night.png", J_("two_doors")], [b("dilemma", 28)], ["L261113a3_s48_capitol.png"]],
  "민주당의 설명": [[J_("donation_check"), b("warren_open", 4)]],
@@ -455,12 +456,9 @@ CUTS = {
  "[돈] 50%에서 25%": [["L261202b_door_corridor.png", J_("two_chairs")]],
  "어떻게 연락했나": [["L261113a_chip_wafer_gold.jpeg", "ai_p1117_huang_window_city.jpeg", "L261202b_phone_night.png"]],
  "[가짜 결말]": [["L261117n_night_desk_lamp.png", K_("empty_notebook")], ["ai_p1117_huang_steeple_dark.jpeg", J_("empty_chat"), J_("shredded")], [J_("archive_boxes"), K_("dark_phone_drawer")]],
- "여당의 보존 요구": [[K_("row_chairs")], [b("ricketts", 2)]],
- "알 수 없는 것": [["L261203d_window_night.png", K_("notebook_pen")], ["L261202b_glass_meeting.png", K_("handshake_dark")], [b("alsobrooks", 16)]],
+ "알 수 없는 것": [["L261203d_window_night.png", K_("notebook_pen"), "L261202b_glass_meeting.png"], [K_("handshake_dark"), b("alsobrooks", 16)]],
  "[문자] 없었다": [[b("alsobrooks", 23)]],
- "증인석에 없던": [["L261202k_hearing_mic.png", "L261202b_hearing.png", K_("witness_crop")], [J_("commerce_building"), K_("printing_press"), K_("export_papers")], ["L261118a_office_tower_lights.png"], [b("kennedy", 2), "L261118a_conspiracy_wall.png"]],
- "세 번의 요구": [["L261121j_hearing_room.png"], [b("tillis1", 20), J_("subpoena_paper"), b("dilemma", 10)], [b("vote", 8)]],
- "12월 17일": [["L261129s_calendar_desk.png", b("vote", 22)], [J_("gavel_dais")], ["L261119u_capitol_crowd.png"]],
+ "증인석에 없던": [["L261202k_hearing_mic.png", K_("witness_crop")], [J_("commerce_building"), K_("export_papers"), K_("printing_press")], [b("tillis1", 20), J_("subpoena_paper"), b("vote", 22)], ["L261118a_office_tower_lights.png", "L261119u_capitol_crowd.png"]],
  "처음의 질문": [[b("truth", 2)], [b("close", 14)]],
  "1월 위원장 교체": [[b("close", 6), b("frontpage", 20)], ["L261114t_capitol_night.png", "L261107m_capitol_dawn.jpeg"], [b("ricketts", 24), "L261109p_boardroom_empty.jpeg"]],
  "투자자가 놓치면": [["commons_nvidiahq_2.jpg"], [b("hagerty", 3)]],
@@ -538,7 +536,7 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0",
 TITLE = "“당신입니까, 도널드 트럼프입니까” | 젠슨 황은 왜 대통령과의 문자를 지웠나 | 11일 만의 복귀와 이사회가 받은 보증"
 spec.update({
  "id": ID, "company": "NVDA", "no_data": True, "series": "", "plan": "P261205-jensen",
- "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 24,
+ "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 25,
  "opening": "워런 원음(누가 진실을 말하나) → 조사는 진행 중인데 대통령은 이미 결론 → 무엇을 근거로 보증했나 → 보증·2,500만 달러·지워진 문자",
  "hook_type": "원음 콜드 오픈 + 이상한 점 + 질문",
  "endscreen_target": "L261204-ant-btc", "endscreen_also": "L261205-warsh",
