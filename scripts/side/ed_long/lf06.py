@@ -598,6 +598,8 @@ REDO = {
  44: f"an ancient Roman villa bedroom at night with two wooden shutters swung wide open to a starry sky, an open empty window hole with no pane, thick wool blankets on the bed, a {LAMP} burning low" + NOP,
  48: f"a quiet ancient Roman street at night with plain stone houses, warm firelight glowing from open wooden doorways, a {LAMP} on a doorstep, moonlight on the paving stones, no lanterns, no wall lamps, no windows with panes" + NOP,
  50: f"the inside of an ancient Roman leather military tent at night, a {LAMP} burning beside a closed rolled scroll on a wooden camp table, a warm glow" + NOP,
+ 112: "a wide view from a low grassy hill at night of a distant ancient Roman army camp: many small cream canvas tents far away lit warmly by scattered campfires, a bright moon in a deep blue sky, the camp small in the frame, no lanterns, no lamps, no poles with lights" + NOP,
+ 119: "a quiet natural sea coast at twilight with smooth round boulders in the foreground and gentle waves washing over them, a warm golden and rose sky, only rocks, water and sky, nothing built, no lighthouse, no tower, no lights" + NOP,
  32: f"{EMP} reading an unrolled papyrus scroll by a {LAMP} at a wooden table in a quiet study with plain rough stone walls at night, a tender nostalgic smile, no shelves, no bottles, no jars",
  51: f"{EMP} lying asleep on a simple camp bed under a thick wool blanket inside a leather military tent at night, a {LAMP} on a wooden stool beside him, eyes closed, a deeply peaceful face, no lantern",
 }
@@ -609,6 +611,7 @@ def rows():
     for g, (scene, kind, lines) in enumerate(G, 1):
         img = f"lf6{'e' if kind == 'e' else 's'}_{g:02d}"
         if g in REDO: img, scene = f"lf6n_{g:02d}", REDO[g]
+        if g + 100 in REDO: img, scene = f"lf6m_{g:02d}", REDO[g + 100]   # 12/5 2차 격자: 12 랜턴·19 등대가 또 나와 다시
         for t in lines:
             n += 1
             m = SRC_RE.search(t); src = m.group(1) if m else None
@@ -634,8 +637,8 @@ def jobs():
 def gen():
     E_, S_ = jobs(); R_ = rows(); gd = os.path.join(ROOT, "scripts/side/gen")
     if len(sys.argv) > 2 and sys.argv[2] == "redo":
-        J = [j for j in E_ + S_ if j["id"].startswith("lf6n_")]
-        json.dump(J, open(os.path.join(gd, "EDL261205-lf06n.json"), "w"), ensure_ascii=False, indent=1); print(f"다시 만들 그림 {len(J)}장"); return
+        J = [j for j in E_ + S_ if j["id"].startswith(sys.argv[3] if len(sys.argv) > 3 else "lf6n_")]
+        json.dump(J, open(os.path.join(gd, f"EDL261205-lf06{(sys.argv[3] if len(sys.argv) > 3 else 'lf6n_')[3]}.json"), "w"), ensure_ascii=False, indent=1); print(f"다시 만들 그림 {len(J)}장"); return
     if len(sys.argv) <= 2 or sys.argv[2] == "img":
         json.dump(E_, open(os.path.join(gd, "EDL261205-lf06e.json"), "w"), ensure_ascii=False, indent=1)
         h = len(S_) // 2
