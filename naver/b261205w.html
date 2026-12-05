@@ -1,0 +1,188 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 구글 AI 칩 만드는 브로드컴은 원래 HP가 두 번이나 떼어 낸 부서였다</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">구글 AI 칩 만드는 브로드컴은 원래 HP가 두 번이나 떼어 낸 부서였다</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261205w/01.jpg" alt="회로 기판 위의 반도체 칩" width="720"></p>
+<p><br></p>
+<p><b><span style="color:#000000">요약</span></b></p><p><span style="color:#000000">· 구글이 엔비디아 칩 말고 따로 쓰는 AI 칩은 누가 만들까요. 그 설계도를 실제 칩으로 바꿔 주는 회사가 브로드컴입니다. 그런데 이 이름은 원래 다른 회사의 것이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2017년 11월, 미국 백악관 대통령 집무실에서 한 반도체 회사 대표가 마이크 앞에 섰습니다. 브로드컴의 혹 탄이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그가 꺼낸 첫마디는 회사 자랑이 아니었습니다. 1971년의 자신은 말레이시아에서 자란 18살의 마른 소년이었다는 이야기였죠. 그해 그는 장학금을 받고 미국 MIT로 건너왔습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그날 발표는 싱가포르에 있던 본사를 미국으로 옮긴다는 내용이었어요. 미국 회사처럼 들리는 이름인데 본사는 왜 싱가포르에 있었을까요. 답은 이름에 있습니다. 브로드컴은 원래 이 회사가 사들인 회사의 이름이었거든요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더 거슬러 올라가면 실리콘밸리에서 가장 유명한 차고가 나옵니다. 오늘은 그 차고에서 구글의 AI 칩까지 이어지는 이야기를 따라가 보겠습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">시작은 538달러로 문을 연 HP 차고였다</span></b></span></p>
+
+<p><span style="color:#000000">1939년 1월 1일, 캘리포니아주 팔로알토 애디슨가의 작은 차고에서 빌 휼렛과 데이비드 패커드가 동업을 시작했습니다. 가진 것은 현금과 중고 드릴 프레스를 합쳐 538달러어치였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">첫 제품은 소리 신호를 만들어 내는 측정기였습니다. 휴렛팩커드, 줄여서 HP는 그 뒤 측정기와 컴퓨터, 프린터로 세계적인 회사가 됐죠. 캘리포니아주는 1989년 이 차고를 &#39;실리콘밸리의 탄생지&#39;로 지정했습니다. 차고 하나가 문화재가 된 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">HP는 1961년 반도체를 만드는 계열 조직을 세웠습니다. 이름은 HP 어소시에이츠였어요. 프린터로 유명한 회사 안에서 조용히 칩을 만들던 이 조직이 오늘 이야기의 주인공입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">HP의 반도체 조직은 두 번 떨어져 나갔다</span></b></span></p>
+
+<p><span style="color:#000000">1999년 HP는 측정기 사업을 떼어 내 애질런트라는 새 회사를 만들었습니다. 반도체 조직도 애질런트를 따라 HP를 떠났어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">애질런트도 오래 품지 않았습니다. 2005년 미국 사모펀드 두 곳에 반도체 사업을 통째로 팔았어요. 그해 12월 새 회사가 문을 열었는데, 이름은 아바고였습니다. 처음 들어 보는 분이 많을 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이듬해 아바고 대표로 온 사람이 혹 탄입니다. MIT에서 기계공학을 공부하고 하버드에서 경영학 석사를 딴 사람이죠. 그는 칩을 잘 그리는 기술자보다 회사를 잘 사는 경영자로 이름이 났습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">작은 회사가 큰 회사를 사고 이름까지 가져왔다</span></b></span></p>
+
+<p><span style="color:#000000">진짜 브로드컴은 따로 있었습니다. 1991년 UCLA 교수 헨리 사무엘리가 동업자 집의 남는 방에서 세운 회사입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">브로드컴은 케이블 모뎀과 셋톱박스 칩으로 컸습니다. 1999년에는 미국 디지털 케이블 셋톱박스와 케이블 모뎀에 들어가는 칩의 95% 넘게를 이 회사가 만들었죠. 사무엘리는 일찍부터 &#39;통신의 인텔&#39;이 되고 싶다고 말했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2015년 5월, 아바고가 이 브로드컴을 370억 달러에 사겠다고 발표했습니다. 당시 반도체 업계에서 가장 큰 인수였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 반전이 있습니다. 합친 회사는 사들인 쪽의 이름 대신 팔린 쪽의 이름을 달았어요. 회사 이름은 브로드컴, 본사는 아바고가 있던 싱가포르로 정해졌습니다. 지금 우리가 아는 브로드컴의 몸통은 사실 HP 반도체 조직의 후손입니다. 2017년 백악관 발표는 이 본사를 미국으로 옮긴다는 이야기였고요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">구글은 AI 칩을 직접 설계하기 시작했다</span></b></span></p>
+
+<p><span style="color:#000000">AI는 칩을 엄청나게 쓰는 기술입니다. 지금 AI 칩 시장은 엔비디아의 그래픽 칩이 이끌고 있어요. 그래픽 칩은 여러 일에 두루 쓸 수 있는 대신 값이 비쌉니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">구글은 2015년 자기 일에 맞춘 AI 칩을 내놓았습니다. 이름은 TPU예요. 구글 검색과 AI 서비스에 필요한 계산만 빠르게 하도록 직접 설계한 칩이죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">문제는 설계도만으로는 칩이 나오지 않는다는 점입니다. 구글이 그린 설계를 대만 TSMC 공장에서 실제로 찍어 낼 수 있는 형태로 바꾸고, 칩끼리 데이터를 주고받는 회로를 붙인 회사가 브로드컴이었어요. 미국 IT 매체 더 레지스터는 브로드컴이 이 일로 오랫동안 공을 인정받지 못했다고 썼습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">올해 4월 브로드컴은 구글과 앞으로 나올 TPU를 함께 개발하고 만드는 5년 계약을 맺었다고 공시했습니다. 구글이 엔비디아 칩만 사는 회사가 아니라는 사실이 계약서에 적힌 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">TPU 안에는 한국 반도체도 들어갑니다. 고대역폭메모리, 줄여서 HBM이라는 메모리예요. 메모리 칩을 여러 층 쌓아 데이터를 한꺼번에 많이 보내도록 만든 반도체입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">아주경제에 따르면 구글 TPU용 HBM은 SK하이닉스와 삼성전자가 나눠 공급합니다. 한국투자증권은 2026년 이 물량의 절반 넘게를 SK하이닉스가 맡을 것으로 봤어요. 구글이 자기 칩을 더 많이 쓸수록 한국 메모리 회사의 판매처도 넓어집니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">브로드컴의 AI 칩 매출은 1년 사이 세 배가 됐다</span></b></span></p>
+
+<p><span style="color:#000000">숫자로 보면 변화가 꽤 큽니다. 브로드컴은 8월에 끝난 분기의 AI 반도체 매출이 167억 달러였다고 발표했어요. 한 해 전 약 52억 달러에서 세 배 넘게 뛰었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">회사가 내놓은 다음 분기 계획은 217억 달러입니다. 혹 탄 대표는 내년 AI 칩 매출이 올해보다 훨씬 커질 거라고 자신했죠.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261205w/02.png" alt="브로드컴 AI 반도체 매출(분기)" width="720"></p><p><span style="color:#555555;font-size:14px">브로드컴 AI 반도체 매출(분기)</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">구글은 다른 칩 회사와도 손을 잡았다</span></b></span></p>
+
+<p><span style="color:#000000">반대로 볼 이유도 분명합니다. 올해 8월 마벨이라는 반도체 회사가 구글용 맞춤 칩을 개발하기로 했다는 공시를 냈어요. 그날 브로드컴 주가는 약 4% 빠졌습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더 레지스터는 구글이 한 회사에 모든 것을 맡기지 않으려는 것이라고 해석했습니다. 두 회사를 경쟁시켜 값과 성능을 저울질할 수 있게 됐다는 거죠. 2023년에도 구글이 브로드컴 의존을 줄이려 한다는 보도가 나온 적이 있어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">맞춤 칩 사업은 고객이 적다는 점이 강점이자 약점입니다. 몇 안 되는 고객이 크게 주문하면 매출이 뛰지만, 그중 한 곳이 마음을 바꾸면 매출이 바로 흔들립니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">맞춤 칩 회사를 볼 때 묻는 두 가지</span></b></span></p>
+
+<p><span style="color:#000000">주문형 반도체는 한 회사의 정해진 일만을 위해 설계한 칩입니다. 엔비디아 그래픽 칩이 웬만한 계산을 다 해내는 범용 칩이라면, TPU 같은 주문형 칩은 맡은 계산 말고는 잘 못해요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">대신 그 일 하나는 전기를 덜 쓰고 싸게 해냅니다. 데이터센터에 칩이 많이 들어갈수록 이 차이가 해마다 큰돈이 되죠. 메타와 오픈AI가 저마다 자기 칩을 만들려는 이유가 여기 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이런 회사를 볼 때 제가 꼭 묻는 게 두 가지 있습니다. 이 회사 매출에서 몇 안 되는 고객의 주문이 얼마나 차지하나. 그리고 그 고객이 다른 칩 회사로 옮기기는 얼마나 어려운가.</span></p>
+<p><br></p>
+<p><span style="color:#000000">계산은 간단합니다. 브로드컴의 같은 분기 전체 매출은 296억 달러였어요. AI 반도체 매출을 이걸로 나누면 약 56%, 이미 매출의 절반이 넘습니다. 그만큼 큰 고객 몇 곳이 마음을 바꾸면 회사 전체가 흔들린다는 뜻이기도 해요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">두 번째 질문의 답은 반반입니다. 구글은 올해 브로드컴과 5년 계약을 맺었으니 당장 떠나기는 어렵습니다. 대신 마벨과 손을 잡으면서 다음 칩부터는 고를 수 있는 회사를 하나 더 늘려 두었죠.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">12월 10일 아침에 볼 숫자 두 개</span></b></span></p>
+
+<p><span style="color:#000000">브로드컴은 미국 시각 12월 9일 장이 끝난 뒤 실적을 발표합니다. 한국 시각으로는 10일 아침이에요. 제가 먼저 볼 숫자는 AI 반도체 매출이 회사가 내건 217억 달러를 넘었는지입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다른 하나는 다음 분기 계획이에요. AI 매출이 계속 늘어난다고 하는지, 그리고 구글 말고 새 고객 이야기가 얼마나 나오는지 봅니다. 마벨 공시에 대한 답은 숫자보다 그 고객 이야기에서 나올 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2017년 백악관에서 혹 탄은 1971년의 자신을 마른 소년이라고 불렀습니다. 그가 키운 회사의 뿌리도 HP가 두 번이나 떼어 낸 작은 반도체 조직이었죠. 그 조직이 지금은 구글이 자기 AI 칩을 만들 때 찾는 회사가 됐습니다. 남은 질문은 구글이 다른 회사의 문도 두드리기 시작한 지금, 그 자리를 얼마나 오래 지키느냐입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">브로드컴 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/c/avgo?utm_source=naver&amp;utm_campaign=b261205w">브로드컴 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#브로드컴 #브로드컴주가 #구글TPU #혹탄 #AI반도체 #HP #엔비디아 #SK하이닉스 #HBM #주문형반도체</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. HP 차고는 HP·애질런트 역사 자료, 반도체 사업 매각은 LEDs매거진(2005년 12월), 브로드컴 창업은 IEEE 스펙트럼(1999년), 아바고의 브로드컴 인수는 더 레지스터(2015년 5월 28일), 혹 탄의 백악관 발표는 프리말레이시아투데이(2017년 11월 3일), 구글 TPU는 더 레지스터(2023년 9월 22일·2026년 8월 19일)와 모틀리풀(2026년 4월 7일), HBM 공급은 아주경제(2025년 11월 30일), 실적과 계획은 브로드컴 3분기 실적 발표(2026년 9월 2일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261205w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261205w/01.jpg" download="valuenote-b261205w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261205w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261205w/02.png" download="valuenote-b261205w-2.png"><img src="https://www.valuenote.co.kr/naver/b261205w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-05 10:05</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-05 10:05</b> · 새 글 (v9)</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 회로 기판 위의 반도체 칩]\n\n요약\n· 구글이 엔비디아 칩 말고 따로 쓰는 AI 칩은 누가 만들까요. 그 설계도를 실제 칩으로 바꿔 주는 회사가 브로드컴입니다. 그런데 이 이름은 원래 다른 회사의 것이었어요.\n\n2017년 11월, 미국 백악관 대통령 집무실에서 한 반도체 회사 대표가 마이크 앞에 섰습니다. 브로드컴의 혹 탄이었어요.\n\n그가 꺼낸 첫마디는 회사 자랑이 아니었습니다. 1971년의 자신은 말레이시아에서 자란 18살의 마른 소년이었다는 이야기였죠. 그해 그는 장학금을 받고 미국 MIT로 건너왔습니다.\n\n그날 발표는 싱가포르에 있던 본사를 미국으로 옮긴다는 내용이었어요. 미국 회사처럼 들리는 이름인데 본사는 왜 싱가포르에 있었을까요. 답은 이름에 있습니다. 브로드컴은 원래 이 회사가 사들인 회사의 이름이었거든요.\n\n더 거슬러 올라가면 실리콘밸리에서 가장 유명한 차고가 나옵니다. 오늘은 그 차고에서 구글의 AI 칩까지 이어지는 이야기를 따라가 보겠습니다.\n\n■ 시작은 538달러로 문을 연 HP 차고였다\n\n1939년 1월 1일, 캘리포니아주 팔로알토 애디슨가의 작은 차고에서 빌 휼렛과 데이비드 패커드가 동업을 시작했습니다. 가진 것은 현금과 중고 드릴 프레스를 합쳐 538달러어치였어요.\n\n첫 제품은 소리 신호를 만들어 내는 측정기였습니다. 휴렛팩커드, 줄여서 HP는 그 뒤 측정기와 컴퓨터, 프린터로 세계적인 회사가 됐죠. 캘리포니아주는 1989년 이 차고를 '실리콘밸리의 탄생지'로 지정했습니다. 차고 하나가 문화재가 된 거예요.\n\nHP는 1961년 반도체를 만드는 계열 조직을 세웠습니다. 이름은 HP 어소시에이츠였어요. 프린터로 유명한 회사 안에서 조용히 칩을 만들던 이 조직이 오늘 이야기의 주인공입니다.\n\n■ HP의 반도체 조직은 두 번 떨어져 나갔다\n\n1999년 HP는 측정기 사업을 떼어 내 애질런트라는 새 회사를 만들었습니다. 반도체 조직도 애질런트를 따라 HP를 떠났어요.\n\n애질런트도 오래 품지 않았습니다. 2005년 미국 사모펀드 두 곳에 반도체 사업을 통째로 팔았어요. 그해 12월 새 회사가 문을 열었는데, 이름은 아바고였습니다. 처음 들어 보는 분이 많을 거예요.\n\n이듬해 아바고 대표로 온 사람이 혹 탄입니다. MIT에서 기계공학을 공부하고 하버드에서 경영학 석사를 딴 사람이죠. 그는 칩을 잘 그리는 기술자보다 회사를 잘 사는 경영자로 이름이 났습니다.\n\n■ 작은 회사가 큰 회사를 사고 이름까지 가져왔다\n\n진짜 브로드컴은 따로 있었습니다. 1991년 UCLA 교수 헨리 사무엘리가 동업자 집의 남는 방에서 세운 회사입니다.\n\n브로드컴은 케이블 모뎀과 셋톱박스 칩으로 컸습니다. 1999년에는 미국 디지털 케이블 셋톱박스와 케이블 모뎀에 들어가는 칩의 95% 넘게를 이 회사가 만들었죠. 사무엘리는 일찍부터 '통신의 인텔'이 되고 싶다고 말했습니다.\n\n2015년 5월, 아바고가 이 브로드컴을 370억 달러에 사겠다고 발표했습니다. 당시 반도체 업계에서 가장 큰 인수였어요.\n\n그런데 반전이 있습니다. 합친 회사는 사들인 쪽의 이름 대신 팔린 쪽의 이름을 달았어요. 회사 이름은 브로드컴, 본사는 아바고가 있던 싱가포르로 정해졌습니다. 지금 우리가 아는 브로드컴의 몸통은 사실 HP 반도체 조직의 후손입니다. 2017년 백악관 발표는 이 본사를 미국으로 옮긴다는 이야기였고요.\n\n■ 구글은 AI 칩을 직접 설계하기 시작했다\n\nAI는 칩을 엄청나게 쓰는 기술입니다. 지금 AI 칩 시장은 엔비디아의 그래픽 칩이 이끌고 있어요. 그래픽 칩은 여러 일에 두루 쓸 수 있는 대신 값이 비쌉니다.\n\n구글은 2015년 자기 일에 맞춘 AI 칩을 내놓았습니다. 이름은 TPU예요. 구글 검색과 AI 서비스에 필요한 계산만 빠르게 하도록 직접 설계한 칩이죠.\n\n문제는 설계도만으로는 칩이 나오지 않는다는 점입니다. 구글이 그린 설계를 대만 TSMC 공장에서 실제로 찍어 낼 수 있는 형태로 바꾸고, 칩끼리 데이터를 주고받는 회로를 붙인 회사가 브로드컴이었어요. 미국 IT 매체 더 레지스터는 브로드컴이 이 일로 오랫동안 공을 인정받지 못했다고 썼습니다.\n\n올해 4월 브로드컴은 구글과 앞으로 나올 TPU를 함께 개발하고 만드는 5년 계약을 맺었다고 공시했습니다. 구글이 엔비디아 칩만 사는 회사가 아니라는 사실이 계약서에 적힌 거예요.\n\nTPU 안에는 한국 반도체도 들어갑니다. 고대역폭메모리, 줄여서 HBM이라는 메모리예요. 메모리 칩을 여러 층 쌓아 데이터를 한꺼번에 많이 보내도록 만든 반도체입니다.\n\n아주경제에 따르면 구글 TPU용 HBM은 SK하이닉스와 삼성전자가 나눠 공급합니다. 한국투자증권은 2026년 이 물량의 절반 넘게를 SK하이닉스가 맡을 것으로 봤어요. 구글이 자기 칩을 더 많이 쓸수록 한국 메모리 회사의 판매처도 넓어집니다.\n\n■ 브로드컴의 AI 칩 매출은 1년 사이 세 배가 됐다\n\n숫자로 보면 변화가 꽤 큽니다. 브로드컴은 8월에 끝난 분기의 AI 반도체 매출이 167억 달러였다고 발표했어요. 한 해 전 약 52억 달러에서 세 배 넘게 뛰었습니다.\n\n회사가 내놓은 다음 분기 계획은 217억 달러입니다. 혹 탄 대표는 내년 AI 칩 매출이 올해보다 훨씬 커질 거라고 자신했죠.\n\n[사진: 브로드컴 AI 반도체 매출(분기)]\n\n■ 구글은 다른 칩 회사와도 손을 잡았다\n\n반대로 볼 이유도 분명합니다. 올해 8월 마벨이라는 반도체 회사가 구글용 맞춤 칩을 개발하기로 했다는 공시를 냈어요. 그날 브로드컴 주가는 약 4% 빠졌습니다.\n\n더 레지스터는 구글이 한 회사에 모든 것을 맡기지 않으려는 것이라고 해석했습니다. 두 회사를 경쟁시켜 값과 성능을 저울질할 수 있게 됐다는 거죠. 2023년에도 구글이 브로드컴 의존을 줄이려 한다는 보도가 나온 적이 있어요.\n\n맞춤 칩 사업은 고객이 적다는 점이 강점이자 약점입니다. 몇 안 되는 고객이 크게 주문하면 매출이 뛰지만, 그중 한 곳이 마음을 바꾸면 매출이 바로 흔들립니다.\n\n■ 맞춤 칩 회사를 볼 때 묻는 두 가지\n\n주문형 반도체는 한 회사의 정해진 일만을 위해 설계한 칩입니다. 엔비디아 그래픽 칩이 웬만한 계산을 다 해내는 범용 칩이라면, TPU 같은 주문형 칩은 맡은 계산 말고는 잘 못해요.\n\n대신 그 일 하나는 전기를 덜 쓰고 싸게 해냅니다. 데이터센터에 칩이 많이 들어갈수록 이 차이가 해마다 큰돈이 되죠. 메타와 오픈AI가 저마다 자기 칩을 만들려는 이유가 여기 있습니다.\n\n이런 회사를 볼 때 제가 꼭 묻는 게 두 가지 있습니다. 이 회사 매출에서 몇 안 되는 고객의 주문이 얼마나 차지하나. 그리고 그 고객이 다른 칩 회사로 옮기기는 얼마나 어려운가.\n\n계산은 간단합니다. 브로드컴의 같은 분기 전체 매출은 296억 달러였어요. AI 반도체 매출을 이걸로 나누면 약 56%, 이미 매출의 절반이 넘습니다. 그만큼 큰 고객 몇 곳이 마음을 바꾸면 회사 전체가 흔들린다는 뜻이기도 해요.\n\n두 번째 질문의 답은 반반입니다. 구글은 올해 브로드컴과 5년 계약을 맺었으니 당장 떠나기는 어렵습니다. 대신 마벨과 손을 잡으면서 다음 칩부터는 고를 수 있는 회사를 하나 더 늘려 두었죠.\n\n■ 12월 10일 아침에 볼 숫자 두 개\n\n브로드컴은 미국 시각 12월 9일 장이 끝난 뒤 실적을 발표합니다. 한국 시각으로는 10일 아침이에요. 제가 먼저 볼 숫자는 AI 반도체 매출이 회사가 내건 217억 달러를 넘었는지입니다.\n\n다른 하나는 다음 분기 계획이에요. AI 매출이 계속 늘어난다고 하는지, 그리고 구글 말고 새 고객 이야기가 얼마나 나오는지 봅니다. 마벨 공시에 대한 답은 숫자보다 그 고객 이야기에서 나올 거예요.\n\n2017년 백악관에서 혹 탄은 1971년의 자신을 마른 소년이라고 불렀습니다. 그가 키운 회사의 뿌리도 HP가 두 번이나 떼어 낸 작은 반도체 조직이었죠. 그 조직이 지금은 구글이 자기 AI 칩을 만들 때 찾는 회사가 됐습니다. 남은 질문은 구글이 다른 회사의 문도 두드리기 시작한 지금, 그 자리를 얼마나 오래 지키느냐입니다.\n\n브로드컴 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n브로드컴 더 보기 https://www.valuenote.co.kr/c/avgo?utm_source=naver&utm_campaign=b261205w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. HP 차고는 HP·애질런트 역사 자료, 반도체 사업 매각은 LEDs매거진(2005년 12월), 브로드컴 창업은 IEEE 스펙트럼(1999년), 아바고의 브로드컴 인수는 더 레지스터(2015년 5월 28일), 혹 탄의 백악관 발표는 프리말레이시아투데이(2017년 11월 3일), 구글 TPU는 더 레지스터(2023년 9월 22일·2026년 8월 19일)와 모틀리풀(2026년 4월 7일), HBM 공급은 아주경제(2025년 11월 30일), 실적과 계획은 브로드컴 3분기 실적 발표(2026년 9월 2일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#브로드컴 #브로드컴주가 #구글TPU #혹탄 #AI반도체 #HP #엔비디아 #SK하이닉스 #HBM #주문형반도체";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261205w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
