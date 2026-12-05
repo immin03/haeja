@@ -166,7 +166,7 @@ sc.append(SOT("hook", "엘리자베스 워런 · 젠슨 황", "상원 은행위 
 sc.append(S([VX(OATH, 2, 6), VX(OATH, 30, 6), "ai_p1117_trump_steeple.jpeg"],
     ["방금 들으신 건, 12월 3일 미국 상원 청문회의 마지막 질문입니다. 엘리자베스 워런 의원이 엔비디아 대표 젠슨 황에게 물었습니다.",
      "젠슨 황은 11월 12일 대표에서 물러났다가 11일 만에 돌아왔습니다. 칩이 중국으로 새어 나간 수사는 아직 진행 중인데, 트럼프 대통령은 이미 문제없다고 결론을 냈습니다.",
-     "그 11일 동안 무슨 일이 있었는지, 3시간 청문회에서 젠슨 황 본인 입으로 나왔습니다."],
+     "그 11일 동안 무슨 일이 있었을까요? 3시간 청문회에서 젠슨 황 본인 입으로 나왔습니다."],
     [P("11일 만의 복귀", s="11월 12일 사임 · 11월 23일 복귀", line=1, at=0.15, sync=False, clock=True)], SRC + " · 트럼프 대통령 2026-11-23 게시글(청문회에서 낭독)", "[훅] 이상한 점", pool=["gov"], v={"cut_by_line": True}))
 sc.append(S(["il_L261118a_hook_phone_night.png", "il_L261121j_chandelier.png", "il_L261205b_phone_delete.png", "ai_p1117_huang_papers_worry.jpeg"],
     ["첫째, 트럼프 대통령이 두 번, 밴스 부통령이 한 번 전화했고, 부통령은 엔비디아 이사회에 정부가 보증해 주겠다고 제안했습니다.",
@@ -550,7 +550,7 @@ spec.update({
  "hook_hide": ["딜레마", "조건이 붙", "불이익"],
  "visual_review": {"photos_viewed": "2026-12-05 08:50: 새 사진 40장(L261205j 24, L261205k 16)과 기존 사진 55장을 모음 시트로 직접 확인. 글자가 보이는 news_stack은 빼고 empty_witness_chair는 이름판을 잘라 씀",
    "line_map": "2026-12-05 08:50: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움(BR) 없음. 청문회 화면 43조각은 이름판으로 의원 확인",
-   "ai_person_ok": ["ai_p1117_trump_steeple.jpeg", "ai_p1117_huang_window_city.jpeg", "ai_p1117_huang_steeple_dark.jpeg", "ai_p1117_huang_spotlight_full.jpeg"],
+   "ai_person_ok": ["ai_p1117_huang_papers_worry.jpeg", "ai_p1117_trump_steeple.jpeg", "ai_p1117_huang_window_city.jpeg", "ai_p1117_huang_steeple_dark.jpeg", "ai_p1117_huang_spotlight_full.jpeg"],
    "ai_person_removed": ["ai_p1117_huang_corridor_light.jpeg(물러났다는 말에 웃는 표정)", "ai_p1117_huang_table_lamp.jpeg(웃음)", "ai_huang_dark_169.png(웃음)", "ai_p1117_huang_closeup.jpeg", "ai_p1117_huang_papers_worry.jpeg", "ai_p1117_trump_arms_red_tie.jpeg(웃음)"]},
  "viewer_question": "수사가 끝나기 전에, 트럼프는 왜 젠슨 황의 복귀를 보증했나",
  "tags": ["젠슨 황", "엔비디아", "젠슨 황 청문회", "도널드 트럼프", "엔비디아 주가", "엘리자베스 워런", "하워드 러트닉", "JD 밴스", "H200", "메가스피드", "SOXL", "반도체 수출 통제"],
