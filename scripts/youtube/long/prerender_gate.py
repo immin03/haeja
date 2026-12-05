@@ -270,6 +270,18 @@ def check(spec, spec_path, use_db=True):
             if any(n and "_fx_" in n for n in cuts) and sc.get("lines"):
                 pa = (sc.get("pause_after") or {}).get(str(len(sc["lines"]) - 1), 0)
                 if float(pa or 0) < 0.9: fail("⑩", f"장면 {i}: 코드 그래픽 뒤 여유 {pa}초 — 마지막 문장 pause_after 1초 이상")
+        # 원음 자막 (2026-12-05 대표 09:36): 말하는 문장은 따옴표로, 두 사람이 나오면 "이름: “…”", 시각은 받아쓰기에 맞춘 [시작, 길이]
+        for i, sc in enumerate(scenes):
+            so = sc.get("sot")
+            if not so: continue
+            ls = sc.get("lines") or []; at_ = so.get("at")
+            if not at_ or len(at_) != len(ls): fail("⑩", f"장면 {i}: 원음 자막 줄마다 시각(at) 없음 — 받아쓰기로 [시작, 길이]를 넣는다"); continue
+            prev = -1.0
+            for (a0, d0), l in zip(at_, ls):
+                if float(a0) + float(d0) > float(so.get("dur", 0)) + .1: fail("⑩", f"장면 {i}: 원음 자막 [{a0}, {d0}] 가 원음 길이 {so.get('dur')}초를 넘음 — [시작, 끝]이 아니라 [시작, 길이]")
+                if float(a0) < prev - .05: fail("⑩", f"장면 {i}: 원음 자막 시각이 앞 줄과 겹침 ({a0})")
+                prev = float(a0) + float(d0)
+                if "“" not in l: fail("⑩", f"장면 {i}: 원음 자막에 따옴표 없음 — {l[:30]}")
         # AI 인물 사진: 한 장씩 눈으로 보고 표정이 문장과 맞는 것만 (visual_review.ai_person_ok 에 파일명)
         okp = set(vr.get("ai_person_ok") or [])
         for i, sc in enumerate(scenes):
