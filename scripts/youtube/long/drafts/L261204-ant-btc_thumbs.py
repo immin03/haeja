@@ -11,9 +11,9 @@ SETS = [   # 2026-12-05 14:33 대표 확정 — 대표 사진 + JIT 결(굵은 �
     dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
          lines=[[("AI 카르텔", "pink", 156), ("이", "w", 92, 8)], [("비트코인을 죽였다", "w", 104)]]),
     dict(kind="contrast", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
-         lines=[[("AI 카르텔", "pink", 156), ("의 제물", "w", 92, 8)], [("비트코인 -26%", "w", 104)]]),
+         lines=[[("AI 카르텔", "pink", 156), ("의 제물", "w", 92, 8)], [("비트코인 400조 원", "w", 104)]]),
     dict(kind="contrast", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
-         lines=[[("400조 원", "pink", 156), ("증발", "w", 92, 12)], [("AI 카르텔이 무너뜨린 비트코인", "w", 92)]]),
+         lines=[[("AI 카르텔", "pink", 156), ("이 무너뜨린", "w", 92, 8)], [("비트코인 400조 원", "w", 104)]]),
 ]
 
 
