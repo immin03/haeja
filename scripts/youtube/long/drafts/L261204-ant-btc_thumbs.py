@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-04 앤트로픽·비트코인 제물 편 — A 기본안(기획 ab_sets a), 문구는 쉬운 말로 직설적으로
-    dict(kind="full", file="thumb_a.jpg", photo="ai_p1117_amodei_steeple.jpeg", cy=.40, top="앤트로픽 3억 주 풀리기 12일 전", l1=[("비트코인은", "w")], l2=[("제물이었다", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="ai_p1117_amodei_arms_smile.jpeg", cy=.36, top="비트코인 -14% 같은 날 사상 최고가", l1=[("공포를 파는 회사", "w")], l2=[("다음 제물은?", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261121k_crypto_coin_fall.png", cy=.45, top="2026년 12월 3일, 같은 날", l1=[("비트코인 -14%", "w")], l2=[("앤트로픽은 최고가", "pink")]),
+SETS = [   # 2026-12-05 대표 09:36 "AI 카르텔이 무너뜨린 비트코인" — 실제 인물 사진 대신 얼굴 없는 실루엣 8명 + 무너지는 코인
+    dict(kind="cartel", file="thumb_a.jpg", photo="il_L261205t_cartel_line.png", top="빅테크 8곳 공동 성명 다음 날", l1=[("AI 카르텔이", "w")], l2=[("무너뜨린 비트코인", "pink")]),
+    dict(kind="cartel", file="thumb_b.jpg", photo="il_L261205t_cartel_absorb.png", top="12월 3일, 비트코인 -14%", l1=[("빅테크 8곳의", "w")], l2=[("성명 한 장", "pink")]),
+    dict(kind="cartel", file="thumb_c.jpg", photo="il_L261205t_coin_shatter.png", top="5만 달러 붕괴, 같은 날 앤트로픽 최고가", l1=[("비트코인 붕괴", "w")], l2=[("돈은 AI로", "pink")]),
 ]
 
 
@@ -109,7 +109,32 @@ def grade_full(t):
     return g
 
 
+def render_cartel(t, out):
+    """제목을 위쪽에 — 아래쪽은 실루엣 줄. 동전에 찍힌 가짜 글자는 흐리게"""
+    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB"); k = max(TW / im.width, TH / im.height)
+    im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
+    im = im.crop(((im.width - TW) // 2, (im.height - TH) // 2, (im.width - TW) // 2 + TW, (im.height - TH) // 2 + TH))
+    bl = im.filter(ImageFilter.GaussianBlur(4)); m = Image.new("L", (TW, TH), 0); ImageDraw.Draw(m).rectangle([0, 0, TW, int(TH * .40)], fill=255)
+    im = Image.composite(bl, im, m.filter(ImageFilter.GaussianBlur(30)))
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(im).enhance(1.12)).enhance(1.12).convert("RGBA")
+    L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
+    for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(165 * max(0, 1 - y / (TH * .50)) ** 1.3)))
+    g.alpha_composite(L)
+    Lg = vn2.logo_layer(30); g.alpha_composite(Lg, (TW - 40 - Lg.width + 12, 34))
+    D = ImageDraw.Draw(g); LX = 60; MAXW = TW - 2 * LX - 40; z = 120
+    while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
+    fb = F("Heavy", z); ft = F("ExtraBold", 54); yt = 96
+    D.rectangle([LX, yt + 8, LX + 12, yt + ft.size + 4], fill=(*PINK, 255))
+    shadow_text(g, (LX + 30, yt), t["top"], ft, (235, 235, 240, 255), 10)
+    y1 = yt + ft.size + 26; y2 = y1 + fb.size + 6; COL = {"w": WHITE, "pink": (*PINK, 255)}
+    for parts, y in ((t["l1"], y1), (t["l2"], y2)):
+        x = LX
+        for txt, c in parts: shadow_text(g, (x, y), txt, fb, COL[c], 16); x += ImageDraw.Draw(g).textlength(txt, font=fb)
+    g.convert("RGB").save(out, quality=93); print(t["file"], "글씨", z)
+
+
 def render(t, out):
+    if t.get("kind") == "cartel": return render_cartel(t, out)
     if t.get("kind") == "chips": return render_chips(t, out)
     th = grade_full(t) if t.get("kind") == "full" else grade(t)
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
