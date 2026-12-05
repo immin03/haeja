@@ -1,0 +1,33 @@
+{
+ "id": "lf6n_50",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "the inside of an ancient Roman leather military tent at night, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass burning beside a closed rolled scroll on a wooden camp table, a warm glow Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a243a2-665c-74dc-b6cd-054536508fe7",
+  "status_url": "https://api.higgsfield.ai/requests/01a243a2-665c-74dc-b6cd-054536508fe7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a243a2-665c-74dc-b6cd-054536508fe7/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a243a2-665c-74dc-b6cd-054536508fe7",
+  "status_url": "https://api.higgsfield.ai/requests/01a243a2-665c-74dc-b6cd-054536508fe7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a243a2-665c-74dc-b6cd-054536508fe7/cancel",
+  "expires_at": "2026-12-12T00:38:32.229134+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a243a2-665c-74dc-b6cd-054536508fe7/c46f17ba-31c6-4c8b-be3f-e90cef9d5f3c.jpeg"
+   }
+  ]
+ },
+ "seconds": 68,
+ "file": "social/side/gen/lf6n_50.jpeg"
+}
