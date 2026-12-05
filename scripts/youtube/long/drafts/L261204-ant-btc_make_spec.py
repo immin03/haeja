@@ -153,11 +153,11 @@ sc.append(S([NP("vault_intact")],
     ["그런데 비트코인은 해킹당하지 않았습니다. 뚫린 지갑도 도난당한 코인도 없습니다.",
      "그럼 무엇이 비트코인을 무너뜨렸을까요? 12월 2일 밤에 나온 문서 한 장이었습니다."],
     [], "코인베이스 2026-11-28 · CNBC 2026-12-03", "[훅] 문서 한 장", v={"cut_by_line": True}))
-sc.append(HOLD(FX("cartel", "board", {"kicker": "2026년 12월 2일 밤 · 공동 성명에 이름을 올린 회사", "title": "한목소리를 낸 빅테크 8곳", "cols": 4, "th": 190, "y0": 340, "fs": 1.3, "blur": True,
+sc.append(HOLD(FX("cartel", "board", {"kicker": "2026년 12월 2일 밤 · 공동 성명에 이름을 올린 회사", "title": "한목소리를 낸 빅테크 8곳", "cols": 4, "th": 190, "y0": 340, "fs": 1.3,
     "tiles": [{"name": "아마존", "v": ""}, {"name": "앤트로픽", "v": ""}, {"name": "애플", "v": ""}, {"name": "클라우드플레어", "v": ""},
               {"name": "구글", "v": ""}, {"name": "마이크로소프트", "v": ""}, {"name": "오픈AI", "v": ""}, {"name": "오라클", "v": ""}],
     "note": "자료: CNBC · 포춘 · 타임 2026-12-03"},
-    ["평소에는 서로 경쟁하는 빅테크 8곳이 이름을 나란히 올린 공동 성명이었습니다. 어느 회사들인지는 잠시 뒤에 하나씩 공개하겠습니다.",
+    ["아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클. 평소에는 서로 경쟁하는 빅테크 8곳이 이름을 나란히 올린 공동 성명이었습니다.",
      "이 영상에서는 이 8개 회사를 AI 카르텔이라고 부르겠습니다."],
     "CNBC 2026-12-03 · 포춘 2026-12-03 · 타임 2026-12-03", "[훅] AI 카르텔 8곳")))
 sc.append(HOLD(FX("split", "vs2", {"hl_style": "pop", "kicker": "2026년 12월 3일 · 성명이 나온 다음 날", "title": "정반대로 움직인 두 자산", "y0": 340, "items": [
@@ -219,12 +219,12 @@ sc.append(S([NP("agency_dusk"), NP("alarm_corridor"), NP("rate_building")],
      "AI 기업들이 알려 온 발견이 양자 기술과 결합하면, 암호 체계에 중대한 위협이 될 수 있다. 새 암호로 서둘러 옮겨라."],
     [quote(["AI 기업들이 알려 온 발견,", "암호 체계에 중대한 위협"], "미 국가안보국 등 공동 성명 · 2026.12.2", line=1, at=0.1)],
     "CBS·NBC·포춘 2026-12-02~03", "[달력] 12/2 NSA", v={"cut_by_line": True}))
-sc.append(HOLD(FX("cartel2", "board", {"kicker": "2026년 12월 2일 밤 · 공동 성명에 이름을 올린 회사", "title": "처음에 가려 둔 8곳", "cols": 4, "th": 190, "y0": 340, "fs": 1.3, "step": 0.42,
+sc.append(HOLD(FX("cartel2", "board", {"kicker": "2026년 12월 2일 밤 · 공동 성명에 이름을 올린 회사", "title": "경고에 힘을 실은 8곳", "cols": 4, "th": 190, "y0": 340, "fs": 1.3, "step": 0.42,
     "tiles": [{"name": "아마존", "v": ""}, {"name": "앤트로픽", "v": ""}, {"name": "애플", "v": ""}, {"name": "클라우드플레어", "v": ""},
               {"name": "구글", "v": ""}, {"name": "마이크로소프트", "v": ""}, {"name": "오픈AI", "v": ""}, {"name": "오라클", "v": ""}],
     "note": "자료: CNBC · 포춘 · 타임 2026-12-03"},
-    ["그리고 같은 날 밤, 처음에 가려 둔 8개 회사가 이 경고를 지지하는 공동 성명을 냅니다.",
-     "아마존, 앤트로픽, 애플, 클라우드플레어, 구글, 마이크로소프트, 오픈AI, 오라클. AI 카르텔입니다."],
+    ["그리고 같은 날 밤, 처음에 본 그 8개 회사가 이 경고를 지지하는 공동 성명을 냅니다.",
+     "경쟁사끼리 한목소리를 낸 이 8곳, AI 카르텔입니다."],
     "CNBC 2026-12-03 · 포춘 2026-12-03 · 타임 2026-12-03", "[달력] AI 카르텔 공개")))
 sc.append(S([NP("rate_building")],   # 인용 카드가 다음 말까지 남지 않게 장면을 나눔 (2026-12-05 검수)
     ["그런데 같은 정부에서 엇갈린 메시지도 함께 나왔습니다. 미국 투자사 반에크의 분석가가 CNBC에서 이렇게 정리했습니다."],
@@ -478,7 +478,7 @@ _own = json.load(open(HJ + '/scripts/youtube/long/specs/L261203-soxl-dca.json'))
 spec["music"] = dict(spec["music"], intro=_own["intro"], intro_offset=_own.get("intro_offset", 0.0), hits=_own.get("hits", spec["music"].get("hits")), intro_by_owner="2026-12-05 07:02 대표 '후킹 음악은 우리가 만들었던 다른 걸로'", note="훅 음악 자체 곡(intro_conspiracy) · 본편 M4·M5 유지 · r181")
 spec.update({
  "id": ID, "company": "ANT", "no_data": True, "series": "", "plan": "P261204-ant-btc",
- "scheduled_at": "2026-12-05T16:30:00+09:00", "manual": True, "qa_rev": 27,
+ "scheduled_at": "2026-12-05T16:30:00+09:00", "manual": True, "qa_rev": 28,
  "opening": "세일러 원음(크립토를 팔고 AI·보안을 산다) → 연속 급락·5만 달러 붕괴 → 해킹은 없었다, 무너뜨린 건 문서 한 장 → 공동 성명 8곳(AI 카르텔) → 같은 날 앤트로픽 최고가 → 10일 뒤 날짜(무슨 날인지는 가림)",
  "hook_type": "원음 한마디 + 범인 지목(공동 성명 8곳) + 가려진 답",
  "endscreen_target": "L261118-anthropic-ipo", "endscreen_also": "L261205-jensen",
@@ -489,7 +489,7 @@ spec.update({
  "description_en": "On Dec 3 bitcoin fell 14% without any hack, while Anthropic hit a record high. We follow the calendar from Anthropic's Nov 16 pre-briefing to the Dec 15 lock-up expiry of 303 million shares, with original audio from CNBC, Bloomberg, 60 Minutes, Scott Aaronson and Michael Saylor, plus the counter-evidence. Interpretation is ours. Not investment advice.",
  "pinned_comment": "앤트로픽 보호예수 해제 일정(12/4 종가 126달러 기준): 12월 15일 3억 300만 주 약 51조 원 → 1월 5일 약 51조 원 → 1월 19일 약 60조 원 → 2월 2일 약 60조 원.\n빅테크 8곳의 공동 성명, 우연일까요 설계일까요?\n더 보기 👉 www.valuenote.co.kr\n\n※ 원음: CNBC 2026.12.3, 블룸버그 테크 2026.12.1, CBS 60분, The Pretrained Pod 2026.12.2, RiskReversal 2026.12.3. 해석은 제작진의 의견이며 매수·매도 권유가 아닙니다.",
  "hook_promises": ["누가 무엇을 얻었나", "12월 15일에 무슨 일이 있나"],
- "hook_hide": ["3억", "보호예수", "물량", "제물", "공포 마케팅", "앤트로픽", "아마존", "구글", "오픈AI"],
+ "hook_hide": ["3억", "보호예수", "물량", "제물", "공포 마케팅"],
  "visual_review": {"photos_viewed": "2026-12-05 07:53: 새 사진 46장(L261205b 34·L261205c 12)과 기존 사진 전부를 모음 시트로 직접 확인. 글자가 보이는 bell_confetti는 윗부분을 잘라 씀, chip_red·hourglass_gold는 뺌",
    "line_map": "2026-12-05 07:53: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
    "ai_person_ok": ["ai_amodei_steeple_right.jpeg"],
