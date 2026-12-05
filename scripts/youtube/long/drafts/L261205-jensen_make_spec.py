@@ -220,7 +220,7 @@ sc.append(CH(FX("days", "timeline", {"kicker": "2026년 11월 · 젠슨 황이 �
         {"date": "11.12", "v": 1.6, "big": "사임", "up": False},
         {"date": "11.16", "v": 2.6, "big": "트럼프: 복귀 반대 안 해", "up": True},
         {"date": "11.17", "v": 1.0, "big": "의장: 재선임 없다", "up": False, "color": "red"},
-        {"date": "11.22", "v": 2.4, "big": "트럼프 “다시 뽑기 바란다”", "up": False},
+        {"date": "11.22", "v": 2.4, "big": "트럼프 “다시 뽑기 바란다”", "up": True},
         {"date": "11.23", "v": 3.8, "big": "만장일치 복귀", "up": True, "color": "red"}],
         "note": "자료: 엔비디아 공시 · 로이터 일지(GMA) · 포브스 · CNBC"},
     ["젠슨 황이 자리를 비운 11일을 날짜순으로 놓아 보겠습니다.",
@@ -279,8 +279,8 @@ sc.append(S([VX(WNK, 44, 6)],
     [], SRC, "[돈] 연회장으로", pool=["white"], br=["jt_warnock"]))
 sc.append(SOT("warnock2", "라파엘 워녹 · 젠슨 황", "상원의원(민주·조지아) · 엔비디아 대표", SRC, "[돈] 원음⑨ 미국의 연회장"))
 sc.append(FX("money", "timeline", {"kicker": "공개된 사실만 놓은 순서", "title": "기부, 허가, 그리고 복귀", "fs": 1.2, "ky": 190, "points": [
-        {"date": "2025.1", "v": 1, "big": "취임식 100만 달러", "up": True},
-        {"date": "2025 가을", "v": 2, "big": "연회장 2,500만 달러", "up": False, "color": "red"},
+        {"date": "2025.1", "v": 1.8, "big": "취임식 100만 달러", "up": True},
+        {"date": "2025 가을", "v": 1.0, "big": "연회장 2,500만 달러", "up": False, "color": "red"},
         {"date": "그 뒤", "v": 2.8, "big": "H200 중국 판매 허가", "up": True},
         {"date": "2026.11.12", "v": 1.4, "big": "사임", "up": False},
         {"date": "11.23", "v": 3.4, "big": "복귀", "up": True, "color": "red"}],
