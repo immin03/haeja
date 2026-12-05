@@ -80,7 +80,9 @@ def _t0(b, lines):
                 plain = str(lt).replace(",", "")
                 k = plain.find(tok)
                 if k >= 0 and (len(tok) > 1 or not plain[k + 1:k + 2].isdigit()):
-                    return max(lines[0][0], la + lv * k / max(len(plain), 1) - .2)
+                    ts = max(lines[0][0], la + lv * k / max(len(plain), 1) - .2)
+                    if _scene_end(lines) - ts < 2.5: ts = max(lines[0][0], la)   # 2026-12-06 젠슨 편 검수: 숫자를 장면 끝에서 말하면 1초만 보이고 잘림 → 그 줄 시작에 띄운다
+                    return ts
     return base
 
 
