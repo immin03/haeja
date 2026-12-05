@@ -164,15 +164,14 @@ for _m in re.finditer(r'VX\((\w+), (\d+), 6\)', open(os.path.abspath(__file__), 
 DEFAULT_BR[0] = ["jt_oath", "jt_truth", "jt_scott_open"]
 sc.append(SOT("hook", "엘리자베스 워런 · 젠슨 황", "상원 은행위 민주당 간사 · 엔비디아 대표 · 2026.12.3", SRC, "[훅] 원음① 당신입니까, 도널드 트럼프입니까"))
 sc.append(S([VX(OATH, 2, 6), VX(OATH, 30, 6), "ai_p1117_trump_steeple.jpeg"],
-    ["방금 들으신 건, 12월 3일 미국 상원 청문회의 마지막 질문입니다. 엘리자베스 워런 의원이 엔비디아 대표 젠슨 황에게 물었습니다.",
-     "젠슨 황은 11월 12일 대표에서 물러났다가 11일 만에 돌아왔습니다. 칩이 중국으로 새어 나간 수사는 아직 진행 중인데, 트럼프 대통령은 이미 문제없다고 결론을 냈습니다.",
-     "그 11일 동안 무슨 일이 있었을까요? 3시간 청문회에서 젠슨 황 본인 입으로 나왔습니다."],
+    ["방금 들으신 건 12월 3일 미국 상원 청문회의 마지막 질문입니다. 젠슨 황의 답은 여기서 끝나지 않았는데, 그 뒷부분은 마지막에 들려드리겠습니다.",
+     "젠슨 황은 11월 12일 물러났다가 11일 만에 돌아왔습니다. 칩이 중국으로 새어 나간 수사는 아직 진행 중인데, 트럼프 대통령은 이미 문제없다고 결론을 냈죠. 그 11일 동안 무슨 일이 있었을까요?"],
     [P("11일 만의 복귀", s="11월 12일 사임 · 11월 23일 복귀", line=1, at=0.15, sync=False, clock=True)], SRC + " · 트럼프 대통령 2026-11-23 게시글(청문회에서 낭독)", "[훅] 이상한 점", pool=["gov"], v={"cut_by_line": True}))
 sc.append(S(["il_L261118a_hook_phone_night.png", "il_L261121j_chandelier.png", "il_L261205b_phone_delete.png", "ai_p1117_huang_papers_worry.jpeg"],
     ["첫째, 트럼프 대통령이 두 번, 밴스 부통령이 한 번 전화했고, 부통령은 엔비디아 이사회에 정부가 보증해 주겠다고 제안했습니다.",
      "둘째, 엔비디아가 백악관 연회장에 낸 2,500만 달러, 우리 돈 335억 원. 그 뒤 H200 칩의 중국 판매가 허가됐습니다.",
      "셋째, 하원 비공개 증언을 들은 의원에 따르면, 젠슨 황은 대통령과 주고받은 메시지까지 정기적으로 지워 왔습니다.",
-     "이사회는 왜 그 보증을 받아들였는지, 그리고 이 모든 게 엔비디아 주주에게 어떤 위험인지, 원음으로 하나씩 확인하겠습니다."],
+     "이사회는 왜 그 보증을 받아들였는지, 이게 엔비디아 주주에게 왜 위험한지, 본인의 답으로 확인하겠습니다. 다음 청문회는 12월 17일입니다."],
     [P("통화 3번", s="트럼프 대통령 2번 · 밴스 부통령 1번", line=0, at=0.1, sync=False),
      P("2,500만 달러", s="약 335억 원 · 백악관 연회장 기부", line=1, at=0.1),
      P("지워진 메시지", s="대통령과 주고받은 대화 포함 · 하원 비공개 증언", line=2, at=0.3, sync=False)],
@@ -295,7 +294,7 @@ sc.append(FX("money", "timeline", {"kicker": "공개된 사실만 놓은 순서"
     SRC + " · NPR 2026-12-01 · 환율 1,340원", "[돈] 순서",
     at=[("2025년 1월", 0), ("그해 가을", 1), ("그 뒤", 2), ("올해 11월", 3), ("사임과", 4)]))
 sc.append(S(["il_L261202b_door_corridor.png"],
-    ["이 판매 허가를 두고 새로운 이야기가 하나 더 나왔습니다. 12월 1일 하원 비공개 증언에 들어갔던 그레고리 믹스 의원의 설명입니다."],
+    ["그런데 이 판매 허가에는 알려지지 않았던 뒷이야기가 있었습니다. 12월 1일 하원 비공개 증언에 들어갔던 그레고리 믹스 의원의 설명입니다."],
     [], "뉴리퍼블릭 2026-12-03 · NPR 2026-12-01(그레고리 믹스 하원 외교위 민주당 간사 브리핑)", "[돈] 50%에서 25%", pool=["china"]))
 sc.append(HOLD(FX("cut", "vs2", {"kicker": "H200 중국 판매액 가운데 정부에 내는 비율", "title": "50%에서 25%로", "y0": 340, "items": [
         {"k": "처음 요구", "big": "50%", "sub": "트럼프 대통령의 요구"},
@@ -439,7 +438,7 @@ J_ = lambda k: f"il_L261205j_{k}.png"
 K_ = lambda k: f"il_L261205k_{k}.png"
 b = lambda n, t: ("jt_" + n, t)
 CUTS = {
- "[훅] 이상한 점": [[b("truth", 8), b("frontpage", 60)], [J_("investigation_boxes"), "L261118a_chip_crate.png", "L261121j_white_mansion_night.png"], [J_("return_lobby"), b("oath", 12), b("yesno", 40)]],
+ "[훅] 이상한 점": [[b("truth", 8), b("frontpage", 60), b("oath", 12)], [J_("return_lobby"), J_("investigation_boxes"), "L261118a_chip_crate.png", "L261121j_white_mansion_night.png"]],
  "[훅] 질문": [["L261123s_phone_red_night.png", b("calls", 40)], ["L261121j_chandelier.png", "L261205b_chip_red.png"], ["L261205b_phone_delete.png", b("smuggle", 10)], ["ai_p1117_huang_papers_worry.jpeg", "L261117n_board_minutes.png"]],
  "[배경] 사임": [[J_("hearing_wide")], [J_("resign_lobby"), "L261113g_beijing_dusk.jpeg"]],
  "[배경] 첫 공개 증언": [[b("oath", 7), b("smuggle", 2)], [b("scott_open", 40)]],
@@ -536,7 +535,7 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0",
 TITLE = "“당신입니까, 도널드 트럼프입니까” | 젠슨 황은 왜 대통령과의 문자를 지웠나 | 11일 만의 복귀와 이사회가 받은 보증"
 spec.update({
  "id": ID, "company": "NVDA", "no_data": True, "series": "", "plan": "P261205-jensen",
- "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 25,
+ "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 26,
  "opening": "워런 원음(누가 진실을 말하나) → 조사는 진행 중인데 대통령은 이미 결론 → 무엇을 근거로 보증했나 → 보증·2,500만 달러·지워진 문자",
  "hook_type": "원음 콜드 오픈 + 이상한 점 + 질문",
  "endscreen_target": "L261204-ant-btc", "endscreen_also": "L261205-warsh",
