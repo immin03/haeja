@@ -228,7 +228,8 @@ function board(C,t){
   T.forEach((q,i)=>{ const a=ease(cl((t-0.7-i*st)/0.4)); if(a<=0) return; const r=Math.floor(i/cols), c=i%cols, x=X0+c*(tw+gap), y=Y0+r*(th+gap)+(1-a)*30;
     const col=q.up?'#3df5a0':RED; g.save(); g.globalAlpha=a; g.fillStyle=q.up?'rgba(61,245,160,0.16)':'rgba(255,77,109,0.16)'; g.strokeStyle=col; g.lineWidth=q.up?5:2.5; if(q.up){g.shadowColor=col; g.shadowBlur=26;} g.beginPath(); g.roundRect(x,y,tw,th,16); g.fill(); g.stroke(); g.restore();
     const fit=(s,base,pad)=>{ g.save(); g.font='800 '+Math.round(base*(window.FS||1))+'px SUIT'; const w=g.measureText(s).width; g.restore(); return w>tw-pad?base*(tw-pad)/w:base; };
-    if(!q.v){ txt(q.name,x+tw/2,y+th/2,fit(q.name,40,56),IVORY,800,'center',a); return; } /* 2026-12-05: 값 없이 이름만 있는 칸은 가운데 정렬(위로 붙던 여백) */
+    if(!q.v){ if(q.blur||C.blur){ g.save(); g.filter='blur('+(q.blur>1?q.blur:13)+'px)'; txt(q.name,x+tw/2,y+th/2,fit(q.name,40,56),IVORY,800,'center',a*0.85); g.restore(); return; } /* 2026-12-05 대표: 훅에선 이름을 살짝 흐리게 가리고 뒤에서 하나씩 공개 */
+      txt(q.name,x+tw/2,y+th/2,fit(q.name,40,56),IVORY,800,'center',a); return; } /* 2026-12-05: 값 없이 이름만 있는 칸은 가운데 정렬(위로 붙던 여백) */
     const FS_=window.FS||1; txt(q.name,x+30,y+26+17*FS_,34,IVORY,800,'left',a); if(q.sub) txtS(q.sub,x+30,y+26+34*FS_+22,22,GRAY,600,'left',a); txt(q.v,x+tw-30,y+th-26-29*FS_,fit(q.v,58,60),col,800,'right',a); }); /* 2026-12-05: 글자 배율이 클 때 숫자가 아래 테두리에 닿던 문제 */
   if(C.note) txt(C.note,120,1046,22,GRAY,600,'left',1);
 }
