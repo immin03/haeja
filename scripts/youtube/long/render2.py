@@ -1283,6 +1283,20 @@ def chapter_source(text, sub, num, n_frames):
 IDENT_LOGO = 95; DOCK_T = .9; DOCK_S = .39; _DOCK = {}
 
 
+_TOP_G = [None]
+def top_shade(im):
+    """윗부분(목차·로고 줄)이 밝거나 복잡하면 위→아래로 옅은 검은 그라데이션을 깐다"""
+    a = np.asarray(im.convert("L").crop((0, 0, im.width, 120)), dtype=np.float32)
+    if np.percentile(a, 80) < 125 and a.std() < 48: return
+    if _TOP_G[0] is None:
+        g = Image.new("L", (1, 190)); g.putdata([int(170 * (1 - y / 190) ** 1.5) for y in range(190)])
+        _TOP_G[0] = Image.merge("RGBA", [Image.new("L", (im.width, 190), 0)] * 3 + [g.resize((im.width, 190))])
+    base = im if im.mode == "RGBA" else None
+    if base is not None: im.alpha_composite(_TOP_G[0], (0, 0))
+    else: im.paste(_TOP_G[0], (0, 0), _TOP_G[0])
+
+
+
 def dock_logo(im, p, a=1.0):
     """2026-11-04 18:45 대표님: 인트로 로고가 자연스럽게 오른쪽 위로 옮겨 가 고정된다.
     p: 0 = 인트로 가운데 자리, 1 = 오른쪽 위 고정 자리. 고정 뒤에는 뒤 배경 밝기에 따라 흰 글씨/남색 글씨를 고른다"""
@@ -2108,6 +2122,7 @@ def notebook_video(spec, V, timeline, total, enc, tmp, wav, out, only_sc, cold, 
                 im.paste(lay, (0, 0), lay)
             if D2[0]:
                 if IDK is not None and k > IDK and typ != "end":
+                    top_shade(im)   # 2026-12-05 대표 "더 고칠 것": 밝은 사진(엔비디아 간판 등) 위 왼쪽 위 목차·로고가 안 보였다 → 윗부분이 밝거나 복잡하면 위에서 아래로 옅게 어둡게
                     import vn2; vn2.logo(im, clamp(u / .6) if k == IDK + 1 else 1.0)
             elif IDK is not None and typ != "end":   # 인트로 로고 → 오른쪽 위 고정 (2026-11-04)
                 if k == IDK and u >= x["dur"] - DOCK_T: dock_logo(im, clamp((u - (x["dur"] - DOCK_T)) / (DOCK_T - .05)))
