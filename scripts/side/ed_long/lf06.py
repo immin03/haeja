@@ -583,7 +583,24 @@ G = [
   "편히, 주무십시오."]),
 ]
 
-REDO = {}
+# 12/5 격자 점검: z-image 가 '오일 램프'에 유리 갓 램프·랜턴을 넣음(04 09 12 18 23 30 36 48 50), 19 곶에 등대, 44 창에 유리 같은 판,
+# 황제 32 선반 유리병, 51 유리 랜턴 → 다시 만든다(lf6n_)
+LAMP = "small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass"
+REDO = {
+ 4: f"the interior of a quiet ancient Roman villa bedroom at night, a simple wooden bed with thick wool blankets, a {LAMP} resting in a stone wall niche" + NOP,
+ 9: f"a {LAMP} burning on a rough wooden table beside a rolled papyrus scroll, a stone wall behind, a warm golden glow" + NOP,
+ 12: "an empty ancient Roman military camp at night, rows of cream canvas and leather tents lit by several small campfires on the ground, glowing embers, a bright moon above, no lanterns, no lamps on poles" + NOP,
+ 18: f"a moonlit ancient Roman stone terrace with laurel bushes in terracotta pots and a {LAMP} on a low stone wall, a quiet night" + NOP,
+ 19: "a natural rocky headland by a calm sea at twilight, gentle waves breaking softly on bare rocks, a warm golden and rose sky, no lighthouse, no tower, no lights on the rocks" + NOP,
+ 23: f"a winding gravel path through an ancient Roman garden at night with a wild thorny briar bush beside it, several {LAMP}s set on the low stone edge, no lanterns" + NOP,
+ 30: f"the round open oculus of an ancient Roman domed temple at night with moonlight falling through onto the stone floor, several {LAMP}s placed on the floor along the walls, no lanterns" + NOP,
+ 36: f"a single {LAMP} glowing on the sill of a stone window niche at night, the moon visible beyond the open niche, warm stone textures" + NOP,
+ 44: f"an ancient Roman villa bedroom at night with two wooden shutters swung wide open to a starry sky, an open empty window hole with no pane, thick wool blankets on the bed, a {LAMP} burning low" + NOP,
+ 48: f"a quiet ancient Roman street at night with plain stone houses, warm firelight glowing from open wooden doorways, a {LAMP} on a doorstep, moonlight on the paving stones, no lanterns, no wall lamps, no windows with panes" + NOP,
+ 50: f"the inside of an ancient Roman leather military tent at night, a {LAMP} burning beside a closed rolled scroll on a wooden camp table, a warm glow" + NOP,
+ 32: f"{EMP} reading an unrolled papyrus scroll by a {LAMP} at a wooden table in a quiet study with plain rough stone walls at night, a tender nostalgic smile, no shelves, no bottles, no jars",
+ 51: f"{EMP} lying asleep on a simple camp bed under a thick wool blanket inside a leather military tent at night, a {LAMP} on a wooden stool beside him, eyes closed, a deeply peaceful face, no lantern",
+}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
