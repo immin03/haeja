@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-05 대표 09:36 "AI 카르텔이 무너뜨린 비트코인" — 실제 인물 사진 대신 얼굴 없는 실루엣 8명 + 무너지는 코인
-    dict(kind="cartel", file="thumb_a.jpg", photo="il_L261205t_cartel_line.png", top="빅테크 8곳 공동 성명 다음 날", l1=[("AI 카르텔이", "w")], l2=[("무너뜨린 비트코인", "pink")]),
-    dict(kind="cartel", file="thumb_b.jpg", photo="il_L261205t_cartel_absorb.png", top="12월 3일, 비트코인 -14%", l1=[("빅테크 8곳의", "w")], l2=[("성명 한 장", "pink")]),
-    dict(kind="cartel", file="thumb_c.jpg", photo="il_L261205t_coin_shatter.png", top="5만 달러 붕괴, 같은 날 앤트로픽 최고가", l1=[("비트코인 붕괴", "w")], l2=[("돈은 AI로", "pink")]),
+SETS = [   # 2026-12-05 12:47 대표 "최근 썸네일 세트 규칙 지키면서 최대한 자극적으로" — 워시 편 최신 틀(full: 밝은 사진 + 아래 핑크 세로선 머리글 + 큰 두 줄 120 고정), 세 안 사진 모두 다름, 실제 인물 사진 없음
+    dict(kind="full", file="thumb_a.jpg", photo="il_L261205t_cartel_line.png", cy=.42, bright=1.18, blur_top=7, top="빅테크 8곳의 성명 한 장", l1=[("AI 카르텔이", "w")], l2=[("비트코인을 죽였다", "pink")]),
+    dict(kind="full", file="thumb_b.jpg", photo="il_L261205t_coin_shatter.png", cy=.40, bright=1.22, top="빅테크 8곳 AI 카르텔 성명 이후", l1=[("비트코인 ", "w"), ("400조 원", "pink")], l2=[("3일 만에 증발", "w")]),
+    dict(kind="full", file="thumb_c.jpg", photo="il_L261205t_cartel_absorb.png", cy=.40, bright=1.2, top="같은 날, 앤트로픽은 사상 최고가", l1=[("비트코인 죽이고", "w")], l2=[("앤트로픽이 웃었다", "pink")]),
 ]
 
 
@@ -100,8 +100,11 @@ def grade_full(t):
     im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
     y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
     im = im.crop((x0, y0, x0 + TW, y0 + TH))
+    if t.get("blur_top"):   # 2026-12-05: 생성 사진 동전에 찍힌 가짜 글자를 읽히지 않게 위쪽만 흐리게
+        bl = im.filter(ImageFilter.GaussianBlur(t["blur_top"])); m = Image.new("L", (TW, TH), 0); ImageDraw.Draw(m).rectangle([0, 0, TW, int(TH * .45)], fill=255)
+        im = Image.composite(bl, im, m.filter(ImageFilter.GaussianBlur(40)))
     # 2026-11-30 19:22 대표 "사진은 밝은 톤 유지해서": 색·밝기를 그대로 두고(흑백으로 죽이지 않는다) 글씨 자리만 아래에서 살짝 어둡게
-    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(1.0).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(t.get("bright", 1.0)).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
     g.alpha_composite(L)

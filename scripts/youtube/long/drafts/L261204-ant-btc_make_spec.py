@@ -472,7 +472,7 @@ for _i, _s in enumerate(sc):
 
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261126-son.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
-TITLE = "AI 카르텔이 무너뜨린 비트코인 | 빅테크 8곳 공동 성명 다음 날 5만 달러 붕괴, 돈은 어디로 갔나"
+TITLE = "AI 카르텔이 비트코인을 죽였다 | 빅테크 8곳 성명 3일 만에 400조 원 증발, 같은 날 앤트로픽은 사상 최고가"
 _own = json.load(open(HJ + '/scripts/youtube/long/specs/L261203-soxl-dca.json'))["music"]
 # 2026-12-05 07:02 대표: 본편 음악은 그대로(M4·M5), 인트로 전 훅 음악만 우리가 만든 다른 곡으로 → 자체 곡 intro_conspiracy
 spec["music"] = dict(spec["music"], intro=_own["intro"], intro_offset=_own.get("intro_offset", 0.0), hits=_own.get("hits", spec["music"].get("hits")), intro_by_owner="2026-12-05 07:02 대표 '후킹 음악은 우리가 만들었던 다른 걸로'", note="훅 음악 자체 곡(intro_conspiracy) · 본편 M4·M5 유지 · r181")
@@ -504,7 +504,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-12-04 — 썸네일은 drafts/L261204-ant-btc_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "ai_p1117_amodei_steeple.jpeg", "focus_x": 0.6, "l1": "AI 카르텔이", "l2": "무너뜨린 비트코인", "pos": "left"},
+ "thumb": {"photo": "ai_p1117_amodei_steeple.jpeg", "focus_x": 0.6, "l1": "AI 카르텔이", "l2": "비트코인을 죽였다", "pos": "left"},
  "scenes": sc,
 })
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
