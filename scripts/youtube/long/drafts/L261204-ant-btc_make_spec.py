@@ -218,7 +218,7 @@ sc.append(S([NP("rate_building")],   # 인용 카드가 다음 말까지 남지 
     ["그런데 같은 정부에서 엇갈린 메시지도 함께 나왔습니다. 미국 투자사 반에크의 분석가가 CNBC에서 이렇게 정리했습니다."],
     [], "CNBC 2026-12-03", "[달력] 엇갈린 발표 예고"))
 sc.append(SOT("prince1", "매튜 시겔", "반에크 디지털자산 리서치 총괄 · CNBC 2026.12.3", "CNBC 2026-12-03", "[달력] 원음③ 엇갈린 메시지"))
-sc.append(S([V(PRN, 32, 6), NP("phone_delete")],
+sc.append(S([NP("phone_delete"), "il_L261205k_secret_briefing.png"],
     ["그리고 그날 밤, 인터넷 보안 회사 클라우드플레어의 CEO 매튜 프린스가 글을 하나 올립니다.",
      "공개할 수 없는 내용을 보고받았다는 글이었습니다. 그다음 일을, 같은 분석가가 이렇게 전합니다."],
     [], "CNBC 2026-12-03", "[달력] 프린스", v={"cut_by_line": True}))
@@ -412,7 +412,7 @@ CUTS = {
  "머스크": [["commons_musk_3_wide.jpg", "L261123s_phone_red_night.png"], [N_("paper_stack"), "L261108p_analyst_desk.jpeg"], ["L261123s_magnifier_chart.png"]],
  "12/2 NSA": [[N_("agency_dusk"), "L261121j_white_mansion_night.png"], [N_("alarm_corridor"), "L261119u_dc_night_aerial.png"]],
  "엇갈린 발표 예고": [["L261113a3_s48_capitol.png", C_("podium_empty")]],
- "[달력] 프린스": [["L261117n_developer_night.png", "L261118a_office_tower_lights.png"], [N_("phone_delete"), "ab_sigel_prince__32_6.mp4"]],
+ "[달력] 프린스": [["L261117n_developer_night.png", "L261118a_office_tower_lights.png"], [N_("phone_delete"), "il_L261205k_secret_briefing.png"]],   # 2026-12-05 검수: CNBC 원본을 바탕 컷으로 쓰면 방송 하단 띠와 자막이 겹침 → 뺌
  "꼬리표": [[N_("frosted_figure")], [C_("tv_studio_empty"), N_("rate_building")]],
  "공포 마케팅이란": [[N_("musk_like_stage"), N_("shield_light")], ["L261119u_capitol_crowd.png"], ["ai_amodei_steeple_right.jpeg"]],
  "6주": [["L261117n_night_desk_lamp.png", "datacenter_23282__4_6.mp4", "L261121j_padlock_shatter.png"]],
@@ -464,7 +464,7 @@ _own = json.load(open(HJ + '/scripts/youtube/long/specs/L261203-soxl-dca.json'))
 spec["music"] = dict(spec["music"], intro=_own["intro"], intro_offset=_own.get("intro_offset", 0.0), hits=_own.get("hits", spec["music"].get("hits")), intro_by_owner="2026-12-05 07:02 대표 '후킹 음악은 우리가 만들었던 다른 걸로'", note="훅 음악 자체 곡(intro_conspiracy) · 본편 M4·M5 유지 · r181")
 spec.update({
  "id": ID, "company": "ANT", "no_data": True, "series": "", "plan": "P261204-ant-btc",
- "scheduled_at": "2026-12-05T11:30:00+09:00", "manual": True, "qa_rev": 23,
+ "scheduled_at": "2026-12-05T11:30:00+09:00", "manual": True, "qa_rev": 24,
  "opening": "세일러 원음(크립토를 팔고 AI·보안을 산다) → 연속 급락·5만 달러 붕괴 → 해킹은 없었다, 무너뜨린 건 문서 한 장 → 공동 성명 8곳(AI 카르텔) → 같은 날 앤트로픽 최고가 → 10일 뒤 날짜(무슨 날인지는 가림)",
  "hook_type": "원음 한마디 + 범인 지목(공동 성명 8곳) + 가려진 답",
  "endscreen_target": "L261118-anthropic-ipo", "endscreen_also": "L261205-jensen",
@@ -480,7 +480,7 @@ spec.update({
    "line_map": "2026-12-05 07:53: 모든 장면의 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
    "ai_person_ok": ["ai_amodei_steeple_right.jpeg"],
    "ai_person_removed": ["ai_amodei_arms_right.jpeg(웃는 표정)", "ai_p1117_amodei_arms_smile.jpeg(웃는 표정)", "ai_amodei_steeple2_169.png(렌더 뒤 검수: 옅은 웃음)"],
-   "render_qa": "2026-12-05 1차 렌더 연속 검수(첫 90초 2초 간격, 이후 4초 간격): 세일러 원음의 Coming Up 띠, 숫자 강조 시점·날짜 세어 올라감, 달력 마지막 칸 미리 공개, 인용 카드 잔상 수정"},
+   "render_qa": "2026-12-05 2차 렌더 연속 검수(전체): 세일러 원음 끝 로고 화면, CNBC 바탕 컷 자막 겹침, 원음 자막 쪽마다 따옴표·이름표, 밝은 사진 위 자막 바탕, 해석 문구와 자막 간격 수정 / 1차 렌더 연속 검수(첫 90초 2초 간격, 이후 4초 간격): 세일러 원음의 Coming Up 띠, 숫자 강조 시점·날짜 세어 올라감, 달력 마지막 칸 미리 공개, 인용 카드 잔상 수정"},
  "viewer_question": "빅테크 8곳의 성명 한 장에 비트코인이 무너진 뒤, 누가 무엇을 얻었나",
  "tags": ["앤트로픽", "비트코인", "비트코인 폭락", "다리오 아모데이", "양자내성암호", "NSA", "보호예수", "앤트로픽 주가", "사이버 보안주", "마이클 세일러", "AI 암호 해독"],
  "search_keywords": ["앤트로픽 주가", "비트코인 폭락 이유", "AI 암호 해독", "앤트로픽 보호예수", "양자내성암호"],

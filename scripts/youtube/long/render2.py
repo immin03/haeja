@@ -1578,6 +1578,17 @@ def _balanced(d, p, f, maxw):
 
 def sub_pages(d, text, f, maxw=1480):
     """자막을 한 줄짜리 묶음으로: 쉼표·마침표에서 먼저 끊고, 그래도 길면 단어 단위로 (2026-10-22 운영자: 한 줄씩)"""
+    # 2026-12-05 대표: 원음 자막은 쪽이 넘어가도 쪽마다 따옴표를 맞추고, 두 사람 대화면 이름표를 쪽마다 붙인다
+    #   (예전엔 “앞쪽 / 뒷쪽” 처럼 한쪽에만 따옴표가 붙고, '쿠퍼:' 만 따로 한 쪽으로 깜빡였다)
+    m = re.match(r"^((?:[^\s“”:]{1,12}\s?)?[^\s“”:]{1,12}:\s*)?“(.*)”$", text.strip())
+    if m and "“" not in m.group(2):
+        pre = m.group(1) or ""
+        inner = _sub_pages_plain(d, m.group(2), f, maxw - d.textlength(pre + "“”", font=f))
+        return [pre + "“" + pg + "”" for pg in inner]
+    return _sub_pages_plain(d, text, f, maxw)
+
+
+def _sub_pages_plain(d, text, f, maxw=1480):
     parts = [p.strip() for p in re.split(r"(?<=[.?!])\s+", text) if p.strip()]   # 2026-11-17: 쉼표는 _balanced 가 끊기 좋은 자리로 고른다 (쉼표마다 끊으면 "7곳입니다." 같은 꼬리가 남음)
     # 2026-10-25 운영자: "~입니다. 답은," 처럼 다음 문장 머리가 앞 줄 끝에 붙으면 안 된다 → 문장 끝(. ? !)을 넘어서는 절대 합치지 않는다
     end = lambda l: bool(re.search(r"[.?!][\"'”’)]*$", l))

@@ -125,6 +125,9 @@ def intro_sfx_times(dur):
 
 
 # ── 자막 (그림자만) ─────────────────────────────────────
+_SOFT_SUB = set()
+
+
 def subtitle_line(im, text, a, x0=None, y=None, size=52, bg=False, box=False):   # 2026-11-17 대표님: 55px는 살짝 커 보여 52px
     if not text or a <= 0: return
     f = SUIT("Bold", size); d0 = ImageDraw.Draw(Image.new("L", (1, 1))); tw = d0.textlength(text, font=f)
@@ -135,7 +138,16 @@ def subtitle_line(im, text, a, x0=None, y=None, size=52, bg=False, box=False):  
         lay = Image.new("RGBA", (int(tw) + 4, size + 20), (0, 0, 0, 0)); ImageDraw.Draw(lay).text((0, -4), text, font=f, fill=(255, 255, 255, 255))
         _paste(im, lay, (x, y + 4), a); return
     pad = 30; lay = Image.new("RGBA", (int(tw) + pad * 2, size + pad * 2), (0, 0, 0, 0))
-    if bg:   # 2026-11-19 대표(v4.1): 원음(뉴스 화면) 장면은 반투명 검정 바탕을 깔아 뉴스 띠·화면 글씨와 구분
+    if not bg:   # 2026-12-05 검수(비트코인 편 4:14·5:58·10:22): 밝거나 복잡한 사진 위에선 그림자만으론 안 읽힘 → 뒤가 밝으면 반투명 바탕
+        x_ = (W - tw) / 2 if x0 is None else x0; y_ = H - 150 if y is None else y
+        try:
+            reg = im.crop((int(max(0, x_ - 10)), int(max(0, y_ - 6)), int(min(W, x_ + tw + 10)), int(min(H, y_ + size + 10)))).convert("L")
+            arr = np.asarray(reg, np.float32); bright = float(np.percentile(arr, 80)); busy = float(arr.std())
+            if text in _SOFT_SUB or bright > 120 or busy > 45: bg = "soft"; _SOFT_SUB.add(text)   # 한 번 바탕을 깔면 그 줄 끝까지 유지(깜빡임 방지)
+        except Exception: pass
+    if bg == "soft":
+        ImageDraw.Draw(lay).rounded_rectangle([pad - 22, 6, pad + int(tw) + 22, size + pad * 2 - 6], 14, fill=(0, 0, 0, 140))
+    elif bg:   # 2026-11-19 대표(v4.1): 원음(뉴스 화면) 장면은 반투명 검정 바탕을 깔아 뉴스 띠·화면 글씨와 구분
         ImageDraw.Draw(lay).rounded_rectangle([pad - 22, 6, pad + int(tw) + 22, size + pad * 2 - 6], 14, fill=(0, 0, 0, 165))
     ImageDraw.Draw(lay).text((pad, pad - 4), text, font=f, fill=(255, 255, 255, 255))
     sh = lay.getchannel("A").filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(7)).point(lambda v: int(v * .78))
@@ -226,11 +238,12 @@ def phrase(im, text, sub, p, fade):
     if label:
         fl = NS("Medium", 32); lw = int(d0.textlength(label, font=fl)) + 40
         ll = Image.new("RGBA", (lw + 20, 60), (0, 0, 0, 0)); ImageDraw.Draw(ll).text((10, 8), label, font=fl, fill=(240, 240, 240, 255))
-        _paste(im, _shadowed(ll, 6, .6), (130 - 10, H - 300 - th + 10), a * eout(p / .5))
-    _paste(im, _shadowed(lay, 10, .75, (4, 6)), (130 - 30 + 20 * (1 - r), H - 260 - th + 30), a * r)
+        _paste(im, _shadowed(ll, 6, .6), (130 - 10, H - 360 - th + 10), a * eout(p / .5))
+    # 2026-12-05 검수(비트코인 편 12:30): 문구가 아래 자막에 붙어 보여서 60px 올림
+    _paste(im, _shadowed(lay, 10, .75, (4, 6)), (130 - 30 + 20 * (1 - r), H - 320 - th + 30), a * r)
     if src:
         sl = Image.new("RGBA", (W - 300, 50), (0, 0, 0, 0)); ImageDraw.Draw(sl).text((10, 8), src, font=NS("Regular", 24), fill=(195, 195, 195, 255))
-        _paste(im, _shadowed(sl, 5, .6), (130 - 10, H - 232), a * eout((p - .4) / .5))
+        _paste(im, _shadowed(sl, 5, .6), (130 - 10, H - 292), a * eout((p - .4) / .5))
     return im
 
 
