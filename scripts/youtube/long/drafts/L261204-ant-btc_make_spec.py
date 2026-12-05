@@ -478,7 +478,7 @@ _own = json.load(open(HJ + '/scripts/youtube/long/specs/L261203-soxl-dca.json'))
 spec["music"] = dict(spec["music"], intro=_own["intro"], intro_offset=_own.get("intro_offset", 0.0), hits=_own.get("hits", spec["music"].get("hits")), intro_by_owner="2026-12-05 07:02 대표 '후킹 음악은 우리가 만들었던 다른 걸로'", note="훅 음악 자체 곡(intro_conspiracy) · 본편 M4·M5 유지 · r181")
 spec.update({
  "id": ID, "company": "ANT", "no_data": True, "series": "", "plan": "P261204-ant-btc",
- "scheduled_at": "2026-12-05T11:30:00+09:00", "manual": True, "qa_rev": 25,
+ "scheduled_at": "2026-12-05T16:30:00+09:00", "manual": True, "qa_rev": 26,
  "opening": "세일러 원음(크립토를 팔고 AI·보안을 산다) → 연속 급락·5만 달러 붕괴 → 해킹은 없었다, 무너뜨린 건 문서 한 장 → 공동 성명 8곳(AI 카르텔) → 같은 날 앤트로픽 최고가 → 10일 뒤 날짜(무슨 날인지는 가림)",
  "hook_type": "원음 한마디 + 범인 지목(공동 성명 8곳) + 가려진 답",
  "endscreen_target": "L261118-anthropic-ipo", "endscreen_also": "L261205-jensen",
