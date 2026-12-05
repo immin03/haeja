@@ -42,12 +42,12 @@ def put(im, lines, out, x=60, bot=62):
     im.save(O + out, quality=94); return out
 
 
-T1, T2, T3 = os.environ.get('T1', 'lf6e_45'), os.environ.get('T2', 'lf6e_01'), os.environ.get('T3', 'lf6e_28')
+T1, T2, T3 = os.environ.get('T1', 'lf6n_51'), os.environ.get('T2', 'lf6e_01'), os.environ.get('T3', 'lf6e_28')
 def ext(n): return n + ('.jpeg' if os.path.exists(G + n + '.jpeg') else '.png')
 o = []
 o.append(put(bg(ext(T1), push=int(os.environ.get('P1', 460)), scale=1.08), [('잠들기 전', SU(104), IVO), ('듣는 명상록', SU(116), GOLD), ('1시간', SU(150), IVO)], 'lf06_t1.jpg'))
 o.append(put(bg(ext(T2), push=int(os.environ.get('P2', 440)), scale=1.1), [('오늘 하루도', SU(110), IVO), ('애쓰셨습니다', SU(130), GOLD), ('잠들기 전 듣는 1시간', SU(54, 'Bold'), SUB)], 'lf06_t2.jpg'))
-o.append(put(bg(ext(T3), push=int(os.environ.get('P3', 400)), scale=1.15, cy=.15), [('이제', SU(104), IVO), ('내려놓으세요', SU(124), GOLD), ('로마 황제가 읽어 주는 밤의 글', SU(54, 'Bold'), SUB)], 'lf06_t3.jpg'))
+o.append(put(bg(ext(T3), push=int(os.environ.get('P3', 280)), scale=1.15, cy=.15), [('이제', SU(104), IVO), ('내려놓으세요', SU(124), GOLD), ('로마 황제가 읽어 주는 밤의 글', SU(54, 'Bold'), SUB)], 'lf06_t3.jpg'))
 s = Image.new('RGB', (3 * 644 + 4, 364 + 150), (22, 22, 22))
 for i, n in enumerate(o):
     t = Image.open(O + n); s.paste(t.resize((640, 360), Image.LANCZOS), (4 + i * 644, 4)); s.paste(t.resize((246, 138), Image.LANCZOS), (4 + i * 644, 372))
