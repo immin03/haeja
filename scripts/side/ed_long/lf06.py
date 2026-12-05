@@ -15,7 +15,7 @@ TAG = "lf06"
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
 TEMPO = 0.82
 GAP = 2.0
-RETAKE = {}
+RETAKE = {"s014": 2}   # 12/5 녹음 직후 조각 검사: 말이 느림 4.15자/초 → take 2·0.86
 TITLE = "잠들기 전 듣는 명상록 1시간 | 명상록"
 
 NIGHT = ("Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight "
@@ -500,7 +500,7 @@ G = [
   "쉬는 시간은, 와야 할 때 옵니다.",
   "밤이 오는 것을 막을 수 없듯이,",
   "쉼이 오는 것도, 막지 마십시오.",
-  "들이쉬고, 내쉬고.",
+  "천천히 들이쉬고, 길게 내쉬고.",
   "몸이 이불 속으로, 조금 더 가라앉습니다."]),
  ("an ancient Roman villa bedroom with wooden shutters half open to a starry night, thick wool blankets on the bed, a terracotta clay oil lamp burning low" + NOP, "r", [
   "나는, 이렇게 적었습니다.",
@@ -564,7 +564,7 @@ G = [
   "숨이 나갑니다.",
   "그것을, 그저 바라보십시오.",
   "들어오고,",
-  "나가고."]),
+  "그리고 천천히, 나갑니다."]),
  ("the inside of an ancient Roman leather military tent at night, a terracotta clay oil lamp burning low beside a closed rolled scroll on a wooden camp table, a warm glow" + NOP, "r", [
   "이천 년 전 그 막사에서, 나도 이렇게 하루를 마쳤습니다.",
   "등불을 낮추고, 두루마리를 덮고,",
@@ -579,7 +579,7 @@ G = [
   "오늘도, 고마웠습니다."]),
  ("a starry night sky over a calm sea, a soft warm glow along the horizon, gentle moonlight on the water" + NOP, "n", [
   "들이쉬고,",
-  "내쉬고.",
+  "그리고 길게, 내쉬고.",
   "편히, 주무십시오."]),
 ]
 
