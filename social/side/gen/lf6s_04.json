@@ -1,0 +1,33 @@
+{
+ "id": "lf6s_04",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "the interior of a quiet ancient Roman villa bedroom at night, a simple wooden bed with thick wool blankets, a terracotta clay oil lamp glowing in a stone wall niche Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24382-6ba4-7d1e-808a-a3d1dd047237",
+  "status_url": "https://api.higgsfield.ai/requests/01a24382-6ba4-7d1e-808a-a3d1dd047237/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24382-6ba4-7d1e-808a-a3d1dd047237/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24382-6ba4-7d1e-808a-a3d1dd047237",
+  "status_url": "https://api.higgsfield.ai/requests/01a24382-6ba4-7d1e-808a-a3d1dd047237/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24382-6ba4-7d1e-808a-a3d1dd047237/cancel",
+  "expires_at": "2026-12-12T00:02:39.089537+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24382-6ba4-7d1e-808a-a3d1dd047237/a45b2434-67cd-458c-8bad-cda0468c1113.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf6s_04.png"
+}

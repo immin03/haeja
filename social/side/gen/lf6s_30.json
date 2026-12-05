@@ -1,0 +1,33 @@
+{
+ "id": "lf6s_30",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "the round open oculus of an ancient Roman domed temple at night with moonlight falling through onto the stone floor, soft warm clay lamps around the walls Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24383-6ae9-75f8-9ae0-7ac5c7ed4318",
+  "status_url": "https://api.higgsfield.ai/requests/01a24383-6ae9-75f8-9ae0-7ac5c7ed4318/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24383-6ae9-75f8-9ae0-7ac5c7ed4318/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24383-6ae9-75f8-9ae0-7ac5c7ed4318",
+  "status_url": "https://api.higgsfield.ai/requests/01a24383-6ae9-75f8-9ae0-7ac5c7ed4318/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24383-6ae9-75f8-9ae0-7ac5c7ed4318/cancel",
+  "expires_at": "2026-12-12T00:03:43.767521+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24383-6ae9-75f8-9ae0-7ac5c7ed4318/f22ce756-6d4c-4db2-bd17-e891d3647673.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf6s_30.png"
+}

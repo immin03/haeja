@@ -1,0 +1,36 @@
+{
+ "id": "lf6e_06",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on a stone bench in a moonlit Roman garden with cypress trees, eyes closed, breathing calmly, a clay oil lamp glowing beside him. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24380-3c6b-71c4-8aa4-b722b622db06",
+  "status_url": "https://api.higgsfield.ai/requests/01a24380-3c6b-71c4-8aa4-b722b622db06/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24380-3c6b-71c4-8aa4-b722b622db06/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24380-3c6b-71c4-8aa4-b722b622db06",
+  "status_url": "https://api.higgsfield.ai/requests/01a24380-3c6b-71c4-8aa4-b722b622db06/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24380-3c6b-71c4-8aa4-b722b622db06/cancel",
+  "expires_at": "2026-12-12T00:00:41.025579+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24380-3c6b-71c4-8aa4-b722b622db06/01a19ee0-c71a-4fd1-a467-575d76b8399a.jpeg"
+   }
+  ]
+ },
+ "seconds": 37,
+ "file": "social/side/gen/lf6e_06.jpeg"
+}
