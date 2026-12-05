@@ -1,0 +1,33 @@
+{
+ "id": "lf6m_12",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "a wide view from a low grassy hill at night of a distant ancient Roman army camp: many small cream canvas tents far away lit warmly by scattered campfires, a bright moon in a deep blue sky, the camp small in the frame, no lanterns, no lamps, no poles with lights Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman, stone walls, clay oil lamp, wood, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a243bd-624f-7177-b352-01d9b43804e3",
+  "status_url": "https://api.higgsfield.ai/requests/01a243bd-624f-7177-b352-01d9b43804e3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a243bd-624f-7177-b352-01d9b43804e3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a243bd-624f-7177-b352-01d9b43804e3",
+  "status_url": "https://api.higgsfield.ai/requests/01a243bd-624f-7177-b352-01d9b43804e3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a243bd-624f-7177-b352-01d9b43804e3/cancel",
+  "expires_at": "2026-12-12T01:07:54.234205+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a243bd-624f-7177-b352-01d9b43804e3/e3fe0268-a91f-4f32-9684-1b286c60f9fd.jpeg"
+   }
+  ]
+ },
+ "seconds": 62,
+ "file": "social/side/gen/lf6m_12.jpeg"
+}
