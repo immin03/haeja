@@ -1,6 +1,6 @@
 """앤트로픽·비트코인 제물 편 썸네일 A·B·C (2026-12-04) — 워시 편 틀(full) 그대로\n사용: python3 scripts/youtube/long/drafts/L261204-ant-btc_thumbs.py <out_dir>\n"""
 import os, sys
-from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, ".."))
 import vn2
@@ -8,8 +8,8 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-12-05 14:24 대표 확정 — 대표가 준 사진 한 장(il_L261205u_owner_thumb) + 문구만 다른 3안, 글자 자리만 살짝 어둡게(shade)
-    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True,
-         lines=[[("“", "pink", 136), ("AI 카르텔", "pink", 136, -14), ("”", "pink", 136, -6), ("이", "w", 108, -10)], [("비트코인을 죽였다", "w", 108)]]),   # 14:28 대표: 머리글 빼고 핵심어만 따옴표·핑크·크게
+    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
+         lines=[[("AI 카르텔", "pink", 156), ("이", "w", 92, 8)], [("비트코인을 죽였다", "w", 104)]]),   # 14:29 대표: JIT 썸네일 결(작은 따옴표 기호 + 핵심어 크게 + 붙는 말 작게)   # 14:28 대표: 머리글 빼고 핵심어만 따옴표·핑크·크게
     dict(kind="full", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="성명 3일 만에 비트코인 -26%", l1=[("AI 카르텔의 제물", "pink")], l2=[("비트코인", "w")]),
     dict(kind="full", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="시가총액 1,600조 → 1,190조 원", l1=[("AI 카르텔에 의해", "pink")], l2=[("비트코인 400조 원 증발", "w")]),
 ]
@@ -109,6 +109,10 @@ def grade_full(t):
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
     g.alpha_composite(L)
+    if t.get("lshade"):   # 왼쪽을 가로로 어둡게(JIT 결) — 오른쪽 코인은 그대로
+        S2 = Image.new("RGBA", (TW, TH)); s2 = ImageDraw.Draw(S2)
+        for x in range(TW): s2.line([x, 0, x, TH], fill=(0, 0, 0, int(t["lshade"] * max(0, 1 - x / (TW * .70)) ** 1.2)))
+        g.alpha_composite(S2)
     if t.get("shade"):   # 2026-12-05 14:18 대표 "글자 잘 보이게": 사진 밝기는 두고 왼쪽 아래 글자 자리만 한 번 더 어둡게
         S = Image.new("RGBA", (TW, TH)); sd = ImageDraw.Draw(S)
         for y in range(TH):
@@ -150,14 +154,18 @@ def render_contrast(t, out):
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     LX = 64; COL = {"w": WHITE, "pink": (*PINK, 255)}
     lines = t["lines"]   # [[(text, color, size), ...], ...]
-    y = TH - 64
+    y = TH - t.get("bottom", 64)
     for parts in reversed(lines):
         h = max(pt[2] for pt in parts); y -= h
         x = LX
         for pt in parts:
             txt, c, sz = pt[:3]; kx = pt[3] if len(pt) > 3 else 0; x += kx   # 따옴표 앞뒤 간격 좁히기
             f = F("Heavy", sz); shadow_text(th, (x, y + (h - sz) * 0.82), txt, f, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=f)
-        y -= 10
+        y -= t.get("gap", 10)
+    if t.get("qmark"):   # 2026-12-05 14:29 대표: JIT 결 — 큰 제목 위에 작은 핑크 따옴표 기호
+        q = t["qmark"]; fq = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", q)   # 굵은 66 모양 따옴표 기호만(글자는 SUIT)
+        bb = ImageDraw.Draw(th).textbbox((0, 0), "“", font=fq)   # 기호 아래 끝이 첫 줄 위로 18px 떨어지게
+        shadow_text(th, (LX - bb[0], y + 84 - (bb[3] - bb[1]) - bb[1]), "“", fq, (*PINK, 255), 8)
     th.convert("RGB").save(out, quality=93); print(t["file"], "대비형")
 
 
