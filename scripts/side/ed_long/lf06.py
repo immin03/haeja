@@ -698,7 +698,8 @@ def spec():
         mus.append({"file": f, "at_shot": a, "offset": 0.0, "start": 0, "until_shot": b, "vol": 0.05, "fin": 6, "fout": 6})
     S = {"root": "../../..", "gen_dir": "social/side/gen", "sfx_dir": "social/side/ed_long/sfx", "music_dir": "social/side/ed_long/music", "out_dir": "_long",
          "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,", "narr_fx": "", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 1.2},
-         "cap_scale": 1.25, "corner_logo": "scripts/side/ed_long/corner_logo.png",
+         "cap_scale": 1.25, "grain": 2.0, "crf": 21,   # 12/5: 51분 렌더가 8.7GB → 병합 재압축이 60분 제한 초과. 입자 줄이고 crf 21
+         "corner_logo": "scripts/side/ed_long/corner_logo.png",
          "id": "edl_lf06", "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
          "monologue_voices": [r["k"] for r in R_], "music": mus, "shots": shots, "cast_voices": []}
     json.dump(S, open(os.path.join(HERE, "spec_lf06.json"), "w"), ensure_ascii=False, indent=1)

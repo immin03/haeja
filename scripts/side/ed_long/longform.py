@@ -40,12 +40,12 @@ def ease(x):
 
 # ---------- 화면 질감 (템플릿) ----------
 class Look:
-    def __init__(self):
+    def __init__(self, grain=7.5):   # 12/5: spec "grain" — 1시간 수면편은 입자를 줄여 파일 크기를 줄인다(병합 재압축 60분 초과 사고)
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         d = np.sqrt(((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2)
         self.vig = np.clip(1.0 - 0.38 * np.clip(d - 0.35, 0, 1) ** 1.6, 0, 1)[..., None].astype(np.float32)
         rng = np.random.default_rng(7)
-        self.grain = [cv2.resize(rng.normal(0, 7.5, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(12)]
+        self.grain = [cv2.resize(rng.normal(0, grain, (H // 2, W // 2)).astype(np.float32), (W, H))[..., None] for _ in range(12)]
         self.n = 0
 
     def apply(self, img, grade=None):
@@ -934,13 +934,13 @@ def build(spec_path, t_from=0.0, t_to=None, preview=False, audio_only=False, chu
     tag = S["id"] + ("_prev" if preview else "") + S.get("tag_suffix", "")
     vid_path = os.path.join(out_dir, f"{tag}_{chunk}_v.mp4" if chunk else f"{tag}_v.mp4")
     # 2) 화면
-    look = Look(); intro = None; last = None
+    look = Look(float(S.get("grain", 7.5))); intro = None; last = None
     corner = corner_logo(P(S["corner_logo"]), float(S.get("corner_alpha", 0.92))) if S.get("corner_logo") and not os.environ.get("ED_VERT") else None
     scale = 0.5 if preview else 1.0
     if audio_only and os.path.exists(vid_path): plan_v = []
     else: plan_v = plan
     enc = None if not plan_v else subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{int(W*scale)}x{int(H*scale)}", "-r", str(FPS), "-i", "-",
-                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18" if not preview else "26", "-pix_fmt", "yuv420p", vid_path], stdin=subprocess.PIPE)
+                            "-c:v", "libx264", "-preset", "veryfast", "-crf", str(S.get("crf", 18)) if not preview else "26", "-pix_fmt", "yuv420p", vid_path], stdin=subprocess.PIPE)
     for pi, p in enumerate(plan_v):
         s = p["s"]; t0, d = p["t0"], p["dur"]
         if t0 + d <= t_from or t0 >= t_to: continue
