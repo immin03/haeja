@@ -219,31 +219,37 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_truth__8_7.mp4",
+      "lib": "jt_truth__8_8.mp4",
       "d": 5.3
      },
      {
-      "lib": "jt_frontpage__60_7.mp4",
-      "d": 5.3
+      "lib": "jt_frontpage__60_8.mp4",
+      "d": 5.3,
+      "word": "사람은 엘리"
      },
      {
       "lib": "il_L261118a_chip_crate.png",
-      "d": 3.75
+      "d": 3.75,
+      "word": "그런데 이상"
      },
      {
-      "lib": "jt_smuggle__10_5.mp4",
-      "d": 3.75
+      "lib": "jt_smuggle__10_6.mp4",
+      "d": 3.75,
+      "word": "새어 나간"
      },
      {
-      "lib": "jt_yesno__40_5.mp4",
-      "d": 3.75
+      "lib": "jt_yesno__40_6.mp4",
+      "d": 3.75,
+      "word": "모른다, 기"
      },
      {
       "lib": "il_L261121j_white_mansion_night.png",
-      "d": 4.48
+      "d": 4.48,
+      "word": "그런데 도널"
      },
      {
-      "lib": "il_L261205j_return_lobby.png"
+      "lib": "il_L261205j_return_lobby.png",
+      "word": "불법 행위의"
      }
     ],
     "wash_amt": 0.85,
@@ -273,18 +279,22 @@
      },
      {
       "lib": "il_L261117n_board_minutes.png",
-      "d": 4.12
+      "d": 4.12,
+      "word": "왜 그렇게까"
      },
      {
-      "lib": "jt_oath__12_8.mp4",
-      "d": 6.34
+      "lib": "jt_oath__12_9.mp4",
+      "d": 6.34,
+      "word": "청문회 3시"
      },
      {
       "lib": "il_L261121j_chandelier.png",
-      "d": 2.43
+      "d": 2.43,
+      "word": "이사회가 받"
      },
      {
-      "lib": "il_L261123s_phone_red_night.png"
+      "lib": "il_L261123s_phone_red_night.png",
+      "word": "달러, 그리"
      }
     ],
     "wash_amt": 0.85,
@@ -302,7 +312,9 @@
      "line": 0,
      "at": 0.5,
      "color": "red",
-     "hold": 2.6
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
     }
    ],
    "lines": [
@@ -351,10 +363,12 @@
      },
      {
       "lib": "il_L261205j_resign_lobby.png",
-      "d": 5.38
+      "d": 5.38,
+      "word": "젠슨 황은"
      },
      {
-      "lib": "il_L261113g_beijing_dusk.jpeg"
+      "lib": "il_L261113g_beijing_dusk.jpeg",
+      "word": "연결됐다는"
      }
     ],
     "wash_amt": 0.85,
@@ -409,15 +423,17 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_oath__7_6.mp4",
+      "lib": "jt_oath__7_7.mp4",
       "d": 4.23
      },
      {
-      "lib": "jt_smuggle__2_6.mp4",
-      "d": 4.23
+      "lib": "jt_smuggle__2_7.mp4",
+      "d": 4.23,
+      "word": "공개된 자리"
      },
      {
-      "lib": "jt_scott_open__40_6.mp4"
+      "lib": "jt_scott_open__40_7.mp4",
+      "word": "공화당 소속"
      }
     ],
     "wash_amt": 0.85,
@@ -497,19 +513,22 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_smuggle__50_5.mp4",
+      "lib": "jt_smuggle__50_6.mp4",
       "d": 3.58
      },
      {
       "lib": "il_L261114t_shanghai_night.png",
-      "d": 3.58
+      "d": 3.58,
+      "word": "선서를 한"
      },
      {
-      "lib": "jt_frontpage__2_6.mp4",
-      "d": 4.23
+      "lib": "jt_frontpage__2_7.mp4",
+      "d": 4.23,
+      "word": "민주당 간사"
      },
      {
-      "lib": "il_L261205k_interview_tv.png"
+      "lib": "il_L261205k_interview_tv.png",
+      "word": "두 달 전"
      }
     ],
     "wash_amt": 0.85,
@@ -594,19 +613,22 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_yesno__56_8.mp4",
+      "lib": "jt_yesno__56_9.mp4",
       "d": 6.01
      },
      {
       "lib": "il_L261205k_newsroom.png",
-      "d": 4.21
+      "d": 4.21,
+      "word": "여기까지는"
      },
      {
       "lib": "il_L261119u_dc_night_aerial.png",
-      "d": 3.82
+      "d": 3.82,
+      "word": "그런데 이날"
      },
      {
-      "lib": "ai_p1117_trump_steeple.jpeg"
+      "lib": "ai_p1117_trump_steeple.jpeg",
+      "word": "건 칩이 아"
      }
     ],
     "wash_amt": 0.85,
@@ -670,10 +692,12 @@
      },
      {
       "lib": "il_L261111h_boardroom.jpeg",
-      "d": 3.0
+      "d": 3.0,
+      "word": "그 사이에"
      },
      {
-      "lib": "jt_calls__2_6.mp4"
+      "lib": "jt_calls__2_7.mp4",
+      "word": "버지니아주의"
      }
     ],
     "wash_amt": 0.85,
@@ -762,7 +786,8 @@
       "d": 3.06
      },
      {
-      "lib": "jt_vance__3_7.mp4"
+      "lib": "jt_vance__3_8.mp4",
+      "word": "그리고 워너"
      }
     ],
     "wash_amt": 0.85,
@@ -862,18 +887,22 @@
      },
      {
       "lib": "il_L261114t_conf_phone.png",
-      "d": 3.91
+      "d": 3.91,
+      "word": "정부가 직접"
      },
      {
-      "lib": "jt_return__19_6.mp4",
-      "d": 4.81
+      "lib": "jt_return__19_7.mp4",
+      "d": 4.81,
+      "word": "수사는 아직"
      },
      {
-      "lib": "jt_calls__53_6.mp4",
-      "d": 4.81
+      "lib": "jt_calls__53_7.mp4",
+      "d": 4.81,
+      "word": "보통 수사가"
      },
      {
-      "lib": "il_L261118a_boardroom_seven.png"
+      "lib": "il_L261118a_boardroom_seven.png",
+      "word": "그럼 이사회"
      }
     ],
     "wash_amt": 0.85,
@@ -908,31 +937,37 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_reed__30_6.mp4",
+      "lib": "jt_reed__30_7.mp4",
       "d": 4.45
      },
      {
       "lib": "il_L261205k_secret_briefing.png",
-      "d": 4.45
+      "d": 4.45,
+      "word": "잭 리드는,"
      },
      {
-      "lib": "jt_reed__52_6.mp4",
-      "d": 4.45
+      "lib": "jt_reed__52_7.mp4",
+      "d": 4.45,
+      "word": "젠슨 황에게"
      },
      {
       "lib": "il_L261117n_late_office_light.png",
-      "d": 4.45
+      "d": 4.45,
+      "word": "전에는 대통"
      },
      {
-      "lib": "jt_return__2_7.mp4",
-      "d": 5.06
+      "lib": "jt_return__2_8.mp4",
+      "d": 5.06,
+      "word": "워너 의원은"
      },
      {
       "lib": "il_L261118a_hook_phone_night.png",
-      "d": 5.06
+      "d": 5.06,
+      "word": "있다는 점도"
      },
      {
-      "lib": "il_L261205j_stock_green.png"
+      "lib": "il_L261205j_stock_green.png",
+      "word": "봤을 수 있"
      }
     ],
     "wash_amt": 0.85,
@@ -956,11 +991,12 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_tillis1__18_6.mp4",
+      "lib": "jt_tillis1__18_7.mp4",
       "d": 4.64
      },
      {
-      "lib": "jt_dilemma__4_6.mp4"
+      "lib": "jt_dilemma__4_7.mp4",
+      "word": "야당 의원이"
      }
     ],
     "wash_amt": 0.85,
@@ -1044,14 +1080,17 @@
      },
      {
       "lib": "il_L261205j_two_doors.png",
-      "d": 3.5
+      "d": 3.5,
+      "word": "내린 결정을"
      },
      {
-      "lib": "jt_dilemma__28_8.mp4",
-      "d": 6.02
+      "lib": "jt_dilemma__28_9.mp4",
+      "d": 6.02,
+      "word": "여당 의원이"
      },
      {
-      "lib": "il_L261113a3_s48_capitol.png"
+      "lib": "il_L261113a3_s48_capitol.png",
+      "word": "그렇다면 대"
      }
     ],
     "wash_amt": 0.85,
@@ -1083,7 +1122,8 @@
       "d": 3.33
      },
      {
-      "lib": "jt_warren_open__4_5.mp4"
+      "lib": "jt_warren_open__4_6.mp4",
+      "word": "청문회를 여"
      }
     ],
     "wash_amt": 0.85,
@@ -1173,18 +1213,22 @@
      },
      {
       "lib": "il_L261205k_resort_night.png",
-      "d": 4.56
+      "d": 4.56,
+      "word": "달러를 낸"
      },
      {
       "lib": "il_L261202b_signing.png",
-      "d": 3.82
+      "d": 3.82,
+      "word": "인정한 것도"
      },
      {
       "lib": "il_L261121i_signing_desk.png",
-      "d": 3.82
+      "d": 3.82,
+      "word": "백악관 연회"
      },
      {
-      "lib": "jt_warnock__38_7.mp4"
+      "lib": "jt_warnock__38_8.mp4",
+      "word": "조지아주의"
      }
     ],
     "wash_amt": 0.85,
@@ -1275,11 +1319,12 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_warnock__46_5.mp4",
+      "lib": "jt_warnock__46_6.mp4",
       "d": 3.0
      },
      {
-      "lib": "jt_warnock__58_5.mp4"
+      "lib": "jt_warnock__58_6.mp4",
+      "word": "워녹 의원이"
      }
     ],
     "wash_amt": 0.85,
@@ -1392,7 +1437,8 @@
       "d": 4.73
      },
      {
-      "lib": "il_L261205j_two_chairs.png"
+      "lib": "il_L261205j_two_chairs.png",
+      "word": "하원 비공개"
      }
     ],
     "wash_amt": 0.85,
@@ -1447,10 +1493,12 @@
      },
      {
       "lib": "ai_p1117_huang_window_city.jpeg",
-      "d": 3.37
+      "d": 3.37,
+      "word": "기업 대표가"
      },
      {
-      "lib": "il_L261202b_phone_night.png"
+      "lib": "il_L261202b_phone_night.png",
+      "word": "두 사람은"
      }
     ],
     "wash_amt": 0.85,
@@ -1478,26 +1526,22 @@
      },
      {
       "lib": "il_L261205k_empty_notebook.png",
-      "d": 5.05
+      "d": 5.05,
+      "word": "수 없는 빈"
      },
      {
       "lib": "ai_p1117_huang_steeple_dark.jpeg",
-      "d": 3.86
+      "d": 3.86,
+      "word": "같은 비공개"
      },
      {
       "lib": "il_L261205j_empty_chat.png",
-      "d": 3.86
+      "d": 3.86,
+      "word": "지워 왔다고"
      },
      {
       "lib": "il_L261205j_shredded.png",
-      "d": 3.86
-     },
-     {
-      "lib": "il_L261205j_archive_boxes.png",
-      "d": 3.74
-     },
-     {
-      "lib": "il_L261205k_dark_phone_drawer.png"
+      "word": "대통령과 주"
      }
     ],
     "wash_amt": 0.85,
@@ -1523,11 +1567,40 @@
    ],
    "lines": [
     "여기까지 보면 답은 돈인 것처럼 보입니다. 그런데 이 이야기에는 누구도 확인할 수 없는 빈칸이 하나 있습니다. 이 영상의 제목이 된 이야기입니다.",
-    "같은 비공개 증언에서, 젠슨 황은 메신저 대화를 정기적으로 지워 왔다고 인정했습니다. 믹스 의원은 그 안에 미국 대통령과 주고받은 메시지도 포함된다고 밝혔습니다.",
-    "젠슨 황은 앞으로는 보존하겠다고 약속했습니다. 하지만 이미 지워진 대화는 누구도 확인할 수 없습니다."
+    "같은 비공개 증언에서, 젠슨 황은 메신저 대화를 정기적으로 지워 왔다고 인정했습니다. 믹스 의원은 그 안에 미국 대통령과 주고받은 메시지도 포함된다고 밝혔습니다."
    ],
    "note": "[가짜 결말] [R5] [문자] 답은 돈인가 · 지워 왔다",
-   "chapter": "지워진 문자"
+   "chapter": "지워진 문자",
+   "pause_after": {}
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261205j_archive_boxes.png",
+      "d": 3.74
+     },
+     {
+      "lib": "il_L261205k_dark_phone_drawer.png",
+      "word": "이미 지워진"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "NPR 2026-12-01 · 2026-12-02",
+   "sketch": [],
+   "lines": [
+    "젠슨 황은 앞으로는 보존하겠다고 약속했습니다. 하지만 이미 지워진 대화는 누구도 확인할 수 없습니다."
+   ],
+   "note": "[가짜 결말] [R5] [문자] 답은 돈인가 (이어서)",
+   "pause_after": {}
   },
   {
    "v": {
@@ -1537,14 +1610,11 @@
     "cuts": [
      {
       "lib": "il_L261205k_row_chairs.png",
-      "d": 2.84
+      "d": 5.68
      },
      {
-      "lib": "il_L261121j_hearing_room.png",
-      "d": 2.84
-     },
-     {
-      "lib": "jt_ricketts__2_5.mp4"
+      "lib": "jt_ricketts__2_6.mp4",
+      "word": "네브래스카주"
      }
     ],
     "wash_amt": 0.85,
@@ -1629,18 +1699,22 @@
      },
      {
       "lib": "il_L261205k_notebook_pen.png",
-      "d": 4.32
+      "d": 4.32,
+      "word": "그가 밝힌"
      },
      {
       "lib": "il_L261202b_glass_meeting.png",
-      "d": 3.41
+      "d": 3.41,
+      "word": "의원들이 확"
      },
      {
       "lib": "il_L261205k_handshake_dark.png",
-      "d": 3.41
+      "d": 3.41,
+      "word": "복귀를 도우"
      },
      {
-      "lib": "jt_alsobrooks__16_7.mp4"
+      "lib": "jt_alsobrooks__16_8.mp4",
+      "word": "메릴랜드주의"
      }
     ],
     "wash_amt": 0.85,
@@ -1716,7 +1790,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_alsobrooks__23_6.mp4"
+      "lib": "jt_alsobrooks__23_7.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1744,34 +1818,42 @@
      },
      {
       "lib": "il_L261202b_hearing.png",
-      "d": 3.7
+      "d": 3.7,
+      "word": "가장 여러"
      },
      {
       "lib": "il_L261205k_witness_crop.png",
-      "d": 3.7
+      "d": 3.7,
+      "word": "트럼프 정부"
      },
      {
       "lib": "il_L261205j_commerce_building.png",
-      "d": 3.92
+      "d": 3.92,
+      "word": "칩 수출을"
      },
      {
       "lib": "il_L261205k_printing_press.png",
-      "d": 3.92
+      "d": 3.92,
+      "word": "청문회 당일"
      },
      {
       "lib": "il_L261205k_export_papers.png",
-      "d": 3.92
+      "d": 3.92,
+      "word": "수출 조사를"
      },
      {
       "lib": "il_L261118a_office_tower_lights.png",
-      "d": 3.55
+      "d": 3.55,
+      "word": "러트닉 장관은 숨"
      },
      {
-      "lib": "jt_kennedy__2_7.mp4",
-      "d": 5.14
+      "lib": "jt_kennedy__2_8.mp4",
+      "d": 5.14,
+      "word": "루이지애나주"
      },
      {
-      "lib": "il_L261118a_conspiracy_wall.png"
+      "lib": "il_L261118a_conspiracy_wall.png",
+      "word": "해명부터 믿"
      }
     ],
     "wash_amt": 0.85,
@@ -1879,23 +1961,27 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_hagerty__30_7.mp4",
+      "lib": "il_L261121j_hearing_room.png",
       "d": 5.52
      },
      {
-      "lib": "jt_tillis1__20_5.mp4",
-      "d": 3.53
+      "lib": "jt_tillis1__20_6.mp4",
+      "d": 3.53,
+      "word": "그리고 틸리"
      },
      {
       "lib": "il_L261205j_subpoena_paper.png",
-      "d": 3.53
+      "d": 3.53,
+      "word": "요청해, 러"
      },
      {
-      "lib": "jt_dilemma__10_5.mp4",
-      "d": 3.53
+      "lib": "jt_dilemma__10_6.mp4",
+      "d": 3.53,
+      "word": "출석 약속을"
      },
      {
-      "lib": "jt_vote__8_5.mp4"
+      "lib": "jt_vote__8_6.mp4",
+      "word": "청문회가 끝"
      }
     ],
     "wash_amt": 0.85,
@@ -1975,15 +2061,18 @@
       "d": 4.73
      },
      {
-      "lib": "jt_vote__22_6.mp4",
-      "d": 4.73
+      "lib": "jt_vote__22_7.mp4",
+      "d": 4.73,
+      "word": "나오지 않으"
      },
      {
       "lib": "il_L261205j_gavel_dais.png",
-      "d": 5.03
+      "d": 5.03,
+      "word": "여당이 자기"
      },
      {
-      "lib": "il_L261119u_capitol_crowd.png"
+      "lib": "il_L261119u_capitol_crowd.png",
+      "word": "이 조사가"
      }
     ],
     "wash_amt": 0.85,
@@ -2020,11 +2109,12 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_truth__2_6.mp4",
+      "lib": "jt_truth__2_7.mp4",
       "d": 4.86
      },
      {
-      "lib": "jt_close__14_5.mp4"
+      "lib": "jt_close__14_6.mp4",
+      "word": "이번에는 젠"
      }
     ],
     "wash_amt": 0.85,
@@ -2105,27 +2195,32 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "jt_close__6_6.mp4",
+      "lib": "jt_close__6_7.mp4",
       "d": 4.4
      },
      {
-      "lib": "jt_frontpage__20_6.mp4",
-      "d": 4.4
+      "lib": "jt_frontpage__20_7.mp4",
+      "d": 4.4,
+      "word": "워런 의원은"
      },
      {
       "lib": "il_L261114t_capitol_night.png",
-      "d": 4.73
+      "d": 4.73,
+      "word": "이 말에는"
      },
      {
       "lib": "il_L261107m_capitol_dawn.jpeg",
-      "d": 4.73
+      "d": 4.73,
+      "word": "되고 워런"
      },
      {
-      "lib": "jt_ricketts__24_5.mp4",
-      "d": 3.99
+      "lib": "jt_ricketts__24_6.mp4",
+      "d": 3.99,
+      "word": "소환장을 낼"
      },
      {
-      "lib": "il_L261109p_boardroom_empty.jpeg"
+      "lib": "il_L261109p_boardroom_empty.jpeg",
+      "word": "이미 엔비디"
      }
     ],
     "wash_amt": 0.85,
@@ -2166,7 +2261,8 @@
       "d": 3.88
      },
      {
-      "lib": "jt_hagerty__3_8.mp4"
+      "lib": "jt_hagerty__3_9.mp4",
+      "word": "테네시주의"
      }
     ],
     "wash_amt": 0.85,
@@ -2251,18 +2347,22 @@
      },
      {
       "lib": "il_L261123s_tower_night.png",
-      "d": 3.17
+      "d": 3.17,
+      "word": "뒤집혔고 그"
      },
      {
       "lib": "commons_nvidiahq_1.jpg",
-      "d": 3.58
+      "d": 3.58,
+      "word": "그런데 다음"
      },
      {
       "lib": "il_L261205j_empty_ceo_chair.png",
-      "d": 3.58
+      "d": 3.58,
+      "word": "4조 달러에"
      },
      {
-      "lib": "il_L261121j_storm_skyline.png"
+      "lib": "il_L261121j_storm_skyline.png",
+      "word": "청문회 다음"
      }
     ],
     "wash_amt": 0.85,
@@ -2332,62 +2432,37 @@
      },
      {
       "lib": "il_L261118a_glass_boardroom.png",
-      "d": 3.75
+      "d": 3.75,
+      "word": "청문회 원본"
      },
      {
       "lib": "il_L261205j_assurance_letter.png",
-      "d": 3.75
+      "d": 3.75,
+      "word": "판단만으로"
      },
      {
       "lib": "il_L261116p_dc_aerial_night.png",
-      "d": 3.75
+      "d": 3.75,
+      "word": "있었고 그"
      },
      {
       "lib": "ai_p1117_huang_spotlight_full.jpeg",
-      "d": 3.5
+      "d": 3.5,
+      "word": "대통령의 보"
      },
      {
       "lib": "il_L261118a_storm_city.png",
-      "d": 3.5
+      "d": 3.5,
+      "word": "하지만 그"
      },
      {
       "lib": "il_L261205j_phone_newspaper.png",
-      "d": 4.81
+      "d": 4.81,
+      "word": "청문회 당일"
      },
      {
       "lib": "il_L261205k_oval_desk_empty.png",
-      "d": 4.81
-     },
-     {
-      "lib": "il_L261118a_deadline_clock.png",
-      "d": 3.15
-     },
-     {
-      "lib": "il_L261205j_chart_capitol.png",
-      "d": 3.15
-     },
-     {
-      "lib": "il_L261119t_calendar_january.png",
-      "d": 3.15
-     },
-     {
-      "lib": "jt_dilemma__20_6.mp4",
-      "d": 4.63
-     },
-     {
-      "lib": "il_L261205k_tracking_chip.png",
-      "d": 4.63
-     },
-     {
-      "lib": "jt_frontpage__42_6.mp4",
-      "d": 4.63
-     },
-     {
-      "lib": "il_L261205k_investor_phone.png",
-      "d": 3.91
-     },
-     {
-      "lib": "il_L261119u_calendar_pin.png"
+      "word": "청문회를 끝"
      }
     ],
     "wash_amt": 0.85,
@@ -2414,16 +2489,74 @@
     "여기서부터는 밸류노트의 해석입니다.",
     "청문회 원본이 보여 준 것은, 젠슨 황의 복귀가 이사회의 판단만으로 이뤄지지 않았다는 점입니다. 정부의 보증이 있었고 그 보증은 수사가 끝나기 전에 나왔습니다.",
     "대통령의 보증은 지금 엔비디아를 지켜 주고 있습니다. 하지만 그 보증에는 조건이 붙어 있습니다.",
-    "청문회 당일, 트럼프 대통령은 뉴욕타임스와의 통화에서 이렇게 말했습니다. 청문회를 끝까지 보고 나면 생각을 아주 쉽게 바꿀 수도 있다.",
-    "보증한 사람의 생각이 바뀌면 보증도 사라집니다. 그래서 엔비디아 주가는 이제 실적에 더해 정치 일정에 따라서도 움직이게 됐습니다.",
-    "규제도 변수입니다. 틸리스 의원은 다음 의회가 칩의 이동 경로를 추적하는 규제를 통과시킬 가능성이 높다고 말했습니다. 워런 의원은 중국으로 가는 칩을 막는 법안을 올해 안에 처리하겠다고 했습니다.",
-    "엔비디아나 반도체 ETF를 가진 분이라면, 실적 발표일만큼 워싱턴의 일정도 함께 보셔야 하는 이유입니다."
+    "청문회 당일, 트럼프 대통령은 뉴욕타임스와의 통화에서 이렇게 말했습니다. 청문회를 끝까지 보고 나면 생각을 아주 쉽게 바꿀 수도 있다."
    ],
    "note": "[해석] 사실과 해석 분리 · 조건이 붙은 보증",
    "pause_after": {
     "0": 0.6
    },
    "chapter": "밸류노트의 해석"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261118a_deadline_clock.png",
+      "d": 3.15
+     },
+     {
+      "lib": "il_L261205j_chart_capitol.png",
+      "d": 3.15,
+      "word": "그래서 엔비"
+     },
+     {
+      "lib": "il_L261119t_calendar_january.png",
+      "d": 3.15,
+      "word": "정치 일정에"
+     },
+     {
+      "lib": "jt_dilemma__20_7.mp4",
+      "d": 4.63,
+      "word": "규제도 변수"
+     },
+     {
+      "lib": "il_L261205k_tracking_chip.png",
+      "d": 4.63,
+      "word": "규제를 통과"
+     },
+     {
+      "lib": "jt_frontpage__42_7.mp4",
+      "d": 4.63,
+      "word": "중국으로 가"
+     },
+     {
+      "lib": "il_L261205k_investor_phone.png",
+      "d": 3.91,
+      "word": "엔비디아나"
+     },
+     {
+      "lib": "il_L261119u_calendar_pin.png",
+      "word": "워싱턴의 일"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "ABC 2026-12-03(뉴욕타임스 인터뷰 인용) · 미 상원 은행위원회 청문회 2026-12-03",
+   "sketch": [],
+   "lines": [
+    "보증한 사람의 생각이 바뀌면 보증도 사라집니다. 그래서 엔비디아 주가는 이제 실적에 더해 정치 일정에 따라서도 움직이게 됐습니다.",
+    "규제도 변수입니다. 틸리스 의원은 다음 의회가 칩의 이동 경로를 추적하는 규제를 통과시킬 가능성이 높다고 말했습니다. 워런 의원은 중국으로 가는 칩을 막는 법안을 올해 안에 처리하겠다고 했습니다.",
+    "엔비디아나 반도체 ETF를 가진 분이라면, 실적 발표일만큼 워싱턴의 일정도 함께 보셔야 하는 이유입니다."
+   ],
+   "note": "[해석] 사실과 해석 분리 (이어서)",
+   "pause_after": {}
   },
   {
    "v": {
@@ -2466,14 +2599,17 @@
      },
      {
       "lib": "il_L261116p_phone_blue.png",
-      "d": 4.58
+      "d": 4.58,
+      "word": "문자는 지워"
      },
      {
-      "lib": "jt_yesno__48_7.mp4",
-      "d": 5.35
+      "lib": "jt_yesno__48_8.mp4",
+      "d": 5.35,
+      "word": "누가 진실을"
      },
      {
-      "lib": "il_L261205k_senate_steps.png"
+      "lib": "il_L261205k_senate_steps.png",
+      "word": "여러분은 어"
      }
     ],
     "wash_amt": 0.85,

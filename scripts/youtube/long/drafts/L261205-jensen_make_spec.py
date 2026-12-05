@@ -172,7 +172,7 @@ sc.append(S(["ai_p1117_huang_papers_worry.jpeg", "il_L261118a_hook_phone_night.p
     ["수사가 끝나지도 않았는데 대통령은 무엇을 근거로 보증했고, 왜 그렇게까지 젠슨 황을 되살리려 했을까요?",
      "청문회 3시간 원본을 끝까지 따라가면, 답의 실마리가 젠슨 황 본인의 입에서 나옵니다.",
      "이사회가 받은 보증, 2,500만 달러, 그리고 지워진 문자입니다."],
-    [P("11일 만의 복귀", s="11월 12일 사임 → 11월 23일 복귀", line=0, at=0.5)],
+    [P("11일 만의 복귀", s="11월 12일 사임 → 11월 23일 복귀", line=0, at=0.5, sync=False, clock=True)],
     SRC + "(워너·워녹 의원 문답) · NPR 2026-12-01", "[훅] 질문 · [약속]", pool=["story"], v={"cut_by_line": True}, pause_after={"0": 0.6}))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": "il_L261116p_wallst_red.png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
@@ -452,11 +452,11 @@ CUTS = {
  "[돈] 50%에서 25%": [["L261202b_door_corridor.png", J_("two_chairs")]],
  "어떻게 연락했나": [["L261113a_chip_wafer_gold.jpeg", "ai_p1117_huang_window_city.jpeg", "L261202b_phone_night.png"]],
  "[가짜 결말]": [["L261117n_night_desk_lamp.png", K_("empty_notebook")], ["ai_p1117_huang_steeple_dark.jpeg", J_("empty_chat"), J_("shredded")], [J_("archive_boxes"), K_("dark_phone_drawer")]],
- "여당의 보존 요구": [[K_("row_chairs"), "L261121j_hearing_room.png"], [b("ricketts", 2)]],
+ "여당의 보존 요구": [[K_("row_chairs")], [b("ricketts", 2)]],
  "알 수 없는 것": [["L261203d_window_night.png", K_("notebook_pen")], ["L261202b_glass_meeting.png", K_("handshake_dark")], [b("alsobrooks", 16)]],
  "[문자] 없었다": [[b("alsobrooks", 23)]],
  "증인석에 없던": [["L261202k_hearing_mic.png", "L261202b_hearing.png", K_("witness_crop")], [J_("commerce_building"), K_("printing_press"), K_("export_papers")], ["L261118a_office_tower_lights.png"], [b("kennedy", 2), "L261118a_conspiracy_wall.png"]],
- "세 번의 요구": [[b("hagerty", 30)], [b("tillis1", 20), J_("subpoena_paper"), b("dilemma", 10)], [b("vote", 8)]],
+ "세 번의 요구": [["L261121j_hearing_room.png"], [b("tillis1", 20), J_("subpoena_paper"), b("dilemma", 10)], [b("vote", 8)]],
  "12월 17일": [["L261129s_calendar_desk.png", b("vote", 22)], [J_("gavel_dais")], ["L261119u_capitol_crowd.png"]],
  "처음의 질문": [[b("truth", 2)], [b("close", 14)]],
  "1월 위원장 교체": [[b("close", 6), b("frontpage", 20)], ["L261114t_capitol_night.png", "L261107m_capitol_dawn.jpeg"], [b("ricketts", 24), "L261109p_boardroom_empty.jpeg"]],
@@ -466,25 +466,56 @@ CUTS = {
  "[마무리]": [[J_("chip_port"), "L261116p_phone_blue.png"], [b("yesno", 48)], [K_("senate_steps")]],
 }
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
+SPLIT = {"[가짜 결말]": 2, "[해석]": 4}   # 인용 카드는 장면 끝까지 남는다 → 인용 문장을 장면의 마지막 줄로 (2026-12-05 검수)
+def _word(lines, li, frac):
+    """컷이 바뀔 낱말: 그 줄의 frac 지점 뒤 첫 어절. 앞에서 먼저 나오지 않는 길이까지 늘린다 (render2 낱말 컷 — 실제 음성 시각에 맞음)"""
+    raw = lines[li]; start = 0
+    if frac > 0:
+        k = raw.find(' ', int(len(raw) * frac)); start = (k + 1) if k >= 0 else int(len(raw) * frac)
+    for L in (6, 9, 12, 16, 22):
+        w = raw[start:start + L].strip()
+        if w and not any(w in lines[q] for q in range(li)) and raw.find(w) == raw.find(w, start) == start + (len(raw[start:start + L]) - len(raw[start:start + L].lstrip())): return w
+    raise SystemExit(f"낱말 컷을 못 정함: {raw[start:start + 20]}")
+_new_sc = []
 for _s in sc:
+    _new_sc.append(_s)
     _k = next((k for k in CUTS if k in _s.get("note", "")), None)
     if not _k or _s.get("sot"): continue
-    _hit.add(_k); _v = _s["v"]; _v.pop("cut_by_line", None); _cs = []
+    _hit.add(_k); _v = _s["v"]; _v.pop("cut_by_line", None); _groups = []
     if len(CUTS[_k]) != len(_s["lines"]): raise SystemExit(f"문장 수와 화면 묶음 수가 다름: {_k} {len(CUTS[_k])} vs {len(_s['lines'])}")
     for _li, (_grp, _l) in enumerate(zip(CUTS[_k], _s["lines"])):
-        _sec = _LS(_l) + float((_s.get('pause_after') or {}).get(str(_li), 0)); _d = round(_sec / len(_grp), 2)
-        for n in _grp:
+        _sec = _LS(_l) + float((_s.get('pause_after') or {}).get(str(_li), 0)); _d = round(_sec / len(_grp), 2); _g = []
+        for _j, n in enumerate(_grp):
             if isinstance(n, tuple):
                 if _d > 8.0: print("영상 길이 확인", _k, _li, n, _d)
-                n = V(n[0], n[1], int(_d) + 2)
+                n = V(n[0], n[1], int(_d) + 3)
             else:
                 n = n if n.startswith(("il_", "ai_", "commons_")) else "il_" + n
                 if _d > 5.4 or _d < 1.9: print("사진 길이 확인", _k, _li, n, _d)
                 if not os.path.exists(LIB + n): PENDING.add(n)
-            _cs.append({"lib": n, "d": _d})
-    _cs[-1].pop("d"); _v["cuts"] = _cs
+            _g.append({"lib": n, "d": _d, "_li": _li, "_fr": _j / len(_grp)})
+        _groups.append(_g)
+    def _fin(scene, groups, lines):
+        cs = [c for g in groups for c in g]
+        for q, c in enumerate(cs):
+            li = c.pop("_li"); fr = c.pop("_fr")
+            if q: c["word"] = _word(lines, li, fr)
+        cs[-1].pop("d", None); scene["v"]["cuts"] = cs
+    _sp = SPLIT.get(_k)
+    if _sp:
+        _b = json.loads(json.dumps({k: v for k, v in _s.items() if k != "chapter"}))
+        _b["lines"] = _s["lines"][_sp:]; _b["note"] = _s["note"].split(" · ")[0] + " (이어서)"; _b["sketch"] = []
+        _b["pause_after"] = {str(int(k) - _sp): v for k, v in (_s.get("pause_after") or {}).items() if int(k) >= _sp}
+        _s["pause_after"] = {k: v for k, v in (_s.get("pause_after") or {}).items() if int(k) < _sp}
+        if any(b_.get("line", 0) >= _sp for b_ in _s.get("sketch") or [] if b_.get("kind") != "lower"): raise SystemExit(f"나눈 뒤쪽에 강조가 있음: {_k}")
+        _gb = json.loads(json.dumps(_groups[_sp:]))
+        for g in _gb:
+            for c in g: c["_li"] -= _sp
+        _s["lines"] = _s["lines"][:_sp]; _fin(_s, _groups[:_sp], _s["lines"]); _fin(_b, _gb, _b["lines"]); _new_sc.append(_b)
+    else: _fin(_s, _groups, _s["lines"])
+sc[:] = _new_sc
 if set(CUTS) - _hit: raise SystemExit(f"지정했는데 못 찾은 장면: {set(CUTS) - _hit}")
-_un = [x.get("note") for x in sc if not x.get("sot") and x["v"].get("type") == "media" and not x["v"].get("ident") and not any("_fx_" in c["lib"] for c in x["v"].get("cuts", [])) and not any(k in x.get("note", "") for k in CUTS)]
+_un = [x.get("note") for x in sc if not x.get("sot") and x["v"].get("type") == "media" and not x["v"].get("ident") and not any("_fx_" in c["lib"] for c in x["v"].get("cuts", [])) and not any(k in x.get("note", "") for k in CUTS) and "(이어서)" not in x.get("note", "")]
 if _un: raise SystemExit(f"화면을 직접 지정하지 않은 장면: {_un}")
 
 # ── 같은 사진 두 번 금지 ──
