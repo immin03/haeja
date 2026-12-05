@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-05 12:47 대표 "최근 썸네일 세트 규칙 지키면서 최대한 자극적으로" — 워시 편 최신 틀(full: 밝은 사진 + 아래 핑크 세로선 머리글 + 큰 두 줄 120 고정), 세 안 사진 모두 다름, 실제 인물 사진 없음
-    dict(kind="full", file="thumb_a.jpg", photo="il_L261205t_cartel_line.png", cy=.42, bright=1.18, blur_top=7, top="빅테크 8곳의 성명 한 장", l1=[("AI 카르텔이", "w")], l2=[("비트코인을 죽였다", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="il_L261205t_coin_shatter.png", cy=.40, bright=1.22, top="빅테크 8곳 AI 카르텔 성명 이후", l1=[("비트코인 ", "w"), ("400조 원", "pink")], l2=[("3일 만에 증발", "w")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261205t_cartel_absorb.png", cy=.40, bright=1.2, top="같은 날, 앤트로픽은 사상 최고가", l1=[("비트코인 죽이고", "w")], l2=[("앤트로픽이 웃었다", "pink")]),
+SETS = [   # 2026-12-05 14:24 대표 확정 — 대표가 준 사진 한 장(il_L261205u_owner_thumb) + 문구만 다른 3안, 글자 자리만 살짝 어둡게(shade)
+    dict(kind="full", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="빅테크 8곳의 성명 한 장", l1=[("AI 카르텔이", "pink")], l2=[("비트코인을 죽였다", "w")]),
+    dict(kind="full", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="성명 3일 만에 비트코인 -26%", l1=[("AI 카르텔의 제물", "pink")], l2=[("비트코인", "w")]),
+    dict(kind="full", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="시가총액 1,600조 → 1,190조 원", l1=[("AI 카르텔에 의해", "pink")], l2=[("비트코인 400조 원 증발", "w")]),
 ]
 
 
@@ -108,6 +108,13 @@ def grade_full(t):
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
     g.alpha_composite(L)
+    if t.get("shade"):   # 2026-12-05 14:18 대표 "글자 잘 보이게": 사진 밝기는 두고 왼쪽 아래 글자 자리만 한 번 더 어둡게
+        S = Image.new("RGBA", (TW, TH)); sd = ImageDraw.Draw(S)
+        for y in range(TH):
+            a = min(1, max(0, (y - TH * .36) / (TH * .30)))
+            for x0 in range(0, TW, 8):
+                k = max(0, 1 - max(0, x0 - TW * .62) / (TW * .30)); sd.line([x0, y, x0 + 8, y], fill=(0, 0, 0, int(150 * a * k)))
+        g.alpha_composite(S)
     # 2026-11-30 19:25 대표: 썸네일에 "AI 생성 이미지" 글씨는 쓰지 않는다 — 영상 설명란에 밝힌다
     return g
 
@@ -152,10 +159,11 @@ def render(t, out):
     if not t["l2"]: y1 = y2   # 2026-11-30 23:39 대표 "한 줄로 쓰자": 큰 글씨 한 줄(흰색+핑크를 한 줄에)
     yt = y1 - 30 - ft.size
     # 위 작은 줄: 핑크 막대 + 회색 글씨
-    D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
-    zt = ft.size
-    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if t.get("kind") == "full" else TW * .66): zt -= 2
-    shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
+    if t.get("top"):   # 2026-12-05 대표: 위 작은 줄 없이 큰 문구만 쓰는 안도 있다
+        D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
+        zt = ft.size
+        while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if t.get("kind") == "full" else TW * .66): zt -= 2
+        shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
     for parts, y in ((t["l1"], y1), (t["l2"], y2)) if t["l2"] else ((t["l1"], y1),):
         x = LX
         for txt, c in parts:
