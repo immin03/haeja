@@ -2552,6 +2552,7 @@ def main():
             if unit > BEAT and len(sc["v"].get("cuts", [])) > nb_:
                 print(f"  훅 마디 맞춤: 사진 {len(sc['v']['cuts'])}장 → {nb_}장 (마디 {nb_}개)"); sc["v"] = dict(sc["v"], cuts=sc["v"]["cuts"][:nb_])
         TLOG.append({"i": len(timeline), "start": round(t, 2), "lib": ((sc["v"].get("cuts") or [{}])[0].get("lib") if isinstance((sc["v"].get("cuts") or [{}])[0], dict) else ""), "lines": [[round(x_[0], 2), round(x_[1], 2), x_[2]] for x_ in lt]})   # 2026-11-27 대표 "말 맞춰 바꾸는 게 약간씩 엇박자" → 실제 말 시각을 남긴다
+        if (sc.get("v") or {}).get("type") == "end" and not sc.get("endscreen"): sc["endscreen"] = 8   # 2026-12-05 대표 "엔딩 화면 위치·타이밍 항상 맞춰": 끝 화면이 5.5초뿐이라 최종 화면이 빠듯했다 → 끝 화면 최소 8초, 검게 닫지 않음
         if sc.get("endscreen"): dur = max(dur + .8, 8.0, float(sc["endscreen"])); ENDSCREEN_SEC[0] = round(dur, 1)   # 2026-11-03 대표님 "공백이 길었다": 20초 고정 대신 말 끝 + 0.8초 (유튜브 최종 화면 최소 5초는 지킴)
         timeline.append({"sc": sc, "start": t, "dur": dur, "lines": lt}); t += dur
     total = t
