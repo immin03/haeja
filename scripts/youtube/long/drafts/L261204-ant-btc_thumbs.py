@@ -7,11 +7,13 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-05 14:24 대표 확정 — 대표가 준 사진 한 장(il_L261205u_owner_thumb) + 문구만 다른 3안, 글자 자리만 살짝 어둡게(shade)
-    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, shade_a=185, lshade=175, bottom=86, gap=22,
-         lines=[[("AI 카르텔", "pink", 156), ("이", "w", 92, 10)], [("비트코인을 죽였다", "w", 104)]]),   # 14:31 대표 "JIT와 너무 똑같다 → 우리만의 방식": 따옴표 대신 밸류노트 핑크 둥근 밑줄, 음영 더   # 14:29 대표: JIT 썸네일 결(작은 따옴표 기호 + 핵심어 크게 + 붙는 말 작게)   # 14:28 대표: 머리글 빼고 핵심어만 따옴표·핑크·크게
-    dict(kind="full", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="성명 3일 만에 비트코인 -26%", l1=[("AI 카르텔의 제물", "pink")], l2=[("비트코인", "w")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, top="시가총액 1,600조 → 1,190조 원", l1=[("AI 카르텔에 의해", "pink")], l2=[("비트코인 400조 원 증발", "w")]),
+SETS = [   # 2026-12-05 14:33 대표 확정 — 대표 사진 + JIT 결(굵은 핑크 따옴표 기호, 핵심어 핑크 크게·붙는 말 흰색 작게) 3안
+    dict(kind="contrast", file="thumb_a.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
+         lines=[[("AI 카르텔", "pink", 156), ("이", "w", 92, 8)], [("비트코인을 죽였다", "w", 104)]]),
+    dict(kind="contrast", file="thumb_b.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
+         lines=[[("AI 카르텔", "pink", 156), ("의 제물", "w", 92, 8)], [("비트코인 -26%", "w", 104)]]),
+    dict(kind="contrast", file="thumb_c.jpg", photo="il_L261205u_owner_thumb.png", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
+         lines=[[("400조 원", "pink", 156), ("증발", "w", 92, 12)], [("AI 카르텔이 무너뜨린 비트코인", "w", 92)]]),
 ]
 
 
