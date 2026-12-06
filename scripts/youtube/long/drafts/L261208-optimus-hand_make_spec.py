@@ -332,12 +332,12 @@ CUTS = {
                [b("op_handslow", 0), b("op_agm_enter", 0)],
                [b("op_agm_enter", 8), "il_L261114t_meeting_hall.png"]],
  "[훅] 질문": [[b("op_impossible", 30), b("op_agm_80", 2)],
-            [b("op_impossible", 57), b("op_botupdate", 0)],
+            [b("op_impossible", 57), b("op_botupdate", 2)],
             [b("op_handslow", 6), b("op_agm_enter", 30)],
             [b("op_aiday21", 22), b("op_agm_scale", 15)]],
  "[1장] 계획의 크기": [[b("op_agm_enter", 12)]],
  "[1장] 유일한 길": [[b("op_agm_path", 20)]],
- "[R0] 손으로 하는 일": [[b("op_impossible", 47), b("op_werobot", 49)], [b("op_gen2", 58)], ["commons_fordassembly_1.jpg", "il_L261107s_wafer_hands.jpeg"], [b("op_handslow", 8), b("op_agm_income", 2)]],
+ "[R0] 손으로 하는 일": [[b("op_impossible", 47), b("op_werobot", 49)], [b("op_botupdate", 57)], ["commons_fordassembly_1.jpg", "il_L261107s_wafer_hands.jpeg"], [b("op_handslow", 8), b("op_agm_income", 2)]],
  "[1장] 2021년": [[b("op_aiday21", 2), "il_L261126_forum_stage.png"]],
  "[1장] 춤": [[b("op_aiday21", 36), b("op_aiday21", 52)]],
  "[1장] 사람이었다": [["il_L261117n_empty_stage.png", b("op_aiday21", 60)], [b("op_aiday21", 72)]],
@@ -345,7 +345,7 @@ CUTS = {
  "[1장] 셔츠": [[b("op_gen2", 40)], [b("op_shirt_x", 3)], [b("op_botupdate", 33), b("op_shirt_x", 14)], ["commons_optimus_5.jpg"]],
  "[R1] 넘지 못한 곳": [[b("op_shirt_x", 22)], [b("op_botupdate", 3), b("op_gen2", 82), "commons_optimus_2.jpg"], [b("op_agm_hand", 0)]],
  "[2장] 절반에서 전부로": [["il_L261208o_forearm_model.png", "commons_optimus_1.jpg"], [b("op_gen2", 22), "il_L261208o_hand_dark.png"], [b("op_agm_enter", 38)]],
- "[2장] 닳는 손": [[b("op_gen2", 68), b("op_botupdate", 15), "il_L261119u_robot_lock.png"], [b("op_gen2", 78), "commons_optimus_3.jpg", "il_L261111h_thumb_robot.jpeg"]],
+ "[2장] 닳는 손": [[b("op_gen2", 68), "il_L261113a_chip_wafer_gold.jpeg", "il_L261119u_robot_lock.png"], [b("op_gen2", 78), "commons_optimus_3.jpg", "il_L261111h_thumb_robot.jpeg"]],
  "[R2] 숫자 하나": [[b("op_agm_walter", 50), "il_L261129s_holders_hall.png", b("op_agm_micron", 30)]],
  "[R3] 양산": [["il_L261116p_two_machines.png", b("op_agm_scale", 60)]],
  "[가짜 결말]": [["il_L261111h_georgia_robots.jpeg", b("op_agm_80", 48)], [b("op_agm_enter", 44), "il_L261107s_calendar_flip.jpeg"], [b("op_agm_sx", 44), "il_L261117n_hourglass.png"]],
@@ -355,7 +355,7 @@ CUTS = {
  "[6장] 다른 숫자": [["il_L261113a3_s47_china.png"]],
  "[R5] 시간표": [[b("op_gen2", 26), "il_L261114t_calendar_desk.png", b("op_botupdate", 48), "il_L261118a_hourglass_coins.png"], [b("op_impossible", 51), "il_L261114t_giga_hall.png"], [b("op_handslow", 5)]],
  "[6장] 지켜볼 것": [[b("op_botupdate", 42), b("op_impossible", 24)]],
- "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], ["il_L261114t_texas_highway.png", b("op_impossible", 18)], [b("op_aiday21", 44), b("op_handslow", 2)], [b("op_agm_micron", 2)]],
+ "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], ["il_L261114t_texas_highway.png", b("op_agm_80", 50)], [b("op_aiday21", 44), b("op_handslow", 2)], [b("op_agm_micron", 2)]],
 }
 
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
@@ -430,7 +430,7 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_b1.mp3@0"
 TITLE = "일론 머스크 \"테슬라의 80%는 로봇\" | 사람의 일을 대신하겠다는 계획이 손 하나에 막혀 있다"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-optimus-hand",
- "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 3, "voice_rebuy_ok": "대표 2026-12-07 01:17 '테슬라 주주에게만 가는 영상이 아니었으면… 일론 머스크가 꿈꾸는 로봇 계획, 손 하나로 시작해서 손 하나로 끝나게… 주가 전망만 하고 끝나는 느낌, 그렇게 하지 말자' — 훅·1장·결말을 다시 씀",
+ "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 4, "voice_rebuy_ok": "대표 2026-12-07 01:17 '테슬라 주주에게만 가는 영상이 아니었으면… 일론 머스크가 꿈꾸는 로봇 계획, 손 하나로 시작해서 손 하나로 끝나게… 주가 전망만 하고 끝나는 느낌, 그렇게 하지 말자' — 훅·1장·결말을 다시 씀",
  "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 로봇이 사람의 일을 대신하는 미래 → 그 계획이 손 하나에 막혀 있다, 왜 하필 손인가",
  "hook_type": "실제 영상 콜드 오픈(손 영상 → 주총 발언) + 질문 하나",
  "endscreen_target": "L261207-openai-leak", "endscreen_also": "L261205-jensen",
