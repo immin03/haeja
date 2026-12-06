@@ -8,8 +8,8 @@ LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
 SETS = [   # 2026-12-07 옵티머스 손 편 — 테슬라 공식 옵티머스 영상 화면(Optimus - Gen 2)의 손 + 큰 두 줄
-    dict(kind="face", file="thumb_a.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.72, top="일론 머스크 · 12월 3일", l1=[("테슬라의 80%가", "w")], l2=[("이 손에 달렸다", "pink")]),
-    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.9, face=(.56, .70), fpos=.74, top="새 로봇 · 8개월째 미공개", l1=[("왜 손만", "w")], l2=[("보여 줬나", "pink")]),
+    dict(kind="face", file="thumb_a.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.72, top="일론 머스크의 로봇 계획", l1=[("모든 걸 건 계획이", "w")], l2=[("이 손에 막혔다", "pink")]),
+    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.9, face=(.56, .70), fpos=.74, top="일론 머스크 · 80%를 건 로봇", l1=[("왜 하필", "w")], l2=[("손일까", "pink")]),
     dict(kind="full", file="thumb_c.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="로봇 100만 대의 조건", l1=[("부품 1,400만 개", "w")], l2=[("세계 생산량의 6배", "pink")]),
 ]
 

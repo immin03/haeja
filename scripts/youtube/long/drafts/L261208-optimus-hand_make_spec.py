@@ -155,12 +155,31 @@ sc.append(S([],
 sc.append(SOT("h80", N_M, S_M26, SRC_AGM, "[훅] 실제 영상① 매출의 80%"))
 sc.append(S([],
     ["자동차를 천만 대 넘게 만든 회사의 대표가, 자동차를 포함한 나머지 전부를 5%라고 말한 겁니다.",
-     "그런데 그 80%를 맡을 새 로봇은, 공개 시한을 8개월째 넘겼습니다. 일론 머스크는 왜 로봇 전체가 아니라, 손만 보여 줬을까요?",
-     "5년 전 무대에서 춤을 춘 것은 누구였는지, 그리고 테슬라 주주가 내년 말까지 확인할 것까지, 실제 영상으로 따라가겠습니다."],
-    [P("왜 손만 보여 줬나", s="새 옵티머스 공개 · 시한 8개월 경과", line=1, at=0.5, sync=False)],
-    SRC_AGM + " · " + SRC_YH, "[훅] 질문 · [약속] 실제 영상으로", pause_after={"1": 0.4}))
+     "그가 그리는 미래는 이렇습니다. 로봇이 사람의 일을 대신하고, 누구나 원하는 것을 거의 다 갖는 세상.",
+     "그런데 그 거대한 계획 전체가, 지금 손 하나에 막혀 있습니다. 일론 머스크 본인이 그렇게 말합니다. 왜 하필 손일까요?",
+     "5년 전 무대에서 춤을 춘 로봇의 정체부터, 일론 머스크가 스스로 없앤 돌아갈 길까지, 실제 영상으로 따라가겠습니다."],
+    [P("손 하나에 막힌 계획", s="일론 머스크 · 사람의 일을 대신하는 로봇", line=2, at=0.25, sync=False)],
+    SRC_AGM + " · " + SRC_YH, "[훅] 질문 · [약속] 실제 영상으로", pause_after={"2": 0.4}))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": "il_L261116p_wallst_red.png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
+
+# ───────── 일론 머스크가 그리는 미래 ─────────
+sc.append(CH(S([],
+    ["먼저 그 계획이 얼마나 큰지부터 보겠습니다. 12월 3일 주주총회, 일론 머스크의 말입니다."],
+    [], SRC_AGM, "[1장] 계획의 크기"), "일론 머스크가 그리는 미래"))
+sc.append(SOT("income", N_M, S_M26, SRC_AGM, "[1장] 실제 영상 보편적 고소득"))
+sc.append(SOT("trek", N_M, S_M26, SRC_AGM, "[1장] 실제 영상 스타 트렉"))
+sc.append(S([],
+    ["미국의 나랏빚 문제를 이야기하던 중에는, 이렇게까지 말합니다."],
+    [], SRC_AGM, "[1장] 유일한 길"))
+sc.append(SOT("path", N_M, S_M26, SRC_AGM, "[1장] 실제 영상 유일한 길"))
+sc.append(S([],
+    ["누구나 원하는 것을 갖는 세상. 일론 머스크의 계산에서 그 세상을 만드는 것은, 사람 모양 로봇입니다.",
+     "공장에서도, 집에서도, 사람이 하던 일을 로봇이 한다는 겁니다.",
+     "그런데 사람이 하는 일은 대부분 손으로 합니다. 나사를 조이고, 달걀을 쥐고, 셔츠를 갭니다.",
+     "손을 만들지 못하면, 이 계획은 시작도 할 수 없습니다. 그리고 테슬라는 바로 그 손에서, 5년째 같은 벽을 만나고 있습니다."],
+    [P("일은 손으로 한다", s="손이 없으면 시작도 못 하는 계획", line=2, at=0.3, sync=False)],
+    SRC_AGM, "[R0] 손으로 하는 일", pause_after={"3": 0.4}))
 
 # ───────── 사람이 춘 춤 ─────────
 sc.append(CH(S([],
@@ -268,15 +287,14 @@ sc.append(S([],
     [P("증거 하나만 먼저", s="밸류노트의 해석", line=2, at=0.3, sync=False)],
     "밸류노트의 해석 2026-12-07", "[4장] 밸류노트의 해석 · [콜백] 손 영상", pause_after={"0": 0.3}))
 
-# ───────── 일론 머스크가 그리는 미래 ─────────
+# ───────── 손 하나로 끝나는 이야기 ─────────
 sc.append(CH(S([],
-    ["일론 머스크는 왜 이렇게까지 할까요? 답은 그가 그리는 미래에 있습니다."],
-    [], SRC_AGM, "[R4] 그리는 미래"), "일론 머스크가 그리는 미래"))
-sc.append(SOT("income", N_M, S_M26, SRC_AGM, "[5장] 실제 영상⑧ 보편적 고소득"))
+    ["일론 머스크는 왜 이렇게까지 할까요? 주주총회 질문 시간에 나온 말에, 그 답이 있습니다."],
+    [], SRC_AGM, "[R4] 한계는 상상력"), "손 하나로 끝나는 이야기"))
+sc.append(SOT("anycar", N_M, S_M26, SRC_AGM, "[6장] 실제 영상 한계는 상상력"))
 sc.append(S([],
-    ["논리는 이렇습니다. 로봇이 사람의 일을 대신하면 물건과 서비스의 값이 내려가고, 누구나 풍요로워진다. 그리고 그 로봇을 가장 많이 만드는 회사가 테슬라가 된다.",
-     "다만 지금의 숫자는 다른 이야기를 합니다."],
-    [], SRC_AGM, "[5장] 논리", pause_after={"1": 0.4}))
+    ["다만 지금의 숫자는 다른 이야기를 합니다."],
+    [], "카운터포인트 리서치 2026-12-03", "[6장] 다른 숫자"))
 sc.append(HOLD(FX("ship", "vs2", {"kicker": "사람 모양 로봇 · 2026년", "title": "이미 팔리는 로봇, 아직 안 파는 로봇", "y0": 340, "items": [
         {"k": "세계 출하", "big": "3만 8천 대", "bs": 110, "sub": "상위 5곳 모두 중국 회사"},
         {"k": "테슬라 외부 판매", "big": "아직 없음", "bs": 110, "sub": "인도 목표 2027년 말", "color": "red"}]},
@@ -286,26 +304,20 @@ sc.append(HOLD(FX("ship", "vs2", {"kicker": "사람 모양 로봇 · 2026년", "
 sc.append(S([],
     ["일론 머스크의 시간표는 여러 번 어긋났습니다. 2025년에 공장에서 일할 것이라던 옵티머스 수천 대는 없었고, 올해 1월 일론 머스크도 쓸모 있는 일을 하는 옵티머스가 사실상 없다고 인정했습니다.",
      "반대로, 전기차 양산과 재사용 로켓처럼 불가능하다던 일을 해낸 것도 같은 사람입니다.",
-     "그래서 테슬라 주주에게 필요한 것은 믿음이 아니라, 확인할 날짜입니다."],
-    [P("믿음이 아니라 날짜", line=2, at=0.5, sync=False)],
+     "이번에도 어긋날지, 이번에는 해낼지. 그 답을 정하는 것이 손입니다."],
+    [P("답을 정하는 것은 손", line=2, at=0.45, sync=False)],
     "일렉트렉 2026-01-28(2025년 4분기 실적 발표) · " + SRC_EL, "[R5] 시간표", pause_after={"2": 0.5}))
 
-# ───────── 주주가 볼 것 ─────────
-sc.append(CH(HOLD(FX("watch", "docs", {"kicker": "앞으로 밸류노트가 볼 것", "title": "세 가지 날짜", "cols": 1, "cw": 1240, "ch": 92, "y0": 290, "fs": 2.0,
-    "docs": [{"tag": "시연 영상", "title": "미리 짜지 않은 일을 해내는가", "date": ""},
-             {"tag": "2027년 2분기", "title": "옵티머스에 들어갈 새 칩 양산", "date": ""},
-             {"tag": "2027년 4분기", "title": "대량 생산 · 연말 외부 인도", "date": ""}]},
-    ["밸류노트가 볼 것은 세 가지입니다.",
-     "첫째, 10월에 약속한 시연 영상입니다. 미리 짜 놓지 않은 일을 옵티머스가 해내는지 봐야 합니다.",
-     "둘째, 내년 2분기로 잡힌 새 칩의 양산입니다. 일론 머스크는 칩이 없는 옵티머스는 마네킹일 뿐이라고 했습니다.",
-     "셋째, 내년 4분기 대량 생산과 내년 말 외부 인도입니다. 그때 손이 얼마나 오래 버티는지, 숫자가 나오는지가 핵심입니다."],
-    SRC_AGM + " · " + SRC_EL, "[볼 것] 세 가지 날짜", at=[("첫째,", 1), ("둘째,", 2), ("셋째,", 3)])), "주주가 볼 것"))
+sc.append(S([],
+    ["지켜볼 것은 많지 않습니다. 일론 머스크가 10월에 약속한 시연 영상, 그리고 내년 말로 잡힌 첫 외부 인도입니다."],
+    [], SRC_EL + " · " + SRC_AGM, "[6장] 지켜볼 것"))
 sc.append(S([],
     ["12월 4일, 그 손은 6초 동안 움직였습니다.",
-     "테슬라 매출의 80%가 되려면, 그 손은 6초가 아니라 몇 년을 버텨야 합니다. 일론 머스크 본인이 말한 조건입니다.",
+     "일론 머스크의 계획이 맞다면, 그 손이 몇 년을 버티는 날, 사람의 일은 지금과 전혀 다른 뜻이 됩니다.",
+     "버티지 못한다면, 그는 잘 팔리던 자동차를 스스로 접고, 손 하나에 모든 것을 건 사람으로 남습니다.",
      "5년 전 무대에서는 사람이 로봇을 흉내 냈습니다. 지금은 로봇 손이 사람을 닮아 가고 있습니다.",
-     "여러분은 일론 머스크의 시간표를 믿으십니까? 생각을 댓글로 남겨 주세요."],
-    [], "", "[마무리] [북엔드] [콜백] 6초 · [콜백] 5년 전 춤", pause_after={"1": 0.5, "2": 0.6}))
+     "여러분은 그 손이 버틸 거라고 보십니까? 생각을 댓글로 남겨 주세요."],
+    [], "", "[마무리] [북엔드] [콜백] 6초 · [콜백] 5년 전 춤", pause_after={"1": 0.4, "2": 0.6, "3": 0.5}))
 sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:거시적", "0:거시적", "0:거시적"], "note": {"text": ""}, "dark_end": True, "end_v2": True,
                  "slogan": ["시장의 흐름 뒤", "숨은 이야기를 읽는 채널", "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"]},
            "lines": ["거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."],
@@ -320,8 +332,12 @@ CUTS = {
                [b("op_handslow", 0), b("op_agm_enter", 0)],
                [b("op_agm_enter", 8), "il_L261114t_meeting_hall.png"]],
  "[훅] 질문": [[b("op_impossible", 30), b("op_agm_80", 2)],
+            [b("op_impossible", 57), b("op_botupdate", 0)],
             [b("op_handslow", 6), b("op_agm_enter", 30)],
             [b("op_aiday21", 22), b("op_agm_scale", 15)]],
+ "[1장] 계획의 크기": [[b("op_agm_enter", 12)]],
+ "[1장] 유일한 길": [[b("op_agm_path", 20)]],
+ "[R0] 손으로 하는 일": [[b("op_impossible", 47), b("op_werobot", 49)], [b("op_gen2", 58)], ["commons_fordassembly_1.jpg", "il_L261107s_wafer_hands.jpeg"], [b("op_handslow", 8), b("op_agm_income", 2)]],
  "[1장] 2021년": [[b("op_aiday21", 2), "il_L261126_forum_stage.png"]],
  "[1장] 춤": [[b("op_aiday21", 36), b("op_aiday21", 52)]],
  "[1장] 사람이었다": [["il_L261117n_empty_stage.png", b("op_aiday21", 60)], [b("op_aiday21", 72)]],
@@ -335,10 +351,11 @@ CUTS = {
  "[가짜 결말]": [["il_L261111h_georgia_robots.jpeg", b("op_agm_80", 48)], [b("op_agm_enter", 44), "il_L261107s_calendar_flip.jpeg"], [b("op_agm_sx", 44), "il_L261117n_hourglass.png"]],
  "[4장] 모델 S·X": [["il_L261114t_assembly_line.png", "il_L261107m_empty_floor.jpeg"]],
  "[4장] 밸류노트의 해석": [["il_L261121j_fab_night.png", "il_L261109p_boardroom_empty.jpeg"], [b("op_gen2", 70), "il_L261114s_contract_desk.jpeg"], [b("op_handslow", 4), "il_L261111h_ces_stage.jpeg"]],
- "[R4] 그리는 미래": [[b("op_impossible", 57)]],
- "[5장] 논리": [[b("op_werobot", 49), b("op_impossible", 47), b("op_botupdate", 0)], ["il_L261113a3_s47_china.png"]],
- "[R5] 시간표": [[b("op_gen2", 26), "il_L261114t_calendar_desk.png", b("op_botupdate", 48), "il_L261118a_hourglass_coins.png"], [b("op_impossible", 51), "il_L261114t_giga_hall.png"], [b("op_agm_enter", 4)]],
- "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], [b("op_aiday21", 44), b("op_handslow", 2)], [b("op_agm_micron", 2)]],
+ "[R4] 한계는 상상력": [[b("op_agm_anycar", 22)]],
+ "[6장] 다른 숫자": [["il_L261113a3_s47_china.png"]],
+ "[R5] 시간표": [[b("op_gen2", 26), "il_L261114t_calendar_desk.png", b("op_botupdate", 48), "il_L261118a_hourglass_coins.png"], [b("op_impossible", 51), "il_L261114t_giga_hall.png"], [b("op_handslow", 5)]],
+ "[6장] 지켜볼 것": [[b("op_botupdate", 42), b("op_impossible", 24)]],
+ "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], ["il_L261114t_texas_highway.png", b("op_impossible", 18)], [b("op_aiday21", 44), b("op_handslow", 2)], [b("op_agm_micron", 2)]],
 }
 
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
@@ -410,25 +427,25 @@ base = json.load(open(HJ + '/scripts/youtube/long/specs/L261203-soxl-dca.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
 spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_b1.mp3@0", "social/music/own/bed_tension_a.mp3@0", "social/music/own/bed_tension_b2.mp3@0"],
                      note="자체 제작 곡(2026-12-05 대표 '우리가 만든 걸로') · 순서 b1→a→b2")
-TITLE = "일론 머스크 \"테슬라의 80%는 로봇\" | 8개월째 공개 못 한 옵티머스, 왜 손만 보여 줬나"
+TITLE = "일론 머스크 \"테슬라의 80%는 로봇\" | 사람의 일을 대신하겠다는 계획이 손 하나에 막혀 있다"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-optimus-hand",
- "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 2,
- "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총엔 새 로봇이 없었다 → 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 질문 하나: 왜 손만 보여 줬나",
+ "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 3, "voice_rebuy_ok": "대표 2026-12-07 01:17 '테슬라 주주에게만 가는 영상이 아니었으면… 일론 머스크가 꿈꾸는 로봇 계획, 손 하나로 시작해서 손 하나로 끝나게… 주가 전망만 하고 끝나는 느낌, 그렇게 하지 말자' — 훅·1장·결말을 다시 씀",
+ "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 로봇이 사람의 일을 대신하는 미래 → 그 계획이 손 하나에 막혀 있다, 왜 하필 손인가",
  "hook_type": "실제 영상 콜드 오픈(손 영상 → 주총 발언) + 질문 하나",
  "endscreen_target": "L261207-openai-leak", "endscreen_also": "L261205-jensen",
  "title": TITLE,
- "doc_title": "일론 머스크는 왜 손만 보여 줬나",
- "title_en": "Musk says Optimus will be 80% of Tesla. So why did Tesla show only a hand?",
- "description_head": "12월 4일 밤, 테슬라 영국 계정에 옵티머스 손이 움직이는 6초짜리 영상이 올라왔습니다. 하루 전 주주총회에서 일론 머스크는 장기적으로 옵티머스가 테슬라 매출의 80%쯤 될 것이라고 말했습니다.\n그런데 3세대 옵티머스는 테슬라가 스스로 정한 공개 시한을 8개월째 넘겼습니다. 왜 로봇 전체가 아니라 손만 보여 줬을까요.\n2021년 AI 데이의 춤부터 12월 3일 주주총회까지, 일론 머스크의 실제 영상으로 따라갑니다. 손이 로봇의 나머지 전부보다 어려운 이유, 로봇 100만 대에 필요한 부품 1,400만 개, 그리고 테슬라 주주가 내년 말까지 확인할 세 가지를 정리했습니다.\n\n※ 해석 구간은 제작진의 의견입니다. 영상 속 손이 3세대 옵티머스인지는 테슬라가 밝히지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
- "description_en": "On Dec 4, 2026 Tesla UK posted a six-second clip of an Optimus hand. A day earlier Elon Musk told shareholders Optimus would be about 80% of Tesla's revenue long term. Yet the Gen 3 reveal is eight months past Tesla's own deadline. We follow Musk's own words, from the 2021 AI Day dancer to the 2026 shareholder meeting, on why the hand is harder than the rest of the robot, the 14 million harmonic drives a million robots would need, and three dates Tesla shareholders should watch. Original footage with Korean subtitles. Interpretation is ours. Not investment advice.",
- "pinned_comment": "일론 머스크의 시간표, 이번에는 지켜질까요? 생각을 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 테슬라 2026 주주총회(12/3), 테슬라 AI 데이 2021, 테슬라 영국 X(12/4), 테슬라 공식 옵티머스 영상. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
- "hook_promises": ["왜 손만 보여 줬나", "5년 전 무대에서 춤을 춘 것은 누구였나", "테슬라 주주가 내년 말까지 확인할 것"],
- "hook_hide": ["로봇 옷", "하모닉", "1,400만", "마이크론", "보상안"],
+ "doc_title": "손 하나에 막힌 일론 머스크의 계획",
+ "title_en": "Musk says Optimus will be 80% of Tesla. His plan to replace human labor is stuck on a single hand",
+ "description_head": "12월 4일 밤, 테슬라 영국 계정에 로봇 손이 움직이는 6초짜리 영상이 올라왔습니다. 하루 전 일론 머스크는 장기적으로 옵티머스가 테슬라 매출의 80%쯤 될 것이라고 말했습니다.\n로봇이 사람의 일을 대신하고, 누구나 원하는 것을 거의 다 갖는 미래. 일론 머스크가 그리는 이 계획은 지금 손 하나에 막혀 있습니다.\n2021년 로봇 옷을 입은 사람의 춤부터 2026년 12월 주주총회까지, 일론 머스크의 실제 영상으로 따라갑니다. 손이 로봇의 나머지 전부보다 어려운 이유, 로봇 100만 대에 필요한 부품 1,400만 개, 그리고 그가 스스로 없앤 돌아갈 길을 정리했습니다.\n\n※ 해석 구간은 제작진의 의견입니다. 영상 속 손이 3세대 옵티머스인지는 테슬라가 밝히지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
+ "description_en": "On Dec 4, 2026 Tesla UK posted a six-second clip of a robot hand. A day earlier Elon Musk said Optimus would be about 80% of Tesla's revenue long term. His plan, robots doing human work and universal high income, is stuck on one thing: the hand. We follow Musk's own words from the 2021 AI Day dancer to the 2026 shareholder meeting: why the hand is harder than the rest of the robot, the 14 million harmonic drives a million robots would need, and the bridges he has already burned. Original footage with Korean subtitles. Interpretation is ours. Not investment advice.",
+ "pinned_comment": "여러분은 그 손이 버틸 거라고 보십니까? 생각을 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 테슬라 2026 주주총회(12/3), 테슬라 AI 데이 2021, 테슬라 영국 X(12/4), 일론 머스크 X(2024.1), 테슬라 공식 옵티머스 영상. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
+ "hook_promises": ["왜 하필 손인가", "5년 전 무대에서 춤을 춘 로봇의 정체", "일론 머스크가 스스로 없앤 돌아갈 길"],
+ "hook_hide": ["로봇 옷", "하모닉", "1,400만", "마이크론", "보상안", "모델 S"],
  "visual_review": {"photos_viewed": "2026-12-07 00:4x: 쓰는 사진 전부를 모음 시트(work/sh/cand0~2, photos)로 직접 확인. 새로 만든 il_L261208o 3장 중 손 엑스레이는 손가락 수가 이상해 뺌. 실제 인물 사진 없음(옵티머스 전시 사진만). 영상 조각은 장면 모음(work/sh/A·B·C, op_*)으로 시각별 내용을 확인",
    "line_map": "2026-12-07 00:5x: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
    "ai_person_ok": []},
- "viewer_question": "8개월째 새 옵티머스를 공개하지 못한 테슬라는 왜 손만 보여 줬나 — 테슬라 주주는 무엇을 확인해야 하나",
+ "viewer_question": "사람의 일을 대신하겠다는 일론 머스크의 계획은 왜 손 하나에 막혀 있나",
  "tags": ["테슬라", "옵티머스", "일론 머스크", "테슬라 주가", "테슬라 로봇", "휴머노이드", "옵티머스 손", "테슬라 주주총회", "사이버캡", "로봇 관련주", "하모닉 드라이브", "TSLA"],
  "search_keywords": ["테슬라 옵티머스", "옵티머스 손", "테슬라 주가 전망", "일론 머스크 로봇", "테슬라 주주총회"],
  "sources": ["테슬라 2026 주주총회(2026.12.3) · 테슬라 AI 데이 2021 · 테슬라 영국 X(2026.12.4)", "야후 파이낸스 2026.12.4 · 일렉트렉 2026.10.22 · 카운터포인트 리서치 2026.12.3"],
@@ -437,7 +454,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-12-07 — 썸네일은 drafts/L261208-optimus-hand_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "il_L261208o_hand_dark.png", "focus_x": 0.5, "l1": "테슬라의 80%가", "l2": "이 손에 달렸다", "pos": "left"},
+ "thumb": {"photo": "il_L261208o_hand_dark.png", "focus_x": 0.5, "l1": "모든 걸 건 계획이", "l2": "이 손에 막혔다", "pos": "left"},
  "scenes": sc,
 })
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
