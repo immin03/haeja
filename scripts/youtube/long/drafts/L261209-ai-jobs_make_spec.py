@@ -387,7 +387,7 @@ CUTS = {
  "[3장] 5배": [["il_L261205b_hourglass_gold.png"], ["il_L261109p_contract_cash.jpeg", "il_L261109p_box_exit.jpeg"]],
  "[R2] 가격표 안의 월급": [[b("aj_hinton_cam_b", 5)], ["commons_msftdc_3.jpg", "il_L261110a_server_aisle.jpeg", "il_L261110a_empty_chair.jpeg"], ["il_L261107m_empty_floor.jpeg", "il_L261107s_exit_door.jpeg"]],
  "[4장] 정해진 돈": [["il_L261107s_scale_coins.jpeg", "il_L261202k_vault_scale.png"], ["il_L261205b_empty_drawer.png", "il_L261107m_dc_plains.jpeg"]],
- "[1장] 두 개의 약속": [["commons_datacenter_2.jpg", "il_L261123s_dc_cranes.png"], ["commons_constructiondc_1.jpg", "commons_datacenter_4.jpg"], [b("aj_jensen_ek_b", 52), "commons_msftdc_1.jpg", "commons_constructiondc_3.jpg"]],
+ "[1장] 두 개의 약속": [["commons_datacenter_2.jpg", "il_L261123s_dc_cranes.png"], ["commons_datacenter_4.jpg", "commons_msftdc_2.jpg"], [b("aj_jensen_ek_b", 52), "commons_msftdc_1.jpg", "commons_constructiondc_3.jpg"]],
  "[4장] 경고등": [["il_L261209j_office_box.png", "il_L261110a_office_exit.jpeg"], ["il_L261129j_insurance_office.png", "il_L261129j_salarymen_cross.png"], ["il_L261129s_trading_desk.png", "il_L261109p_insider_exit.jpeg"]],
  "[4장] AI를 파는 사람": [["commons_amodei_1.jpg"]],
  "[가짜 결말]": [["il_L261111h_robot_wave.jpeg", "il_L261202b_empty_stage.png"], ["il_L261107s_fork_road.jpeg"], ["il_L261202b_train_plains.png", "il_L261205b_hourglass_crop.png"]],
