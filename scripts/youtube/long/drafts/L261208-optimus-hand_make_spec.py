@@ -207,7 +207,7 @@ sc.append(HOLD(FX("hand", "vs2", {"kicker": "손의 구조", "title": "사람 �
         {"k": "테슬라 특허", "big": "22가지", "sub": "움직이는 방향 · 모터는 팔뚝에", "color": "red"}]},
     ["사람 손에는 뼈가 27개 있습니다. 그리고 손가락을 움직이는 근육은 대부분 손이 아니라 팔뚝에 있습니다.",
      "올해 4월 공개된 테슬라의 특허도 같은 구조입니다. 모터를 팔뚝에 두고, 줄이 손목을 지나 손가락을 당깁니다. 움직이는 방향은 22가지입니다."],
-    "테슬라 국제 특허 '기계식 구동 로봇 손' 2026-04 공개(테슬라라티 2026-04)", "[2장] 손의 구조", hl=[("27개", 0), ("22가지", 1)])))
+    "테슬라 국제 특허 '기계식 구동 로봇 손' 2026-04 공개(테슬라라티 2026-04)", "[2장] 손의 구조", hl=[("사람 손에는", 0), ("올해 4월", 1)])))
 sc.append(S([],
     ["문제는 이 구조가 정교한 만큼 약하다는 겁니다. 미국 매체 디 인포메이션은, 손과 팔뚝에 들어가는 100개가 넘는 작은 부품을 사람이 손으로 조립하고 있다고 보도했습니다.",
      "10월 실적 발표에서 테슬라 엔지니어도 손을 가장 어려운 하드웨어로 꼽았습니다. 손가락은 섬세한 물건을 쥘 만큼 부드러워야 하고, 동시에 하루 종일 닳는 것을 견뎌야 합니다."],
@@ -225,7 +225,7 @@ sc.append(HOLD(FX("harmonic", "vs2", {"kicker": "로봇 관절에 들어가는 �
         {"k": "세계 생산량의", "big": "6배", "sub": "주주총회 질문자의 계산", "color": "red"}]},
     ["하모닉 드라이브는 로봇 관절에 들어가는 정밀 감속기입니다. 질문자의 계산으로는 로봇 100만 대에 1,400만 개가 필요합니다.",
      "지금 전 세계가 만드는 양의 6배입니다. 그리고 테슬라가 프리몬트 공장에 깔고 있는 라인의 목표가, 바로 한 해 100만 대입니다."],
-    SRC_AGM + "(스콧 월터 질문)", "[3장] 6배", hl=[("1,400만 개", 0), ("6배", 1)])))
+    SRC_AGM + "(스콧 월터 질문)", "[3장] 6배", hl=[("하모닉 드라이브는", 0), ("지금 전 세계", 1)])))
 sc.append(SOT("micron", N_M, S_M26, SRC_AGM, "[3장] 실제 영상⑤ 마이크론"))
 sc.append(S([],
     ["그렇다면 설계만 끝나면 되는 걸까요? 일론 머스크는 같은 날, 양산의 어려움을 이렇게 표현했습니다."],
@@ -260,7 +260,7 @@ sc.append(HOLD(FX("bets", "docs", {"kicker": "테슬라가 로봇에 걸어 둔 
     ["모델 S와 모델 X를 만들던 프리몬트 공장 자리에는, 옵티머스 생산 라인이 들어섰습니다.",
      "칩도 마찬가지입니다. 일론 머스크는 지금의 반도체 공급망으로는 옵티머스를 감당할 수 없다며, 텍사스에 직접 반도체 공장을 짓기 시작했습니다.",
      "그리고 지난해 주주들이 승인한 일론 머스크의 보상안에는, 옵티머스 100만 대 인도가 조건으로 들어 있습니다."],
-    SRC_EL + " · " + SRC_AGM + " · 테슬라 2025년 위임장(대표 보상안) 2025-09", "[4장] 공장·칩·보상", at=[("프리몬트", 0), ("칩도", 1), ("보상안에는", 2)])))
+    SRC_EL + " · " + SRC_AGM + " · 테슬라 2025년 위임장(대표 보상안) 2025-09", "[4장] 공장·칩·보상", at=[("모델 S와", 0), ("칩도", 1), ("그리고 지난해", 2)])))
 sc.append(S([],
     ["여기서부터는 밸류노트의 해석입니다. 공장도, 칩도, 대표의 보상도 이미 로봇에 걸려 있습니다.",
      "이 상태에서 로봇 전체를 보여 줬다가 손에서 약점이 드러나면, 걸어 둔 것 전부가 의심받습니다.",
@@ -282,7 +282,7 @@ sc.append(HOLD(FX("ship", "vs2", {"kicker": "사람 모양 로봇 · 2026년", "
         {"k": "테슬라 외부 판매", "big": "아직 없음", "bs": 110, "sub": "인도 목표 2027년 말", "color": "red"}]},
     ["시장조사 회사 카운터포인트에 따르면, 올해 전 세계에 출하된 사람 모양 로봇은 3만 8천 대를 넘었습니다. 상위 5곳은 모두 중국 회사입니다.",
      "테슬라는 아직 옵티머스를 외부에 팔지 않았습니다. 외부 인도 목표는 2027년 말입니다."],
-    "카운터포인트 리서치 2026-12-03 · " + SRC_EL, "[5장] 3만 8천 대", hl=[("3만 8천 대", 0), ("아직 옵티머스를", 1)])))
+    "카운터포인트 리서치 2026-12-03 · " + SRC_EL, "[5장] 3만 8천 대", hl=[("시장조사", 0), ("테슬라는 아직", 1)])))
 sc.append(S([],
     ["일론 머스크의 시간표는 여러 번 어긋났습니다. 2025년에 공장에서 일할 것이라던 옵티머스 수천 대는 없었고, 올해 1월 일론 머스크도 쓸모 있는 일을 하는 옵티머스가 사실상 없다고 인정했습니다.",
      "반대로, 전기차 양산과 재사용 로켓처럼 불가능하다던 일을 해낸 것도 같은 사람입니다.",
@@ -325,11 +325,11 @@ CUTS = {
  "[1장] 2021년": [[b("op_aiday21", 2), "il_L261126_forum_stage.png"]],
  "[1장] 춤": [[b("op_aiday21", 36), b("op_aiday21", 52)]],
  "[1장] 사람이었다": [["il_L261117n_empty_stage.png", b("op_aiday21", 60)], [b("op_aiday21", 72)]],
- "[1장] 시제품": [[b("op_gen2", 0), b("op_botupdate", 6)], [b("op_gen2", 74), b("op_botupdate", 57)]],
+ "[1장] 시제품": [[b("op_gen2", 2), b("op_botupdate", 6)], [b("op_gen2", 74), b("op_botupdate", 57)]],
  "[1장] 셔츠": [[b("op_gen2", 40)], [b("op_shirt_x", 3)], [b("op_botupdate", 33), b("op_shirt_x", 14)], ["commons_optimus_5.jpg"]],
- "[R1] 넘지 못한 곳": [[b("op_gen2", 56)], [b("op_botupdate", 12), b("op_gen2", 82), "commons_optimus_2.jpg"], [b("op_agm_hand", 0)]],
+ "[R1] 넘지 못한 곳": [[b("op_shirt_x", 22)], [b("op_botupdate", 3), b("op_gen2", 82), "commons_optimus_2.jpg"], [b("op_agm_hand", 0)]],
  "[2장] 절반에서 전부로": [["il_L261208o_forearm_model.png", "commons_optimus_1.jpg"], [b("op_gen2", 22), "il_L261208o_hand_dark.png"], [b("op_agm_enter", 38)]],
- "[2장] 닳는 손": [[b("op_gen2", 68), b("op_impossible", 23), "il_L261119u_robot_lock.png"], [b("op_gen2", 78), "commons_optimus_3.jpg", "il_L261111h_thumb_robot.jpeg"]],
+ "[2장] 닳는 손": [[b("op_gen2", 68), b("op_botupdate", 15), "il_L261119u_robot_lock.png"], [b("op_gen2", 78), "commons_optimus_3.jpg", "il_L261111h_thumb_robot.jpeg"]],
  "[R2] 숫자 하나": [[b("op_agm_walter", 50), "il_L261129s_holders_hall.png", b("op_agm_micron", 30)]],
  "[R3] 양산": [["il_L261116p_two_machines.png", b("op_agm_scale", 60)]],
  "[가짜 결말]": [["il_L261111h_georgia_robots.jpeg", b("op_agm_80", 48)], [b("op_agm_enter", 44), "il_L261107s_calendar_flip.jpeg"], [b("op_agm_sx", 44), "il_L261117n_hourglass.png"]],
@@ -338,7 +338,7 @@ CUTS = {
  "[R4] 그리는 미래": [[b("op_impossible", 57)]],
  "[5장] 논리": [[b("op_werobot", 49), b("op_impossible", 47), b("op_botupdate", 0)], ["il_L261113a3_s47_china.png"]],
  "[R5] 시간표": [[b("op_gen2", 26), "il_L261114t_calendar_desk.png", b("op_botupdate", 48), "il_L261118a_hourglass_coins.png"], [b("op_impossible", 51), "il_L261114t_giga_hall.png"], [b("op_agm_enter", 4)]],
- "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], [b("op_aiday21", 44), b("op_gen2", 95)], [b("op_agm_micron", 2)]],
+ "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], [b("op_aiday21", 44), b("op_handslow", 2)], [b("op_agm_micron", 2)]],
 }
 
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
@@ -413,7 +413,7 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_b1.mp3@0"
 TITLE = "일론 머스크 \"테슬라의 80%는 로봇\" | 8개월째 공개 못 한 옵티머스, 왜 손만 보여 줬나"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-optimus-hand",
- "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 1,
+ "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 2,
  "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총엔 새 로봇이 없었다 → 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 질문 하나: 왜 손만 보여 줬나",
  "hook_type": "실제 영상 콜드 오픈(손 영상 → 주총 발언) + 질문 하나",
  "endscreen_target": "L261207-openai-leak", "endscreen_also": "L261205-jensen",
