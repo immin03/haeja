@@ -1,0 +1,33 @@
+{
+ "id": "il_L261209j_mri_room",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, moody teal and amber color grade, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs, no watermark. Scene: An empty modern hospital MRI scanner room at night, soft blue light, clean and quiet, nobody in the room.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a248ef-70fe-749f-b852-f9260323b9f7",
+  "status_url": "https://api.higgsfield.ai/requests/01a248ef-70fe-749f-b852-f9260323b9f7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a248ef-70fe-749f-b852-f9260323b9f7/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a248ef-70fe-749f-b852-f9260323b9f7",
+  "status_url": "https://api.higgsfield.ai/requests/01a248ef-70fe-749f-b852-f9260323b9f7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a248ef-70fe-749f-b852-f9260323b9f7/cancel",
+  "expires_at": "2026-12-13T01:19:50.097778+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a248ef-70fe-749f-b852-f9260323b9f7/656f4db7-40b4-45f3-b344-9fe532db3bab.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261209j_mri_room.png"
+}
