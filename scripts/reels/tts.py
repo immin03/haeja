@@ -137,6 +137,23 @@ def _find(text, raw_text, tempo, take):
     return None, None
 
 
+def is_bought(text, speed):
+    """이 문장(처음 테이크)을 이미 산 적이 있으면 True — 내려받지 않고 로컬·보관함 목록만 본다 (2026-12-06 렌더 전 재구매 점검용).
+    _find 와 같은 후보(정확한 키·공백 정리 전 키·가까운 속도)를 본다."""
+    import tts_store
+    tempo = round(min(1.3, max(.85, speed / TC_BASE_SPEED * VOICE_TEMPO)), 2)
+    raw_text = text; text = _norm(text)
+    cand = [_tc_key(text, tempo, 0)]
+    if raw_text != text: cand.append(_tc_key(raw_text, tempo, 0))
+    if not os.environ.get("TTS_EXACT_TEMPO"):
+        for t in NEAR_TEMPOS:
+            t = round(t, 2)
+            if t == tempo or not (.92 <= tempo / t <= 1.09): continue
+            for tx in dict.fromkeys([text, raw_text]): cand.append(_tc_key(tx, t, 0))
+    if any(os.path.exists(os.path.join(TC_CACHE, k + ".mp3")) for k in cand): return True
+    return bool(tts_store.has([f"ko/{k}.mp3" for k in cand]))
+
+
 def _typecast(text, speed, fresh=False, take=0):
     """타입캐스트로 읽어 44.1kHz mono float 배열을 돌려준다. 같은 문장(같은 테이크)은 다시 사지 않는다 (크레딧 절약)"""
     import json, urllib.request, urllib.error
@@ -178,7 +195,7 @@ def _typecast(text, speed, fresh=False, take=0):
             if e.code not in (400, 422): raise RuntimeError(last)
     else:
         raise RuntimeError(last)
-    _log_usage(len(text)); tts_log.add(chars=len(text))
+    _log_usage(len(text)); tts_log.add(chars=len(text), text=(f"[t{take}] " if take else "") + text)
     tts_store.put(f"ko/{key}.mp3", mp3)   # 영구 보관함에도 (다음 렌더·다른 작업이 다시 사지 않게)
     return _decode(mp3)
 

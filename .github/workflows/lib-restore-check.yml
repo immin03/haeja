@@ -1,5 +1,5 @@
 # 클립 창고에서 Storage 로 뺀 파일을 원고 기준으로 되받을 수 있는지 확인 (2026-12-01, 수동 실행 전용)
-# 렌더는 하지 않는다. 지정한 롱폼 원고가 쓰는 클립만 받아 크기를 맞춰 보고, 렌더 전 관문(--no-db)을 돌려 '파일 없음'이 없는지 본다.
+# 렌더는 하지 않는다. 음성도 사지 않는다(⑪ 점검은 이미 산 녹음 목록만 본다). 지정한 롱폼 원고가 쓰는 클립만 받아 크기를 맞춰 보고, 렌더 전 관문(--no-db)을 돌려 '파일 없음'이 없는지 본다.
 name: lib-restore-check
 on:
   workflow_dispatch:
@@ -19,13 +19,17 @@ jobs:
           sparse-checkout: |
             /scripts/youtube/long/
             /scripts/ci/
+            /scripts/reels/*.py
+            /scripts/reels/*.json
             /scripts/blog/media/*.json
             /media/
             /config.js
       - name: 클립 받기 + 관문
         env:
           IDS: ${{ github.event.inputs.ids }}
+          TYPECAST_API_KEY: ${{ secrets.TYPECAST_API_KEY }}   # 2026-12-06 ⑪ 음성 재구매 점검(보관함 목록만 본다 — 음성을 사지 않음)
         run: |
+          pip install -q numpy pillow scipy 2>/dev/null || true
           rc=0
           for i in $IDS; do
             f=scripts/youtube/long/specs/$i.json

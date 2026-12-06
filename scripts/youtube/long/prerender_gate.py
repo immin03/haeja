@@ -17,6 +17,7 @@
   ⑥ 음악(r176·r181·r178): 인트로 곡 지정(기본 samples3/I3), 원음 구간 덕킹이 0(무음)이 아님(렌더러 -14~-22dB), 이슈 롱폼 본편에 자체 제작(own/) 곡 금지
   ⑦ 제목·썸네일: 기획 확정본(yt_plans title·thumb)과 같음, ab_sets 기본안 제목 = 스펙 제목
   ⑧ 길이·출력: 추정 길이 8:00 이상(말 속도 실측 초당 6.15음절), 최종 mp4 faststart 설정
+  ⑪ 음성 재구매(2026-12-06): 이미 목소리를 입힌 편에서 새로 살 음성이 1,500자를 넘으면 실패 — 스펙 "voice_rebuy_ok" 에 사유가 있어야 렌더
   ⑨ 금지어(r183): 이틀·사흘·나흘·닷새·엿새·열흘·보름 같은 고유어 날짜(하루 제외), 길목·한복판·문턱·줄기·지나가는 길
   + render2.preflight (금지 인물·빈칸 글자·저작권 곡·반복 사진·애니메이션풍·원고 단어) 를 같이 돌린다
 예외: 스펙 "gate_waive": {"⑥": "대표 11/20 09:10 '이번만 자체 곡' (원문)"} — 대표 원문·시각이 있는 항목만 경고로 내린다.
@@ -307,6 +308,35 @@ def check(spec, spec_path, use_db=True):
         render2.preflight(json.loads(json.dumps(spec)))
     except SystemExit as e: fail("⓪", str(e)[:400])
     except Exception as e: warn("⓪", f"preflight 실행 못 함 ({type(e).__name__}: {str(e)[:80]})")
+
+    # ⑪ 음성 재구매 (2026-12-06 대표 "예전에 다시 반복해서 안 하기로 엄청나게 얘기했는데 아직도 그러네. 한 번 했던 거는 재활용 —
+    #    무조건 다시 하게 하는 거 절대 발생하지 않게"). 같은 문장은 캐시·영구 보관함에서 다시 쓰지만(산 적 있는 문장은 0원),
+    #    원고를 고친 문장은 새로 산다 — 11/19~12/6 롱폼 17.8만 자 중 상당 부분이 이미 한 번 목소리를 입힌 편의 원고를 다시 고쳐 생긴 재구매였다.
+    #    이미 목소리를 입힌 편(재사용 1,500자 이상)에서 새로 살 글자가 1,500자를 넘으면 렌더하지 않는다.
+    #    원고 수정을 한 번에 모은 뒤 스펙에 "voice_rebuy_ok": "<대표 지시 원문·시각 또는 사유>" 를 넣어야 렌더된다(넣으면 경고로만).
+    try:
+        if not os.environ.get("TYPECAST_API_KEY"): warn("⑪", "음성 재구매 점검 생략(타입캐스트 키 없음 — 렌더 작업에서는 점검됨)")
+        else:
+            sys.path.insert(0, os.path.join(ROOT, "scripts", "reels")); import tts as _T
+            import render2 as _R2
+            _dp = spec_path.replace(".json", ".data.json")
+            _V = json.load(open(_dp, encoding="utf-8")).get("vars", {}) if os.path.exists(_dp) else {}
+            _vs = min(1.15, max(.95, float(spec.get("voice_speed", 1.07))))
+            buy, reuse, new_lines = 0, 0, []
+            for sc in scenes:
+                if sc.get("sot") or sc.get("dub"): continue
+                for l in sc.get("lines", []):
+                    try: t_ = _R2.fill(l[1:] if l.startswith("?") else l, _V)
+                    except Exception: continue
+                    say = _R2.to_speech(t_); n_ = len(_T._norm(say))
+                    if _T.is_bought(say, _vs): reuse += n_
+                    else: buy += n_; new_lines.append(t_)
+            msg = f"이번 렌더에서 새로 살 음성 {buy:,}자 · 이미 산 음성 재사용 {reuse:,}자"
+            if reuse >= 1500 and buy > 1500 and not spec.get("voice_rebuy_ok"):
+                fail("⑪", msg + " — 이미 목소리를 입힌 편의 원고를 크게 고쳤습니다. 고칠 곳을 한 번에 모아 끝낸 뒤 스펙에 "
+                     "\"voice_rebuy_ok\": \"<대표 지시 원문·시각 또는 사유>\" 를 넣고 다시 푸시하세요. 새로 살 문장 예: " + " / ".join(x[:24] for x in new_lines[:5]))
+            elif buy: warn("⑪", msg + (f" (voice_rebuy_ok: {str(spec.get('voice_rebuy_ok'))[:40]})" if spec.get("voice_rebuy_ok") else ""))
+    except Exception as e: warn("⑪", f"음성 재구매 점검 못 함 ({type(e).__name__}: {str(e)[:80]})")
 
     # 대표 예외
     waive = spec.get("gate_waive") or {}

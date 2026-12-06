@@ -14,10 +14,12 @@ def set_item(item):
     ITEM["id"] = str(item or "")
 
 
-def add(chars=0, cached=0, lang="ko"):
+def add(chars=0, cached=0, lang="ko", text=None):
+    """text: 새로 산 문장(2026-12-06 대표 "한 번 했던 거는 재활용 — 절대 다시 사지 않게") — 무엇을 왜 다시 샀는지 DB(tts_usage.bought)에 남긴다"""
     k = (ITEM["id"], lang)
-    r = _rows.setdefault(k, {"item": k[0], "lang": lang, "chars": 0, "cached_chars": 0})
+    r = _rows.setdefault(k, {"item": k[0], "lang": lang, "chars": 0, "cached_chars": 0, "bought": []})
     r["chars"] += int(chars); r["cached_chars"] += int(cached)
+    if text and chars and len(r["bought"]) < 300: r["bought"].append(str(text)[:60])
 
 
 @atexit.register
