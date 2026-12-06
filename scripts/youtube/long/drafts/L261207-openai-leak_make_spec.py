@@ -364,7 +364,7 @@ for _s in sc:
     if any("_fx_" in c["lib"] for c in _s["v"].get("cuts", [])): HOLD(_s)
 b = lambda n, t: (n, t)
 CUTS = {
- "[훅] 이상한 점": [[b("oa_cnbc_friar_a", 20), "commons_openaihq_1.jpg", "il_L261109p_file_network.jpeg"],
+ "[훅] 이상한 점": [["oa_cnbc_friar_still_a.jpg", "commons_openaihq_1.jpg", "il_L261109p_file_network.jpeg"],
                 ["il_L261202b_newspapers_dawn.png", "il_L261119u_leak_paper.png", "commons_openaihq_2.jpg"],
                 ["il_L261109p_leak_screen.jpeg", "il_L261113g3_shadow_buyer.jpeg"],
                 ["il_L261118a_lamp_document.png", "il_L261119u_intel_folder.png"],
@@ -393,7 +393,7 @@ CUTS = {
  "증거는 없다": [["il_L261123s_city_lights_on.png", "il_L261123s_empty_office_2002.png", "il_L261121i_shares_stack.png"], ["il_L261121i_baskets.png", "il_L261123s_notebook_morning.png"]],
  "[해석] 범인보다 중요한 것": [["il_L261121j_exchange_facade.png", "il_L261123s_wafer_shatter.png", "il_L261129s_holders_hall.png"]],
  "[6장] 왜 서울이 더": [["il_L261121j_kr_office_screens.png", "il_L261123s_sunrise_fab.png", "il_L261123s_fab_corridor_dawn.png"]],
- "[콜백] 처음의 그 사람": [[b("oa_cnbc_friar_b", 60)]],
+ "[콜백] 처음의 그 사람": [["oa_cnbc_friar_still_a2.jpg", "oa_cnbc_friar_still_a3.jpg"]],
  "[마무리]": [["il_L261123s_fed_dawn.png"], ["il_L261129j_tax_desk.png", "il_L261129s_older_hands.png", "il_L261119t_kr_investor_night.png"], ["il_L261123s_chip_cliff.png"]],
 }
 
