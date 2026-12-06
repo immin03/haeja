@@ -1,0 +1,1790 @@
+{
+ "format": 2,
+ "world": "notebook",
+ "notebook": {
+  "cold_open": 0,
+  "stamps": {},
+  "desk": "walnut"
+ },
+ "overlay": "doc",
+ "look": {
+  "paper": "grain",
+  "dark": "charcoal",
+  "accent": "red"
+ },
+ "roadmap": true,
+ "hook": {
+  "bpm": 75.0,
+  "style": "basstaiko",
+  "cut": "bar",
+  "pulse": false,
+  "ident_fx": false
+ },
+ "music": {
+  "intro": "social/music/own/intro_conspiracy.mp3",
+  "intro_offset": 0.0,
+  "end_on_logo": true,
+  "bed": [
+   "social/music/own/bed_tension_b1.mp3@0",
+   "social/music/own/bed_tension_a.mp3@0",
+   "social/music/own/bed_tension_b2.mp3@0"
+  ],
+  "hits": [
+   0.09,
+   5.85,
+   11.31,
+   16.9,
+   23.75,
+   26.91,
+   31.46,
+   34.97,
+   38.13,
+   41.1,
+   44.93,
+   49.48,
+   55.05,
+   58.4,
+   63.99,
+   67.29,
+   70.1,
+   75.91,
+   81.2,
+   86.26
+  ],
+  "bed_gain_db": 3.5,
+  "bed_hp": 120,
+  "note": "자체 제작 곡(2026-12-05 대표 '우리가 만든 걸로') · 순서 b1→a→b2",
+  "intro_by_owner": "2026-12-03 00:32 대표: 인트로하고 메인이 조금 지루해서 맨날 하는 것 같아서 조금 더 우리가 직접 만들었던 것 중에 조금 더 긴박하게 할 만한 거 있나?"
+ },
+ "design": "v2",
+ "synthetic_media": true,
+ "id": "L261208-optimus-hand",
+ "company": "",
+ "no_data": true,
+ "series": "",
+ "plan": "P261208-optimus-hand",
+ "scheduled_at": "2026-12-08T19:00:00+09:00",
+ "manual": true,
+ "qa_rev": 1,
+ "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총엔 새 로봇이 없었다 → 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 질문 하나: 왜 손만 보여 줬나",
+ "hook_type": "실제 영상 콜드 오픈(손 영상 → 주총 발언) + 질문 하나",
+ "endscreen_target": "L261207-openai-leak",
+ "endscreen_also": "L261205-jensen",
+ "title": "일론 머스크 \"테슬라의 80%는 로봇\" | 8개월째 공개 못 한 옵티머스, 왜 손만 보여 줬나",
+ "doc_title": "일론 머스크는 왜 손만 보여 줬나",
+ "title_en": "Musk says Optimus will be 80% of Tesla. So why did Tesla show only a hand?",
+ "description_head": "12월 4일 밤, 테슬라 영국 계정에 옵티머스 손이 움직이는 6초짜리 영상이 올라왔습니다. 하루 전 주주총회에서 일론 머스크는 장기적으로 옵티머스가 테슬라 매출의 80%쯤 될 것이라고 말했습니다.\n그런데 3세대 옵티머스는 테슬라가 스스로 정한 공개 시한을 8개월째 넘겼습니다. 왜 로봇 전체가 아니라 손만 보여 줬을까요.\n2021년 AI 데이의 춤부터 12월 3일 주주총회까지, 일론 머스크의 실제 영상으로 따라갑니다. 손이 로봇의 나머지 전부보다 어려운 이유, 로봇 100만 대에 필요한 부품 1,400만 개, 그리고 테슬라 주주가 내년 말까지 확인할 세 가지를 정리했습니다.\n\n※ 해석 구간은 제작진의 의견입니다. 영상 속 손이 3세대 옵티머스인지는 테슬라가 밝히지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
+ "description_en": "On Dec 4, 2026 Tesla UK posted a six-second clip of an Optimus hand. A day earlier Elon Musk told shareholders Optimus would be about 80% of Tesla's revenue long term. Yet the Gen 3 reveal is eight months past Tesla's own deadline. We follow Musk's own words, from the 2021 AI Day dancer to the 2026 shareholder meeting, on why the hand is harder than the rest of the robot, the 14 million harmonic drives a million robots would need, and three dates Tesla shareholders should watch. Original footage with Korean subtitles. Interpretation is ours. Not investment advice.",
+ "pinned_comment": "일론 머스크의 시간표, 이번에는 지켜질까요? 생각을 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 테슬라 2026 주주총회(12/3), 테슬라 AI 데이 2021, 테슬라 영국 X(12/4), 테슬라 공식 옵티머스 영상. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
+ "hook_promises": [
+  "왜 손만 보여 줬나",
+  "5년 전 무대에서 춤을 춘 것은 누구였나",
+  "테슬라 주주가 내년 말까지 확인할 것"
+ ],
+ "hook_hide": [
+  "로봇 옷",
+  "하모닉",
+  "1,400만",
+  "마이크론",
+  "보상안"
+ ],
+ "visual_review": {
+  "photos_viewed": "2026-12-07 00:4x: 쓰는 사진 전부를 모음 시트(work/sh/cand0~2, photos)로 직접 확인. 새로 만든 il_L261208o 3장 중 손 엑스레이는 손가락 수가 이상해 뺌. 실제 인물 사진 없음(옵티머스 전시 사진만). 영상 조각은 장면 모음(work/sh/A·B·C, op_*)으로 시각별 내용을 확인",
+  "line_map": "2026-12-07 00:5x: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음",
+  "ai_person_ok": []
+ },
+ "viewer_question": "8개월째 새 옵티머스를 공개하지 못한 테슬라는 왜 손만 보여 줬나 — 테슬라 주주는 무엇을 확인해야 하나",
+ "tags": [
+  "테슬라",
+  "옵티머스",
+  "일론 머스크",
+  "테슬라 주가",
+  "테슬라 로봇",
+  "휴머노이드",
+  "옵티머스 손",
+  "테슬라 주주총회",
+  "사이버캡",
+  "로봇 관련주",
+  "하모닉 드라이브",
+  "TSLA"
+ ],
+ "search_keywords": [
+  "테슬라 옵티머스",
+  "옵티머스 손",
+  "테슬라 주가 전망",
+  "일론 머스크 로봇",
+  "테슬라 주주총회"
+ ],
+ "sources": [
+  "테슬라 2026 주주총회(2026.12.3) · 테슬라 AI 데이 2021 · 테슬라 영국 X(2026.12.4)",
+  "야후 파이낸스 2026.12.4 · 일렉트렉 2026.10.22 · 카운터포인트 리서치 2026.12.3"
+ ],
+ "format_note": "2026-12-06 대표 22:27 '테슬라 옵티머스 손 — 일론 머스크가 꿈꾸는 미래, 로봇을 Just In Time 스타일로 깊게' · 22:53 '기획안하고 렌더링 걸어' — Just In Time 구조(질문 하나를 실제 영상으로 끝까지) + 밸류노트 결말",
+ "orig_mode": "sot_test",
+ "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기와 소리 크기로 확정.",
+ "voice_speed": 1.0,
+ "photo_lift": 1.25,
+ "thumb_fixed": "2026-12-07 — 썸네일은 drafts/L261208-optimus-hand_thumbs.py에서 따로 만든다",
+ "thumb": {
+  "photo": "il_L261208o_hand_dark.png",
+  "focus_x": 0.5,
+  "l1": "테슬라의 80%가",
+  "l2": "이 손에 달렸다",
+  "pos": "left"
+ },
+ "scenes": [
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_hand_x__0_8.mp4",
+      "d": 5.35
+     },
+     {
+      "lib": "op_handslow__0_6.mp4",
+      "d": 3.33,
+      "word": "어두운 조명"
+     },
+     {
+      "lib": "op_agm_enter__0_6.mp4",
+      "d": 3.33,
+      "word": "영상입니다."
+     },
+     {
+      "lib": "op_agm_enter__8_6.mp4",
+      "d": 3.91,
+      "word": "그런데 바로"
+     },
+     {
+      "lib": "il_L261114t_meeting_hall.png",
+      "word": "않았습니다."
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 영국 X 2026-12-04 · 야후 파이낸스 2026-12-04",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "약 350만 회",
+     "sub": "테슬라 영국 계정 · 12월 4일",
+     "line": 1,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "12월 4일 밤, 테슬라 영국 계정에 6초짜리 영상 하나가 올라왔습니다.",
+    "어두운 조명 아래 로봇 손 하나가 움직이는 실제 영상입니다. 조회수는 약 350만 번입니다.",
+    "그런데 바로 전날 주주총회에서, 약속했던 새 로봇은 나오지 않았습니다. 대신 일론 머스크는 이렇게 말합니다."
+   ],
+   "note": "[훅] 손 영상"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_80_h80.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2026.12.3 주주총회",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “제 추측으로는, 장기적으로 옵티머스가 테슬라 매출의 80%쯤 될 겁니다.”",
+    "일론 머스크: “사이버캡은, 대략적인 추측이지만 15%쯤이고, 나머지 전부가 5% 정도일 겁니다.”"
+   ],
+   "note": "[훅] 실제 영상① 매출의 80%",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_80_h80.mp4",
+    "start": 0,
+    "dur": 15.0,
+    "rms": 0.085,
+    "at": [
+     [
+      0.3,
+      5.7
+     ],
+     [
+      6.0,
+      8.6
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_impossible__30_6.mp4",
+      "d": 3.41
+     },
+     {
+      "lib": "op_agm_80__2_6.mp4",
+      "d": 3.41,
+      "word": "포함한 나머"
+     },
+     {
+      "lib": "op_handslow__6_7.mp4",
+      "d": 4.6,
+      "word": "그런데 그"
+     },
+     {
+      "lib": "op_agm_enter__30_7.mp4",
+      "d": 4.6,
+      "word": "일론 머스크"
+     },
+     {
+      "lib": "op_aiday21__22_7.mp4",
+      "d": 4.4,
+      "word": "5년 전 무"
+     },
+     {
+      "lib": "op_agm_scale__15_7.mp4",
+      "word": "내년 말까지"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상) · 야후 파이낸스 2026-12-04",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "왜 손만 보여 줬나",
+     "sub": "새 옵티머스 공개 · 시한 8개월 경과",
+     "line": 1,
+     "at": 0.5,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "자동차를 천만 대 넘게 만든 회사의 대표가, 자동차를 포함한 나머지 전부를 5%라고 말한 겁니다.",
+    "그런데 그 80%를 맡을 새 로봇은, 공개 시한을 8개월째 넘겼습니다. 일론 머스크는 왜 로봇 전체가 아니라, 손만 보여 줬을까요?",
+    "5년 전 무대에서 춤을 춘 것은 누구였는지, 그리고 테슬라 주주가 내년 말까지 확인할 것까지, 실제 영상으로 따라가겠습니다."
+   ],
+   "note": "[훅] 질문 · [약속] 실제 영상으로",
+   "pause_after": {
+    "1": 0.4
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_wallst_red.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "ident": true
+   },
+   "lines": [
+    "현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "dur": 6.0,
+   "note": "[로고 인트로] 시그니처"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_aiday21__2_6.mp4",
+      "d": 3.25
+     },
+     {
+      "lib": "il_L261126_forum_stage.png",
+      "word": "테슬라의 인"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 AI 데이 2021-08-19(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "2021년 8월",
+     "sub": "테슬라 AI 데이",
+     "line": 0,
+     "at": 0.4,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
+    }
+   ],
+   "lines": [
+    "시간을 5년 전으로 돌립니다. 2021년 8월, 테슬라의 인공지능 행사 AI 데이입니다."
+   ],
+   "note": "[1장] 2021년",
+   "chapter": "사람이 춘 춤"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_aiday21__36_5.mp4",
+      "d": 2.35
+     },
+     {
+      "lib": "op_aiday21__52_5.mp4",
+      "word": "하나가 걸어"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 AI 데이 2021-08-19(테슬라 공식 영상)",
+   "sketch": [],
+   "lines": [
+    "발표가 끝날 무렵, 무대에 흰 로봇 하나가 걸어 나와 춤을 춥니다."
+   ],
+   "note": "[1장] 춤"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_aiday21_notreal.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 AI 데이 2021-08-19(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2021.8 AI 데이",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “도조와 달리, 방금 그건 당연히 진짜가 아니었습니다.”",
+    "일론 머스크: “도조는 진짜입니다. 테슬라 봇도 진짜가 될 겁니다.”"
+   ],
+   "note": "[1장] 실제 영상② 진짜가 아니었다",
+   "news": true,
+   "sot": {
+    "clip": "op_aiday21_notreal.mp4",
+    "start": 0,
+    "dur": 9.3,
+    "rms": 0.085,
+    "at": [
+     [
+      0.3,
+      4.8
+     ],
+     [
+      5.1,
+      4.0
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261117n_empty_stage.png",
+      "d": 3.99
+     },
+     {
+      "lib": "op_aiday21__60_6.mp4",
+      "d": 3.99,
+      "word": "것은 로봇이"
+     },
+     {
+      "lib": "op_aiday21__72_7.mp4",
+      "word": "옵티머스는"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 AI 데이 2021-08-19(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "로봇 옷을 입은 사람",
+     "sub": "2021년 8월 · 테슬라 AI 데이",
+     "line": 0,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "도조는 그날 함께 발표한 슈퍼컴퓨터입니다. 그리고 춤을 춘 것은 로봇이 아니라, 로봇 옷을 입은 사람이었습니다.",
+    "옵티머스는 이렇게, 사람이 흉내 낸 로봇으로 시작했습니다."
+   ],
+   "note": "[1장] 사람이었다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_gen2__0_5.mp4",
+      "d": 2.92
+     },
+     {
+      "lib": "op_botupdate__6_5.mp4",
+      "d": 2.92,
+      "word": "걷는 시제품"
+     },
+     {
+      "lib": "op_gen2__74_6.mp4",
+      "d": 3.41,
+      "word": "2023년"
+     },
+     {
+      "lib": "op_botupdate__57_6.mp4",
+      "word": "영상을 공개"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 공식 영상 'Optimus - Gen 2' 2023-12",
+   "sketch": [],
+   "lines": [
+    "1년 뒤인 2022년 9월, 테슬라는 실제로 걷는 시제품을 무대에 올렸습니다.",
+    "2023년 12월에는 달걀을 집어 옮기는 2세대 영상을 공개했습니다. 속도는 빨랐습니다."
+   ],
+   "note": "[1장] 시제품"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_gen2__40_6.mp4",
+      "d": 3.55
+     },
+     {
+      "lib": "op_shirt_x__3_7.mp4",
+      "d": 4.53,
+      "word": "일론 머스크"
+     },
+     {
+      "lib": "op_botupdate__33_5.mp4",
+      "d": 2.76,
+      "word": "그런데 화면"
+     },
+     {
+      "lib": "op_shirt_x__14_5.mp4",
+      "d": 2.76,
+      "word": "장갑 낀 사"
+     },
+     {
+      "lib": "commons_optimus_5.jpg",
+      "word": "사람이 원격"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "일론 머스크 X 2024-01-15 · 위키백과 '옵티머스(로봇)' 2026-12 확인",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "원격 조종",
+     "sub": "2024년 1월 · 셔츠 개는 영상",
+     "line": 3,
+     "at": 0.2,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "그런데 2024년 1월, 일이 하나 생깁니다.",
+    "일론 머스크가 옵티머스가 셔츠를 개는 영상을 올렸습니다.",
+    "그런데 화면 구석에, 로봇과 똑같이 움직이는 장갑 낀 사람 손이 잡혔습니다.",
+    "사람이 원격으로 조종하고 있었던 겁니다."
+   ],
+   "note": "[1장] 셔츠"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_gen2__56_8.mp4",
+      "d": 5.19
+     },
+     {
+      "lib": "op_botupdate__12_6.mp4",
+      "d": 3.1,
+      "word": "걷는 것은"
+     },
+     {
+      "lib": "op_gen2__82_6.mp4",
+      "d": 3.1,
+      "word": "일 앞에서는"
+     },
+     {
+      "lib": "commons_optimus_2.jpg",
+      "d": 3.1,
+      "word": "옵티머스가"
+     },
+     {
+      "lib": "op_agm_hand__0_8.mp4",
+      "word": "손은 왜 이"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "2024-01 일론 머스크 X",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "넘지 못한 곳은 손",
+     "sub": "",
+     "line": 1,
+     "at": 0.72,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "일론 머스크도 뒤이어, 아직 스스로 하는 동작은 아니라고 밝혔습니다.",
+    "걷는 것은 해냈습니다. 그런데 물건을 다루는 일 앞에서는 여전히 사람 손이 필요했습니다. 옵티머스가 넘지 못한 곳은 손이었습니다.",
+    "손은 왜 이렇게 어려울까요? 일론 머스크 본인의 설명이 있습니다."
+   ],
+   "note": "[R1] 넘지 못한 곳",
+   "pause_after": {
+    "2": 0.4
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261208o_forearm_model.png",
+      "d": 3.5
+     },
+     {
+      "lib": "commons_optimus_1.jpg",
+      "d": 3.5,
+      "word": "설계에서 손"
+     },
+     {
+      "lib": "op_gen2__22_6.mp4",
+      "d": 3.99,
+      "word": "2025년"
+     },
+     {
+      "lib": "il_L261208o_hand_dark.png",
+      "d": 3.99,
+      "word": "손이, 로봇"
+     },
+     {
+      "lib": "op_agm_enter__38_8.mp4",
+      "word": "그리고 지난"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "렉스 프리드먼 인터뷰 · 테슬라 2025년 3분기 실적 발표 2025-10",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "나머지 전부보다 어렵다",
+     "sub": "일론 머스크 · 2025년 10월 실적 발표",
+     "line": 1,
+     "at": 0.5,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "일론 머스크는 한 인터뷰에서, 옵티머스의 기계 설계에서 손이 절반쯤을 차지한다고 말했습니다.",
+    "2025년 10월 실적 발표에서는 말이 더 세집니다. 팔뚝과 손이, 로봇의 나머지 전부보다 어렵다고 했습니다.",
+    "그리고 지난 12월 3일 주주총회에서, 그 이유를 직접 설명합니다."
+   ],
+   "note": "[2장] 절반에서 전부로",
+   "chapter": "로봇의 나머지 전부보다 어려운 것"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_hand_hand.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2026.12.3 주주총회",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “로봇 시연을 하는 건 꽤 쉽습니다. 하지만 엔지니어가 옆에서 돌봐 주지 않아도 현실에서 일하는 로봇,”",
+    "일론 머스크: “그것도 높은 신뢰성과 내구성을 갖춘 로봇을 만드는 건 정말 어려운 문제입니다.”",
+    "일론 머스크: “전기와 기계 수준에서 풀어야 할 문제가 많습니다.”",
+    "일론 머스크: “사람 몸은 스스로 회복합니다. 만약 손이 스스로 회복하지 못한다면, 손은 아주 금방 닳아 버릴 겁니다.”",
+    "일론 머스크: “그런데 로봇은 스스로 회복하지 못합니다. 그래서 오래 버티는 정교한 손을 만드는 건 기술적으로 아주 어려운 문제입니다.”"
+   ],
+   "note": "[2장] 실제 영상③ 손은 금방 닳는다",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_hand_hand.mp4",
+    "start": 0,
+    "dur": 43.5,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      9.5
+     ],
+     [
+      10.9,
+      6.5
+     ],
+     [
+      17.9,
+      5.3
+     ],
+     [
+      24.5,
+      9.8
+     ],
+     [
+      34.8,
+      8.4
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261208o_fx_hand.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 국제 특허 '기계식 구동 로봇 손' 2026-04 공개(테슬라라티 2026-04)",
+   "sketch": [],
+   "lines": [
+    "사람 손에는 뼈가 27개 있습니다. 그리고 손가락을 움직이는 근육은 대부분 손이 아니라 팔뚝에 있습니다.",
+    "올해 4월 공개된 테슬라의 특허도 같은 구조입니다. 모터를 팔뚝에 두고, 줄이 손목을 지나 손가락을 당깁니다. 움직이는 방향은 22가지입니다."
+   ],
+   "note": "[2장] 손의 구조",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_gen2__68_7.mp4",
+      "d": 4.03
+     },
+     {
+      "lib": "op_impossible__23_7.mp4",
+      "d": 4.03,
+      "word": "디 인포메이"
+     },
+     {
+      "lib": "il_L261119u_robot_lock.png",
+      "d": 4.03,
+      "word": "작은 부품을"
+     },
+     {
+      "lib": "op_gen2__78_7.mp4",
+      "d": 4.08,
+      "word": "10월 실적"
+     },
+     {
+      "lib": "commons_optimus_3.jpg",
+      "d": 4.08,
+      "word": "꼽았습니다."
+     },
+     {
+      "lib": "il_L261111h_thumb_robot.jpeg",
+      "word": "하고, 동시"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "일렉트렉 2026-10-22(3분기 실적 발표) · 디 인포메이션 보도(일렉트렉 2026-09 인용)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "부품 100개 이상",
+     "sub": "손과 팔뚝 · 사람이 손으로 조립",
+     "line": 0,
+     "at": 0.6,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "문제는 이 구조가 정교한 만큼 약하다는 겁니다. 미국 매체 디 인포메이션은, 손과 팔뚝에 들어가는 100개가 넘는 작은 부품을 사람이 손으로 조립하고 있다고 보도했습니다.",
+    "10월 실적 발표에서 테슬라 엔지니어도 손을 가장 어려운 하드웨어로 꼽았습니다. 손가락은 섬세한 물건을 쥘 만큼 부드러워야 하고, 동시에 하루 종일 닳는 것을 견뎌야 합니다."
+   ],
+   "note": "[2장] 닳는 손"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_walter__50_6.mp4",
+      "d": 3.39
+     },
+     {
+      "lib": "il_L261129s_holders_hall.png",
+      "d": 3.39,
+      "word": "질문 시간에"
+     },
+     {
+      "lib": "op_agm_micron__30_6.mp4",
+      "word": "그 자리에서"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [],
+   "lines": [
+    "여기까지는 기술 이야기입니다. 그런데 주주총회 질문 시간에, 숫자 하나가 나옵니다. 일론 머스크가 그 자리에서 맞다고 인정한 숫자입니다."
+   ],
+   "note": "[R2] 숫자 하나",
+   "pause_after": {
+    "0": 0.4
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_walter_walter_a.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "스콧 월터",
+     "sub": "로봇 공학자 · 2026.12.3 주주총회 질문",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "스콧 월터: “저는 로봇 공학자 스콧 월터입니다. 제가 옵티머스 영상을 한 장면씩 뜯어본 분석이, 아마 3세대가 아직 공개되지 않는 이유일 겁니다.”",
+    "일론 머스크: “네, 맞습니다.”"
+   ],
+   "note": "[3장] 실제 영상④ 공개되지 않는 이유",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_walter_walter_a.mp4",
+    "start": 0,
+    "dur": 18.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      16.2
+     ],
+     [
+      16.5,
+      2.0
+     ]
+    ]
+   },
+   "chapter": "1,400만 개"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_walter_walter_b.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "스콧 월터",
+     "sub": "로봇 공학자 · 2026.12.3 주주총회 질문",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "스콧 월터: “옵티머스 생산은 가장 느리고 가장 뒤처진 부품의 속도를 따라간다고 하셨죠.”",
+    "스콧 월터: “하모닉 드라이브와 롤러 스크루가 바로 그 부품일 겁니다.”",
+    "스콧 월터: “옵티머스 100만 대에는 하모닉 드라이브가 약 1,400만 개 필요합니다. 전 세계 생산량을 합친 것의 6배쯤인데, 1,000만 대를 만들겠다고 하셨죠.”",
+    "일론 머스크: “문제의 어려움을 정확히 설명하셨습니다.”"
+   ],
+   "note": "[3장] 실제 영상④ 1,400만 개",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_walter_walter_b.mp4",
+    "start": 0,
+    "dur": 28.1,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      8.0
+     ],
+     [
+      8.2,
+      5.5
+     ],
+     [
+      13.8,
+      11.5
+     ],
+     [
+      25.4,
+      2.6
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261208o_fx_harmonic.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)(스콧 월터 질문)",
+   "sketch": [],
+   "lines": [
+    "하모닉 드라이브는 로봇 관절에 들어가는 정밀 감속기입니다. 질문자의 계산으로는 로봇 100만 대에 1,400만 개가 필요합니다.",
+    "지금 전 세계가 만드는 양의 6배입니다. 그리고 테슬라가 프리몬트 공장에 깔고 있는 라인의 목표가, 바로 한 해 100만 대입니다."
+   ],
+   "note": "[3장] 6배",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_micron_micron.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2026.12.3 주주총회",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “이걸 대량으로 하는 건 엄청나게 어렵습니다. 기어는 완벽하게 정밀해야 합니다.”",
+    "일론 머스크: “마이크론 단위의 정확도가 필요합니다.”",
+    "일론 머스크: “그래서 우리는 기계를 만드는 기계를 설계했습니다.”"
+   ],
+   "note": "[3장] 실제 영상⑤ 마이크론",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_micron_micron.mp4",
+    "start": 0,
+    "dur": 15.8,
+    "rms": 0.085,
+    "at": [
+     [
+      0.3,
+      6.6
+     ],
+     [
+      6.9,
+      3.7
+     ],
+     [
+      10.6,
+      5.0
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_two_machines.png",
+      "d": 3.58
+     },
+     {
+      "lib": "op_agm_scale__60_6.mp4",
+      "word": "같은 날,"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [],
+   "lines": [
+    "그렇다면 설계만 끝나면 되는 걸까요? 일론 머스크는 같은 날, 양산의 어려움을 이렇게 표현했습니다."
+   ],
+   "note": "[R3] 양산"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_scale_scale.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2026.12.3 주주총회",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “양산 규모를 키우는 건, 옵티머스를 처음 설계하는 것보다 적어도 10배는 어렵습니다.”",
+    "일론 머스크: “옵티머스는 거의 모든 것이 새롭습니다.”",
+    "일론 머스크: “그래서 직접 만들거나, 공급사를 찾아 만드는 법을 가르쳐야 합니다.”",
+    "일론 머스크: “아주 어려운 문제입니다. 하지만 풀 수 있다고 확신합니다. 아주 쓸모 있는 로봇을,”",
+    "일론 머스크: “내년 4분기쯤에는 대량으로 만들고 있을 것으로 예상합니다.”"
+   ],
+   "note": "[3장] 실제 영상⑥ 설계보다 10배",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_scale_scale.mp4",
+    "start": 0,
+    "dur": 44.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.3,
+      11.5
+     ],
+     [
+      11.8,
+      7.0
+     ],
+     [
+      18.8,
+      11.5
+     ],
+     [
+      30.5,
+      9.8
+     ],
+     [
+      40.4,
+      4.1
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261111h_georgia_robots.jpeg",
+      "d": 4.32
+     },
+     {
+      "lib": "op_agm_80__48_7.mp4",
+      "d": 4.32,
+      "word": "손을 100"
+     },
+     {
+      "lib": "op_agm_enter__44_6.mp4",
+      "d": 3.71,
+      "word": "그렇다면 답"
+     },
+     {
+      "lib": "il_L261107s_calendar_flip.jpeg",
+      "d": 3.71,
+      "word": "않아서, 로"
+     },
+     {
+      "lib": "op_agm_sx__44_7.mp4",
+      "d": 4.16,
+      "word": "그런데 이것"
+     },
+     {
+      "lib": "il_L261117n_hourglass.png",
+      "word": "덜 됐다면,"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "설계보다 10배",
+     "sub": "일론 머스크가 말한 양산의 어려움",
+     "line": 0,
+     "at": 0.6,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "정리하면 이렇습니다. 손은 로봇의 나머지 전부보다 어렵고, 그 손을 100만 개 만드는 일은 설계보다 10배 어렵습니다.",
+    "그렇다면 답이 나온 것 같습니다. 손이 아직 준비되지 않아서, 로봇 전체를 보여 주지 못한 것이다.",
+    "그런데 이것만으로는 설명되지 않는 것이 있습니다. 준비가 덜 됐다면, 테슬라는 왜 돌아갈 길부터 없앴을까요?"
+   ],
+   "note": "[가짜 결말] 준비가 덜 됐다",
+   "pause_after": {
+    "1": 0.6,
+    "2": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261208o_fx_delay.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "야후 파이낸스 2026-12-04 · 테슬라 2025년 4분기 주주 서한 2026-01",
+   "sketch": [],
+   "lines": [
+    "테슬라는 올해 1월, 3세대 옵티머스를 1분기 안에 공개하겠다고 주주들에게 밝혔습니다.",
+    "4월에는 공개 시점이 7월에서 8월로 밀렸습니다.",
+    "10월에는 공개 대신, 시연 영상을 한 달쯤 안에 내겠다고 했습니다.",
+    "12월 3일 주주총회까지 그 영상은 나오지 않았고, 새 날짜도 없었습니다."
+   ],
+   "note": "[4장] 밀린 시간표",
+   "pause_after": {
+    "3": 1.0
+   },
+   "chapter": "이미 걸어 둔 것"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261114t_assembly_line.png",
+      "d": 4.23
+     },
+     {
+      "lib": "il_L261107m_empty_floor.jpeg",
+      "word": "자리에 올린"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상) · 위키백과 '테슬라 모델 S'(생산 2012-06~2026-05)",
+   "sketch": [],
+   "lines": [
+    "그런데 같은 기간 테슬라가 한 일은 정반대입니다. 테슬라를 지금의 자리에 올린 모델 S와 모델 X의 생산을 끝냈습니다."
+   ],
+   "note": "[4장] 모델 S·X"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_sx_sx.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2026.12.3 주주총회",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “미래로 나아가면서, 우리는 어려운 선택을 해야 했습니다.”",
+    "일론 머스크: “훌륭한 제품이지만, 계속 만들기에는 복잡성이 너무 큰 제품들입니다.”",
+    "일론 머스크: “우리는 가장 중요한 것에 집중해야 합니다. 자율주행 이동수단과 로봇입니다.”",
+    "일론 머스크: “모델 S와 모델 X는 환상적인 차입니다. 하지만…”"
+   ],
+   "note": "[4장] 실제 영상⑦ 어려운 선택",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_sx_sx.mp4",
+    "start": 0,
+    "dur": 41.7,
+    "rms": 0.085,
+    "at": [
+     [
+      0.2,
+      9.6
+     ],
+     [
+      9.9,
+      14.0
+     ],
+     [
+      23.9,
+      7.6
+     ],
+     [
+      31.5,
+      10.0
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261208o_fx_bets.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "일렉트렉 2026-10-22(3분기 실적 발표) · 테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상) · 테슬라 2025년 위임장(대표 보상안) 2025-09",
+   "sketch": [],
+   "lines": [
+    "모델 S와 모델 X를 만들던 프리몬트 공장 자리에는, 옵티머스 생산 라인이 들어섰습니다.",
+    "칩도 마찬가지입니다. 일론 머스크는 지금의 반도체 공급망으로는 옵티머스를 감당할 수 없다며, 텍사스에 직접 반도체 공장을 짓기 시작했습니다.",
+    "그리고 지난해 주주들이 승인한 일론 머스크의 보상안에는, 옵티머스 100만 대 인도가 조건으로 들어 있습니다."
+   ],
+   "note": "[4장] 공장·칩·보상",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261121j_fab_night.png",
+      "d": 3.56
+     },
+     {
+      "lib": "il_L261109p_boardroom_empty.jpeg",
+      "d": 3.56,
+      "word": "대표의 보상"
+     },
+     {
+      "lib": "op_gen2__70_6.mp4",
+      "d": 3.41,
+      "word": "이 상태에서"
+     },
+     {
+      "lib": "il_L261114s_contract_desk.jpeg",
+      "d": 3.41,
+      "word": "드러나면,"
+     },
+     {
+      "lib": "op_handslow__4_7.mp4",
+      "d": 4.97,
+      "word": "그래서 가장"
+     },
+     {
+      "lib": "il_L261111h_ces_stage.jpeg",
+      "word": "읽힙니다."
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "밸류노트의 해석 2026-12-07",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "증거 하나만 먼저",
+     "sub": "밸류노트의 해석",
+     "line": 2,
+     "at": 0.3,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "여기서부터는 밸류노트의 해석입니다. 공장도, 칩도, 대표의 보상도 이미 로봇에 걸려 있습니다.",
+    "이 상태에서 로봇 전체를 보여 줬다가 손에서 약점이 드러나면, 걸어 둔 것 전부가 의심받습니다.",
+    "그래서 가장 어려운 문제를 풀고 있다는 증거 하나만, 먼저 보여 준 것으로 읽힙니다. 다만 영상 속 손이 3세대인지, 테슬라는 밝히지 않았습니다."
+   ],
+   "note": "[4장] 밸류노트의 해석 · [콜백] 손 영상",
+   "pause_after": {
+    "0": 0.3
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_impossible__57_8.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [],
+   "lines": [
+    "일론 머스크는 왜 이렇게까지 할까요? 답은 그가 그리는 미래에 있습니다."
+   ],
+   "note": "[R4] 그리는 미래",
+   "chapter": "일론 머스크가 그리는 미래"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_agm_income_income.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "일론 머스크",
+     "sub": "테슬라 대표 · 2026.12.3 주주총회",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "일론 머스크: “제가 보기에 가장 가능성 높은 미래는 보편적 고소득입니다. 기본 소득이 아니라요.”",
+    "일론 머스크: “누구나 원하는 것을 거의 다 가질 수 있는 고소득입니다.”"
+   ],
+   "note": "[5장] 실제 영상⑧ 보편적 고소득",
+   "news": true,
+   "sot": {
+    "clip": "op_agm_income_income.mp4",
+    "start": 0,
+    "dur": 15.9,
+    "rms": 0.085,
+    "at": [
+     [
+      0.3,
+      9.4
+     ],
+     [
+      9.8,
+      6.0
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_werobot__49_6.mp4",
+      "d": 3.75
+     },
+     {
+      "lib": "op_impossible__47_6.mp4",
+      "d": 3.75,
+      "word": "서비스의 값"
+     },
+     {
+      "lib": "op_botupdate__0_6.mp4",
+      "d": 3.75,
+      "word": "그 로봇을"
+     },
+     {
+      "lib": "il_L261113a3_s47_china.png",
+      "word": "다만 지금의"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)",
+   "sketch": [],
+   "lines": [
+    "논리는 이렇습니다. 로봇이 사람의 일을 대신하면 물건과 서비스의 값이 내려가고, 누구나 풍요로워진다. 그리고 그 로봇을 가장 많이 만드는 회사가 테슬라가 된다.",
+    "다만 지금의 숫자는 다른 이야기를 합니다."
+   ],
+   "note": "[5장] 논리",
+   "pause_after": {
+    "1": 0.4
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261208o_fx_ship.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "카운터포인트 리서치 2026-12-03 · 일렉트렉 2026-10-22(3분기 실적 발표)",
+   "sketch": [],
+   "lines": [
+    "시장조사 회사 카운터포인트에 따르면, 올해 전 세계에 출하된 사람 모양 로봇은 3만 8천 대를 넘었습니다. 상위 5곳은 모두 중국 회사입니다.",
+    "테슬라는 아직 옵티머스를 외부에 팔지 않았습니다. 외부 인도 목표는 2027년 말입니다."
+   ],
+   "note": "[5장] 3만 8천 대",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_gen2__26_6.mp4",
+      "d": 3.47
+     },
+     {
+      "lib": "il_L261114t_calendar_desk.png",
+      "d": 3.47,
+      "word": "공장에서 일"
+     },
+     {
+      "lib": "op_botupdate__48_6.mp4",
+      "d": 3.47,
+      "word": "없었고, 올"
+     },
+     {
+      "lib": "il_L261118a_hourglass_coins.png",
+      "d": 3.47,
+      "word": "일을 하는"
+     },
+     {
+      "lib": "op_impossible__51_6.mp4",
+      "d": 3.17,
+      "word": "반대로, 전"
+     },
+     {
+      "lib": "il_L261114t_giga_hall.png",
+      "d": 3.17,
+      "word": "일을 해낸"
+     },
+     {
+      "lib": "op_agm_enter__4_8.mp4",
+      "word": "그래서 테슬"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "일렉트렉 2026-01-28(2025년 4분기 실적 발표) · 일렉트렉 2026-10-22(3분기 실적 발표)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "믿음이 아니라 날짜",
+     "sub": "",
+     "line": 2,
+     "at": 0.5,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "일론 머스크의 시간표는 여러 번 어긋났습니다. 2025년에 공장에서 일할 것이라던 옵티머스 수천 대는 없었고, 올해 1월 일론 머스크도 쓸모 있는 일을 하는 옵티머스가 사실상 없다고 인정했습니다.",
+    "반대로, 전기차 양산과 재사용 로켓처럼 불가능하다던 일을 해낸 것도 같은 사람입니다.",
+    "그래서 테슬라 주주에게 필요한 것은 믿음이 아니라, 확인할 날짜입니다."
+   ],
+   "note": "[R5] 시간표",
+   "pause_after": {
+    "2": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261208o_fx_watch.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상) · 일렉트렉 2026-10-22(3분기 실적 발표)",
+   "sketch": [],
+   "lines": [
+    "밸류노트가 볼 것은 세 가지입니다.",
+    "첫째, 10월에 약속한 시연 영상입니다. 미리 짜 놓지 않은 일을 옵티머스가 해내는지 봐야 합니다.",
+    "둘째, 내년 2분기로 잡힌 새 칩의 양산입니다. 일론 머스크는 칩이 없는 옵티머스는 마네킹일 뿐이라고 했습니다.",
+    "셋째, 내년 4분기 대량 생산과 내년 말 외부 인도입니다. 그때 손이 얼마나 오래 버티는지, 숫자가 나오는지가 핵심입니다."
+   ],
+   "note": "[볼 것] 세 가지 날짜",
+   "pause_after": {
+    "3": 1.0
+   },
+   "chapter": "주주가 볼 것"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "op_hand_x__1_6.mp4",
+      "d": 3.55
+     },
+     {
+      "lib": "op_agm_hand__56_7.mp4",
+      "d": 4.24,
+      "word": "테슬라 매출"
+     },
+     {
+      "lib": "op_gen2__34_7.mp4",
+      "d": 4.24,
+      "word": "년을 버텨야"
+     },
+     {
+      "lib": "op_aiday21__44_6.mp4",
+      "d": 3.71,
+      "word": "5년 전 무"
+     },
+     {
+      "lib": "op_gen2__95_6.mp4",
+      "d": 3.71,
+      "word": "지금은 로봇"
+     },
+     {
+      "lib": "op_agm_micron__2_8.mp4",
+      "word": "여러분은 일"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "12월 4일, 그 손은 6초 동안 움직였습니다.",
+    "테슬라 매출의 80%가 되려면, 그 손은 6초가 아니라 몇 년을 버텨야 합니다. 일론 머스크 본인이 말한 조건입니다.",
+    "5년 전 무대에서는 사람이 로봇을 흉내 냈습니다. 지금은 로봇 손이 사람을 닮아 가고 있습니다.",
+    "여러분은 일론 머스크의 시간표를 믿으십니까? 생각을 댓글로 남겨 주세요."
+   ],
+   "note": "[마무리] [북엔드] [콜백] 6초 · [콜백] 5년 전 춤",
+   "pause_after": {
+    "1": 0.5,
+    "2": 0.6
+   }
+  },
+  {
+   "v": {
+    "type": "end",
+    "sub": "",
+    "btn_at": [
+     "0:거시적",
+     "0:거시적",
+     "0:거시적"
+    ],
+    "note": {
+     "text": ""
+    },
+    "dark_end": true,
+    "end_v2": true,
+    "slogan": [
+     "시장의 흐름 뒤",
+     "숨은 이야기를 읽는 채널",
+     "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"
+    ]
+   },
+   "lines": [
+    "거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "note": "[북엔드] 끝 화면"
+  }
+ ]
+}
