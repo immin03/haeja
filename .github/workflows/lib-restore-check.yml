@@ -17,10 +17,14 @@ jobs:
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /scripts/youtube/long/
-            /scripts/ci/
-            /scripts/reels/*.py
-            /scripts/reels/*.json
+            /scripts/
+            !/scripts/side/
+            !/scripts/blog/media/lib/
+            !*.mp4
+            !*.mp3
+            !*.wav
+            !*.webm
+            !*.mov
             /scripts/blog/media/*.json
             /media/
             /config.js
