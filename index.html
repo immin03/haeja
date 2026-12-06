@@ -6521,11 +6521,19 @@ function viewGauge(){
     ${alertOn && gzPushAsk() ? `<div class="gz-pu"><span>이 기기 알림도 켜 두면 관심 기업 소식까지 바로 받아요.</span><button type="button" class="btn" data-gz-push="on">켜기</button><button type="button" class="gz-pu-x" data-gz-push="x" aria-label="닫기">×</button></div>` : ''}
     <h3 class="eyebrow" style="margin:24px 0 8px">신호 5개</h3>
     <div class="card gz-sigs">${g.signals.map(x => `<div class="gz-sig${x.on ? ' on' : ''}"><span class="gz-st">${x.on ? '켜짐' : '대기'}</span>
-      <div><b>${esc(String(x.name).replace(/^[①-⑩]\s*/, ''))}</b><span class="small">지금 ${esc(String(x.now || '').replace(/^하향 시작 · /, ''))}</span><span class="small muted">기준 ${esc(x.target || '')}</span></div></div>`).join('')}</div>
-    ${k === 'semi' ? `<p class="small muted" style="margin:8px 0 0">① 실적: 반도체지수가 고점보다 20% 넘게 빠진 상태에서 최근 3달 저점보다 15% 이상 다시 오르면 켜집니다. 하락장 중간의 반짝 반등에도 켜질 수 있습니다.</p>` : ''}
+      <div><b>${esc(String(x.name).replace(/^[①-⑩]\s*/, ''))}</b><span class="small">지금 ${esc(String(x.now || '').replace(/^하향 시작 · /, ''))}</span><span class="small muted">기준 ${esc(x.target || '')}</span>${x.pend ? `<span class="gz-pd"><b>확인 중 ${x.pend.n}/${x.pend.need}일째</b> ${gzMd(x.pend.since)}부터 ${x.pend.to ? '켜짐' : '꺼짐'} 조건 · ${x.pend.need}거래일 연속이면 ${x.pend.to ? '켜집니다' : '꺼집니다'}</span>` : ''}</div></div>`).join('')}</div>
+    ${gzHist(g)}
+    ${k === 'semi' ? `<p class="small muted" style="margin:8px 0 0">① 실적: 반도체지수가 고점보다 20% 넘게 빠진 상태에서 최근 3달 저점보다 15% 이상 다시 오르면 켜집니다. 하락장 중간의 반짝 반등에도 켜질 수 있어서, ①·③은 미국 마감 기준 ${g.confirm || 3}거래일 연속 같은 상태일 때만 켜지거나 꺼집니다.</p>` : ''}
     ${gzBt(k)}
     <p class="small muted" style="margin:18px 0 0">계기판은 과거 바닥의 공통점을 정리한 참고 자료이며, 매수·매도를 권하는 신호가 아닙니다. <a href="/semi${k === 'gold' ? '?tab=gold' : ''}" style="color:inherit;text-decoration:underline">계기판 자세한 설명</a></p>
   </div>`;
+}
+/* 2026-12-06 대표: "언제 바뀌었고 언제 다시 바뀌었는지 계기판에 기록 — 사람들이 헷갈리니까" */
+function gzHist(g){
+  const h = g.history || []; if(!h.length) return '';
+  const sm = d => { const q = String(d).split('-'); return `${+q[1]}/${+q[2]}`; };
+  return `<h3 class="eyebrow" style="margin:22px 0 8px">켜짐·꺼짐 기록</h3><div class="card gz-hist">${h.slice(0, 10).map(x => `<div class="gz-hr${x.on ? ' on' : ''}"><span class="num muted">${x.since && x.since !== x.d ? `${sm(x.since)}~${sm(x.d)}` : sm(x.d)}</span><span>${esc(String(x.name).replace(/\(.*?\)/g, ''))} <b>${x.on ? '켜짐' : '꺼짐'}</b>${x.days > 1 ? ` <span class="small muted">${x.days}일 연속</span>` : ''}</span><span class="num">${x.from}개 → ${x.to}개</span></div>`).join('')}
+    ${h.some(x => x.old) ? `<p class="small muted" style="margin:8px 0 4px">12/6 전에는 하루 기준으로 바꿔서 ① 실적이 12/1~12/4 매일 켜졌다 꺼졌습니다. 이제 ①·③은 ${g.confirm || 3}거래일 연속일 때만 바뀌고, 그때만 알림을 보냅니다.</p>` : ''}</div>`;
 }
 /* 2026-11-29 대표: 뜬 금융 서비스 벤치마킹(공포·탐욕 지수처럼 캡처해 퍼뜨리기 좋은 화면) → 오늘 계기판을 카드 이미지로 저장·공유 */
 function drawGaugeCard(k){
@@ -8748,6 +8756,8 @@ nav.tabs button.gz-new .tab-dot{display:block}
 .gz-sig b{display:block;font-size:15.5px;color:var(--ink)}.gz-sig .small{display:block;margin-top:3px;line-height:1.5}
 .gz-st{display:inline-block;text-align:center;font-size:12px;font-weight:800;border-radius:8px;padding:5px 0;background:var(--line);color:var(--muted)}
 .gz-sig.on .gz-st{background:#FF4D6D;color:#fff}
+.gz-pd{display:block;margin-top:6px;font-size:14px;line-height:1.45;word-break:keep-all}.gz-pd b{color:#FF4D6D;margin-right:4px}
+.gz-hist{padding:4px 14px}.gz-hr{display:grid;grid-template-columns:84px 1fr auto;gap:10px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;word-break:keep-all}.gz-hr:last-of-type{border-bottom:0}.gz-hr.on b{color:#FF4D6D}
 .gz-eps{display:grid;grid-template-columns:1fr;gap:12px}
 @media(min-width:720px){.gz-eps{grid-template-columns:1fr 1fr}}
 .gz-ep{border:1px solid var(--line);border-radius:16px;padding:14px 14px 12px;background:var(--card,#fff)}

@@ -287,6 +287,14 @@ body:not(.gold) .gold-only{display:none}
 .sg .nm{display:block;font-size:22px!important;font-weight:850;color:#fff;margin:2px 0 6px}
 .sg .nw{display:block;font-size:24px;font-weight:850;color:#fff;font-variant-numeric:tabular-nums;line-height:1.25;word-break:keep-all}
 .sg .gl{display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(233,233,233,.12);font-size:16px;color:rgba(242,242,242,.75);word-break:keep-all}
+.sg .pd{display:block;margin-top:8px;font-size:15px;color:rgba(242,242,242,.8);word-break:keep-all;line-height:1.45}.sg .pd b{color:#FF4D6D;font-weight:850;margin-right:4px}
+.hist{margin:18px 0 6px;padding:18px 18px 8px;border:1px solid rgba(233,233,233,.14);border-radius:16px;background:linear-gradient(180deg,#232326,#18181a)}
+.hist h3{margin:0 0 6px;font-size:18px;font-weight:850;color:#fff}
+.hist .hr{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(233,233,233,.1);font-size:16px;color:rgba(242,242,242,.8);word-break:keep-all}
+.hist .hr:first-of-type{border-top:0}.hist .hd2{font-family:"Montserrat",sans-serif;font-weight:700;font-variant-numeric:tabular-nums;color:rgba(242,242,242,.6);font-size:15px}
+.hist .hn b{font-weight:850;color:#fff}.hist .hr.on .hn b{color:#FF4D6D}.hist .hn i{font-style:normal;font-size:13px;color:rgba(242,242,242,.55)}
+.hist .hc{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.hist p{margin:10px 0 10px;font-size:14px;line-height:1.55;color:rgba(242,242,242,.6);word-break:keep-all}
 .sg .gl i{font-style:normal;color:var(--gold2);font-weight:850;margin-right:6px}
 @media (max-width:380px){.sg{grid-template-columns:88px 1fr;gap:12px}.sg .rg,.sg .rg svg{width:88px;height:88px}.sg .nw{font-size:21px}.lamps span{font-size:12px!important}.lamps svg{width:36px;height:36px}}
 </style>
@@ -508,6 +516,22 @@ if(/^share/.test(REF)){ var fs = document.getElementById('from-share'); if(fs) f
     var done = function(){ msg.textContent = '링크를 복사했어요. 카카오톡 대화창에 붙여 넣어 보내세요.'; };
     if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text + '\n' + url).then(done, function(){ msg.textContent = url; }); else msg.textContent = url;
   }); })();
+/* 2026-12-06 대표: "3일 연속 와야 바뀌게" + "언제 바뀌었고 언제 다시 바뀌었는지 계기판에 기록 — 사람들이 헷갈리니까" */
+function pendTx(s){
+  if(!s.pend) return '';
+  return '<span class="pd"><b>확인 중 ' + s.pend.n + '/' + s.pend.need + '일째</b> ' + md(s.pend.since) + '부터 ' + (s.pend.to ? '켜짐' : '꺼짐') + ' 조건 · ' + s.pend.need + '거래일 연속이면 ' + (s.pend.to ? '켜집니다' : '꺼집니다') + '</span>';
+}
+function histTx(g){
+  var h = g.history || [], box = document.getElementById('hist');
+  if(!box){ box = document.createElement('div'); box.id = 'hist'; box.className = 'hist'; var n = document.getElementById('sig-note'); n.parentNode.insertBefore(box, n.nextSibling); }
+  if(!h.length){ box.innerHTML = ''; box.style.display = 'none'; return; }
+  box.style.display = '';
+  var old = h.some(function(x){ return x.old; });
+  box.innerHTML = '<h3>켜짐·꺼짐 기록</h3>' + h.slice(0, 12).map(function(x){
+    var sm = function(d){ var q = String(d).split('-'); return (+q[1]) + '/' + (+q[2]); }, span = x.since && x.since !== x.d ? sm(x.since) + '~' + sm(x.d) : sm(x.d);
+    return '<div class="hr' + (x.on ? ' on' : '') + '"><span class="hd2">' + span + '</span><span class="hn">' + esc(String(x.name).replace(/\(.*?\)/g, '')) + ' <b>' + (x.on ? '켜짐' : '꺼짐') + '</b>' + (x.days > 1 ? ' <i>' + x.days + '일 연속</i>' : '') + '</span><span class="hc">' + x.from + '개 → ' + x.to + '개</span></div>';
+  }).join('') + (old ? '<p>12/6 전에는 하루 기준으로 바꿔서 ① 실적이 12/1~12/4 매일 켜졌다 꺼졌습니다. 이제 ①·③은 미국 마감 기준 ' + (g.confirm || 3) + '거래일 연속 같은 상태여야 바뀌고, 그때만 알림을 보냅니다.</p>' : '');
+}
 function render(g){
   SHARE.n = g.on || 0; SHARE.m = (g.signals || []).slice(0, 5).reduce(function(a, x, i){ return a + (x.on ? (1 << i) : 0); }, 0);
   if(g.on === 0) $('#h-t').innerHTML = (GOLD ? '금' : '반도체') + ' 바닥 계기판,<br>아직 <em>0</em>개입니다'; else $('#h-on').textContent = g.on;
@@ -520,8 +544,9 @@ function render(g){
   $('#sig').innerHTML = g.signals.map(function(s, i){
     return '<div class="sg' + (s.on ? ' on' : '') + '"><div class="rg">' + ring((s.pct || 0) / 100, s.on, 104, 10) + '<em>' + (s.on ? '켜짐' : '대기') + '</em></div>' +
       '<div><span class="no2">0' + (i + 1) + '</span><span class="nm">' + esc(String(s.name).replace(/^[①-⑩]\s*/, '')) + '</span>' +
-      '<span class="nw">' + esc(simp(s.now)) + '</span><span class="gl"><i>기준</i>' + esc(simp(s.target)) + '</span></div></div>'; }).join('');
-  $('#sig-note').textContent = md(g.asof) + ' 미국 장 마감 기준 · 매일 아침 자동으로 바뀝니다';
+      '<span class="nw">' + esc(simp(s.now)) + '</span><span class="gl"><i>기준</i>' + esc(simp(s.target)) + '</span>' + pendTx(s) + '</div></div>'; }).join('');
+  $('#sig-note').textContent = md(g.asof) + ' 미국 장 마감 기준 · 매일 아침 자동으로 바뀝니다' + (g.confirm > 1 ? ' · ①·③은 ' + g.confirm + '거래일 연속 같은 상태일 때 바뀝니다' : '');
+  histTx(g);
   var s = GOLD ? g.gold : g.sox;
   if(GOLD){ var gd = Math.round((Date.parse(s.lastDate) - Date.parse(s.hiDate)) / 864e5);
     $('#cmp').innerHTML = '<div><small>고점 대비 하락</small><b>' + sg(s.dd) + '</b><span>2008년 -34% · 2011년 -42%</span></div><div><small>고점 뒤</small><b>' + gd + '일</b><span>2008년엔 221일 만에 바닥</span></div>';
