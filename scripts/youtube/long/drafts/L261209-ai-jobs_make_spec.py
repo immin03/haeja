@@ -215,14 +215,14 @@ sc.append(CH(S([],
     [P("문제는 속도", s="쓰는 속도 > 버는 속도", line=1, at=0.1, sync=False)],
     "", "[3장] 속도"), "버는 속도, 쓰는 속도"))
 sc.append(HOLD(FX("need", "vs2", {"kicker": "AI 업계 매출 · 투자비를 회수하려면", "title": "벌어야 할 돈, 버는 돈", "y0": 330, "items": [
+        {"k": "2025~2032년", "big": "9조", "unit": "달러", "bs": 96, "sub": "AI 설비 투자"},
         {"k": "2027년", "big": "6,880억", "unit": "달러 이상", "bs": 96, "sub": "필요한 매출"},
-        {"k": "2032년", "big": "3조 5,500억", "unit": "달러", "bs": 86, "sub": "필요한 매출"},
         {"k": "지금", "big": "1,300억", "unit": "달러", "bs": 96, "sub": "오픈AI·앤트로픽 합계", "color": "red"}],
         "foot": "스테인 반 니우워부르흐 추정 · 디스패치 2026-12-03 · 연 환산 매출"},
     ["경제학자 스테인 반 니우워부르흐의 추정입니다. AI 업계는 2025년부터 2032년까지 설비에 9조 달러, 우리 돈 1경 원이 넘는 돈을 씁니다.",
      "그 돈을 회수하려면 AI 업계 매출이 2027년에 적어도 6,880억 달러는 돼야 합니다. 2032년엔 3조 5,500억 달러입니다.",
      "지금 오픈AI와 앤트로픽, 두 회사의 연 환산 매출을 합치면 약 1,300억 달러입니다."],
-    SRC_VN, "[3장] 벌어야 할 돈", hl=[("2027년에", 0), ("2032년엔", 1), ("1,300억", 2)])))
+    SRC_VN, "[3장] 벌어야 할 돈", hl=[("9조 달러", 0), ("2027년에", 1), ("1,300억", 2)])))
 sc.append(S([],
     ["1~2년 안에 매출이 지금의 5배를 넘어야 한다는 뜻입니다.",
      "그 돈은 어디서 나올까요. 기업이 AI에 돈을 내는 가장 큰 이유는 하나입니다. 사람에게 주던 돈을 줄이기 위해서입니다."],
@@ -362,13 +362,13 @@ for _s in sc:
     if any("_fx_" in c["lib"] for c in _s["v"].get("cuts", [])): HOLD(_s)
 b = lambda n, t: (n, t)
 CUTS = {
- "[훅] 10년 뒤": [[b("aj_hinton16", 44), "commons_hinton_2.jpg", "commons_hinton_1.jpg"],
+ "[훅] 10년 뒤": [[b("aj_hinton16", 44), b("aj_hinton_cam_a", 96), "commons_hinton_1.jpg"],
               ["il_L261209j_radiology_dark.png", "il_L261209j_mri_room.png"],
               [b("aj_hinton_cam_a", 72)]],
  "[훅] 계좌": [["il_L261209j_xray_light.png", "il_L261107m_subway_phone.jpeg"],
             ["il_L261205b_crash_desk.png", "il_L261108p_analyst_desk.jpeg"],
-            ["il_L261209j_payslip_chip.png", "commons_msftdc_2.jpg", "il_L261205b_fear_crowd.png"],
-            [b("aj_jensen_ek_b", 3), "commons_hinton_3.jpg", "il_L261107s_clock_close.jpeg", "commons_jensenhuang_1.jpg"]],
+            ["il_L261209j_payslip_chip.png", "il_L261107m_dc_cooling.jpeg", "il_L261205b_fear_crowd.png"],
+            [b("aj_jensen_ek_b", 3), b("aj_hinton_cam_b", 20), "il_L261107s_clock_close.jpeg", "commons_jensenhuang_1.jpg"]],
  "[1장] 앞뒤 사정": [["commons_jensenhuang_2.jpg", b("aj_jensen_ek_b", 12), "il_L261110a_empty_podium.jpeg"],
                 [b("aj_jensen_ek_a", 2)]],
  "[1장] 공개 저격": [[b("aj_jensen_ek_b", 46), "commons_hinton_4.jpg", "il_L261202b_lecture_1998.png"],
@@ -380,12 +380,12 @@ CUTS = {
  "[R2] 가격표 안의 월급": [[b("aj_hinton_cam_b", 5)], ["commons_msftdc_3.jpg", "il_L261110a_server_aisle.jpeg"], ["il_L261107m_empty_floor.jpeg", "il_L261107s_exit_door.jpeg"]],
  "[4장] 정해진 돈": [["il_L261107s_scale_coins.jpeg", "il_L261202k_vault_scale.png"], ["il_L261205b_empty_drawer.png", "il_L261107m_dc_plains.jpeg"]],
  "[4장] 가트너 경고": [["il_L261209j_office_box.png", "il_L261109p_insider_exit.jpeg", "il_L261107s_subway_phones.jpeg"]],
- "[4장] AI를 파는 사람": [[b("aj_amodei_cnn_b", 2)]],
- "[가짜 결말]": [["il_L261111h_robot_wave.jpeg", "commons_amodei_2.jpg"], ["il_L261107s_fork_road.jpeg"], ["il_L261202b_train_plains.png", "il_L261205b_hourglass_crop.png"]],
+ "[4장] AI를 파는 사람": [["commons_amodei_1.jpg"]],
+ "[가짜 결말]": [["il_L261111h_robot_wave.jpeg", "il_L261202b_empty_stage.png"], ["il_L261107s_fork_road.jpeg"], ["il_L261202b_train_plains.png", "il_L261205b_hourglass_crop.png"]],
  "[5장] 철도 광풍": [["il_L261209j_steam_station.png", "il_L261209j_rail_exchange.png", "il_L261202b_rail_yard.png"], ["commons_gwr1840s_1.jpg", "il_L261202b_freight_train.png"]],
  "[5장] 기술은 옳았다": [["il_L261202b_workers_applaud.png", "il_L261209j_factory_belts.png"], ["il_L261107s_red_cliff.jpeg"]],
  "[R3] 같은 순서": [["commons_pearlstreet_1.jpg", "commons_fordassembly_1.jpg", "commons_fibertrench_1.jpg"], ["commons_breadline_1.jpg", "il_L261205b_cash_slide.png"]],
- "[마무리]": [["il_L261107m_night_worker.jpeg", "il_L261107m_loan_desk.jpeg"], ["il_L261109p_dots_city.jpeg"], [b("aj_hinton16", 2)], ["il_L261205b_hourglass_crop.png" if False else "commons_datacenter_1.jpg"], ["il_L261205b_stage_coin.png", "commons_tokyocommute_1.jpg"]],
+ "[마무리]": [["il_L261107m_night_worker.jpeg", "il_L261107m_loan_desk.jpeg"], ["il_L261109p_dots_city.jpeg"], [b("aj_hinton16", 2)], ["il_L261205b_hourglass_crop.png" if False else "commons_datacenter_1.jpg"], ["il_L261205b_stage_coin.png", "il_L261105k_cin_seoulstreet.jpeg"]],
 }
 
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
