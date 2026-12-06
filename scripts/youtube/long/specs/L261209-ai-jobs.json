@@ -70,8 +70,8 @@
  "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
  "endscreen_target": "L261207-openai-leak",
  "endscreen_also": "L261204-ant-btc",
- "title": "일자리가 살아남으면, AI 주식이 죽는다 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나",
- "doc_title": "일자리가 살아남으면, AI 주식이 죽는다",
+ "title": "인간이 쓸모없어져야 오르는 AI 주식 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나",
+ "doc_title": "인간이 쓸모없어져야 오르는 AI 주식",
  "title_en": "If your job survives, your AI stocks die: the Hinton vs. Jensen Huang fight over who pays for AI",
  "description_head": "2016년 'AI의 대부' 제프리 힌턴은 영상의학과 의사 양성을 당장 멈추라고 했습니다. 10년 뒤 영상의학과 의사는 오히려 모자랍니다. 지난 11월 힌턴은 \"제가 틀렸습니다\"라고 인정했습니다.\n다행일까요? 이 고백이 맞을수록 위험해지는 것이 있습니다. AI에 들어간 9조 달러는 결국 누군가의 월급을 대신해야 돌아옵니다. 일자리가 살아남으면, AI 주식은 어떻게 될까요.\n젠슨 황과 힌턴의 공개 설전, 철도 광풍·전기·광섬유의 역사, 그리고 SK하이닉스·삼성전자 투자자가 볼 신호까지 실제 영상으로 따라갑니다.\n\n※ 해석 구간은 제작진의 의견입니다. 매출·임금 추정은 경제학자 스테인 반 니우워부르흐의 추정(디스패치 2026-12-03 인용)입니다.\n※ 이 영상의 원고 작성에 쓰인 AI(Claude)는 앤트로픽이 만든 모델입니다. 앤트로픽 대표 발언은 실제 영상 그대로 옮겼고 평가하지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
  "description_en": "In 2016 Geoffrey Hinton said to stop training radiologists. In November 2026 he admitted he was wrong, after Nvidia's Jensen Huang called all his predictions wrong. But the AI build-out of about $9 trillion has to be paid back, largely by replacing wages. If jobs survive, what happens to AI stocks? We follow the Hinton–Huang fight, the speed gap between AI spending and AI revenue, and the lessons of the railway mania, electricity and the fiber bust. Original audio with Korean subtitles. Interpretation is ours. The script was written with Claude, made by Anthropic. Not investment advice.",
@@ -135,8 +135,8 @@
  "thumb": {
   "photo": "commons_hinton_1.jpg",
   "focus_x": 0.5,
-  "l1": "내 일자리가 살면",
-  "l2": "AI 주식이 죽는다",
+  "l1": "인간이 쓸모없어져야",
+  "l2": "오르는 AI 주식",
   "pos": "left"
  },
  "scenes": [
@@ -1072,13 +1072,18 @@
      },
      {
       "lib": "commons_msftdc_3.jpg",
-      "d": 3.99,
+      "d": 4.19,
       "word": "AI 회사의"
      },
      {
       "lib": "il_L261110a_server_aisle.jpeg",
-      "d": 3.99,
-      "word": "회사들의 주"
+      "d": 4.19,
+      "word": "주가에는,"
+     },
+     {
+      "lib": "il_L261110a_empty_chair.jpeg",
+      "d": 4.19,
+      "word": "말하면, 인"
      },
      {
       "lib": "il_L261107m_empty_floor.jpeg",
@@ -1100,10 +1105,10 @@
    "sketch": [
     {
      "kind": "punch",
-     "text": "AI 주식의 가격표",
-     "sub": "그 안에 누군가의 월급",
+     "text": "인간이 쓸모없어질수록",
+     "sub": "가치가 오르는 AI 주식",
      "line": 1,
-     "at": 0.5,
+     "at": 0.72,
      "color": "red",
      "hold": 2.6,
      "sync": false
@@ -1111,7 +1116,7 @@
    ],
    "lines": [
     "힌턴의 말에 이 영상의 핵심이 들어 있습니다. 노동자를 AI로 바꿔서 큰돈을 번다.",
-    "AI 회사의 몸값, 그리고 그 회사에 칩과 메모리를 파는 회사들의 주가에는, 이미 누군가의 월급이 들어 있습니다.",
+    "AI 회사의 몸값, 그리고 그 회사에 칩과 메모리를 파는 회사들의 주가에는, 이미 누군가의 월급이 들어 있습니다. 냉정하게 말하면, 인간이 쓸모없어질수록 가치가 오르는 주식입니다.",
     "그렇다면 반대로 묻겠습니다. 젠슨 황의 말대로 일자리가 살아남으면, 그 돈은 어디서 오나요?"
    ],
    "note": "[R2] 가격표 안의 월급",

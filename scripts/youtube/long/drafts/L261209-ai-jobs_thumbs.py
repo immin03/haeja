@@ -10,7 +10,8 @@ TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 
 SETS = [   # 2026-12-06 AI 일자리 역설 편 — A 기본안(대결 구도: 힌턴 얼굴 + 젠슨 황 작은 얼굴)
     dict(kind="face", file="thumb_a.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.70, top="AI의 대부 vs 젠슨 황",
          face2=dict(photo="commons_jensenhuang_1.jpg", c=(.45, .36), r=.30, size=300, at=(40, 40)),
-         l1=[("내 일자리가 살면", "w")], l2=[("AI 주식이 죽는다", "pink")]),
+         l1=[("인간이 쓸모없어져야", "w")], l2=[("오르는 AI 주식", "pink")]),
+    dict(kind="face", file="thumb_d.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.70, top="AI의 대부 vs 젠슨 황", l1=[("내 일자리가 살면", "w")], l2=[("AI 주식이 죽는다", "pink")]),
     dict(kind="face", file="thumb_b.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.70, top="AI의 대부 · 2026년 11월", l1=[("“제가 틀렸습니다”", "w")], l2=[("그래서 더 무섭다", "pink")]),
     dict(kind="face", file="thumb_c.jpg", photo="commons_jensenhuang_1.jpg", zoom=1.0, face=(.45, .36), fpos=.70, top="젠슨 황 · 2026년 9월", l1=[("“전부 틀렸다”", "w")], l2=[("그럼 엔비디아는?", "pink")]),
 ]

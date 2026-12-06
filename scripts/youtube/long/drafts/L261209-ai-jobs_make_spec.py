@@ -238,9 +238,9 @@ sc.append(HOLD(FX("wage", "vs2", {"kicker": "필요한 AI 매출을 사람을 �
 sc.append(SOT("tax", N_H, S_HC, SRC_CAM, "[3장] 실제 영상⑦ 노동자를 AI로 바꿔 큰돈을"))
 sc.append(S([],
     ["힌턴의 말에 이 영상의 핵심이 들어 있습니다. 노동자를 AI로 바꿔서 큰돈을 번다.",
-     "AI 회사의 몸값, 그리고 그 회사에 칩과 메모리를 파는 회사들의 주가에는, 이미 누군가의 월급이 들어 있습니다.",
+     "AI 회사의 몸값, 그리고 그 회사에 칩과 메모리를 파는 회사들의 주가에는, 이미 누군가의 월급이 들어 있습니다. 냉정하게 말하면, 인간이 쓸모없어질수록 가치가 오르는 주식입니다.",
      "그렇다면 반대로 묻겠습니다. 젠슨 황의 말대로 일자리가 살아남으면, 그 돈은 어디서 오나요?"],
-    [P("AI 주식의 가격표", s="그 안에 누군가의 월급", line=1, at=0.5, sync=False)],
+    [P("인간이 쓸모없어질수록", s="가치가 오르는 AI 주식", line=1, at=0.72, sync=False)],
     "", "[R2] 가격표 안의 월급", pause_after={"2": 0.5}))
 
 # ───────── 돈은 어디서 빠져나오나 ─────────
@@ -377,7 +377,7 @@ CUTS = {
  "[R1] 빠진 숫자": [[b("aj_jensen_ek_a", 62)], ["commons_datacenter_3.jpg", "il_L261113a_dc_aisle.jpeg"]],
  "[3장] 속도": [["il_L261111h_robot_lab.jpeg", "il_L261113a_lab_test.jpeg"], ["commons_constructiondc_2.jpg", "il_L261107m_hourglass.jpeg"]],
  "[3장] 5배": [["il_L261205b_hourglass_gold.png"], ["il_L261109p_contract_cash.jpeg", "il_L261109p_box_exit.jpeg"]],
- "[R2] 가격표 안의 월급": [[b("aj_hinton_cam_b", 5)], ["commons_msftdc_3.jpg", "il_L261110a_server_aisle.jpeg"], ["il_L261107m_empty_floor.jpeg", "il_L261107s_exit_door.jpeg"]],
+ "[R2] 가격표 안의 월급": [[b("aj_hinton_cam_b", 5)], ["commons_msftdc_3.jpg", "il_L261110a_server_aisle.jpeg", "il_L261110a_empty_chair.jpeg"], ["il_L261107m_empty_floor.jpeg", "il_L261107s_exit_door.jpeg"]],
  "[4장] 정해진 돈": [["il_L261107s_scale_coins.jpeg", "il_L261202k_vault_scale.png"], ["il_L261205b_empty_drawer.png", "il_L261107m_dc_plains.jpeg"]],
  "[4장] 가트너 경고": [["il_L261209j_office_box.png", "il_L261109p_insider_exit.jpeg", "il_L261107s_subway_phones.jpeg"]],
  "[4장] AI를 파는 사람": [["commons_amodei_1.jpg"]],
@@ -457,7 +457,7 @@ base = json.load(open(HJ + '/scripts/youtube/long/specs/L261203-soxl-dca.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
 spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0", "social/music/own/bed_tension_b2.mp3@0", "social/music/own/bed_tension_b1.mp3@0"],
                      note="자체 제작 곡(2026-12-05 대표 '우리가 만든 걸로') · 순서 a→b2→b1")
-TITLE = "일자리가 살아남으면, AI 주식이 죽는다 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나"
+TITLE = "인간이 쓸모없어져야 오르는 AI 주식 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-ai-jobs-paradox",
  "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 1,
@@ -465,7 +465,7 @@ spec.update({
  "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
  "endscreen_target": "L261207-openai-leak", "endscreen_also": "L261204-ant-btc",
  "title": TITLE,
- "doc_title": "일자리가 살아남으면, AI 주식이 죽는다",
+ "doc_title": "인간이 쓸모없어져야 오르는 AI 주식",
  "title_en": "If your job survives, your AI stocks die: the Hinton vs. Jensen Huang fight over who pays for AI",
  "description_head": "2016년 'AI의 대부' 제프리 힌턴은 영상의학과 의사 양성을 당장 멈추라고 했습니다. 10년 뒤 영상의학과 의사는 오히려 모자랍니다. 지난 11월 힌턴은 \"제가 틀렸습니다\"라고 인정했습니다.\n다행일까요? 이 고백이 맞을수록 위험해지는 것이 있습니다. AI에 들어간 9조 달러는 결국 누군가의 월급을 대신해야 돌아옵니다. 일자리가 살아남으면, AI 주식은 어떻게 될까요.\n젠슨 황과 힌턴의 공개 설전, 철도 광풍·전기·광섬유의 역사, 그리고 SK하이닉스·삼성전자 투자자가 볼 신호까지 실제 영상으로 따라갑니다.\n\n※ 해석 구간은 제작진의 의견입니다. 매출·임금 추정은 경제학자 스테인 반 니우워부르흐의 추정(디스패치 2026-12-03 인용)입니다.\n※ 이 영상의 원고 작성에 쓰인 AI(Claude)는 앤트로픽이 만든 모델입니다. 앤트로픽 대표 발언은 실제 영상 그대로 옮겼고 평가하지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
  "description_en": "In 2016 Geoffrey Hinton said to stop training radiologists. In November 2026 he admitted he was wrong, after Nvidia's Jensen Huang called all his predictions wrong. But the AI build-out of about $9 trillion has to be paid back, largely by replacing wages. If jobs survive, what happens to AI stocks? We follow the Hinton–Huang fight, the speed gap between AI spending and AI revenue, and the lessons of the railway mania, electricity and the fiber bust. Original audio with Korean subtitles. Interpretation is ours. The script was written with Claude, made by Anthropic. Not investment advice.",
@@ -484,7 +484,7 @@ spec.update({
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
  "thumb_fixed": "2026-12-06 — 썸네일은 drafts/L261209-ai-jobs_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "commons_hinton_1.jpg", "focus_x": 0.5, "l1": "내 일자리가 살면", "l2": "AI 주식이 죽는다", "pos": "left"},
+ "thumb": {"photo": "commons_hinton_1.jpg", "focus_x": 0.5, "l1": "인간이 쓸모없어져야", "l2": "오르는 AI 주식", "pos": "left"},
  "scenes": sc,
 })
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
