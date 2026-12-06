@@ -546,7 +546,7 @@ spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', '
 # 음악(2026-12-05 대표 "평소에 안 쓰던 거, 우리가 만든 걸로"): 자체 제작 곡만. 인트로 intro_conspiracy, 본편은 긴장감 곡을 새 순서(a → b2 → b1)로
 spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0", "social/music/own/bed_tension_b2.mp3@0", "social/music/own/bed_tension_b1.mp3@0"],
                      intro_by_owner="2026-12-05 00:59 대표 '음악도 평소에 우리 안 쓰던 거 잘 골라서, 우리가 만든 걸로'", note="2026-12-05 대표 '평소 안 쓰던 자체 제작 곡' — 인트로 intro_conspiracy · 본편 bed_tension a→b2→b1(자체 곡, 새 순서) · r181")
-TITLE = "트럼프와 젠슨 황의 동맹, 깨질까 | 청문회 실제 영상에서 찾은 유지 신호와 균열 신호"
+TITLE = "트럼프와 젠슨 황의 동맹, 깨질까 | 청문회 3시간 실제 영상에서 찾은 유지 신호 4개, 균열 신호 4개"
 spec.update({
  "id": ID, "company": "NVDA", "no_data": True, "series": "", "plan": "P261205-jensen",
  "scheduled_at": "2026-12-06T12:30:00+09:00", "manual": True, "qa_rev": 29,
