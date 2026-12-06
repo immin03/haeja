@@ -1,0 +1,1848 @@
+{
+ "format": 2,
+ "world": "notebook",
+ "notebook": {
+  "cold_open": 0,
+  "stamps": {},
+  "desk": "walnut"
+ },
+ "overlay": "doc",
+ "look": {
+  "paper": "grain",
+  "dark": "charcoal",
+  "accent": "red"
+ },
+ "roadmap": true,
+ "hook": {
+  "bpm": 75.0,
+  "style": "basstaiko",
+  "cut": "bar",
+  "pulse": false,
+  "ident_fx": false
+ },
+ "music": {
+  "intro": "social/music/own/intro_conspiracy.mp3",
+  "intro_offset": 0.0,
+  "end_on_logo": true,
+  "bed": [
+   "social/music/own/bed_tension_a.mp3@0",
+   "social/music/own/bed_tension_b2.mp3@0",
+   "social/music/own/bed_tension_b1.mp3@0"
+  ],
+  "hits": [
+   0.09,
+   5.85,
+   11.31,
+   16.9,
+   23.75,
+   26.91,
+   31.46,
+   34.97,
+   38.13,
+   41.1,
+   44.93,
+   49.48,
+   55.05,
+   58.4,
+   63.99,
+   67.29,
+   70.1,
+   75.91,
+   81.2,
+   86.26
+  ],
+  "bed_gain_db": 3.5,
+  "bed_hp": 120,
+  "note": "자체 제작 곡(2026-12-05 대표 '우리가 만든 걸로') · 순서 a→b2→b1",
+  "intro_by_owner": "2026-12-03 00:32 대표: 인트로하고 메인이 조금 지루해서 맨날 하는 것 같아서 조금 더 우리가 직접 만들었던 것 중에 조금 더 긴박하게 할 만한 거 있나?"
+ },
+ "design": "v2",
+ "synthetic_media": true,
+ "id": "L261209-ai-jobs",
+ "company": "",
+ "no_data": true,
+ "series": "",
+ "plan": "P261208-ai-jobs-paradox",
+ "scheduled_at": "2026-12-09T19:00:00+09:00",
+ "manual": true,
+ "qa_rev": 1,
+ "opening": "2016 힌턴 '영상의학과 의사는 절벽 너머 코요테' 실제 영상 → 10년 뒤 오히려 부족 → 2026.11 '제가 틀렸습니다' → 이 고백이 맞을수록 AI 주식이 위험 → 세 가지 질문",
+ "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
+ "endscreen_target": "L261207-openai-leak",
+ "endscreen_also": "L261204-ant-btc",
+ "title": "일자리가 살아남으면, AI 주식이 죽는다 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나",
+ "doc_title": "일자리가 살아남으면, AI 주식이 죽는다",
+ "title_en": "If your job survives, your AI stocks die: the Hinton vs. Jensen Huang fight over who pays for AI",
+ "description_head": "2016년 'AI의 대부' 제프리 힌턴은 영상의학과 의사 양성을 당장 멈추라고 했습니다. 10년 뒤 영상의학과 의사는 오히려 모자랍니다. 지난 11월 힌턴은 \"제가 틀렸습니다\"라고 인정했습니다.\n다행일까요? 이 고백이 맞을수록 위험해지는 것이 있습니다. AI에 들어간 9조 달러는 결국 누군가의 월급을 대신해야 돌아옵니다. 일자리가 살아남으면, AI 주식은 어떻게 될까요.\n젠슨 황과 힌턴의 공개 설전, 철도 광풍·전기·광섬유의 역사, 그리고 SK하이닉스·삼성전자 투자자가 볼 신호까지 실제 영상으로 따라갑니다.\n\n※ 해석 구간은 제작진의 의견입니다. 매출·임금 추정은 경제학자 스테인 반 니우워부르흐의 추정(디스패치 2026-12-03 인용)입니다.\n※ 이 영상의 원고 작성에 쓰인 AI(Claude)는 앤트로픽이 만든 모델입니다. 앤트로픽 대표 발언은 실제 영상 그대로 옮겼고 평가하지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
+ "description_en": "In 2016 Geoffrey Hinton said to stop training radiologists. In November 2026 he admitted he was wrong, after Nvidia's Jensen Huang called all his predictions wrong. But the AI build-out of about $9 trillion has to be paid back, largely by replacing wages. If jobs survive, what happens to AI stocks? We follow the Hinton–Huang fight, the speed gap between AI spending and AI revenue, and the lessons of the railway mania, electricity and the fiber bust. Original audio with Korean subtitles. Interpretation is ours. The script was written with Claude, made by Anthropic. Not investment advice.",
+ "pinned_comment": "세 갈래 길 가운데 어느 길이 올 거라고 보십니까? ① 매출이 못 따라온다 ② AI가 월급을 대신한다 ③ 일도 매출도 커진다\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 힌턴 2016 토론토·2026.11 케임브리지, 젠슨 황 2026.9 에즈라 클라인 쇼, 아모데이 CNN 2025. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
+ "hook_promises": [
+  "젠슨 황과 힌턴의 싸움",
+  "누구의 월급에서 돌아오나",
+  "일자리와 주식이 함께 걸려 있다"
+ ],
+ "hook_hide": [
+  "철도",
+  "광섬유",
+  "세 갈래",
+  "에디슨"
+ ],
+ "visual_review": {
+  "photos_viewed": "2026-12-06 10:4x: 쓰는 사진 전부를 모음 시트(/tmp/sh/s0·s1·s2·s7·s8, cm)와 새로 만든 il_L261209j 8장 시트로 직접 확인. 수채화 그림체(L261104g)·글자 보이는 사진(WTC 표지판, 1882 발전기 설명문)·NASA 공사장은 뺌. AI 인물 사진 없음",
+  "line_map": "2026-12-06 10:4x: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음. 실제 영상 조각은 원음 구간과 겹치지 않는 구간만",
+  "ai_person_ok": []
+ },
+ "viewer_question": "일자리가 살아남으면 AI 주식은 어떻게 되나 — AI에 들어간 돈은 누구의 월급으로 돌아오나",
+ "tags": [
+  "AI 일자리",
+  "제프리 힌턴",
+  "젠슨 황",
+  "엔비디아",
+  "AI 버블",
+  "철도 광풍",
+  "SK하이닉스",
+  "삼성전자",
+  "앤트로픽",
+  "오픈AI",
+  "AI 주식",
+  "실업"
+ ],
+ "search_keywords": [
+  "AI 일자리",
+  "AI 버블",
+  "젠슨 황 힌턴",
+  "AI 주식 전망",
+  "엔비디아 전망"
+ ],
+ "sources": [
+  "Creative Destruction Lab 2016(제프리 힌턴)",
+  "케임브리지 대학 강연 2026.11(제프리 힌턴)",
+  "뉴욕타임스 에즈라 클라인 쇼 2026.9.23(젠슨 황)",
+  "CNN 앤더슨 쿠퍼 360 2025(다리오 아모데이)",
+  "디스패치 2026.12.3(반 니우워부르흐 추정·애덤 오지멕)",
+  "미국영상의학회지(JACR) 2026",
+  "오들리즈코 '철도 광풍의 붕괴' · 미첼(1964)",
+  "폴 데이비드 '발전기와 컴퓨터'(1990)",
+  "디저렛뉴스 2001.6.18 · 테크피니티브",
+  "가트너 2026(스테이트오브브랜드 인용)"
+ ],
+ "format_note": "2026-12-06 대표 09:48 '일자리가 살아남으면 AI 주식이 죽는다, 엄청 강하게·자극적으로·실제 영상 많이' · 10:03 '속도는 코드 그래프로, 철도·전기 역사' — Just In Time 구조(과거의 확신 → 현재의 반전) + 밸류노트 결말",
+ "orig_mode": "sot_test",
+ "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
+ "voice_speed": 1.0,
+ "photo_lift": 1.25,
+ "thumb_fixed": "2026-12-06 — 썸네일은 drafts/L261209-ai-jobs_thumbs.py에서 따로 만든다",
+ "thumb": {
+  "photo": "commons_hinton_1.jpg",
+  "focus_x": 0.5,
+  "l1": "내 일자리가 살면",
+  "l2": "AI 주식이 죽는다",
+  "pos": "left"
+ },
+ "scenes": [
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton16_h16.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "Creative Destruction Lab 2016(제프리 힌턴, 토론토)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "제프리 힌턴",
+     "sub": "'AI의 대부' · 2016 토론토 강연",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "힌턴: “영상의학과 의사라면, 이미 절벽 너머로 나간 코요테와 같습니다.”",
+    "힌턴: “아직 아래를 안 봐서 발밑에 땅이 없다는 걸 모를 뿐이죠. 지금 당장 영상의학과 의사 양성을 멈춰야 합니다. 5년 안에 될 게 뻔합니다.”",
+    "힌턴: “딥러닝이 영상의학과 의사보다 잘하게 될 겁니다. 10년이 걸릴 수도 있지만, 영상의학과 의사는 이미 충분합니다.”"
+   ],
+   "note": "[훅] 실제 영상① 2016 코요테",
+   "news": true,
+   "sot": {
+    "clip": "aj_hinton16_h16.mp4",
+    "start": 0,
+    "dur": 30.6,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      10.5
+     ],
+     [
+      10.7,
+      10.3
+     ],
+     [
+      21.3,
+      9.1
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton16__44_6.mp4",
+      "d": 3.21
+     },
+     {
+      "lib": "commons_hinton_2.jpg",
+      "d": 3.21,
+      "word": "대부로 불리"
+     },
+     {
+      "lib": "commons_hinton_1.jpg",
+      "d": 3.21,
+      "word": "2년 전 노"
+     },
+     {
+      "lib": "il_L261209j_radiology_dark.png",
+      "d": 3.5,
+      "word": "10년이 지"
+     },
+     {
+      "lib": "il_L261209j_mri_room.png",
+      "d": 3.5,
+      "word": "사라졌을까요"
+     },
+     {
+      "lib": "aj_hinton_cam_a__72_8.mp4",
+      "word": "그리고 지난"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "Creative Destruction Lab 2016(제프리 힌턴, 토론토) · 미국영상의학회지(JACR) 2026",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "10년 뒤",
+     "sub": "미국 영상의학과 의사 · 오히려 부족",
+     "line": 1,
+     "at": 0.2,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "방금 보신 건 2016년 캐나다 토론토, AI의 대부로 불리는 제프리 힌턴의 실제 영상입니다. 2년 전 노벨 물리학상을 받은 사람입니다.",
+    "10년이 지났습니다. 미국 영상의학과 의사는 정말 사라졌을까요? 아닙니다. 오히려 모자랍니다.",
+    "그리고 지난 11월, 영국 케임브리지 대학 강연에서 힌턴은 이렇게 말합니다."
+   ],
+   "note": "[훅] 10년 뒤"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton_cam_a_wrong.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "케임브리지 대학 강연 2026-11(제프리 힌턴, '우리는 외계 존재를 만들고 있는가?')",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "제프리 힌턴",
+     "sub": "'AI의 대부' · 2024 노벨 물리학상 · 2026.11 케임브리지 강연",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "힌턴: “기록을 바로잡겠습니다. 저는 아주 나쁜 예측을 하나 했습니다. 영상의학과 의사들이 지금쯤 일자리를 잃을 거라고요.”",
+    "힌턴: “제가 틀렸습니다.”"
+   ],
+   "note": "[훅] 실제 영상② 제가 틀렸습니다",
+   "news": true,
+   "sot": {
+    "clip": "aj_hinton_cam_a_wrong.mp4",
+    "start": 0,
+    "dur": 8.5,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      6.5
+     ],
+     [
+      7.0,
+      1.4
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261209j_xray_light.png",
+      "d": 3.99
+     },
+     {
+      "lib": "il_L261107m_subway_phone.jpeg",
+      "d": 3.99,
+      "word": "지켰다는 뜻"
+     },
+     {
+      "lib": "il_L261205b_crash_desk.png",
+      "d": 3.58,
+      "word": "그런데 이"
+     },
+     {
+      "lib": "il_L261108p_analyst_desk.jpeg",
+      "d": 3.58,
+      "word": "바로 여러분"
+     },
+     {
+      "lib": "il_L261209j_payslip_chip.png",
+      "d": 2.88,
+      "word": "AI에 들어"
+     },
+     {
+      "lib": "commons_msftdc_2.jpg",
+      "d": 2.88,
+      "word": "월급을 대신"
+     },
+     {
+      "lib": "il_L261205b_fear_crowd.png",
+      "d": 2.88,
+      "word": "살아남으면,"
+     },
+     {
+      "lib": "aj_jensen_ek_b__3_6.mp4",
+      "d": 3.08,
+      "word": "오늘은 젠슨"
+     },
+     {
+      "lib": "commons_hinton_3.jpg",
+      "d": 3.08,
+      "word": "묻겠습니다."
+     },
+     {
+      "lib": "il_L261107s_clock_close.jpeg",
+      "d": 3.08,
+      "word": "누구의 월급"
+     },
+     {
+      "lib": "commons_jensenhuang_1.jpg",
+      "word": "일자리와 주"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "일자리가 살면",
+     "sub": "AI 주식이 죽는다",
+     "line": 2,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "AI의 대부가 틀렸다고 인정했습니다. 사람들이 일자리를 지켰다는 뜻이니, 다행입니다. 그런데 정말 그럴까요.",
+    "그런데 이 고백이 맞을수록 위험해지는 게 하나 있습니다. 바로 여러분 계좌에 있는 AI 주식입니다.",
+    "AI에 들어간 천문학적인 돈은, 결국 누군가의 월급을 대신해야 돌아옵니다. 일자리가 살아남으면, AI 주식이 죽습니다.",
+    "오늘은 젠슨 황과 힌턴의 싸움을 따라 한 가지를 묻겠습니다. AI에 들어간 그 돈은, 결국 누구의 월급에서 돌아올까요? 그 답에 여러분의 일자리와 주식이 함께 걸려 있습니다."
+   ],
+   "note": "[훅] 계좌 · [약속] 한 가지 질문",
+   "pause_after": {
+    "3": 0.4
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_wallst_red.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "ident": true
+   },
+   "lines": [
+    "현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "dur": 6.0,
+   "note": "[로고 인트로] 시그니처"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "commons_jensenhuang_2.jpg",
+      "d": 3.1
+     },
+     {
+      "lib": "aj_jensen_ek_b__12_6.mp4",
+      "d": 3.1,
+      "word": "9월, 엔비"
+     },
+     {
+      "lib": "il_L261110a_empty_podium.jpeg",
+      "d": 3.1,
+      "word": "팟캐스트 에"
+     },
+     {
+      "lib": "aj_jensen_ek_a__2_7.mp4",
+      "word": "진행자가 힌"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕타임스 에즈라 클라인 쇼 2026-09-23(젠슨 황)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "9월 23일",
+     "sub": "젠슨 황 · 뉴욕타임스 에즈라 클라인 쇼",
+     "line": 0,
+     "at": 0.35,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false,
+     "clock": true
+    }
+   ],
+   "lines": [
+    "이 고백에는 앞뒤 사정이 있습니다. 두 달 전인 9월, 엔비디아의 젠슨 황 대표가 뉴욕타임스 팟캐스트 에즈라 클라인 쇼에 나왔습니다.",
+    "진행자가 힌턴의 경고를 꺼내자, 젠슨 황은 이렇게 답합니다."
+   ],
+   "note": "[1장] 앞뒤 사정",
+   "chapter": "AI의 대부와 젠슨 황"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_jensen_ek_b_jirr.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕타임스 에즈라 클라인 쇼 2026-09-23(젠슨 황)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "젠슨 황",
+     "sub": "엔비디아 대표 · 2026.9 에즈라 클라인 쇼",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "젠슨 황: “제프에게 이렇게 말하겠습니다. 그런 말은 무책임하다. 그의 예측은 전부 틀렸다. 이제 예측은 그만.”",
+    "젠슨 황: “그 10%는 과학에 근거한 게 아닙니다. 연구에 근거한 것도 아니고요.”",
+    "젠슨 황: “과학자가 했다고 과학이 되는 건 아닙니다. 그런 예측은 해롭습니다.”"
+   ],
+   "note": "[1장] 실제 영상③ 전부 틀렸다",
+   "news": true,
+   "sot": {
+    "clip": "aj_jensen_ek_b_jirr.mp4",
+    "start": 0,
+    "dur": 19.4,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      8.6
+     ],
+     [
+      9.5,
+      3.7
+     ],
+     [
+      13.7,
+      5.6
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_jensen_ek_b__46_6.mp4",
+      "d": 3.37
+     },
+     {
+      "lib": "commons_hinton_4.jpg",
+      "d": 3.37,
+      "word": "공개적으로"
+     },
+     {
+      "lib": "il_L261202b_lecture_1998.png",
+      "d": 3.37,
+      "word": "바로 201"
+     },
+     {
+      "lib": "aj_hinton_cam_a__84_6.mp4",
+      "word": "두 달 뒤,"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕타임스 에즈라 클라인 쇼 2026-09-23(젠슨 황) · 케임브리지 대학 강연 2026-11(제프리 힌턴, '우리는 외계 존재를 만들고 있는가?')",
+   "sketch": [],
+   "lines": [
+    "세계에서 가장 비싼 회사의 대표가, 노벨상 수상자를 공개적으로 저격한 겁니다. 근거로 든 것이 바로 2016년의 영상의학과 예측이었습니다.",
+    "두 달 뒤, 힌턴이 케임브리지에서 받아칩니다."
+   ],
+   "note": "[1장] 공개 저격"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton_cam_a_reply.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "케임브리지 대학 강연 2026-11(제프리 힌턴, '우리는 외계 존재를 만들고 있는가?')",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "제프리 힌턴",
+     "sub": "'AI의 대부' · 2024 노벨 물리학상 · 2026.11 케임브리지 강연",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "힌턴: “이제 빅테크 회사 주인들, 예를 들어 젠슨 황 같은 사람은 몇 년 안에 AI가 우리를 넘어설 가능성은 전혀 없다고 말합니다. 걱정할 게 하나도 없다고요.”",
+    "힌턴: “그는 제가 나쁜 예측을 하고, 다른 속셈이 있다고 비난했습니다. 다른 속셈이 누구에게 있는지 물어보시죠.”"
+   ],
+   "note": "[1장] 실제 영상④ 속셈은 누구에게",
+   "news": true,
+   "sot": {
+    "clip": "aj_hinton_cam_a_reply.mp4",
+    "start": 0,
+    "dur": 18.2,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      10.1
+     ],
+     [
+      11.8,
+      6.1
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton_cam_a_nvda.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "케임브리지 대학 강연 2026-11(제프리 힌턴, '우리는 외계 존재를 만들고 있는가?')",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "제프리 힌턴",
+     "sub": "'AI의 대부' · 2024 노벨 물리학상 · 2026.11 케임브리지 강연",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "힌턴: “다른 예측도 했습니다. 2009년 큰 머신러닝 학회에서, 신경망을 연구하려면 엔비디아 칩을 사야 한다고 말했죠. 꼭 필요할 거라고요.”",
+    "힌턴: “저는 2009년에 예측했고, 젠슨은 2012년에 예측했습니다.”",
+    "힌턴: “제가 늘 나쁜 예측만 한다는 말은 그쯤 해 두죠.”"
+   ],
+   "note": "[1장] 실제 영상⑤ 2009년 엔비디아 칩",
+   "news": true,
+   "sot": {
+    "clip": "aj_hinton_cam_a_nvda.mp4",
+    "start": 0,
+    "dur": 24.0,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      15.1
+     ],
+     [
+      15.9,
+      4.5
+     ],
+     [
+      21.6,
+      2.3
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_dates.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕타임스 2025-05-14(힌턴 인정 보도) · 뉴욕타임스 에즈라 클라인 쇼 2026-09-23(젠슨 황) · 케임브리지 대학 강연 2026-11(제프리 힌턴, '우리는 외계 존재를 만들고 있는가?')",
+   "sketch": [],
+   "lines": [
+    "정리하면 이렇습니다. 2016년 힌턴의 경고, 지난해 5월 힌턴의 첫 인정, 올해 9월 젠슨 황의 공격, 그리고 11월 힌턴의 반격.",
+    "다른 속셈이 누구에게 있느냐. 힌턴의 이 질문이 오늘 이야기의 시작입니다.",
+    "젠슨 황은 왜 이렇게까지, AI가 일자리를 없애지 않는다고 말해야 할까요?"
+   ],
+   "note": "[1장] 10년 연표",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_jensen_ek_a__14_6.mp4",
+      "d": 3.58
+     },
+     {
+      "lib": "commons_jensenhuang_3.jpg",
+      "word": "같은 인터뷰"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕타임스 에즈라 클라인 쇼 2026-09-23(젠슨 황)",
+   "sketch": [],
+   "lines": [
+    "먼저 젠슨 황의 말부터 공정하게 들어 보겠습니다. 같은 인터뷰에서 그는 영상의학과를 예로 듭니다."
+   ],
+   "note": "[2장] 공정하게",
+   "chapter": "영상의학과가 증명한 것"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_jensen_ek_a_fly.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕타임스 에즈라 클라인 쇼 2026-09-23(젠슨 황)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "젠슨 황",
+     "sub": "엔비디아 대표 · 2026.9 에즈라 클라인 쇼",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "젠슨 황: “일의 근본 목적은 바뀌지 않습니다. 영상을 판독하는 작업이 자동화된 거죠.”",
+    "젠슨 황: “그래서 영상의학과 의사들은 더 많은 사례, 더 많은 검사를 처리할 수 있게 됐습니다.”",
+    "젠슨 황: “병원은 훨씬 많은 환자를 받고, 매출이 오르고, 그 결과 영상의학과 의사가 더 필요해졌습니다.”"
+   ],
+   "note": "[2장] 실제 영상⑥ 의사가 더 필요해졌다",
+   "news": true,
+   "sot": {
+    "clip": "aj_jensen_ek_a_fly.mp4",
+    "start": 0,
+    "dur": 21.8,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      6.0
+     ],
+     [
+      7.2,
+      5.8
+     ],
+     [
+      13.2,
+      8.5
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_radio.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "미국영상의학회지(JACR) 2026(말호트라 외) · 래디올로지사이트 2026-09(힌턴 6월 인터뷰)",
+   "sketch": [],
+   "lines": [
+    "실제로 미국 영상의학과 전공의 자리는 2010년부터 2025년까지 33% 늘었습니다. 그런데도 의사가 모자랍니다.",
+    "검사가 싸지고 빨라지자, 병원이 검사를 더 많이 하게 됐기 때문입니다. 힌턴도 올해 한 인터뷰에서 이 점을 놓쳤다고 인정했습니다."
+   ],
+   "note": "[2장] 전공의 33%",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_jensen_ek_a__62_8.mp4",
+      "d": 5.35
+     },
+     {
+      "lib": "commons_datacenter_3.jpg",
+      "d": 4.65,
+      "word": "맞는 말일"
+     },
+     {
+      "lib": "il_L261113a_dc_aisle.jpeg",
+      "word": "그렇다면 A"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "이것이 젠슨 황의 논리입니다. AI는 일을 없애는 게 아니라, 일을 늘린다.",
+    "맞는 말일 수 있습니다. 그런데 이 논리에는 빠진 숫자가 하나 있습니다. 그렇다면 AI 회사는, 무엇으로 돈을 버느냐는 겁니다."
+   ],
+   "note": "[R1] 빠진 숫자",
+   "pause_after": {
+    "1": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261111h_robot_lab.jpeg",
+      "d": 3.99
+     },
+     {
+      "lib": "il_L261113a_lab_test.jpeg",
+      "d": 3.99,
+      "word": "움직이고,"
+     },
+     {
+      "lib": "commons_constructiondc_2.jpg",
+      "d": 3.5,
+      "word": "문제는 속도"
+     },
+     {
+      "lib": "il_L261107m_hourglass.jpeg",
+      "word": "AI가 돈을"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "문제는 속도",
+     "sub": "쓰는 속도 > 버는 속도",
+     "line": 1,
+     "at": 0.1,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "먼저 분명히 하겠습니다. AI는 대단한 기술입니다. 로봇을 움직이고, 신약을 찾고, 결국 새로운 부를 만들 겁니다.",
+    "문제는 속도입니다. 지금 AI에 돈을 쓰는 속도가, AI가 돈을 벌어 오는 속도보다 훨씬 빠릅니다."
+   ],
+   "note": "[3장] 속도",
+   "chapter": "버는 속도, 쓰는 속도"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_need.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "스테인 반 니우워부르흐 추정(디스패치 2026-12-03 인용)",
+   "sketch": [],
+   "lines": [
+    "경제학자 스테인 반 니우워부르흐의 추정입니다. AI 업계는 2025년부터 2032년까지 설비에 9조 달러, 우리 돈 1경 원이 넘는 돈을 씁니다.",
+    "그 돈을 회수하려면 AI 업계 매출이 2027년에 적어도 6,880억 달러는 돼야 합니다. 2032년엔 3조 5,500억 달러입니다.",
+    "지금 오픈AI와 앤트로픽, 두 회사의 연 환산 매출을 합치면 약 1,300억 달러입니다."
+   ],
+   "note": "[3장] 벌어야 할 돈",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261205b_hourglass_gold.png",
+      "d": 4.53
+     },
+     {
+      "lib": "il_L261109p_contract_cash.jpeg",
+      "d": 4.23,
+      "word": "그 돈은 어"
+     },
+     {
+      "lib": "il_L261109p_box_exit.jpeg",
+      "word": "이유는 하나"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "스테인 반 니우워부르흐 추정(디스패치 2026-12-03 인용)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "5배 이상",
+     "sub": "1~2년 안에 늘어야 하는 AI 매출",
+     "line": 0,
+     "at": 0.4,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "1~2년 안에 매출이 지금의 5배를 넘어야 한다는 뜻입니다.",
+    "그 돈은 어디서 나올까요. 기업이 AI에 돈을 내는 가장 큰 이유는 하나입니다. 사람에게 주던 돈을 줄이기 위해서입니다."
+   ],
+   "note": "[3장] 5배"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_wage.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "스테인 반 니우워부르흐 추정(디스패치 2026-12-03 인용) · 애덤 오지멕(디스패치 2026-12-03)",
+   "sketch": [],
+   "lines": [
+    "같은 추정에서 이 매출을 사람을 대신해서 번다고 치면, 2027년 미국 전체 임금의 4.9%에서 9.4%가 사라져야 합니다.",
+    "2032년엔 20.7%, 월급 다섯 장 가운데 한 장입니다. 이 숫자를 정리한 경제학자 애덤 오지멕은, 그렇게 되면 우리 생애에서 가장 약한 고용 시장이 될 거라고 썼습니다."
+   ],
+   "note": "[3장] 사라지는 월급",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton_cam_b_tax.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "케임브리지 대학 강연 2026-11(제프리 힌턴, '우리는 외계 존재를 만들고 있는가?')",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "제프리 힌턴",
+     "sub": "'AI의 대부' · 2024 노벨 물리학상 · 2026.11 케임브리지 강연",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "힌턴: “어쩌면 대량 실업이 오고, 정부는 제대로 대처하지 못할 수도 있습니다. 대량 실업이 오면 정부는 세금 기반을 잃습니다.”",
+    "힌턴: “그러니 당연히 해야 할 일은, AI를 소유하고 노동자를 AI로 바꿔서 큰돈을 버는 부자들에게 세금을 왕창 매기는 겁니다.”",
+    "힌턴: “그런데 안타깝게도 어떤 나라에서는, 그 부자들이 정치인을 사실상 소유하고 있죠.”"
+   ],
+   "note": "[3장] 실제 영상⑦ 노동자를 AI로 바꿔 큰돈을",
+   "news": true,
+   "sot": {
+    "clip": "aj_hinton_cam_b_tax.mp4",
+    "start": 0,
+    "dur": 22.3,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      8.9
+     ],
+     [
+      9.8,
+      7.2
+     ],
+     [
+      17.8,
+      4.3
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_hinton_cam_b__5_9.mp4",
+      "d": 6.01
+     },
+     {
+      "lib": "commons_msftdc_3.jpg",
+      "d": 3.99,
+      "word": "AI 회사의"
+     },
+     {
+      "lib": "il_L261110a_server_aisle.jpeg",
+      "d": 3.99,
+      "word": "회사들의 주"
+     },
+     {
+      "lib": "il_L261107m_empty_floor.jpeg",
+      "d": 3.58,
+      "word": "그렇다면 반"
+     },
+     {
+      "lib": "il_L261107s_exit_door.jpeg",
+      "word": "일자리가 살"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "AI 주식의 가격표",
+     "sub": "그 안에 누군가의 월급",
+     "line": 1,
+     "at": 0.5,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "힌턴의 말에 이 영상의 핵심이 들어 있습니다. 노동자를 AI로 바꿔서 큰돈을 번다.",
+    "AI 회사의 몸값, 그리고 그 회사에 칩과 메모리를 파는 회사들의 주가에는, 이미 누군가의 월급이 들어 있습니다.",
+    "그렇다면 반대로 묻겠습니다. 젠슨 황의 말대로 일자리가 살아남으면, 그 돈은 어디서 오나요?"
+   ],
+   "note": "[R2] 가격표 안의 월급",
+   "pause_after": {
+    "2": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261107s_scale_coins.jpeg",
+      "d": 3.0
+     },
+     {
+      "lib": "il_L261202k_vault_scale.png",
+      "d": 3.0,
+      "word": "당장 쓸 수"
+     },
+     {
+      "lib": "il_L261205b_empty_drawer.png",
+      "d": 3.25,
+      "word": "AI가 벌어"
+     },
+     {
+      "lib": "il_L261107m_dc_plains.jpeg",
+      "word": "동안, 그"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "세상의 부는 늘어날 수 있습니다. 하지만 지금 당장 쓸 수 있는 돈은 정해져 있습니다.",
+    "AI가 벌어 오는 돈이 쓰는 돈을 따라오지 못하는 동안, 그 차이는 다른 곳에서 메워집니다."
+   ],
+   "note": "[4장] 정해진 돈",
+   "chapter": "돈은 어디서 빠져나오나"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_drain.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "밸류노트 12월 4일 비트코인 편 · 옥스퍼드 이코노믹스·포천 2026 분석(감원으로 AI 비용 충당)",
+   "sketch": [],
+   "lines": [
+    "첫째는 회사의 인건비입니다. AI가 사람을 대신하기도 전에, AI 청구서를 내려고 사람을 먼저 줄입니다.",
+    "둘째는 투자자의 돈입니다. 투자자의 돈도 정해져 있어서, AI로 몰리는 만큼 다른 자산에서는 빠져나갑니다. 12월 3일 비트코인이 무너진 이야기는 이전 편에서 자세히 다뤘습니다.",
+    "셋째는 다른 산업입니다. 전기와 자본이, 데이터센터로 먼저 갑니다."
+   ],
+   "note": "[4장] 세 곳",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261209j_office_box.png",
+      "d": 3.53
+     },
+     {
+      "lib": "il_L261109p_insider_exit.jpeg",
+      "d": 3.53,
+      "word": "많은 최고경"
+     },
+     {
+      "lib": "il_L261107s_subway_phones.jpeg",
+      "word": "해고를 택하"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "가트너 2026(스테이트오브브랜드 인용)",
+   "sketch": [
+    {
+     "kind": "quote",
+     "rows": [
+      "“많은 최고경영자가",
+      "AI 성과를 빨리 보여 주려고",
+      "해고를 택한다”"
+     ],
+     "by": "헬렌 푸아트뱅 · 가트너 부사장 · 2026 (스테이트오브브랜드 인용)",
+     "line": 0,
+     "at": 0.2,
+     "hold": 7.0
+    }
+   ],
+   "lines": [
+    "가트너의 헬렌 푸아트뱅 부사장은 이렇게 경고했습니다. 많은 최고경영자가 AI 성과를 빨리 보여 주려고 해고를 택하지만, 그건 잘못된 판단이라고요."
+   ],
+   "note": "[4장] 가트너 경고"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_amodei_cnn_b__2_7.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNN 앤더슨 쿠퍼 360 2025(다리오 아모데이)",
+   "sketch": [],
+   "lines": [
+    "그리고 이 구조를, AI를 파는 사람이 직접 말한 적이 있습니다."
+   ],
+   "note": "[4장] AI를 파는 사람"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_amodei_cnn_a_amq.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNN 앤더슨 쿠퍼 360 2025(다리오 아모데이)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "앤더슨 쿠퍼",
+     "sub": "CNN 앵커 · 2025",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "앤더슨 쿠퍼: “다리오, 당신은 AI가 사무직 신입 일자리 절반을 없애고, 실업률을 10~20%까지 올릴 수 있다고 했습니다.”",
+    "앤더슨 쿠퍼: “얼마나 빨리 그렇게 될까요?”"
+   ],
+   "note": "[4장] 실제 영상⑧ 사무직 신입 절반",
+   "news": true,
+   "sot": {
+    "clip": "aj_amodei_cnn_a_amq.mp4",
+    "start": 0,
+    "dur": 11.7,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      9.3
+     ],
+     [
+      9.6,
+      2.0
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "aj_amodei_cnn_b_amw.mp4",
+      "start": 0
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true,
+    "news_scale": 0.66
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "CNN 앤더슨 쿠퍼 360 2025(다리오 아모데이)",
+   "sketch": [
+    {
+     "kind": "lower",
+     "text": "다리오 아모데이",
+     "sub": "앤트로픽 대표 · CNN 2025",
+     "line": 0,
+     "at": 0.3
+    }
+   ],
+   "lines": [
+    "아모데이: “경제적 영향에 대한 자료를 만들려고 애쓰고 있고, 꽤 급진적인 방안도 배제하지 않습니다. AI 회사에 세금을 매기는 것 같은 방안도요.”",
+    "아모데이: “AI가 엄청난 부를 만들면, 그 상당 부분은 기본적으로 AI 회사로 가고 보통 사람들에게는 덜 갑니다.”",
+    "아모데이: “이런 말을 하는 게 제 경제적 이익에는 분명 맞지 않지만, 우리가 고민해야 할 문제라고 봅니다.”"
+   ],
+   "note": "[4장] 실제 영상⑨ 부는 AI 회사로",
+   "news": true,
+   "sot": {
+    "clip": "aj_amodei_cnn_b_amw.mp4",
+    "start": 0,
+    "dur": 26.1,
+    "rms": 0.085,
+    "at": [
+     [
+      0.1,
+      10.5
+     ],
+     [
+      10.8,
+      9.9
+     ],
+     [
+      20.9,
+      5.1
+     ]
+    ]
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261111h_robot_wave.jpeg",
+      "d": 3.41
+     },
+     {
+      "lib": "commons_amodei_2.jpg",
+      "d": 3.41,
+      "word": "합니다. 그"
+     },
+     {
+      "lib": "il_L261107s_fork_road.jpeg",
+      "d": 4.97,
+      "word": "일자리가 사"
+     },
+     {
+      "lib": "il_L261202b_train_plains.png",
+      "d": 3.75,
+      "word": "그런데 역사"
+     },
+     {
+      "lib": "il_L261205b_hourglass_crop.png",
+      "word": "그 길에서"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "AI를 만드는 사람도, AI를 파는 사람도 같은 말을 합니다. 그렇다면 답은 정해진 것 같습니다.",
+    "일자리가 사라지거나, AI 주식이 무너지거나. 둘 중 하나.",
+    "그런데 역사는 다른 길이 있었다고 말합니다. 그리고 그 길에서 돈을 잃은 사람이 누구였는지도요."
+   ],
+   "note": "[가짜 결말] 둘 중 하나",
+   "pause_after": {
+    "1": 0.6,
+    "2": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261209j_steam_station.png",
+      "d": 3.31
+     },
+     {
+      "lib": "il_L261209j_rail_exchange.png",
+      "d": 3.31,
+      "word": "나오자, 온"
+     },
+     {
+      "lib": "il_L261202b_rail_yard.png",
+      "d": 3.31,
+      "word": "역사책은 이"
+     },
+     {
+      "lib": "commons_gwr1840s_1.jpg",
+      "d": 2.84,
+      "word": "1846년"
+     },
+     {
+      "lib": "il_L261202b_freight_train.png",
+      "word": "철도 법안이"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "마켓히스토리즈 2026-02 · 위키백과 '철도 광풍'(2026-12 확인)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "철도 광풍",
+     "sub": "1840년대 영국",
+     "line": 0,
+     "at": 0.75,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "1840년대 영국입니다. 증기기관차라는 새 기술이 나오자, 온 나라가 철도 주식에 빠집니다. 역사책은 이 시기를 철도 광풍이라고 부릅니다.",
+    "1846년 한 해에만 의회가 승인한 새 철도 법안이 270건이 넘었습니다."
+   ],
+   "note": "[5장] 철도 광풍",
+   "chapter": "철도·전기·광섬유"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_rail.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "미첼(1964)·오들리즈코 연구 · 스테인 반 니우워부르흐 추정(디스패치 2026-12-03 인용)",
+   "sketch": [],
+   "lines": [
+    "1847년, 영국이 철도에 쏟은 돈은 나라 경제의 7%에 이르렀습니다. 지금 AI 투자는 2025년부터 2032년까지 평균 3.2%로 추정됩니다.",
+    "숫자로만 보면 철도 광풍이 두 배 넘게 컸습니다. 그리고, 결말이 있습니다."
+   ],
+   "note": "[5장] GDP 7%",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_railtl.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "오들리즈코 '철도 광풍의 붕괴'(2010) · 캠벨·터너(2012, 1847년 공황 연구)",
+   "sketch": [],
+   "lines": [
+    "1847년 공황이 덮치면서 철도 주식은 무너집니다. 7%를 주던 배당은 1852년 2.4%로 떨어졌고, 1850년까지 투자자들은 넣은 돈의 3분의 1가량을 잃은 것으로 추정됩니다.",
+    "그런데 철도는 사라지지 않았습니다. 광풍 덕분에 영국의 철도 길이는 세 배가 됐고, 그 철도가 이후 수십 년 동안 영국의 산업을 실어 날랐습니다."
+   ],
+   "note": "[5장] 무너진 주식",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261202b_workers_applaud.png",
+      "d": 4.32
+     },
+     {
+      "lib": "il_L261209j_factory_belts.png",
+      "d": 4.32,
+      "word": "치른 건,"
+     },
+     {
+      "lib": "il_L261107s_red_cliff.jpeg",
+      "word": "발밑에 땅이"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "기술은 옳았다",
+     "sub": "틀린 건 속도",
+     "line": 0,
+     "at": 0.1,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "기술은 옳았습니다. 틀린 건 속도였습니다. 그리고 그 시차의 값을 치른 건, 기술을 믿고 일찍 돈을 넣은 투자자들이었습니다.",
+    "발밑에 땅이 없다는 걸, 철도 주주들은 너무 늦게 알았습니다."
+   ],
+   "note": "[5장] 기술은 옳았다 · [콜백] 발밑의 땅"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_dynamo.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "폴 데이비드 '발전기와 컴퓨터'(1990) · 히스토리뉴스네트워크",
+   "sketch": [],
+   "lines": [
+    "전기도 같았습니다. 1882년 에디슨이 뉴욕에 첫 발전소를 세웠지만, 미국 공장의 생산성은 한참 동안 거의 늘지 않았습니다.",
+    "공장들이 증기기관 자리에 모터만 바꿔 끼웠기 때문입니다. 공장 설계를 전기에 맞게 통째로 바꾸고 나서야, 1920년대 미국 제조업 생산성은 해마다 5% 넘게 뛰었습니다. 40년이 걸린 겁니다."
+   ],
+   "note": "[5장] 전기 40년",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_fiber.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "디저렛뉴스 2001-06-18 · 테크피니티브(2001~2003년 통신사 파산)",
+   "sketch": [],
+   "lines": [
+    "2000년대 초 인터넷 광섬유도 같았습니다. 통신 회사들이 땅에 묻은 광섬유 가운데, 2001년에 실제로 쓰인 건 5% 정도였습니다. 그리고 60곳이 넘는 통신 회사가 무너졌습니다.",
+    "그런데 그때 남은 광섬유가, 훗날 동영상과 스마트폰 시대를 받쳐 줬습니다."
+   ],
+   "note": "[5장] 광섬유",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "commons_pearlstreet_1.jpg",
+      "d": 3.15
+     },
+     {
+      "lib": "commons_fordassembly_1.jpg",
+      "d": 3.15,
+      "word": "돈이 앞서"
+     },
+     {
+      "lib": "commons_fibertrench_1.jpg",
+      "d": 3.15,
+      "word": "못해 무너지"
+     },
+     {
+      "lib": "commons_breadline_1.jpg",
+      "d": 3.25,
+      "word": "다만 그 사"
+     },
+     {
+      "lib": "il_L261205b_cash_slide.png",
+      "word": "뒤에 싸게"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "세 번 모두 같은 순서였습니다. 새 기술이 나오고, 돈이 앞서 달려가고, 버는 속도가 따라오지 못해 무너지고, 기술은 결국 세상을 바꿉니다.",
+    "다만 그 사이에서 돈을 잃은 사람과, 무너진 뒤에 싸게 주워 담은 사람은 달랐습니다."
+   ],
+   "note": "[R3] 같은 순서",
+   "pause_after": {
+    "1": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_three.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "디스패치 2026-12-03(세 가지 시나리오) · 밸류노트의 해석",
+   "sketch": [],
+   "lines": [
+    "그렇다면 지금 AI 앞에는 세 갈래 길이 있습니다.",
+    "첫째, AI 매출이 따라오지 못하는 길입니다. 일자리는 지켜지지만, AI 주식과 데이터센터는 철도 광풍처럼 조정을 받습니다.",
+    "둘째, AI가 월급을 대신하는 길입니다. AI 주식은 살아남지만, 그만큼 누군가의 임금이 줄어듭니다.",
+    "셋째, 젠슨 황이 말한 길입니다. 일도 늘고 매출도 늘어나는 길. 다만 이 길이 오더라도, 지금 주가가 그걸 이미 다 반영했는지는 다른 질문입니다."
+   ],
+   "note": "[6장] 세 갈래 길",
+   "pause_after": {
+    "3": 1.0
+   },
+   "chapter": "세 갈래 길, 내 계좌는"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_chain.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "그리고 이 세 길 모두에서, 한국 투자자가 먼저 확인해야 할 곳이 있습니다.",
+    "빅테크가 데이터센터에 쓰는 돈이 엔비디아의 칩 주문이 되고, 그 칩에 붙는 고대역폭 메모리 주문이 됩니다.",
+    "그 메모리를 만드는 곳이 SK하이닉스와 삼성전자입니다. 첫째 길이 오면, 가장 먼저 흔들리는 곳 가운데 하나가 한국 메모리입니다."
+   ],
+   "note": "[6장] 서울까지",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261209j_fx_watch.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "그래서 밸류노트가 앞으로 볼 신호는 세 가지입니다.",
+    "첫째, 빅테크의 설비 투자와 AI 매출이 늘어나는 속도입니다. 분기 실적마다 두 숫자의 간격이 좁혀지는지, 벌어지는지입니다.",
+    "둘째, 미국 사무직 고용입니다. AI 매출이 사람을 대신해서 나오고 있는지 보여 주는 숫자입니다.",
+    "셋째, AI 회사들의 약정 대비 매출입니다. 앞으로 낼 돈에 비해 버는 돈이 얼마나 되는지입니다."
+   ],
+   "note": "[볼 것] 세 가지 신호",
+   "pause_after": {
+    "3": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261107m_night_worker.jpeg",
+      "d": 3.99
+     },
+     {
+      "lib": "il_L261107m_loan_desk.jpeg",
+      "d": 3.99,
+      "word": "내 AI 주"
+     },
+     {
+      "lib": "il_L261109p_dots_city.jpeg",
+      "d": 4.71,
+      "word": "그걸 알고"
+     },
+     {
+      "lib": "aj_hinton16__2_9.mp4",
+      "d": 6.34,
+      "word": "2016년"
+     },
+     {
+      "lib": "commons_datacenter_1.jpg",
+      "d": 5.5,
+      "word": "10년 뒤,"
+     },
+     {
+      "lib": "il_L261205b_stage_coin.png",
+      "d": 2.51,
+      "word": "여러분은 어"
+     },
+     {
+      "lib": "commons_tokyocommute_1.jpg",
+      "word": "생각을 댓글"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "저는 어느 길이 올지 모릅니다. 다만 하나는 압니다. 내 월급과 내 AI 주식이, 같은 미래를 바라지 않을 수 있다는 것.",
+    "그걸 알고 들고 있는 것과, 모르고 들고 있는 건 다릅니다.",
+    "2016년 힌턴은 영상의학과 의사를, 이미 절벽 너머로 나간 코요테라고 불렀습니다.",
+    "10년 뒤, 발밑에 땅이 없는 쪽은 어쩌면 다른 쪽일지 모릅니다.",
+    "여러분은 어느 길이 올 거라고 보십니까? 생각을 댓글로 남겨 주세요."
+   ],
+   "note": "[마무리] [북엔드] [콜백] 코요테",
+   "pause_after": {
+    "1": 0.5,
+    "3": 0.8
+   }
+  },
+  {
+   "v": {
+    "type": "end",
+    "sub": "",
+    "btn_at": [
+     "0:거시적",
+     "0:거시적",
+     "0:거시적"
+    ],
+    "note": {
+     "text": ""
+    },
+    "dark_end": true,
+    "end_v2": true,
+    "slogan": [
+     "시장의 흐름 뒤",
+     "숨은 이야기를 읽는 채널",
+     "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"
+    ]
+   },
+   "lines": [
+    "거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "note": "[북엔드] 끝 화면"
+  }
+ ]
+}
