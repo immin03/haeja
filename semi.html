@@ -288,7 +288,7 @@ body:not(.gold) .gold-only{display:none}
 .sg .nw{display:block;font-size:24px;font-weight:850;color:#fff;font-variant-numeric:tabular-nums;line-height:1.25;word-break:keep-all}
 .sg .gl{display:block;margin-top:8px;padding-top:8px;border-top:1px solid rgba(233,233,233,.12);font-size:16px;color:rgba(242,242,242,.75);word-break:keep-all}
 .sg .pd{display:block;margin-top:8px;font-size:15px;color:rgba(242,242,242,.8);word-break:keep-all;line-height:1.45}.sg .pd b{color:#FF4D6D;font-weight:850;margin-right:4px}
-.hist{margin:18px 0 6px;padding:18px 18px 8px;border:1px solid rgba(233,233,233,.14);border-radius:16px;background:linear-gradient(180deg,#232326,#18181a)}
+.hist{scroll-margin-top:80px;margin:18px 0 6px;padding:18px 18px 8px;border:1px solid rgba(233,233,233,.14);border-radius:16px;background:linear-gradient(180deg,#232326,#18181a)}
 .hist h3{margin:0 0 6px;font-size:18px;font-weight:850;color:#fff}
 .hist .hr{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:baseline;padding:10px 0;border-top:1px solid rgba(233,233,233,.1);font-size:16px;color:rgba(242,242,242,.8);word-break:keep-all}
 .hist .hr:first-of-type{border-top:0}.hist .hd2{font-family:"Montserrat",sans-serif;font-weight:700;font-variant-numeric:tabular-nums;color:rgba(242,242,242,.6);font-size:15px}
@@ -531,6 +531,7 @@ function histTx(g){
     var sm = function(d){ var q = String(d).split('-'); return (+q[1]) + '/' + (+q[2]); }, span = x.since && x.since !== x.d ? sm(x.since) + '~' + sm(x.d) : sm(x.d);
     return '<div class="hr' + (x.on ? ' on' : '') + '"><span class="hd2">' + span + '</span><span class="hn">' + esc(String(x.name).replace(/\(.*?\)/g, '')) + ' <b>' + (x.on ? '켜짐' : '꺼짐') + '</b>' + (x.days > 1 ? ' <i>' + x.days + '일 연속</i>' : '') + '</span><span class="hc">' + x.from + '개 → ' + x.to + '개</span></div>';
   }).join('') + (old ? '<p>12/6 전에는 하루 기준으로 바꿔서 ① 실적이 12/1~12/4 매일 켜졌다 꺼졌습니다. 이제 ①·③은 미국 마감 기준 ' + (g.confirm || 3) + '거래일 연속 같은 상태여야 바뀌고, 그때만 알림을 보냅니다.</p>' : '');
+  if(!box.dataset.jumped && /^#hist/.test(location.hash)){ box.dataset.jumped = 1; setTimeout(function(){ window.scrollTo(0, box.getBoundingClientRect().top + window.pageYOffset - 70); }, 400); }
 }
 function render(g){
   SHARE.n = g.on || 0; SHARE.m = (g.signals || []).slice(0, 5).reduce(function(a, x, i){ return a + (x.on ? (1 << i) : 0); }, 0);
