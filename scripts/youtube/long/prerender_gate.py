@@ -332,6 +332,7 @@ def check(spec, spec_path, use_db=True):
                     if _T.is_bought(say, _vs): reuse += n_
                     else: buy += n_; new_lines.append(t_)
             msg = f"이번 렌더에서 새로 살 음성 {buy:,}자 · 이미 산 음성 재사용 {reuse:,}자"
+            print("  ⑪ " + msg, flush=True)
             if reuse >= 1500 and buy > 1500 and not spec.get("voice_rebuy_ok"):
                 fail("⑪", msg + " — 이미 목소리를 입힌 편의 원고를 크게 고쳤습니다. 고칠 곳을 한 번에 모아 끝낸 뒤 스펙에 "
                      "\"voice_rebuy_ok\": \"<대표 지시 원문·시각 또는 사유>\" 를 넣고 다시 푸시하세요. 새로 살 문장 예: " + " / ".join(x[:24] for x in new_lines[:5]))
