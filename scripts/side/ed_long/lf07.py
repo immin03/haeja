@@ -334,27 +334,6 @@ G = [
   "그 사람은, 당신을 아꼈기 때문에 말했을 겁니다.",
   "그 마음에, 오늘 밤 고맙다고 말해 두십시오."]),
 
- # ── 플라톤 학파 알렉산드로스 [1.12]
- (f"a closed pair of wooden writing tablets and a bronze stylus on a stone desk in an ancient Roman room at night, a {LAMP}" + NOP, "r", [
-  "플라톤 학파의 알렉산드로스에게서는, 아주 작은 습관 하나를 배웠습니다.",
-  "쓸데없이 또 자주, 누구에게 바쁘다고 말하거나 편지에 쓰지 말 것. [1.12]",
-  "급한 일이 있다는 핑계로, 함께 사는 사람들에 대한 도리를 자꾸 미루지 말 것. [1.12]"]),
- (f"{EMP} at a table covered with many rolled scrolls of state business at night, pausing and looking up with a soft reflective face, a {LAMP}", "e", [
-  "황제에게는, 언제나 급한 일이 있었습니다.",
-  "국경에서 온 보고, 재판, 곡식, 세금, 끝없는 편지들.",
-  "바쁘다는 말은, 언제든 꺼낼 수 있는 방패였습니다.",
-  "그래서 더, 그 방패를 아껴 쓰려고 했습니다."]),
- ("a smartphone lying face down on a wooden bedside table at night in a modern Korean bedroom, a warm small lamp, a folded blanket" + NOP, "m", [
-  "예를 들어, 나이 드신 어머니의 전화가 옵니다.",
-  "지금 바빠서, 이따가 다시 걸게요.",
-  "그 이따가가, 며칠이 되기도 합니다.",
-  "어머니는 그 며칠 동안, 전화기를 몇 번이고 들여다보셨을지 모릅니다."]),
- ("a slow river bend under a sky of soft stars, mist resting on the water, warm moonlight" + NOP, "n", [
-  "바쁜 것은, 잘못이 아닙니다.",
-  "다만 바쁘다는 말 뒤에, 사람을 오래 세워 두지 않으면 됩니다.",
-  "내일은, 짧은 전화 한 통으로 시작해 보아도 좋겠습니다.",
-  "오늘 밤은, 그 다짐만 조용히 품고 쉬십시오."]),
-
  # ── 카툴루스 [1.13]
  (f"two simple clay cups on a stone table beside a garden bench in an ancient Roman garden at evening, a {LAMP} between them" + NOP, "r", [
   "카툴루스라는 스승은, 친구에 대해 가르쳐 주었습니다.",
@@ -454,7 +433,7 @@ G = [
  (f"{EMP} sitting inside a leather army tent at night with a scroll resting on his lap, eyes closed in quiet gratitude, a {LAMP} glowing", "e", [
   "이렇게 나는, 한 사람씩 이름을 불렀습니다.",
   "아버지, 증조할아버지, 가정교사, 디오그네투스, 루스티쿠스.",
-  "아폴로니우스, 섹스투스, 두 사람의 알렉산드로스, 프론토, 카툴루스, 세베루스, 막시무스.",
+  "아폴로니우스, 섹스투스, 알렉산드로스, 프론토, 카툴루스, 세베루스, 막시무스.",
   "이름을 부를 때마다, 막사 안이 조금씩 따뜻해졌습니다."]),
  ("a misty northern river at night with dark forest on both banks, a bright moon glowing through thin clouds" + NOP, "n", [
   "전쟁터에서 왜 하필 이런 글을 썼느냐고, 물을 수도 있겠습니다.",
@@ -464,6 +443,11 @@ G = [
   "앞날은 내 손에 없었지만, 지나간 고마움은 아무도 빼앗을 수 없었습니다.",
   "그것은 이미 내 안에 들어와, 내가 된 것들이었습니다.",
   "오늘 밤 당신도, 그렇게 이미 받은 것들을 세어 보십시오."]),
+ ("a quiet ancient Roman army camp at night, a small sentry campfire glowing beside an empty wooden watch post and a leather tent, a bright moon, no lanterns" + NOP, "r", [
+  "나도, 이름을 다 적지 못한 사람들이 있습니다.",
+  "밤새 막사를 지키던 병사들, 꺼져 가는 불씨를 살펴 주던 사람들.",
+  "그들의 이름은 첫 권에 없지만, 그들 덕분에 나는 밤마다 글을 쓸 수 있었습니다.",
+  "당신의 목록에도, 그런 이름 없는 얼굴을 함께 넣어 두십시오."]),
 
  # ── 당신의 이름들
  ("an elderly Korean couple asleep side by side in a modern bedroom at night holding hands on top of a quilt, a warm low bedside lamp, peaceful faces", "m", [
@@ -494,6 +478,16 @@ G = [
   "그 사람이 오늘 해 준 작은 일 하나를, 떠올려 보십시오.",
   "불을 꺼 준 일, 물을 떠다 준 일, 먼저 자라고 말해 준 일.",
   "그 작은 일에도, 고마움은 충분히 깃들어 있습니다."]),
+ ("an empty bus stop on a quiet Korean neighborhood street at night, a warm street lamp over a wooden bench, a light drizzle just ended, wet pavement glowing" + NOP, "m", [
+  "이번에는, 이름도 모르는 사람을 떠올려 보십시오.",
+  "길을 물었을 때 끝까지 알려 준 사람, 무거운 문을 잡아 준 사람.",
+  "다시는 만나지 못하겠지만, 그날 하루를 조금 가볍게 해 준 사람.",
+  "그런 낯선 친절도, 당신이 받은 것들 가운데 하나입니다."]),
+ ("a narrow sandy path through dune grass toward a calm sea at night, warm moonlight on the sand" + NOP, "n", [
+  "고마움은, 꼭 큰일에서만 오지 않습니다.",
+  "따뜻한 밥 한 끼, 제때 온 버스, 비 그친 저녁 하늘.",
+  "그런 것들에도, 오늘 밤은 하나씩 고개를 숙여 보십시오.",
+  "작은 것을 셀 줄 아는 사람은, 가진 것이 적어도 넉넉합니다."]),
  ("a still lake reflecting a sky full of stars, a thin warm line of light on the far shore" + NOP, "n", [
   "마지막으로, 당신 자신입니다.",
   "오늘 하루를, 여기까지 데려온 사람.",
@@ -536,8 +530,8 @@ G = [
   "디오그네투스의 담백함, 루스티쿠스의 곧은 말."]),
  ("a slow river under starlight, soft mist on the water, warm moon glow" + NOP, "n", [
   "아폴로니우스의 한결같음, 섹스투스의 너그러움.",
-  "알렉산드로스의 부드러운 고침, 프론토의 경고.",
-  "또 한 사람의 알렉산드로스가 일러 준, 바쁘다는 말을 아끼는 습관."]),
+  "알렉산드로스의 부드러운 고침, 프론토의 정직한 경고.",
+  "이름 하나에, 숨을 한 번씩 내쉬어 봅니다."]),
  ("a sky full of soft stars above a quiet valley, a faint warm glow at the horizon" + NOP, "n", [
   "카툴루스의 친구를 되찾는 마음, 세베루스의 솔직함.",
   "그리고 막시무스의, 서두르지도 미루지도 않는 걸음.",
@@ -588,16 +582,34 @@ SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 REDO = {}
 
 
+def prompt_of(scene, kind):
+    if kind == "e": return EMP_ID + " " + scene + ". " + ROMAN
+    return scene + ". " + {"r": ROMAN, "n": NATURE, "m": MODERN}[kind]
+
+
+def _orig():
+    """12/7 첫 요청 뒤 1.12(쇼츠 ep21 이 이미 씀 — ed_verse_use 장부) 장을 빼고 장면을 더해 순서가 바뀌었다.
+    녹음 줄 이름(s###)과 그림 이름은 첫 요청 그대로 쓰고, 새 줄은 n###·새 장면은 lf7x_### 로 붙인다."""
+    keys = json.load(open(os.path.join(HERE, "lf07_keys.json"), encoding="utf-8"))
+    imgs = {}
+    for f in ("EDL261207-lf07e.json", "EDL261207-lf07s.json"):
+        p = os.path.join(ROOT, "scripts/side/gen", f)
+        if os.path.exists(p):
+            for j in json.load(open(p, encoding="utf-8")): imgs[j["body"]["prompt"]] = j["id"]
+    return keys, imgs
+
+
 def rows():
-    out = []; n = 0
+    keys, imgs = _orig(); out = []; n = 0; nn = 0
     for g, (scene, kind, lines) in enumerate(G, 1):
-        img = f"lf7{'e' if kind == 'e' else 's'}_{g:03d}"
-        if g in REDO: img, scene = f"lf7r_{g:03d}", REDO[g]
+        img = imgs.get(prompt_of(scene, kind)) or f"lf7x_{g:03d}"
+        if img in REDO: img, scene = "lf7r_" + img.split("_", 1)[1], REDO[img]
         for t in lines:
             n += 1
-            m = SRC_RE.search(t); src = m.group(1) if m else None
-            out.append({"k": f"s{n:03d}", "n": n, "g": g, "img": img, "scene": scene, "kind": kind, "emp": True,
-                        "text": SRC_RE.sub("", t).strip(), "src": src})
+            m = SRC_RE.search(t); src = m.group(1) if m else None; text = SRC_RE.sub("", t).strip()
+            k = keys.get(text)
+            if not k: nn += 1; k = f"n{nn:03d}"
+            out.append({"k": k, "n": n, "g": g, "img": img, "scene": scene, "kind": kind, "emp": True, "text": text, "src": src})
     return out
 
 
@@ -607,10 +619,10 @@ def jobs():
         if r["img"] in seen: continue
         seen.add(r["img"])
         if r["kind"] == "e":
-            p = EMP_ID + " " + r["scene"] + ". " + ROMAN; assert len(p) <= 1100, (r["img"], len(p))
+            p = prompt_of(r["scene"], "e"); assert len(p) <= 1100, (r["img"], len(p))
             E_.append({"id": r["img"], "kind": "image", "endpoint": "xai/grok-imagine-image-2.0", "ref": [EMP_REF], "body": {"aspect_ratio": "16:9", "prompt": p}})
         else:
-            p = r["scene"] + ". " + {"r": ROMAN, "n": NATURE, "m": MODERN}[r["kind"]]; assert len(p) <= 1000, (r["img"], len(p))
+            p = prompt_of(r["scene"], r["kind"]); assert len(p) <= 1000, (r["img"], len(p))
             S_.append({"id": r["img"], "kind": "image", "endpoint": "z-image/turbo", "raw_prompt": True, "body": {"prompt": p, "aspect_ratio": "16:9"}})
     T_ = [{"id": k, "kind": "image", "endpoint": "z-image/turbo", "raw_prompt": True, "body": {"prompt": v, "aspect_ratio": "16:9"}} for k, v in THUMBS.items()]
     return E_, S_, T_
