@@ -1,0 +1,33 @@
+{
+ "id": "lf7t_3",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an elderly Korean couple in their seventies asleep peacefully side by side in a modern bedroom at early dawn, seen from above at a slight angle, centered in the frame, holding hands on top of a white quilt, soft cool blue dawn light from a window with a faint pink glow, calm gentle faces, grey hair. Photorealistic cinematic film still, soft and bright, 35mm film look, horizontal 16:9. Present-day Korea. No text, no logos, no ancient clothing.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fce-219f-75f3-8d40-ba35d18b81ac",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fce-219f-75f3-8d40-ba35d18b81ac/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fce-219f-75f3-8d40-ba35d18b81ac/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fce-219f-75f3-8d40-ba35d18b81ac",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fce-219f-75f3-8d40-ba35d18b81ac/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fce-219f-75f3-8d40-ba35d18b81ac/cancel",
+  "expires_at": "2026-12-14T09:20:46.104892+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fce-219f-75f3-8d40-ba35d18b81ac/eb9ff9bd-2abb-450b-a121-4ef9c92df7cf.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7t_3.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf7t_2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wide view of an ancient Roman villa garden at sunset: a long stone path between tall dark cypress trees leading to a small round temple and a fountain, a vast glowing sky of rose, coral and gold filling the upper two thirds, warm sunset light on the stones, the garden small along the bottom. Photorealistic cinematic landscape film still, 35mm film look, horizontal 16:9. Ancient Roman setting only. No people, no modern objects, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fcd-f8db-72c9-bbdb-5fa1a37540c3",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fcd-f8db-72c9-bbdb-5fa1a37540c3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fcd-f8db-72c9-bbdb-5fa1a37540c3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fcd-f8db-72c9-bbdb-5fa1a37540c3",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fcd-f8db-72c9-bbdb-5fa1a37540c3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fcd-f8db-72c9-bbdb-5fa1a37540c3/cancel",
+  "expires_at": "2026-12-14T09:20:36.307362+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fcd-f8db-72c9-bbdb-5fa1a37540c3/e1df9b43-2dc1-4e75-bd2c-5809cb30a785.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7t_2.png"
+}

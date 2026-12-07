@@ -1,0 +1,33 @@
+{
+ "id": "lf7t_1",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "extreme close-up of an unrolled old papyrus scroll with faint unreadable brown ink marks, lying on a dark wooden table at night, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass at the right edge throwing a deep golden glow across the papyrus, the scroll and flame on the right half of the frame, the left half soft dark wood in shadow. Photorealistic cinematic film still, rich amber and gold, very shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze. No glass, no candles, no modern objects, no people, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fcd-f20f-757e-b46f-b58da1eca5cd",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fcd-f20f-757e-b46f-b58da1eca5cd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fcd-f20f-757e-b46f-b58da1eca5cd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fcd-f20f-757e-b46f-b58da1eca5cd",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fcd-f20f-757e-b46f-b58da1eca5cd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fcd-f20f-757e-b46f-b58da1eca5cd/cancel",
+  "expires_at": "2026-12-14T09:20:40.309549+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fcd-f20f-757e-b46f-b58da1eca5cd/5e056e73-4b14-457f-923d-44288e307b5f.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf7t_1.png"
+}

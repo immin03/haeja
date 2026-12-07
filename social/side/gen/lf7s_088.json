@@ -1,0 +1,33 @@
+{
+ "id": "lf7s_088",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an elderly Korean couple asleep side by side in a modern bedroom at night holding hands on top of a quilt, a warm low bedside lamp, peaceful faces. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korean home or city life, ordinary and real. No ancient Roman clothing or objects, no text, no readable writing, no logos, no screens showing text.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fcc-34ea-71f8-9a15-aba18fd90142",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fcc-34ea-71f8-9a15-aba18fd90142/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fcc-34ea-71f8-9a15-aba18fd90142/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fcc-34ea-71f8-9a15-aba18fd90142",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fcc-34ea-71f8-9a15-aba18fd90142/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fcc-34ea-71f8-9a15-aba18fd90142/cancel",
+  "expires_at": "2026-12-14T09:18:43.664844+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fcc-34ea-71f8-9a15-aba18fd90142/cb32fe8a-41be-4336-b480-6f77253bda5e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7s_088.png"
+}
