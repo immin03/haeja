@@ -33,7 +33,7 @@
    voice_samples/<tag>/…_end_<A|B>.mp3 를 그대로 가리킨다(옆의 .txt 원문으로 voice_v2.py 가 대조, 다르면 멈춤).
 4. 녹음: `scripts/side/voices_req.json` 에 묶음마다 A·B 두 테이크(이름 `<id>_<묶음>_<A|B>`), tag `d<yymmdd>` 로 커밋·푸시 → side-gen 워크플로가
    `social/side/voice_samples/<tag>/` 에 올릴 때까지 `gh run list -R immin03/haeja --workflow side-gen.yml` 로 기다린다(최대 40분).
-5. 음성 조립: 테이크 고르기 — `python3 take_check.py <mp3> "<대본 글>"` 가 통과한 것 중 고음역 튐이 적은 쪽 (소리 끌림·원문 불일치는 불통과, 둘 다 불통과면 그 묶음만 다시 녹음) → `ED_LINES=/home/claude/vo/v2_lines.json python3 voice_v2.py <id> <A,B,…> <voice_dir>` → `long_<id>a.json`
+5. 음성 조립: 테이크 고르기 — `python3 take_check.py <mp3> "<대본 글>"` 가 통과한 것 중 고음역 튐이 적은 쪽 (소리 끌림·원문 불일치는 불통과, 둘 다 불통과면 그 묶음만 다시 녹음) → `ED_LINES=/home/claude/vo/v2_lines.json python3 voice_v2.py <id> <A,B,…> <voice_dir>` → `long_<id>a.json` (★ 12/7: voice_v2.py 가 자막 시간까지 검사한다 — 문장 자막이 0.5초보다 짧거나 초당 18자를 넘으면 '자막 시간 불통과'로 멈춘다. ep62 「마음은, 손을 움직인 뒤에 따라옵니다」가 0.01초로 잡혀 자막이 번쩍인 사고 재발 방지. 멈추면 그 묶음을 문장 사이에 쉼을 두고 다시 녹음한다. 우회·수동으로 시간 고치기 금지)
 6. 일기 쓰는 장면: `python3 tablet_script.py social/side/gen/edv02_tablet.mp4 /home/claude/ed/edv02_<id>.mp4 "<Long 영어 원문 3줄, |로 구분>"`
 7. 렌더: `python3 build_long.py long_<id>a.json` → `python3 render_ed.py /home/claude/ed/spec_<id>a.json <base.mp4> --platform shorts`
    → 장면 고르기(★ 2026-11-13): `python3 library.py build` 후 장면마다 `python3 library.py find <주제어> --vert` 로 먼저 찾는다(최근 5편 사용분은 뒤로 밀려 나온다).

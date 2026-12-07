@@ -66,7 +66,42 @@ def split_times(a, n, texts):
         return res
     cuts = best(0, 0)[1]; out, s0 = [], 0
     for j in cuts: out.append([runs[s0][0], runs[j - 1][1]]); s0 = j
-    return out
+    # 2026-12-07 대표 "미루는 습관 쇼츠 말 자막 버벅인다, 다시 안 생기게": ep62 에서 두 문장이 한 숨에 이어 녹음돼
+    # 쉼 덩어리가 문장 수와 안 맞자, 앞 문장이 말을 거의 다 가져가고 뒤 문장(「마음은, 손을 움직인 뒤에…」)에
+    # 끝의 0.01초 잡음 조각만 남아 자막이 0.2초 번쩍이고 사라졌다. 어느 문장이든 글자 수 몫의 45% 보다 짧게
+    # 잡히면 글자 수 비율로 다시 나누고, 경계는 0.4초 안의 가장 가까운 쉼에 붙인다.
+    return _sane_split(out, runs, texts)
+
+
+def _sane_split(out, runs, texts):
+    L = [max(1, len(re.sub(r"\s", "", t))) for t in texts]; tot = sum(L)
+    T0, T1 = runs[0][0], runs[-1][1]; span = T1 - T0
+    if all((y - x) >= 0.45 * span * l / tot for (x, y), l in zip(out, L)):
+        return out
+    gaps = [(runs[i][1] + runs[i + 1][0]) / 2 for i in range(len(runs) - 1)]
+    res, x = [], T0
+    for k, l in enumerate(L):
+        y = x + span * l / tot if k < len(L) - 1 else T1
+        if k < len(L) - 1 and gaps:
+            g = min(gaps, key=lambda v: abs(v - y))
+            if abs(g - y) <= 0.4 and g > x + 0.3:
+                y = g
+        res.append([x, y]); x = y
+    return res
+
+
+def timing_problems(sents, lang="ko"):
+    """자막 시간 검사: 0.5초보다 짧거나, 초당 글자가 너무 많으면(한국어 18자, 영어 26자) 자막이 번쩍이고 지나간다."""
+    cap = 26 if lang == "en" else 18
+    bad = []
+    for s in sents:
+        if len(s) < 6 or not isinstance(s[0], (int, float)) or s[1] <= 0:
+            continue
+        txt = "".join(s[5]) if isinstance(s[5], list) else str(s[5])
+        n = len(re.sub(r"\s", "", txt)); d = s[1] - s[0]
+        if d < 0.5 or n / max(d, 0.01) > cap:
+            bad.append(f"「{txt[:24]}」 {d:.2f}초 · 초당 {n / max(d, 0.01):.0f}자")
+    return bad
 
 def main(ep, takes, vdir):
     lines = json.load(open(os.environ.get("ED_LINES", "/home/claude/vo/v2_lines.json")))[ep]
@@ -93,6 +128,9 @@ def main(ep, takes, vdir):
         full.append(np.zeros(int(0.3 * SR) if k == 0 else int(GAP * SR), np.float32)); full.append(a); t += len(a) / SR + GAP
         pieces.append((nm, tk, round(len(a) / SR, 2), len(mine)))
     assert si == len(sents), f"문장 {len(sents) - si}개가 조각에 안 들어감: {sents[si][5]}"
+    bad = timing_problems(out_sents, "en" if os.environ.get("ED_LANG") == "en" else "ko")
+    if bad:   # 2026-12-07: 자막이 번쩍이는 편은 렌더로 넘기지 않는다
+        sys.exit("자막 시간 불통과(말과 자막이 안 맞음) — 그 묶음을 문장 사이 쉼을 두고 다시 녹음:\n  " + "\n  ".join(bad))
     y = np.concatenate(full + [np.zeros(int(0.5 * SR), np.float32)])
     wav = f"/home/claude/vo/v2/v_{ep}a.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-c:a", "pcm_s24le", wav], input=y.tobytes(), check=True)
