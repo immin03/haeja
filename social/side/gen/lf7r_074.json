@@ -1,0 +1,33 @@
+{
+ "id": "lf7r_074",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "an empty ancient Roman dining room at night: three wooden reclining couches with plain wool covers around a low wooden table with leftover grapes, painted plaster walls, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the table No lanterns, no lamp posts, no wall lamps, no glass anywhere Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fd8-5597-7caa-82dd-03a939b83534",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fd8-5597-7caa-82dd-03a939b83534/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fd8-5597-7caa-82dd-03a939b83534/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fd8-5597-7caa-82dd-03a939b83534",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fd8-5597-7caa-82dd-03a939b83534/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fd8-5597-7caa-82dd-03a939b83534/cancel",
+  "expires_at": "2026-12-14T09:33:21.437053+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fd8-5597-7caa-82dd-03a939b83534/c8fbb246-7dc0-4e08-ad3c-b8bae821afeb.jpeg"
+   }
+  ]
+ },
+ "seconds": 99,
+ "file": "social/side/gen/lf7r_074.jpeg"
+}

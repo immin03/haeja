@@ -1,0 +1,33 @@
+{
+ "id": "lf7x_091",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an empty bus stop on a quiet Korean neighborhood street at night, a warm street lamp over a wooden bench, a light drizzle just ended, wet pavement glowing Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korean home or city life, ordinary and real. No ancient Roman clothing or objects, no text, no readable writing, no logos, no screens showing text.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fd8-9c98-73c7-bda8-4f8e1971d525",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fd8-9c98-73c7-bda8-4f8e1971d525/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fd8-9c98-73c7-bda8-4f8e1971d525/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fd8-9c98-73c7-bda8-4f8e1971d525",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fd8-9c98-73c7-bda8-4f8e1971d525/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fd8-9c98-73c7-bda8-4f8e1971d525/cancel",
+  "expires_at": "2026-12-14T09:32:14.358169+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fd8-9c98-73c7-bda8-4f8e1971d525/346c12ea-58a1-4d21-9aa6-96d9cbe279c8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7x_091.png"
+}
