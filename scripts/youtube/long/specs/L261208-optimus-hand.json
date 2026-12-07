@@ -65,7 +65,7 @@
  "plan": "P261208-optimus-hand",
  "scheduled_at": "2026-12-08T19:00:00+09:00",
  "manual": true,
- "qa_rev": 6,
+ "qa_rev": 7,
  "voice_rebuy_ok": "대표 2026-12-07 13:08 '마무리가 아쉬워, 마무리만 조금 더 강화하면 아주 좋을 것 같은데' — 마무리 장면만 다시 씀 · 대표 2026-12-07 01:17 '테슬라 주주에게만 가는 영상이 아니었으면… 일론 머스크가 꿈꾸는 로봇 계획, 손 하나로 시작해서 손 하나로 끝나게… 주가 전망만 하고 끝나는 느낌, 그렇게 하지 말자' · 12:24 '막혔다라고 하지 말고 일론 머스크가 그리는 세상, 큰 그림·청사진으로 엄청 크게' — 훅·1장·결말을 다시 씀",
  "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 일론 머스크가 그리는 세상 → 그 청사진의 첫 장은 손, 왜 하필 손인가",
  "hook_type": "실제 영상 콜드 오픈(손 영상 → 주총 발언) + 질문 하나",
@@ -904,7 +904,7 @@
       "word": "장갑 낀 사"
      },
      {
-      "lib": "commons_optimus_5_wide.jpg",
+      "lib": "commons_optimus_5.jpg",
       "word": "사람이 원격"
      }
     ],
@@ -956,7 +956,7 @@
       "word": "일 앞에서는"
      },
      {
-      "lib": "commons_optimus_2_wide.jpg",
+      "lib": "commons_optimus_2.jpg",
       "d": 3.1,
       "word": "옵티머스가"
      },
@@ -1005,7 +1005,7 @@
       "d": 3.5
      },
      {
-      "lib": "commons_optimus_1_wide.jpg",
+      "lib": "commons_optimus_1.jpg",
       "d": 3.5,
       "word": "설계에서 손"
      },
@@ -1165,18 +1165,13 @@
       "word": "작은 부품을"
      },
      {
-      "lib": "op_gen2__78_7.mp4",
-      "d": 4.08,
+      "lib": "commons_optimus_3.jpg",
+      "d": 6.12,
       "word": "10월 실적"
      },
      {
-      "lib": "commons_optimus_3_wide.jpg",
-      "d": 4.08,
-      "word": "꼽았습니다."
-     },
-     {
       "lib": "il_L261111h_thumb_robot.jpeg",
-      "word": "하고, 동시"
+      "word": "섬세한 물건"
      }
     ],
     "wash_amt": 0.85,
@@ -1869,23 +1864,13 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "op_gen2__26_6.mp4",
-      "d": 3.47
-     },
-     {
       "lib": "il_L261114t_calendar_desk.png",
-      "d": 3.47,
-      "word": "공장에서 일"
-     },
-     {
-      "lib": "op_botupdate__48_6.mp4",
-      "d": 3.47,
-      "word": "없었고, 올"
+      "d": 6.94
      },
      {
       "lib": "il_L261118a_hourglass_coins.png",
-      "d": 3.47,
-      "word": "일을 하는"
+      "d": 6.94,
+      "word": "없었고, 올"
      },
      {
       "lib": "op_impossible__51_6.mp4",
@@ -1938,7 +1923,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "op_botupdate__42_6.mp4",
+      "lib": "commons_optimus_4.jpg",
       "d": 3.99
      },
      {
