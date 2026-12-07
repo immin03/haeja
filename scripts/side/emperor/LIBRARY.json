@@ -1,10 +1,6 @@
 {
 "_about": "황제의 일기 공용 그림·영상 라이브러리. library.py build 로 다시 만든다(손으로 고치지 않는다).",
 "_recent_eps": [
-"enc11",
-"ep57",
-"enc12",
-"enc13",
 "ep58",
 "enc15",
 "enc14",
@@ -23,8 +19,10 @@
 "ep63",
 "enc25",
 "enc26",
+"ep64",
 "enc27",
 "enc28",
+"ep65",
 "enc29",
 "enc30",
 "enc31",
@@ -35,9 +33,11 @@
 "enc36",
 "enc37",
 "enc38",
-"enc39"
+"enc39",
+"enc40",
+"enc41"
 ],
-"_built": "2026-12-06 04:45:39 KST",
+"_built": "2026-12-07 09:21:26 UTC",
 "items": [
 {
 "file": "c1_burn.jpeg",
@@ -288,15 +288,16 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-cine01",
 "ep30",
 "en12",
 "en31",
-"ep47"
+"ep47",
+"ep64"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.75
 },
 {
@@ -314,9 +315,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
+"L-cine_ep01_en",
 "enc27a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "L-cine01",
 "ep27",
 "ep31",
@@ -343,9 +344,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
+"L-cine_ep01_en",
 "enc25a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "L-cine01",
 "ep26",
 "ep33",
@@ -372,9 +373,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v2",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
 "enc13a",
+"L-mix_tmp",
 "L-cine01",
 "ep27",
 "en31",
@@ -400,11 +401,11 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"enc14a",
 "enc20a",
-"L-mix_tmp",
-"en34",
 "L-cine_ep01_en",
+"en34",
+"enc14a",
+"L-mix_tmp",
 "L-cine01",
 "ep30",
 "ep32",
@@ -430,9 +431,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
-"enc34a",
 "ep29",
 "enc03a",
+"enc34a",
 "L-cine01",
 "ep35",
 "enc03",
@@ -458,8 +459,8 @@
 "job": "EDL261109-cine01v3",
 "used": [
 "enc26a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-cine01",
 "ep31",
 "en23",
@@ -485,9 +486,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"enc04a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
+"enc04a",
 "L-cine01",
 "ep27",
 "ep31",
@@ -512,9 +513,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v2",
 "used": [
+"L-cine_ep01_en",
 "enc30a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "L-cine01",
 "ep27",
 "en23",
@@ -540,10 +541,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v6",
 "used": [
-"L-lf02",
-"enc30a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"enc30a",
+"L-lf02",
+"L-mix_tmp",
 "ep26",
 "ep31",
 "en21",
@@ -569,12 +570,12 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v2",
 "used": [
-"enc14a",
 "enc21a",
-"L-mix_tmp",
-"ep29",
-"en34",
 "L-cine_ep01_en",
+"en34",
+"ep29",
+"enc14a",
+"L-mix_tmp",
 "ep31",
 "enc14",
 "enc21"
@@ -643,9 +644,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v1",
 "used": [
+"L-cine_ep01_en",
 "enc35a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep37",
 "en31",
 "en20",
@@ -671,10 +672,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
+"L-cine_ep01_en",
 "enc28a",
 "enc02a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep37",
 "enc02",
 "ep47",
@@ -699,10 +700,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v6",
 "used": [
-"enc35a",
-"enc02a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"enc02a",
+"enc35a",
+"L-mix_tmp",
 "ep31",
 "enc02",
 "ep47",
@@ -727,15 +728,15 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v4",
 "used": [
+"enc19a",
+"L-cine_ep01_en",
+"L-lf01",
+"en34",
+"enc22a",
 "L-lf02",
 "enc16a",
 "L-mix_tmp",
-"enc22a",
-"L-lf01",
-"enc19a",
 "en30",
-"en34",
-"L-cine_ep01_en",
 "ep26",
 "en24",
 "ep28",
@@ -743,9 +744,10 @@
 "ep46",
 "enc16",
 "enc19",
-"enc22"
+"enc22",
+"ep65"
 ],
-"n_used": 17,
+"n_used": 18,
 "usd": 0.75
 },
 {
@@ -763,9 +765,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v4",
 "used": [
-"L-mix_tmp",
-"L-lf01",
 "L-cine_ep01_en",
+"L-lf01",
+"L-mix_tmp",
 "ep27",
 "ep30",
 "en23",
@@ -816,9 +818,9 @@
 "job": "EDL261110-cep01v9",
 "used": [
 "enc20a",
+"L-cine_ep01_en",
 "enc15a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep34",
 "ep37",
 "enc15",
@@ -843,10 +845,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"enc24a",
-"L-mix_tmp",
-"enc17a",
 "L-cine_ep01_en",
+"L-mix_tmp",
+"enc24a",
+"enc17a",
 "ep35",
 "en29",
 "enc17",
@@ -870,9 +872,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
 "enc13a",
+"L-mix_tmp",
 "ep31",
 "en35",
 "enc13"
@@ -918,9 +920,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
+"L-cine_ep01_en",
 "enc27a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep35",
 "en12",
 "ep50",
@@ -945,9 +947,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
+"L-cine_ep01_en",
 "L-lf02",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep33",
 "en31",
 "en35",
@@ -972,9 +974,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
-"ep29",
 "L-cine_ep01_en",
+"ep29",
+"L-mix_tmp",
 "ep36",
 "en13",
 "ep47",
@@ -999,8 +1001,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "en32",
 "ep46",
@@ -1049,10 +1051,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
+"L-cine_ep01_en",
+"enc03a",
 "enc34a",
 "L-mix_tmp",
-"enc03a",
-"L-cine_ep01_en",
 "ep36",
 "enc03",
 "ep53",
@@ -1077,8 +1079,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v2",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "en32",
 "ep47",
@@ -1103,9 +1105,9 @@
 "job": "EDL261110-cep01v9",
 "used": [
 "enc29a",
-"L-mix_tmp",
-"L-lf01",
 "L-cine_ep01_en",
+"L-lf01",
+"L-mix_tmp",
 "ep27",
 "ep31",
 "ep33",
@@ -1133,9 +1135,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"enc32a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
+"enc32a",
 "ep33",
 "en35",
 "en20",
@@ -1161,10 +1163,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
+"L-cine_ep01_en",
 "L-lf02",
 "L-mix_tmp",
 "enc17a",
-"L-cine_ep01_en",
 "ep35",
 "enc17",
 "ep61"
@@ -1212,9 +1214,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
+"L-cine_ep01_en",
 "enc16a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep27",
 "ep30",
 "ep45",
@@ -1238,8 +1240,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "en32",
 "ep46",
@@ -1263,8 +1265,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v3",
 "used": [
-"enc32a",
 "enc01a",
+"enc32a",
 "ep28",
 "ep31",
 "enc01",
@@ -1290,11 +1292,11 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
+"L-cine_ep01_en",
+"L-lf01",
 "L-lf02",
 "enc01a",
 "L-mix_tmp",
-"L-lf01",
-"L-cine_ep01_en",
 "ep36",
 "enc01",
 "ep62"
@@ -1317,8 +1319,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1338,8 +1340,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1359,8 +1361,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1380,8 +1382,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1419,8 +1421,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1476,8 +1478,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1551,8 +1553,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1608,8 +1610,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1719,8 +1721,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1740,8 +1742,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1797,8 +1799,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1944,8 +1946,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1965,8 +1967,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2058,8 +2060,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2115,8 +2117,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2136,8 +2138,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2157,8 +2159,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2304,8 +2306,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2325,8 +2327,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2757,9 +2759,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
+"L-ep01v",
 "L-ep02v",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01",
 "L-ep02"
 ],
@@ -2781,8 +2783,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -2803,8 +2805,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -3530,8 +3532,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -3552,8 +3554,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -3574,8 +3576,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4115,10 +4117,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep02v",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep02v",
 "L-ep03v",
+"L-ep01_intro",
 "L-ep01",
 "L-ep02",
 "L-ep03"
@@ -4141,9 +4143,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
 "L-ep03v",
+"L-ep01_intro",
 "L-ep01",
 "L-ep03"
 ],
@@ -4165,8 +4167,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4187,8 +4189,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4589,8 +4591,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4611,8 +4613,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4633,8 +4635,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4655,8 +4657,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4677,8 +4679,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4699,8 +4701,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4721,8 +4723,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4743,8 +4745,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4765,8 +4767,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4787,8 +4789,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -5122,8 +5124,8 @@
 "made": "2026-11-02",
 "job": "ED261102-field",
 "used": [
-"enc03a",
 "enc37a",
+"enc03a",
 "ep11",
 "ep17",
 "ep21",
@@ -5218,8 +5220,9 @@
 "made": "2026-11-02",
 "job": "ED261102-ep03b",
 "used": [
-"enc04a",
+"enc41a",
 "enc20a",
+"enc04a",
 "ep05b",
 "ep10",
 "ep19",
@@ -5233,9 +5236,10 @@
 "ep49",
 "en33",
 "enc20",
-"ep63"
+"ep63",
+"enc41"
 ],
-"n_used": 16,
+"n_used": 18,
 "usd": 0.1
 },
 {
@@ -5253,8 +5257,8 @@
 "made": "2026-11-02",
 "job": "ED261102-ep03b",
 "used": [
-"enc16a",
 "ep06x",
+"enc16a",
 "en30",
 "ep05b",
 "ep09",
@@ -5312,21 +5316,22 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc24a",
-"enc16a",
+"en28",
 "enc20a",
 "L-ep02v",
-"en28",
 "en34",
+"enc16a",
+"enc24a",
 "L-ep02",
 "ep27",
 "ep30",
 "ep45",
 "enc16",
 "enc20",
-"enc24"
+"enc24",
+"ep65"
 ],
-"n_used": 13,
+"n_used": 14,
 "usd": 0.1
 },
 {
@@ -5344,8 +5349,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc16a",
 "L-ep02v",
+"enc16a",
 "L-ep02",
 "ep26",
 "ep30",
@@ -5373,9 +5378,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc16a",
 "L-ep02v",
 "enc22a",
+"enc16a",
 "L-ep02",
 "ep13",
 "ep16",
@@ -5407,8 +5412,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02v",
 "used": [
-"enc30a",
 "L-ep02v",
+"enc30a",
 "L-ep02",
 "ep12",
 "ep17",
@@ -5439,8 +5444,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"L-ep02v",
 "enc05a",
+"L-ep02v",
 "enc39a",
 "L-ep02",
 "ep13",
@@ -5471,8 +5476,8 @@
 "job": "EDL261104-ep02v",
 "used": [
 "enc23a",
-"enc16a",
 "L-ep02v",
+"enc16a",
 "L-ep02",
 "ep12",
 "ep19",
@@ -5505,8 +5510,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v",
 "used": [
-"enc30a",
 "L-ep03v",
+"enc30a",
 "L-ep03",
 "ep35",
 "en21",
@@ -5556,10 +5561,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v",
 "used": [
-"enc25a",
 "L-ep03p",
-"L-ep03v",
 "en34",
+"L-ep03v",
+"enc25a",
 "L-ep03",
 "ep14",
 "ep19",
@@ -5615,10 +5620,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc24a",
-"enc06a",
-"enc38a",
 "L-ep03v",
+"enc38a",
+"enc06a",
+"enc24a",
 "L-ep03",
 "ep27",
 "ep44",
@@ -5644,8 +5649,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"ep29",
 "L-ep03v",
+"ep29",
 "L-ep03"
 ],
 "n_used": 3,
@@ -5666,8 +5671,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"ep29",
 "L-ep03v",
+"ep29",
 "L-ep03",
 "ep35",
 "enc17"
@@ -5735,9 +5740,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"L-ep03v",
 "enc28a",
 "enc02a",
-"L-ep03v",
 "en30",
 "L-ep03",
 "ep26",
@@ -5765,8 +5770,8 @@
 "job": "EDL261104-ep03v2",
 "used": [
 "enc29a",
-"ep29",
 "L-ep03v",
+"ep29",
 "ep13",
 "L-ep03",
 "ep18",
@@ -5776,9 +5781,10 @@
 "ep35",
 "en16",
 "ep52",
+"ep65",
 "enc29"
 ],
-"n_used": 13,
+"n_used": 14,
 "usd": 0.1
 },
 {
@@ -5828,8 +5834,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc09a",
 "L-ep03v",
+"enc09a",
+"enc40a",
 "ep12",
 "L-ep03",
 "ep16",
@@ -5841,9 +5848,10 @@
 "ep33",
 "en12",
 "ep48",
-"enc09"
+"enc09",
+"enc40"
 ],
-"n_used": 14,
+"n_used": 16,
 "usd": 0.1
 },
 {
@@ -5861,11 +5869,11 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc25a",
 "enc33a",
 "L-ep03p",
-"L-ep03v",
 "enc19a",
+"L-ep03v",
+"enc25a",
 "ep13",
 "L-ep03",
 "ep19",
@@ -5902,8 +5910,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc31a",
 "L-ep03v",
+"enc31a",
 "ep12",
 "L-ep03",
 "ep19",
@@ -5971,9 +5979,10 @@
 "L-ep03",
 "ep35",
 "ep44",
-"en22"
+"en22",
+"ep64"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.1
 },
 {
@@ -5991,9 +6000,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc04a",
-"L-ep03v",
 "enc19a",
+"L-ep03v",
+"enc04a",
 "L-ep03",
 "ep27",
 "en24",
@@ -6042,9 +6051,9 @@
 "job": "EDL261104-ep03v2",
 "used": [
 "enc23a",
-"enc01a",
 "L-ep03p",
 "L-ep03v",
+"enc01a",
 "L-ep03",
 "ep26",
 "en24",
@@ -6074,15 +6083,16 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc06a",
 "L-ep03v",
+"enc06a",
 "L-ep03",
 "ep36",
 "en29",
 "enc06",
-"ep52"
+"ep52",
+"ep64"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.1
 },
 {
@@ -6100,9 +6110,9 @@
 "made": "2026-11-07",
 "job": "EDL261107-ep04v",
 "used": [
-"L-ep04p",
-"enc14a",
 "en28",
+"enc14a",
+"L-ep04p",
 "L-ep04",
 "ep26",
 "en25",
@@ -6156,17 +6166,18 @@
 "made": "2026-11-07",
 "job": "EDL261107-ep04v",
 "used": [
-"enc27a",
 "en28",
+"enc27a",
 "L-ep04",
 "ep27",
 "en09",
 "ep30",
 "ep32",
 "en23",
-"enc27"
+"enc27",
+"ep65"
 ],
-"n_used": 9,
+"n_used": 10,
 "usd": 0.1
 },
 {
@@ -6189,9 +6200,10 @@
 "ep36",
 "en29",
 "en35",
+"ep65",
 "enc39"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.1
 },
 {
@@ -6306,9 +6318,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc01a",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"enc01a",
 "L-ep01",
 "ep37",
 "enc01"
@@ -6331,10 +6343,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
-"enc22a",
 "L-ep01v",
 "enc19a",
+"enc22a",
+"L-ep01_intro",
 "L-ep01",
 "ep11",
 "ep17",
@@ -6368,9 +6380,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc28a",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"enc28a",
 "L-ep01",
 "ep12",
 "ep16",
@@ -6380,9 +6392,10 @@
 "ep35",
 "en16",
 "en12",
-"enc28"
+"enc28",
+"ep65"
 ],
-"n_used": 13,
+"n_used": 14,
 "usd": 0.1
 },
 {
@@ -6400,10 +6413,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc26a",
-"L-ep01_intro",
-"ep29",
 "L-ep01v",
+"enc26a",
+"ep29",
+"L-ep01_intro",
 "L-ep01",
 "en12",
 "ep36",
@@ -6430,11 +6443,11 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc21a",
-"enc15a",
 "en28",
-"L-ep01_intro",
+"enc21a",
 "L-ep01v",
+"L-ep01_intro",
+"enc15a",
 "L-ep01",
 "ep26",
 "ep32",
@@ -6460,9 +6473,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc28a",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"enc28a",
 "L-ep01",
 "ep31",
 "en21",
@@ -6489,8 +6502,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01",
 "ep27",
 "en09",
@@ -6545,9 +6558,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc37a",
 "enc07a",
 "enc14a",
-"enc37a",
 "ep43",
 "enc07",
 "ep56",
@@ -6572,9 +6585,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc25a",
 "enc36a",
 "enc07a",
-"enc25a",
 "ep43",
 "enc07",
 "ep56",
@@ -6601,9 +6614,10 @@
 "used": [
 "enc09a",
 "ep38",
-"enc09"
+"enc09",
+"ep65"
 ],
-"n_used": 3,
+"n_used": 4,
 "usd": 0.001
 },
 {
@@ -6667,8 +6681,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep38",
 "ep43",
 "en35",
@@ -6692,14 +6706,15 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
 "enc05a",
 "L-lf01",
+"L-lf02",
 "ep38",
 "enc05",
-"ep55"
+"ep55",
+"ep65"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.001
 },
 {
@@ -6738,8 +6753,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc38a",
+"L-lf02",
 "ep44",
 "en20",
 "ep58",
@@ -6767,9 +6782,10 @@
 "enc07a",
 "ep42",
 "enc07",
-"ep59"
+"ep59",
+"ep64"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -6787,8 +6803,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc30a",
+"L-lf02",
 "ep40",
 "ep42",
 "enc08",
@@ -6835,8 +6851,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc35a",
 "enc06a",
+"enc35a",
 "ep39",
 "enc06",
 "ep56",
@@ -6860,8 +6876,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
 "enc33a",
+"L-lf02",
 "ep38",
 "en35",
 "ep56",
@@ -6885,14 +6901,16 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"L-lf02",
+"enc41a",
 "enc20a",
+"L-lf02",
 "en29",
 "ep41",
 "ep57",
-"enc20"
+"enc20",
+"enc41"
 ],
-"n_used": 6,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -6939,9 +6957,10 @@
 "en29",
 "ep41",
 "ep57",
+"ep65",
 "enc33"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -6959,9 +6978,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc31a",
-"enc35a",
 "enc13a",
+"enc35a",
+"enc31a",
 "ep39",
 "en35",
 "ep54",
@@ -6988,8 +7007,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
 "enc33a",
+"L-lf02",
 "enc15a",
 "ep39",
 "en31",
@@ -7016,9 +7035,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
+"enc29a",
 "L-lf02",
 "enc12a",
-"enc29a",
 "ep39",
 "en31",
 "ep57",
@@ -7044,8 +7063,8 @@
 "job": "EDH261119-trial2",
 "used": [
 "enc09a",
-"enc32a",
 "enc15a",
+"enc32a",
 "en29",
 "ep40",
 "enc09",
@@ -7071,13 +7090,15 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
+"enc41a",
 "enc12a",
 "ep40",
 "en13",
 "ep55",
-"enc12"
+"enc12",
+"enc41"
 ],
-"n_used": 5,
+"n_used": 7,
 "usd": 0.001
 },
 {
@@ -7119,8 +7140,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"L-lf02",
 "enc22a",
+"L-lf02",
 "en29",
 "ep43",
 "ep57",
@@ -7144,8 +7165,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"L-lf01",
 "enc37a",
+"L-lf01",
 "ep41",
 "en35",
 "ep54",
@@ -7171,9 +7192,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"L-lf02",
-"enc22a",
 "L-lf01",
+"enc22a",
+"L-lf02",
 "en29",
 "ep41",
 "ep54",
@@ -7221,8 +7242,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "enc20a",
+"L-lf02",
 "ep38",
 "en13",
 "ep54",
@@ -7270,9 +7291,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
-"enc10a",
 "L-lf01",
+"enc10a",
+"L-lf02",
 "ep40",
 "ep54",
 "enc10"
@@ -7295,9 +7316,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc37a",
 "L-lf02",
 "enc25a",
-"enc37a",
 "ep41",
 "ep54",
 "en33",
@@ -7393,12 +7414,14 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
+"enc41a",
 "enc05a",
 "ep39",
 "enc05",
-"ep62"
+"ep62",
+"enc41"
 ],
-"n_used": 4,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -7466,8 +7489,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc37a",
+"L-lf02",
 "ep40",
 "en22",
 "ep57",
@@ -7491,8 +7514,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc27a",
+"L-lf02",
 "ep40",
 "ep46",
 "en33",
@@ -7517,9 +7540,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"enc09a",
-"L-lf02",
 "L-lf01",
+"L-lf02",
+"enc09a",
 "ep38",
 "enc09",
 "ep57"
@@ -7542,8 +7565,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep40",
 "en13",
 "ep55"
@@ -7566,13 +7589,14 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc17a",
 "enc08a",
+"enc17a",
 "ep43",
 "enc08",
-"enc17"
+"enc17",
+"ep65"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -7590,8 +7614,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc27a",
+"L-lf02",
 "ep41",
 "ep45",
 "en22",
@@ -7616,13 +7640,16 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc41a",
 "L-lf02",
 "enc08a",
 "ep40",
 "enc08",
-"ep55"
+"ep55",
+"ep64",
+"enc41"
 ],
-"n_used": 5,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -7640,14 +7667,15 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc13a",
+"L-lf02",
 "ep40",
 "ep55",
 "en33",
-"enc13"
+"enc13",
+"ep65"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.001
 },
 {
@@ -7665,8 +7693,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc21a",
+"L-lf02",
 "ep41",
 "en20",
 "ep59",
@@ -7694,9 +7722,10 @@
 "ep41",
 "en33",
 "ep57",
-"enc15"
+"enc15",
+"ep64"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -7714,8 +7743,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc36a",
 "enc23a",
+"enc36a",
 "ep40",
 "enc08",
 "ep57",
@@ -7765,8 +7794,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc24a",
 "enc08a",
+"enc24a",
 "ep41",
 "enc08",
 "ep57",
@@ -7790,12 +7819,14 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc41a",
 "ep41",
 "ep47",
 "en33",
-"ep59"
+"ep59",
+"enc41"
 ],
-"n_used": 4,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -7837,15 +7868,16 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
-"L-lf01",
 "enc37a",
+"L-lf01",
+"L-lf02",
 "ep41",
 "ep43",
 "en35",
+"ep65",
 "enc37"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -7888,10 +7920,10 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"L-lf01",
+"enc10a",
 "L-lf02",
 "enc11a",
-"enc10a",
-"L-lf01",
 "ep42",
 "enc10",
 "enc11",
@@ -7984,12 +8016,14 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc40a",
 "enc08a",
 "ep42",
 "enc08",
-"ep58"
+"ep58",
+"enc40"
 ],
-"n_used": 4,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -8007,8 +8041,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"L-lf02",
 "enc38a",
+"L-lf02",
 "ep42",
 "en18",
 "ep61",
@@ -8033,13 +8067,15 @@
 "job": "EDH261118-trial1",
 "used": [
 "enc19a",
+"enc40a",
 "ep41",
 "en31",
 "ep47",
 "ep60",
-"enc19"
+"enc19",
+"enc40"
 ],
-"n_used": 6,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -8084,12 +8120,14 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc40a",
 "enc07a",
 "ep43",
 "enc07",
-"ep60"
+"ep60",
+"enc40"
 ],
-"n_used": 4,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -8131,8 +8169,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"L-lf02",
 "enc23a",
+"L-lf02",
 "enc07a",
 "ep43",
 "ep48",
@@ -8158,14 +8196,16 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
+"enc40a",
 "enc17a",
 "ep38",
 "en31",
 "ep46",
 "ep58",
-"enc17"
+"enc17",
+"enc40"
 ],
-"n_used": 6,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -8183,10 +8223,10 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
-"enc11a",
 "enc29a",
 "L-lf01",
+"L-lf02",
+"enc11a",
 "ep38",
 "en31",
 "ep56",
@@ -8235,8 +8275,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc39a",
 "L-lf01",
+"enc39a",
 "ep41",
 "en18",
 "ep57",
@@ -8260,8 +8300,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc09a",
 "enc30a",
+"enc09a",
 "ep41",
 "enc09",
 "ep61",
@@ -8309,14 +8349,15 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc34a",
 "enc10a",
+"enc34a",
 "ep39",
 "en29",
 "enc10",
+"ep65",
 "enc34"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.001
 },
 {
@@ -8338,9 +8379,10 @@
 "ep39",
 "enc05",
 "ep55",
-"enc26"
+"enc26",
+"ep65"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -8358,8 +8400,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep39",
 "ep42",
 "enc09",
@@ -8383,14 +8425,15 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
+"L-lf01",
 "L-lf02",
 "enc06a",
-"L-lf01",
 "ep38",
 "enc06",
-"ep54"
+"ep54",
+"ep64"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.001
 },
 {
@@ -8408,8 +8451,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep38",
 "en13",
 "ep54",
@@ -8433,8 +8476,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep39",
 "ep42",
 "enc05",
@@ -8483,10 +8526,13 @@
 "made": "2026-11-21",
 "job": "EDH261121-trial1",
 "used": [
+"enc41a",
 "ep43",
-"enc11"
+"enc11",
+"ep64",
+"enc41"
 ],
-"n_used": 2,
+"n_used": 5,
 "usd": 0.001
 },
 {
@@ -8504,14 +8550,16 @@
 "made": "2026-11-21",
 "job": "EDH261121-trial1",
 "used": [
+"enc41a",
+"L-lf01",
 "L-lf02",
 "enc11a",
-"L-lf01",
 "ep43",
 "enc11",
-"ep60"
+"ep60",
+"enc41"
 ],
-"n_used": 6,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -8553,9 +8601,10 @@
 "job": "EDH261120-trial1",
 "used": [
 "ep41",
-"enc10"
+"enc10",
+"ep64"
 ],
-"n_used": 2,
+"n_used": 3,
 "usd": 0.001
 },
 {
@@ -20523,6 +20572,2240 @@
 "usd": 0.015
 },
 {
+"file": "lf7e_001.jpeg",
+"id": "lf7e_001",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) lying awake on a simple camp bed under a wool blanket inside a leather military tent at night, eyes open and calm, a small flat open terraco",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_004.jpeg",
+"id": "lf7e_004",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) seated at a rough wooden camp table inside a leather army tent at night, holding a closed rolled scroll in both hands, a thoughtful grateful",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_006.jpeg",
+"id": "lf7e_006",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing quietly in a lamplit Roman atrium at night, looking up with a tender expression at a plain marble portrait bust of an older man in ",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_011.jpeg",
+"id": "lf7e_011",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) reading an unrolled papyrus scroll by a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, n",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_016.jpeg",
+"id": "lf7e_016",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) walking slowly along a gravel path in a Roman villa garden in the evening, hands clasped behind his back, a calm unhurried face, cypress tre",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_021.jpeg",
+"id": "lf7e_021",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on the edge of a plain wooden plank bed covered with a single animal skin in a bare stone room at night, a faint amused smile of mem",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_026.jpeg",
+"id": "lf7e_026",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on a stone bench under a portico at dusk, listening attentively with his head slightly bowed, a humble open face. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_028.jpeg",
+"id": "lf7e_028",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) reading an unrolled scroll very closely by a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spo",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_031.jpeg",
+"id": "lf7e_031",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing at the open flap of a leather army tent at night, looking out at the moonlit camp with a softened, forgiving expression. Photoreali",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_037.jpeg",
+"id": "lf7e_037",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing in a palace colonnade at golden dusk, a small warm smile as if remembering a funny story. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_039.jpeg",
+"id": "lf7e_039",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on the edge of a bed in a dim quiet Roman bedroom at night, hands clasped, a grieving but steady face, a small flat open terracotta ",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_045.jpeg",
+"id": "lf7e_045",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius), older, walking along a quiet Roman street at golden dusk carrying a bundle of wooden writing tablets under his arm like a student, a humble",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_047.jpeg",
+"id": "lf7e_047",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) seated on a stone bench in a portico at evening, listening with a gentle patient face, one hand resting on his knee. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_052.jpeg",
+"id": "lf7e_052",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) seated on a terrace at evening, gesturing gently with an open palm as if kindly explaining something, a warm patient smile. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_056.jpeg",
+"id": "lf7e_056",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) reading a small letter scroll by a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chi",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_062.jpeg",
+"id": "lf7e_062",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) at a table covered with many rolled scrolls of state business at night, pausing and looking up with a soft reflective face, a small flat ope",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_066.jpeg",
+"id": "lf7e_066",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) seated thoughtfully beside a still garden pool at dusk, looking at the water, a patient and understanding face. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_072.jpeg",
+"id": "lf7e_072",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing on a palace terrace at dusk looking out over the rooftops of ancient Rome, a serious hopeful face, warm rose sky. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_078.jpeg",
+"id": "lf7e_078",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) walking calmly through a colonnade at golden dusk, unhurried, a composed and kind face. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_082.jpeg",
+"id": "lf7e_082",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting by a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no g",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_085.jpeg",
+"id": "lf7e_085",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting inside a leather army tent at night with a scroll resting on his lap, eyes closed in quiet gratitude, a small flat open terracotta o",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7e_101.jpeg",
+"id": "lf7e_101",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) lying on a simple camp bed under a thick wool blanket inside a leather tent at night, eyes closed, a deeply peaceful face, a small flat open",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07e",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.07
+},
+{
+"file": "lf7s_002.png",
+"id": "lf7s_002",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a calm lake at dusk under a warm peach and lavender afterglow, the first stars appearing, soft reeds at the shore Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_003.jpeg",
+"id": "lf7s_003",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a quiet ancient Roman villa bedroom at night, a low wooden bed with thick cream wool blankets, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass glowing in a stone wall niche Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_005.png",
+"id": "lf7s_005",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a wide northern river at night seen from a grassy bank, a distant ancient army camp with small campfires on the far shore, a bright moon over dark forests, no lanterns Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_007.jpeg",
+"id": "lf7s_007",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Roman atrium at night with a shallow rain pool reflecting the moon, a marble portrait bust in a niche, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a stone ledge Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_008.png",
+"id": "lf7s_008",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "close-up of the wrinkled hands of an elderly Korean man holding a faded old black and white family photograph at a wooden table at night, a warm table lamp, face not shown. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_009.png",
+"id": "lf7s_009",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a moonlit meadow with soft silver grass and a single old oak tree, gentle warm light on the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_010.png",
+"id": "lf7s_010",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet country road at night lined with old trees, warm moonlight on the path Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_012.jpeg",
+"id": "lf7s_012",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a small ancient Roman courtyard at dusk with a wooden bench, a basket of rolled scrolls and two wooden writing tablets, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the bench Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_013.png",
+"id": "lf7s_013",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a small modest Korean kitchen table late at night with a worn old school textbook and a simple bowl of rice beside it, a warm hanging lamp, empty chairs Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_014.png",
+"id": "lf7s_014",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient gnarled olive tree on a hillside under a sky full of soft stars, warm moonlight on its silver leaves Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_015.png",
+"id": "lf7s_015",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "the long empty sand track of the Circus Maximus in ancient Rome at dusk, stone seating tiers glowing gold, a warm rose sky Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_017.jpeg",
+"id": "lf7s_017",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a simple wooden workbench in an ancient Roman garden shed at evening with a clay pot, a pruning hook and a coil of rope, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the bench Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_018.png",
+"id": "lf7s_018",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an empty modern office break room late at night, two paper coffee cups left on a small round table, warm low lighting, chairs pushed back Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_019.png",
+"id": "lf7s_019",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a clear quiet stream flowing over smooth round stones in a forest at night, moonlight sparkling on the water Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_020.jpeg",
+"id": "lf7s_020",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a small ancient Roman kitchen garden at night with rows of herbs and a wooden bucket, moonlight, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a low stone wall Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_022.jpeg",
+"id": "lf7s_022",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an empty woven wicker bird cage resting on a stone bench in an ancient Roman courtyard at dusk, a few grains scattered, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass nearby Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_023.jpeg",
+"id": "lf7s_023",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a plain wooden plank bed with one thick animal skin spread on it in a bare ancient Roman stone room, moonlight through an open window hole, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the floor Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_024.png",
+"id": "lf7s_024",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a thin traditional Korean sleeping mat and a folded quilt on a warm wooden floor in a small modern room at night, moonlight from the window Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_025.png",
+"id": "lf7s_025",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet pine forest under a full moon, soft warm light between the trunks, a carpet of needles Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_027.jpeg",
+"id": "lf7s_027",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Roman private library at night: wooden pigeonhole shelves filled with rolled scrolls, a reading table, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass casting a warm glow Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_029.jpeg",
+"id": "lf7s_029",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a single rolled letter scroll tied with a thin cord and sealed with a dab of wax, lying on a worn wooden table beside a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_030.png",
+"id": "lf7s_030",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an elderly Korean woman's hands folding a short handwritten letter on plain paper at a low table at night, a warm desk lamp, face not shown, the writing too small to read. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_032.png",
+"id": "lf7s_032",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "tall reeds at the edge of a wide calm river at dusk, a warm golden glow fading into blue, a few early stars Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_033.jpeg",
+"id": "lf7s_033",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Roman reading desk with a long unrolled scroll weighted by two smooth stones and a reed pen resting beside it, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass glowing Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_034.png",
+"id": "lf7s_034",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "gentle rolling hills under a wide sky full of stars, a soft warm glow on the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_035.png",
+"id": "lf7s_035",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "ancient Rome at dusk seen from a hill, terracotta roofs, temples and a forum glowing in warm light, a rose sky Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_036.png",
+"id": "lf7s_036",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a long ancient Roman palace colonnade at dusk, marble columns glowing gold, warm light pooling on the stone floor Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_038.jpeg",
+"id": "lf7s_038",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "the wooden doorway of a modest ancient Roman house at night with a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass resting on the stone doorstep, moonlight on the street Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_040.png",
+"id": "lf7s_040",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a calm moonlit sea with a long silver path of light on the water, a warm glow at the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_041.jpeg",
+"id": "lf7s_041",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a woven basket of fresh figs and a folded linen cloth left as a gift on a wooden table in an ancient Roman kitchen at night, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_042.png",
+"id": "lf7s_042",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a quiet modern Korean apartment hallway at night, a cloth bundle of homemade side dish containers hanging on a front door handle, warm ceiling light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_043.png",
+"id": "lf7s_043",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet orchard of fig trees at night under a warm moon, soft grass between the trunks Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_044.png",
+"id": "lf7s_044",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a Greek style stone portico with benches for students at dusk, warm golden light between the columns, scrolls left on a bench Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_046.png",
+"id": "lf7s_046",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an empty ancient Roman street at dusk with plain stone houses and an open wooden doorway of a small school room, warm light inside, wooden benches visible Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_048.png",
+"id": "lf7s_048",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a warm hillside olive grove at dusk, long golden light through the silver leaves, a soft path between the trees Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_049.png",
+"id": "lf7s_049",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an elderly Korean grandmother's hands peeling a tangerine at a low table in a warm living room at night, other family members' hands and teacups around the table, faces not shown. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_050.png",
+"id": "lf7s_050",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet night sky full of soft stars above a dark line of hills, a faint warm glow along the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_051.jpeg",
+"id": "lf7s_051",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an empty ancient Roman schoolroom at evening with simple wooden benches, wax writing tablets and a teacher's chair, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a stool Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_053.png",
+"id": "lf7s_053",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an elderly Korean man's hand pointing at a colorful picture book page next to a small child's hand on a sofa in a warm living room at night, faces not shown, no readable words. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_054.png",
+"id": "lf7s_054",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet field of tall soft grass under the moon, a gentle breeze, warm silver light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_055.png",
+"id": "lf7s_055",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a bundle of rolled letters tied with cord on a wooden table in an ancient Roman study at night, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass beside them Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_057.png",
+"id": "lf7s_057",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a grand empty ancient Roman palace hall at night with tall shadows, a single small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a marble floor Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_058.png",
+"id": "lf7s_058",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a small stone fountain in a quiet garden at night, water softly spilling, moonlight on wet stones Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_059.png",
+"id": "lf7s_059",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "two coffee cups on a small table in an almost empty modern Korean cafe at night, warm pendant lights, two empty chairs facing each other Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_060.png",
+"id": "lf7s_060",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a still mountain lake at night reflecting the moon and stars, a warm glow behind the ridge Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_061.png",
+"id": "lf7s_061",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a closed pair of wooden writing tablets and a bronze stylus on a stone desk in an ancient Roman room at night, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_063.png",
+"id": "lf7s_063",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a smartphone lying face down on a wooden bedside table at night in a modern Korean bedroom, a warm small lamp, a folded blanket Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_064.png",
+"id": "lf7s_064",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a slow river bend under a sky of soft stars, mist resting on the water, warm moonlight Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_065.png",
+"id": "lf7s_065",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "two simple clay cups on a stone table beside a garden bench in an ancient Roman garden at evening, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass between them Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_067.png",
+"id": "lf7s_067",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "two old trees leaning toward each other on a hill under the moon, their branches touching, warm starlight Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_068.png",
+"id": "lf7s_068",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a father's hand resting gently on the shoulder of his grown-up son from behind in a modern Korean kitchen at night, both seen from the back, warm light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_069.jpeg",
+"id": "lf7s_069",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a simple ancient Roman family dining table at night with a round loaf of bread, a clay jug and bowls, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass, wooden stools Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_070.png",
+"id": "lf7s_070",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a small wooden footbridge over a gentle brook at night, warm moonlight on the water and stones Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_071.png",
+"id": "lf7s_071",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "the empty stone steps and bronze doors of the ancient Roman senate house at evening, warm golden light, a quiet forum Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_073.png",
+"id": "lf7s_073",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet mountain range under a sky full of stars, warm moonlight on the snowless peaks Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_074.jpeg",
+"id": "lf7s_074",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an empty ancient Roman dining room after a dinner at night, three cushioned couches around a low table with leftover grapes, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_075.png",
+"id": "lf7s_075",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "two elderly Korean men seen from behind sitting side by side on a riverside bench at dusk, a warm sunset over the river and city bridge, faces not shown. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_076.png",
+"id": "lf7s_076",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a calm sea at twilight with a soft rose and gold sky, small gentle waves on a sandy shore Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_077.png",
+"id": "lf7s_077",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "the empty stone forum of an ancient Roman town in North Africa at dusk, honey colored columns, palm trees, a warm rose sky Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_079.png",
+"id": "lf7s_079",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Roman courtyard with a stone sundial at golden dusk, long soft shadows, potted laurel Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_080.png",
+"id": "lf7s_080",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a slow wide river under the moon, smooth water, soft reflections, warm light on the far bank Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_081.png",
+"id": "lf7s_081",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an older Korean woman's hands holding a warm mug of tea by a kitchen window at night, rain softly outside, a warm lamp, face not shown. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_083.png",
+"id": "lf7s_083",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a summer meadow at night with soft glowing fireflies over the grass, a warm moon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_084.png",
+"id": "lf7s_084",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a calm bay at dusk with still water and distant soft hills, a warm amber and lavender sky Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_086.png",
+"id": "lf7s_086",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a misty northern river at night with dark forest on both banks, a bright moon glowing through thin clouds Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_087.png",
+"id": "lf7s_087",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Roman army camp at night seen from a low hill: many cream canvas tents lit by scattered campfires on the ground, a bright moon, no lanterns, no lamps on poles Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_088.png",
+"id": "lf7s_088",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an elderly Korean couple asleep side by side in a modern bedroom at night holding hands on top of a quilt, a warm low bedside lamp, peaceful faces. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_089.png",
+"id": "lf7s_089",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a wide field under a sky full of soft stars, a single path leading toward a warm glow on the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_090.png",
+"id": "lf7s_090",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a small forest clearing at night bathed in warm moonlight, soft moss and ferns Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_091.png",
+"id": "lf7s_091",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an empty modern office desk at night with a single warm desk lamp, an old ceramic mug and a neat stack of folders, chair pushed in Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_092.png",
+"id": "lf7s_092",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a quiet seashore at night, soft waves on dark sand, moonlight scattered on the water Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_093.png",
+"id": "lf7s_093",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "two cups of barley tea on a wooden table by a window in a modern Korean living room at night, one cup half finished, a warm floor lamp Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_094.png",
+"id": "lf7s_094",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a still lake reflecting a sky full of stars, a thin warm line of light on the far shore Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_095.jpeg",
+"id": "lf7s_095",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a quiet ancient Roman bedroom at night, a low bed with thick wool blankets and a soft pillow, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass burning low on a wooden stool Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_096.png",
+"id": "lf7s_096",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a soft meadow of wildflowers at night under a warm moon, gentle haze Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_097.png",
+"id": "lf7s_097",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "tall quiet pine trees against a starry sky, warm moonlight on the bark Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_098.png",
+"id": "lf7s_098",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass glowing on the sill of an open stone window niche at night, the moon visible beyond, warm stone textures Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_099.png",
+"id": "lf7s_099",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a calm sea under a soft moon, a long gentle swell, warm light on the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_100.png",
+"id": "lf7s_100",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "thin silver clouds drifting slowly past a full moon over quiet dark hills Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_102.png",
+"id": "lf7s_102",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a slow river under starlight, soft mist on the water, warm moon glow Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_103.png",
+"id": "lf7s_103",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a sky full of soft stars above a quiet valley, a faint warm glow at the horizon Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_104.jpeg",
+"id": "lf7s_104",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Roman villa bedroom at night with two wooden shutters swung wide open to a starry sky, an open window hole with no pane, thick wool blankets, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.06
+},
+{
+"file": "lf7s_105.png",
+"id": "lf7s_105",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a still lake at night with the moon reflected perfectly, soft reeds, warm silver light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_106.png",
+"id": "lf7s_106",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "gentle hills at night under a wide starry sky, a single old tree, warm moonlight Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_107.png",
+"id": "lf7s_107",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a small ancient Roman garden at night with a quiet stone fountain, laurel bushes and a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the fountain rim Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_108.png",
+"id": "lf7s_108",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "soft clouds glowing faintly under the moon over a sleeping valley, a warm quiet light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7s_109.png",
+"id": "lf7s_109",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a starry night sky over a calm sea, a soft warm glow along the horizon, gentle moonlight on the water Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [
+"L-lf07"
+],
+"n_used": 1,
+"usd": 0.015
+},
+{
+"file": "lf7t_1.png",
+"id": "lf7t_1",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "extreme close-up of an unrolled old papyrus scroll with faint unreadable brown ink marks, lying on a dark wooden table at night, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass at the right edge throwing a deep golden glow across the papyrus, the scroll and flame on the right half of the frame, the left half soft dark wood in shadow",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf7t_2.png",
+"id": "lf7t_2",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a wide view of an ancient Roman villa garden at sunset: a long stone path between tall dark cypress trees leading to a small round temple and a fountain, a vast glowing sky of rose, coral and gold filling the upper two thirds, warm sunset light on the stones, the garden small along the bottom. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf7t_3.png",
+"id": "lf7t_3",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "an elderly Korean couple in their seventies asleep peacefully side by side in a modern bedroom at early dawn, seen from above at a slight angle, centered in the frame, holding hands on top of a white quilt, soft cool blue dawn light from a window with a faint pink glow, calm gentle faces, grey hair. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-07",
+"job": "EDL261207-lf07s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
 "file": "lfcm_01.jpeg",
 "id": "lfcm_01",
 "kind": "image",
@@ -22227,9 +24510,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc05a",
 "ep29",
+"L-lf02",
+"enc40a",
 "ep14",
 "L-ep04",
 "ep18",
@@ -22240,9 +24524,10 @@
 "ep33",
 "enc05",
 "ep49",
-"ep61"
+"ep61",
+"enc40"
 ],
-"n_used": 14,
+"n_used": 16,
 "usd": 0.1
 },
 {
@@ -22272,9 +24557,10 @@
 "ep32",
 "en27",
 "ep50",
-"enc14"
+"enc14",
+"ep65"
 ],
-"n_used": 13,
+"n_used": 14,
 "usd": 0.1
 },
 {
@@ -22312,8 +24598,8 @@
 "made": "",
 "job": "",
 "used": [
-"L-lf02",
 "L-ep03v",
+"L-lf02",
 "L-ep03",
 "L-ep04"
 ],
@@ -22376,10 +24662,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib1",
 "used": [
-"L-ep04p",
-"L-lf02",
-"L-ep03v",
 "L-lf01",
+"L-ep03v",
+"L-lf02",
+"L-ep04p",
 "ep11",
 "L-ep03",
 "ep14",
@@ -22417,10 +24703,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
-"L-lf02",
 "enc33a",
-"L-ep03v",
 "L-lf01",
+"L-ep03v",
+"L-lf02",
 "ep12",
 "L-ep03",
 "ep17",
@@ -22457,9 +24743,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
+"L-ep03v",
 "L-lf02",
 "enc28a",
-"L-ep03v",
 "ep13",
 "L-ep03",
 "L-ep04",
@@ -22491,9 +24777,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc33a",
 "L-lf01",
+"L-lf02",
 "ep13",
 "ep18",
 "ep21",
@@ -22525,9 +24811,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"L-lf02",
 "enc21a",
 "en34",
+"L-lf02",
 "ep12",
 "ep17",
 "ep20",
@@ -22590,10 +24876,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"L-lf02",
 "enc23a",
 "enc26a",
 "ep29",
+"L-lf02",
 "ep13",
 "ep18",
 "ep21",
@@ -22623,10 +24909,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"L-lf02",
+"ep29",
 "enc10a",
 "enc39a",
-"ep29",
+"L-lf02",
 "ep13",
 "ep18",
 "ep22",
@@ -22658,11 +24944,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc34a",
+"enc19a",
+"ep29",
 "L-lf02",
 "enc02a",
-"ep29",
-"enc19a",
+"enc34a",
 "ep14",
 "ep21",
 "ep24",
@@ -22695,10 +24981,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc24a",
-"L-lf02",
 "L-lf01",
 "en34",
+"L-lf02",
+"enc24a",
 "ep15",
 "ep18",
 "en05b",
@@ -22761,8 +25047,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"ep29",
 "enc13a",
+"ep29",
 "ep13",
 "ep17",
 "L-ep04",
@@ -22774,9 +25060,10 @@
 "ep33",
 "en13",
 "ep52",
-"enc13"
+"enc13",
+"ep65"
 ],
-"n_used": 14,
+"n_used": 15,
 "usd": 0.1
 },
 {
@@ -22827,8 +25114,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc35a",
 "ep29",
+"enc35a",
 "ep14",
 "ep18",
 "ep22",
@@ -22893,9 +25180,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
+"ep29",
 "L-lf02",
 "enc36a",
-"ep29",
 "ep12",
 "ep17",
 "ep20",
@@ -22975,10 +25262,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
-"L-lf02",
 "enc33a",
-"L-ep03v",
 "en34",
+"L-ep03v",
+"L-lf02",
 "L-ep03",
 "L-ep04",
 "ep26",
@@ -23010,8 +25297,8 @@
 "job": "EDL261105-lib3",
 "used": [
 "en28",
-"L-ep03v",
 "en34",
+"L-ep03v",
 "L-ep03",
 "L-ep04",
 "ep27",
@@ -23040,9 +25327,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc34a",
-"L-lf02",
 "L-lf01",
+"L-lf02",
+"enc34a",
 "ep13",
 "ep19",
 "ep22",
@@ -23074,9 +25361,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
+"ep29",
 "L-lf02",
 "enc06a",
-"ep29",
+"enc40a",
 "ep14",
 "L-ep04",
 "ep18",
@@ -23088,9 +25376,10 @@
 "en35",
 "ep49",
 "enc06",
-"ep62"
+"ep62",
+"enc40"
 ],
-"n_used": 15,
+"n_used": 17,
 "usd": 0.1
 },
 {
@@ -23108,11 +25397,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
-"L-lf02",
-"enc21a",
-"enc15a",
 "en28",
+"enc21a",
 "L-ep03v",
+"L-lf02",
+"enc15a",
 "L-ep03",
 "ep27",
 "en09",
@@ -23139,8 +25428,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc33a",
+"L-lf02",
 "enc03a",
 "ep15",
 "ep20",
@@ -23176,9 +25465,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc20a",
 "en34",
+"L-lf02",
 "ep15",
 "ep20",
 "en06",
@@ -23206,8 +25495,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc38a",
+"L-lf02",
 "ep14",
 "ep19",
 "ep23",
@@ -23238,8 +25527,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc29a",
+"L-lf02",
 "ep12",
 "ep19",
 "ep23",
@@ -23269,8 +25558,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc32a",
 "L-lf02",
+"enc32a",
 "ep14",
 "L-ep04",
 "ep18",
@@ -23305,12 +25594,12 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib1",
 "used": [
-"L-lf02",
 "enc23a",
-"enc27a",
-"ep29",
-"L-ep03v",
 "enc19a",
+"L-ep03v",
+"ep29",
+"enc27a",
+"L-lf02",
 "L-ep03",
 "ep14",
 "L-ep04",
@@ -23345,10 +25634,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc32a",
-"L-lf02",
-"ep29",
 "enc13a",
+"ep29",
+"L-lf02",
+"enc32a",
 "ep13",
 "ep18",
 "ep21",
@@ -23382,11 +25671,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
-"L-lf02",
-"enc22a",
-"L-ep03v",
 "L-lf01",
 "en34",
+"L-ep03v",
+"enc22a",
+"L-lf02",
 "ep11",
 "L-ep03",
 "ep17",
@@ -23527,10 +25816,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
-"L-ep02v",
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep02v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01",
 "L-ep02"
 ],
@@ -23588,9 +25877,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01"
 ],
 "n_used": 4,
@@ -23611,9 +25900,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01"
 ],
 "n_used": 4,
@@ -23634,9 +25923,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01"
 ],
 "n_used": 4,
@@ -23693,9 +25982,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-ep02v",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01",
 "L-ep02"
 ],
@@ -23717,9 +26006,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01"
 ],
 "n_used": 4,
@@ -23740,9 +26029,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01",
 "L-ep04"
 ],
@@ -23800,9 +26089,9 @@
 "made": "",
 "job": "",
 "used": [
-"L-pilot",
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
+"L-pilot",
 "L-ep01"
 ],
 "n_used": 4,
@@ -23863,8 +26152,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot2",
 "used": [
-"L-ep01_intro",
-"L-ep01v"
+"L-ep01v",
+"L-ep01_intro"
 ],
 "n_used": 2,
 "usd": 0.05
