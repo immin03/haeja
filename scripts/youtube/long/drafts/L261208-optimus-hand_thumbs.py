@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-07 17:37 대표 "3번째만 바꾸자. 모델S X 생산중단 / 테슬라는 이제 로봇 회사다" · 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
-    dict(kind="full", file="thumb_a.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="일론 머스크의 계획", l1=[("당신의 일,", "w")], l2=[("이 손이 가져간다", "pink")]),
-    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="일론 머스크, 12월 3일 주주총회", l1=[("“테슬라의", "w")], l2=[("80%는 로봇”", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="commons_optimus_1.jpg", cy=.35, dim=.62, top="모델 S·X 생산 중단", l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
+SETS = [   # 2026-12-07 17:38 대표 "3번 썸네일 사진 다른 걸로, 이상해"(테슬라 공식 옵티머스 2세대 영상 40초 프레임) · "1안 일론 머스크의 무서운 계획 · 2안 첫째 줄 더 크게 테슬라 12월 3일 주주총회" · 17:37 대표 "3번째만 바꾸자. 모델S X 생산중단 / 테슬라는 이제 로봇 회사다" · 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
+    dict(kind="full", file="thumb_a.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="일론 머스크의 무서운 계획", l1=[("당신의 일,", "w")], l2=[("이 손이 가져간다", "pink")]),
+    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="테슬라 12월 3일 주주총회", ts=92, l1=[("“테슬라의", "w")], l2=[("80%는 로봇”", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="op_gen2_thumb_stand.jpg", cy=.30, dim=.78, zoom=1.45, cx=.52, top="모델 S·X 생산 중단", l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
 ]
 
 
@@ -96,9 +96,9 @@ def render_chips(t, out):
 
 
 def grade_full(t):
-    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB"); k = max(TW / im.width, TH / im.height)
+    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB"); k = max(TW / im.width, TH / im.height) * t.get("zoom", 1.0)
     im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
-    y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
+    y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2 if "cx" not in t else min(max(0, int(im.width * t["cx"] - TW * .74)), im.width - TW)
     im = im.crop((x0, y0, x0 + TW, y0 + TH))
     # 2026-11-30 19:22 대표 "사진은 밝은 톤 유지해서": 색·밝기를 그대로 두고(흑백으로 죽이지 않는다) 글씨 자리만 아래에서 살짝 어둡게
     g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(t.get("dim", 1.0)).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
@@ -115,7 +115,7 @@ def render(t, out):
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
-    ft = F("ExtraBold", 80 if t.get("kind") == "full" else 74)   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
+    ft = F("ExtraBold", t.get("ts") or (80 if t.get("kind") == "full" else 74))   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
     z = 124
     if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
@@ -126,7 +126,7 @@ def render(t, out):
     # 위 작은 줄: 핑크 막대 + 회색 글씨
     D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
     zt = ft.size
-    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if t.get("kind") == "full" else TW * .66): zt -= 2
+    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if (t.get("kind") == "full" or t.get("ts")) else TW * .66): zt -= 2
     shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
     for parts, y in ((t["l1"], y1), (t["l2"], y2)) if t["l2"] else ((t["l1"], y1),):
         x = LX
