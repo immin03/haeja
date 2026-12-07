@@ -1,0 +1,36 @@
+{
+ "id": "lf7e_021",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on the edge of a plain wooden plank bed covered with a single animal skin in a bare stone room at night, a faint amused smile of memory, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the floor. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fbf-61d5-7f6f-b70b-39ca9308c73c",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fbf-61d5-7f6f-b70b-39ca9308c73c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fbf-61d5-7f6f-b70b-39ca9308c73c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fbf-61d5-7f6f-b70b-39ca9308c73c",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fbf-61d5-7f6f-b70b-39ca9308c73c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fbf-61d5-7f6f-b70b-39ca9308c73c/cancel",
+  "expires_at": "2026-12-14T09:05:03.710274+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fbf-61d5-7f6f-b70b-39ca9308c73c/9e0a396a-f119-45d9-9d7e-4fa70c57927f.jpeg"
+   }
+  ]
+ },
+ "seconds": 38,
+ "file": "social/side/gen/lf7e_021.jpeg"
+}

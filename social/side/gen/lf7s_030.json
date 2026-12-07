@@ -1,0 +1,33 @@
+{
+ "id": "lf7s_030",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an elderly Korean woman's hands folding a short handwritten letter on plain paper at a low table at night, a warm desk lamp, face not shown, the writing too small to read. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korean home or city life, ordinary and real. No ancient Roman clothing or objects, no text, no readable writing, no logos, no screens showing text.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fc4-ccba-7cf5-bd7f-60b21896894b",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc4-ccba-7cf5-bd7f-60b21896894b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc4-ccba-7cf5-bd7f-60b21896894b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fc4-ccba-7cf5-bd7f-60b21896894b",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc4-ccba-7cf5-bd7f-60b21896894b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc4-ccba-7cf5-bd7f-60b21896894b/cancel",
+  "expires_at": "2026-12-14T09:10:34.600780+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fc4-ccba-7cf5-bd7f-60b21896894b/9715ec0a-47c0-48a5-a0ab-50e698ec5efe.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7s_030.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf7s_027",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "prompt": "an ancient Roman private library at night: wooden pigeonhole shelves filled with rolled scrolls, a reading table, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass casting a warm glow Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.06,
+ "usd_hf": 0.06,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9/cancel",
+  "expires_at": "2026-12-14T09:11:38.422421+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fc4-a1a0-73ac-a26c-ce78f5d28fb9/d83f26e6-92f7-47e4-ba14-e90082b393b4.jpeg"
+   }
+  ]
+ },
+ "seconds": 87,
+ "file": "social/side/gen/lf7s_027.jpeg"
+}

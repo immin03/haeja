@@ -1,0 +1,33 @@
+{
+ "id": "lf7s_049",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an elderly Korean grandmother's hands peeling a tangerine at a low table in a warm living room at night, other family members' hands and teacups around the table, faces not shown. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korean home or city life, ordinary and real. No ancient Roman clothing or objects, no text, no readable writing, no logos, no screens showing text.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fc6-df29-7e1f-96e1-ad497fc35edb",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc6-df29-7e1f-96e1-ad497fc35edb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc6-df29-7e1f-96e1-ad497fc35edb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fc6-df29-7e1f-96e1-ad497fc35edb",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc6-df29-7e1f-96e1-ad497fc35edb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc6-df29-7e1f-96e1-ad497fc35edb/cancel",
+  "expires_at": "2026-12-14T09:12:51.808791+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fc6-df29-7e1f-96e1-ad497fc35edb/b5caa7b2-542c-4c9e-bdaa-db840f973099.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7s_049.png"
+}

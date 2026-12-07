@@ -1,0 +1,33 @@
+{
+ "id": "lf7s_048",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a warm hillside olive grove at dusk, long golden light through the silver leaves, a soft path between the trees Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a24fc6-b1f3-77e5-944e-1f57e4902bba",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc6-b1f3-77e5-944e-1f57e4902bba/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc6-b1f3-77e5-944e-1f57e4902bba/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a24fc6-b1f3-77e5-944e-1f57e4902bba",
+  "status_url": "https://api.higgsfield.ai/requests/01a24fc6-b1f3-77e5-944e-1f57e4902bba/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a24fc6-b1f3-77e5-944e-1f57e4902bba/cancel",
+  "expires_at": "2026-12-14T09:12:38.841599+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a24fc6-b1f3-77e5-944e-1f57e4902bba/84f230e3-b088-45f5-af65-2bb966e730f0.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf7s_048.png"
+}
