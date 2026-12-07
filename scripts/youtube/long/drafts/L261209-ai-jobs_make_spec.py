@@ -145,6 +145,8 @@ SRC_VN = "스테인 반 니우워부르흐 추정(디스패치 2026-12-03 인용
 N_H = "제프리 힌턴"; S_H16 = "'AI의 대부' · 2016 토론토 강연"; S_HC = "'AI의 대부' · 2024 노벨 물리학상 · 2026.11 케임브리지 강연"
 N_J = "젠슨 황"; S_J = "엔비디아 대표 · 2026.9 에즈라 클라인 쇼"
 N_A = "다리오 아모데이"; S_A = "앤트로픽 대표 · CNN 2025"
+SRC_AGM = "테슬라 2026 주주총회 2026-12-03(테슬라 공식 영상)"
+N_M = "일론 머스크"; S_M = "테슬라 대표 · 2026.12.3 주주총회"
 
 sc = []
 
@@ -272,8 +274,20 @@ sc.append(S([],
     [], SRC_CNN, "[4장] AI를 파는 사람"))
 sc.append(SOT("amq", "앤더슨 쿠퍼", "CNN 앵커 · 2025", SRC_CNN, "[4장] 실제 영상⑧ 사무직 신입 절반"))
 sc.append(SOT("amw", N_A, S_A, SRC_CNN, "[4장] 실제 영상⑨ 부는 AI 회사로"))
+# 2026-12-07 대표 12:24 "옵티머스 얘기를 해 주는 게 좋겠지 · 보편적 고소득 = AI 회사가 돈 벌어서 주겠다는 것"
 sc.append(S([],
-    ["AI를 만드는 사람도, AI를 파는 사람도 같은 말을 합니다. 그렇다면 답은 정해진 것 같습니다.",
+    ["같은 미래를 훨씬 밝게 그리는 사람도 있습니다. 일론 머스크입니다. 12월 3일 테슬라 주주총회에서, 그는 로봇이 일을 대신하는 세상을 이렇게 불렀습니다."],
+    [], SRC_AGM, "[4장] 밝게 그리는 사람"))
+sc.append(SOT("income", N_M, S_M, SRC_AGM, "[4장] 실제 영상⑩ 보편적 고소득"))
+sc.append(S([],
+    ["일하지 않아도 넉넉한 세상. 듣기에는 좋습니다. 그런데 그 소득은 누가 줍니까?",
+     "월급을 주던 회사가 아닙니다. 로봇과 AI를 가진 회사입니다. 그 회사가 번 돈이 어떤 길로든 사람들에게 돌아와야 성립하는 이야기입니다.",
+     "힌턴은 그 돈에 세금을 매기자고 했고, 아모데이는 그 돈이 AI 회사로 간다고 인정했고, 일론 머스크는 그 돈이 모두를 넉넉하게 만들 거라고 합니다.",
+     "말투는 달라도 그림은 하나입니다. 사람의 월급이 있던 자리에, AI 회사의 이익이 들어섭니다. 일론 머스크의 로봇 계획은 12월 7일 옵티머스 편에서 따로 다뤘습니다."],
+    [P("월급이 있던 자리에", s="AI 회사의 이익", line=3, at=0.3, sync=False)],
+    "밸류노트의 해석 · 테슬라 2026 주주총회 2026-12-03 · 밸류노트 12월 7일 옵티머스 편", "[R4] 그 소득은 누가 주나", pause_after={"0": 0.5}))
+sc.append(S([],
+    ["AI를 만든 사람도, AI를 파는 사람도, 로봇을 만드는 사람도 같은 그림을 그립니다. 그렇다면 답은 정해진 것 같습니다.",
      "일자리가 사라지거나, AI 주식이 무너지거나. 둘 중 하나.",
      "그런데 역사는 다른 길이 있었다고 말합니다. 그리고 그 길에서 돈을 잃은 사람이 누구였는지도요."],
     [], "", "[가짜 결말] 둘 중 하나", pause_after={"1": 0.6, "2": 0.5}))
@@ -390,6 +404,11 @@ CUTS = {
  "[1장] 두 개의 약속": [["commons_datacenter_2.jpg", "il_L261123s_dc_cranes.png"], ["commons_datacenter_4.jpg", "commons_msftdc_2.jpg"], [b("aj_jensen_ek_b", 52), "commons_msftdc_1.jpg", "commons_constructiondc_3.jpg"]],
  "[4장] 경고등": [["il_L261209j_office_box.png", "il_L261110a_office_exit.jpeg"], ["il_L261129j_insurance_office.png", "il_L261129j_salarymen_cross.png"], ["il_L261129s_trading_desk.png", "il_L261109p_insider_exit.jpeg"]],
  "[4장] AI를 파는 사람": [["commons_amodei_1.jpg"]],
+ "[4장] 밝게 그리는 사람": [[b("op_agm_enter", 12), "commons_optimus_1.jpg", b("op_werobot", 49)]],
+ "[R4] 그 소득은 누가 주나": [[b("op_agm_enter", 40)],
+                     ["il_L261114t_giga_hall.png", b("op_gen2", 26), "il_L261111h_georgia_robots.jpeg"],
+                     [b("aj_hinton_cam_b", 30), "commons_amodei_2.jpg", b("op_agm_enter", 30)],
+                     [b("op_handslow", 5), "commons_optimus_wide.jpg"]],
  "[가짜 결말]": [["il_L261111h_robot_wave.jpeg", "il_L261202b_empty_stage.png"], ["il_L261107s_fork_road.jpeg"], ["il_L261202b_train_plains.png", "il_L261205b_hourglass_crop.png"]],
  "[5장] 철도 광풍": [["il_L261209j_steam_station.png", "il_L261209j_rail_exchange.png", "il_L261202b_rail_yard.png"], ["commons_gwr1840s_1.jpg", "il_L261202b_freight_train.png"]],
  "[5장] 기술은 옳았다": [["il_L261202b_workers_applaud.png", "il_L261209j_factory_belts.png"], ["il_L261107s_red_cliff.jpeg"]],
@@ -469,25 +488,25 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0",
 TITLE = "인간이 쓸모없어져야 오르는 AI 주식 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-ai-jobs-paradox",
- "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 1,
+ "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 2,
  "opening": "2016 힌턴 '영상의학과 의사는 절벽 너머 코요테' 실제 영상 → 10년 뒤 오히려 부족 → 2026.11 '제가 틀렸습니다' → 이 고백이 맞을수록 AI 주식이 위험 → 세 가지 질문",
  "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
- "endscreen_target": "L261207-openai-leak", "endscreen_also": "L261204-ant-btc",
+ "endscreen_target": "L261208-optimus-hand", "endscreen_also": "L261204-ant-btc",
  "title": TITLE,
  "doc_title": "인간이 쓸모없어져야 오르는 AI 주식",
  "title_en": "If your job survives, your AI stocks die: the Hinton vs. Jensen Huang fight over who pays for AI",
- "description_head": "2016년 'AI의 대부' 제프리 힌턴은 영상의학과 의사 양성을 당장 멈추라고 했습니다. 10년 뒤 영상의학과 의사는 오히려 모자랍니다. 지난 11월 힌턴은 \"제가 틀렸습니다\"라고 인정했습니다.\n다행일까요? 이 고백이 맞을수록 위험해지는 것이 있습니다. AI에 들어간 9조 달러는 결국 누군가의 월급을 대신해야 돌아옵니다. 일자리가 살아남으면, AI 주식은 어떻게 될까요.\n젠슨 황과 힌턴의 공개 설전, 철도 광풍·전기·광섬유의 역사, 그리고 SK하이닉스·삼성전자 투자자가 볼 신호까지 실제 영상으로 따라갑니다.\n\n※ 해석 구간은 제작진의 의견입니다. 매출·임금 추정은 경제학자 스테인 반 니우워부르흐의 추정(디스패치 2026-12-03 인용)입니다.\n※ 이 영상의 원고 작성에 쓰인 AI(Claude)는 앤트로픽이 만든 모델입니다. 앤트로픽 대표 발언은 실제 영상 그대로 옮겼고 평가하지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
+ "description_head": "2016년 'AI의 대부' 제프리 힌턴은 영상의학과 의사 양성을 당장 멈추라고 했습니다. 10년 뒤 영상의학과 의사는 오히려 모자랍니다. 지난 11월 힌턴은 \"제가 틀렸습니다\"라고 인정했습니다.\n다행일까요? 이 고백이 맞을수록 위험해지는 것이 있습니다. AI에 들어간 9조 달러는 결국 누군가의 월급을 대신해야 돌아옵니다. 일자리가 살아남으면, AI 주식은 어떻게 될까요.\n젠슨 황과 힌턴의 공개 설전, 일론 머스크가 말한 \"보편적 고소득\", 철도 광풍·전기·광섬유의 역사, 그리고 SK하이닉스·삼성전자 투자자가 볼 신호까지 실제 영상으로 따라갑니다.\n\n※ 해석 구간은 제작진의 의견입니다. 매출·임금 추정은 경제학자 스테인 반 니우워부르흐의 추정(디스패치 2026-12-03 인용)입니다.\n※ 이 영상의 원고 작성에 쓰인 AI(Claude)는 앤트로픽이 만든 모델입니다. 앤트로픽 대표 발언은 실제 영상 그대로 옮겼고 평가하지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
  "description_en": "In 2016 Geoffrey Hinton said to stop training radiologists. In November 2026 he admitted he was wrong, after Nvidia's Jensen Huang called all his predictions wrong. But the AI build-out of about $9 trillion has to be paid back, largely by replacing wages. If jobs survive, what happens to AI stocks? We follow the Hinton–Huang fight, the speed gap between AI spending and AI revenue, and the lessons of the railway mania, electricity and the fiber bust. Original audio with Korean subtitles. Interpretation is ours. The script was written with Claude, made by Anthropic. Not investment advice.",
- "pinned_comment": "세 갈래 길 가운데 어느 길이 올 거라고 보십니까? ① 매출이 못 따라온다 ② AI가 월급을 대신한다 ③ 일도 매출도 커진다\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 힌턴 2016 토론토·2026.11 케임브리지, 젠슨 황 2026.9 에즈라 클라인 쇼, 아모데이 CNN 2025. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
+ "pinned_comment": "세 갈래 길 가운데 어느 길이 올 거라고 보십니까? ① 매출이 못 따라온다 ② AI가 월급을 대신한다 ③ 일도 매출도 커진다\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 힌턴 2016 토론토·2026.11 케임브리지, 젠슨 황 2026.9 에즈라 클라인 쇼, 아모데이 CNN 2025, 일론 머스크 2026.12.3 테슬라 주주총회. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
  "hook_promises": ["젠슨 황과 힌턴의 싸움", "누구의 월급에서 돌아오나", "일자리와 주식이 함께 걸려 있다"],
  "hook_hide": ["철도", "광섬유", "세 갈래", "에디슨"],
  "visual_review": {"photos_viewed": "2026-12-06 10:4x: 쓰는 사진 전부를 모음 시트(/tmp/sh/s0·s1·s2·s7·s8, cm)와 새로 만든 il_L261209j 8장 시트로 직접 확인. 수채화 그림체(L261104g)·글자 보이는 사진(WTC 표지판, 1882 발전기 설명문)·NASA 공사장은 뺌. AI 인물 사진 없음",
-   "line_map": "2026-12-06 10:4x: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음. 실제 영상 조각은 원음 구간과 겹치지 않는 구간만",
+   "line_map": "2026-12-07 13:2x: 새로 넣은 일론 머스크 대목 2장면(밝게 그리는 사람·그 소득은 누가 주나)의 컷 12개를 모음 시트로 직접 확인(영어 자막 있는 구간·세로 사진 교체) · 2026-12-06 10:4x: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음. 실제 영상 조각은 원음 구간과 겹치지 않는 구간만",
    "ai_person_ok": []},
  "viewer_question": "일자리가 살아남으면 AI 주식은 어떻게 되나 — AI에 들어간 돈은 누구의 월급으로 돌아오나",
- "tags": ["AI 일자리", "제프리 힌턴", "젠슨 황", "엔비디아", "AI 버블", "철도 광풍", "SK하이닉스", "삼성전자", "앤트로픽", "오픈AI", "AI 주식", "실업"],
+ "tags": ["AI 일자리", "제프리 힌턴", "젠슨 황", "엔비디아", "AI 버블", "철도 광풍", "SK하이닉스", "삼성전자", "앤트로픽", "오픈AI", "AI 주식", "실업", "일론 머스크", "보편적 고소득"],
  "search_keywords": ["AI 일자리", "AI 버블", "젠슨 황 힌턴", "AI 주식 전망", "엔비디아 전망"],
- "sources": ["Creative Destruction Lab 2016(제프리 힌턴)", "케임브리지 대학 강연 2026.11(제프리 힌턴)", "뉴욕타임스 에즈라 클라인 쇼 2026.9.23(젠슨 황)", "CNN 앤더슨 쿠퍼 360 2025(다리오 아모데이)", "디스패치 2026.12.3(반 니우워부르흐 추정·애덤 오지멕)", "미국영상의학회지(JACR) 2026", "오들리즈코 '철도 광풍의 붕괴' · 미첼(1964)", "폴 데이비드 '발전기와 컴퓨터'(1990)", "디저렛뉴스 2001.6.18 · 테크피니티브", "챌린저 그레이 앤드 크리스마스 감원 보고서 2026.12.3"],
+ "sources": ["Creative Destruction Lab 2016(제프리 힌턴)", "케임브리지 대학 강연 2026.11(제프리 힌턴)", "뉴욕타임스 에즈라 클라인 쇼 2026.9.23(젠슨 황)", "CNN 앤더슨 쿠퍼 360 2025(다리오 아모데이)", "테슬라 2026 주주총회 2026.12.3(일론 머스크)", "디스패치 2026.12.3(반 니우워부르흐 추정·애덤 오지멕)", "미국영상의학회지(JACR) 2026", "오들리즈코 '철도 광풍의 붕괴' · 미첼(1964)", "폴 데이비드 '발전기와 컴퓨터'(1990)", "디저렛뉴스 2001.6.18 · 테크피니티브", "챌린저 그레이 앤드 크리스마스 감원 보고서 2026.12.3"],
  "format_note": "2026-12-06 대표 09:48 '일자리가 살아남으면 AI 주식이 죽는다, 엄청 강하게·자극적으로·실제 영상 많이' · 10:03 '속도는 코드 그래프로, 철도·전기 역사' — Just In Time 구조(과거의 확신 → 현재의 반전) + 밸류노트 결말",
  "orig_mode": "sot_test", "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
  "voice_speed": 1.0,
