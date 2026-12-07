@@ -11,6 +11,7 @@
   python3 content_check.py long_<id>.json     # 한 편 출고 전 (실패 1, 통과 0) — fx 를 다 쓴 뒤, 녹음 전에 돌린다
   python3 content_check.py --all              # 채널별 최근 편 점검표
 규칙 원본: TEMPLATE.md '★ 내용 중복 방지 (11/24)'.
+  6) 소재 14일 금지 (12/7): 제목의 소재(돈·후회·무시 등 SUBJECTS)가 14일 안 앞 편과 같으면 실패.
 """
 import difflib, glob, json, os, re, sys
 
@@ -162,7 +163,60 @@ def check(me, eps):
         n = sum(1 for e in prev[-(FACE_WIN - 1):] if e["first"] and is_face(e["first"])) + 1
         if n > FACE_MAX:
             fails.append(f"최근 {FACE_WIN}편 중 황제 인물 중심 표지 {n}편 (상한 {FACE_MAX})")
+    # 6) 같은 소재 반복 (2026-12-07 대표 "숏폼도 다른 주제들로 하고 있어? 점검해")
+    #    12/7 점검: 21일 안에 돈 3편(11/18·11/22·12/6), 후회 3편(11/19·11/24·12/7), 무례·무시·뒷말 4편.
+    #    묶음(images.topic)만 7일 막아서는 같은 소재가 묶음을 돌아 다시 나왔다 → 소재 단위로 21일 막는다.
+    mine = subjects(me["title"])
+    if mine:
+        for e in recent_days(me, prev, SUBJ_DAYS):
+            hit = mine & subjects(e["title"])
+            if hit:
+                fails.append(f"소재 '{'·'.join(sorted(hit))}'를 {e['id']}「{e['title']}」에서 {SUBJ_DAYS}일 안에 이미 씀 — 다른 소재로")
+                break
     return fails
+
+
+SUBJ_DAYS = 14
+SUBJECTS = {
+    "돈": r"돈|지갑|부자|가난|월급|빚|통장",
+    "후회": r"후회",
+    "무례·무시·뒷말": r"무례|무시|깎아내|욕하|뒷말|뒤에서|험담|비웃",
+    "자존감": r"자존감",
+    "미루기": r"미루|게으",
+    "화": r"화가|화날|화를|분노|짜증|화가 치",
+    "비교·질투": r"비교|질투|배 아픈|잘되는 사람|남보다",
+    "불안·잠": r"불안|잠 못|잠들",
+    "나이·몸": r"나이|늙|50|60|몸이 약",
+    "가족": r"가족|부모|자식|아내|남편",
+    "친구·손절": r"친구|손절|관계를 끊|떠나는",
+    "말 안 통함": r"말이 안 통|말 안 통",
+    "배신": r"배신|등을 돌|버림",
+    "일·상사": r"상사|회사|퇴근|칭찬|평가|일이 손|일만|거절",
+    "습관": r"습관|휴대폰|공부",
+    "이별": r"헤어진|이별",
+}
+
+
+def subjects(title):
+    t = (title or "").split("|")[0]
+    return {k for k, rx in SUBJECTS.items() if re.search(rx, t)}
+
+
+def recent_days(me, prev, days):
+    """공개일 기준 days 일 안의 앞 편. 날짜가 없으면 앞 days 편(하루 1편 기준)."""
+    import datetime as dt
+    try:
+        t0 = dt.datetime.strptime(me["at"][:10], "%Y-%m-%d")
+    except Exception:
+        return prev[-days:]
+    out = []
+    for e in prev:
+        try:
+            if 0 <= (t0 - dt.datetime.strptime(e["at"][:10], "%Y-%m-%d")).days < days:
+                out.append(e)
+        except Exception:
+            pass
+    return out
 
 
 def main():
