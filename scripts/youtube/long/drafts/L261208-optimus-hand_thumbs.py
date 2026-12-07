@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-07 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
+SETS = [   # 2026-12-07 17:37 대표 "3번째만 바꾸자. 모델S X 생산중단 / 테슬라는 이제 로봇 회사다" · 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
     dict(kind="full", file="thumb_a.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="일론 머스크의 계획", l1=[("당신의 일,", "w")], l2=[("이 손이 가져간다", "pink")]),
     dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="일론 머스크, 12월 3일 주주총회", l1=[("“테슬라의", "w")], l2=[("80%는 로봇”", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="commons_optimus_1.jpg", cy=.35, dim=.62, top="모델 S·X 단종, 그 라인의 목표", l1=[("로봇 ", "w"), ("100만 대", "pink")], l2=[]),
+    dict(kind="full", file="thumb_c.jpg", photo="commons_optimus_1.jpg", cy=.35, dim=.62, top="모델 S·X 생산 중단", l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
 ]
 
 
