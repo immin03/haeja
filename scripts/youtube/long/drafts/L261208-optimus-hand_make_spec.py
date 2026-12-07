@@ -318,11 +318,14 @@ sc.append(S([],
     [], SRC_EL + " · " + SRC_AGM, "[6장] 지켜볼 것"))
 sc.append(S([],
     ["12월 4일, 그 손은 6초 동안 움직였습니다.",
-     "일론 머스크의 계획이 맞다면, 그 손이 몇 년을 버티는 날, 사람의 일은 지금과 전혀 다른 뜻이 됩니다.",
-     "버티지 못한다면, 그는 잘 팔리던 자동차를 스스로 접고, 손 하나에 모든 것을 건 사람으로 남습니다.",
-     "5년 전 무대에서는 사람이 로봇을 흉내 냈습니다. 지금은 로봇 손이 사람을 닮아 가고 있습니다.",
-     "여러분은 그 손이 버틸 거라고 보십니까? 생각을 댓글로 남겨 주세요."],
-    [], "", "[마무리] [북엔드] [콜백] 6초 · [콜백] 5년 전 춤", pause_after={"1": 0.4, "2": 0.6, "3": 0.5}))
+     "처음에 말씀드렸습니다. 일은 손으로 합니다. 밭을 갈던 일도, 공장을 돌리던 일도, 결국 사람의 손이 했습니다.",
+     "일론 머스크가 그리는 세상은, 그 손을 처음으로 대신하는 세상입니다. 테슬라가 모델 S와 모델 X를 접고 건 것은, 로봇 한 대가 아니라 바로 그 세상입니다.",
+     "그 손이 완성되는 날, 질문은 로봇이 아니라 우리에게 돌아옵니다. 사람의 손이 하던 일을 로봇이 하면, 사람의 손은 무엇을 하게 될까요.",
+     "5년 전 무대에서는 사람이 로봇을 흉내 냈습니다. 이제는 로봇 손이 사람의 일을 배우고 있습니다.",
+     "그리고 일하지 않아도 되는 세상의 월급은 누가 주는지. 그 이야기는 다음 편에서 이어 가겠습니다.",
+     "여러분의 일 가운데, 그 손이 가장 먼저 가져갈 일은 무엇일까요? 댓글로 남겨 주세요."],
+    [P("손을 대신하는 세상", s="일론 머스크가 그리는 세상", line=2, at=0.3, sync=False)],
+    "", "[마무리] [북엔드] [콜백] 6초 · [콜백] 일은 손으로 · [콜백] 5년 전 춤 · [다음 편] 월급은 누가", pause_after={"0": 0.5, "2": 0.5, "3": 0.8, "4": 0.5, "5": 0.4}))
 sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:거시적", "0:거시적", "0:거시적"], "note": {"text": ""}, "dark_end": True, "end_v2": True,
                  "slogan": ["시장의 흐름 뒤", "숨은 이야기를 읽는 채널", "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"]},
            "lines": ["거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."],
@@ -358,7 +361,8 @@ CUTS = {
  "[R4] 청사진과 현실": [[b("op_agm_anycar", 22), "il_L261113a3_s47_china.png"]],
  "[R5] 시간표": [[b("op_gen2", 26), "il_L261114t_calendar_desk.png", b("op_botupdate", 48), "il_L261118a_hourglass_coins.png"], [b("op_impossible", 51), "il_L261114t_giga_hall.png"], [b("op_handslow", 5)]],
  "[6장] 지켜볼 것": [[b("op_botupdate", 42), b("op_impossible", 24)]],
- "[마무리]": [[b("op_hand_x", 1)], [b("op_agm_hand", 56), b("op_gen2", 34)], ["il_L261114t_texas_highway.png", b("op_agm_income", 34)], [b("op_aiday21", 44), b("op_handslow", 2)], [b("op_agm_micron", 2)]],
+ "[마무리]": [[b("op_hand_x", 1)], ["il_L261105g_cin_farmland.jpeg", "commons_fordassembly_2.jpg"], [b("op_agm_hand", 56), "il_L261114t_texas_highway.png"],
+           ["commons_leathercraft_2.jpg", "commons_fordassembly_3.jpg"], [b("op_aiday21", 44)], [b("op_agm_income", 34)], [b("op_handslow", 2)]],
 }
 
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
@@ -433,16 +437,16 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_b1.mp3@0"
 TITLE = "일론 머스크가 그리는 세상 | \"테슬라의 80%는 로봇\", 주주총회에서 꺼낸 옵티머스 청사진"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-optimus-hand",
- "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 5, "voice_rebuy_ok": "대표 2026-12-07 01:17 '테슬라 주주에게만 가는 영상이 아니었으면… 일론 머스크가 꿈꾸는 로봇 계획, 손 하나로 시작해서 손 하나로 끝나게… 주가 전망만 하고 끝나는 느낌, 그렇게 하지 말자' · 12:24 '막혔다라고 하지 말고 일론 머스크가 그리는 세상, 큰 그림·청사진으로 엄청 크게' — 훅·1장·결말을 다시 씀",
+ "scheduled_at": "2026-12-08T19:00:00+09:00", "manual": True, "qa_rev": 6, "voice_rebuy_ok": "대표 2026-12-07 13:08 '마무리가 아쉬워, 마무리만 조금 더 강화하면 아주 좋을 것 같은데' — 마무리 장면만 다시 씀 · 대표 2026-12-07 01:17 '테슬라 주주에게만 가는 영상이 아니었으면… 일론 머스크가 꿈꾸는 로봇 계획, 손 하나로 시작해서 손 하나로 끝나게… 주가 전망만 하고 끝나는 느낌, 그렇게 하지 말자' · 12:24 '막혔다라고 하지 말고 일론 머스크가 그리는 세상, 큰 그림·청사진으로 엄청 크게' — 훅·1장·결말을 다시 씀",
  "opening": "12/4 테슬라 영국 계정의 6초 손 영상(실제 영상) → 전날 주총 실제 영상 '옵티머스가 매출의 80%, 나머지 전부 5%' → 일론 머스크가 그리는 세상 → 그 청사진의 첫 장은 손, 왜 하필 손인가",
  "hook_type": "실제 영상 콜드 오픈(손 영상 → 주총 발언) + 질문 하나",
- "endscreen_target": "L261207-openai-leak", "endscreen_also": "L261205-jensen",
+ "endscreen_target": "L261205-jensen", "endscreen_also": "L261204-ant-btc",
  "title": TITLE,
  "doc_title": "일론 머스크가 그리는 세상",
  "title_en": "The world Elon Musk is drawing: Optimus as 80% of Tesla, and why it all starts with a hand",
  "description_head": "12월 3일 테슬라 주주총회에서 일론 머스크는 장기적으로 옵티머스가 테슬라 매출의 80%쯤 될 것이라고 말했습니다. 하루 뒤, 테슬라 영국 계정에는 로봇 손이 움직이는 6초짜리 영상이 올라왔습니다.\n로봇이 일하고, 누구나 원하는 것을 거의 다 갖는 세상. 한 해 100만 대, 그다음 1,000만 대. 일론 머스크가 그리는 이 청사진의 첫 장이 왜 손인지, 그의 실제 영상으로 따라갑니다.\n2021년 로봇 옷을 입은 사람의 춤, 손이 로봇의 나머지 전부보다 어려운 이유, 로봇 100만 대에 필요한 부품 1,400만 개, 그리고 모델 S·X를 접고 로봇에 건 것들을 정리했습니다.\n\n※ 해석 구간은 제작진의 의견입니다. 영상 속 손이 3세대 옵티머스인지는 테슬라가 밝히지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
  "description_en": "On Dec 4, 2026 Tesla UK posted a six-second clip of a robot hand. A day earlier Elon Musk said Optimus would be about 80% of Tesla's revenue long term. His plan, robots doing human work and universal high income, is stuck on one thing: the hand. We follow Musk's own words from the 2021 AI Day dancer to the 2026 shareholder meeting: why the hand is harder than the rest of the robot, the 14 million harmonic drives a million robots would need, and the bridges he has already burned. Original footage with Korean subtitles. Interpretation is ours. Not investment advice.",
- "pinned_comment": "여러분은 그 손이 버틸 거라고 보십니까? 생각을 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 테슬라 2026 주주총회(12/3), 테슬라 AI 데이 2021, 테슬라 영국 X(12/4), 일론 머스크 X(2024.1), 테슬라 공식 옵티머스 영상. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
+ "pinned_comment": "여러분의 일 가운데, 그 손이 가장 먼저 가져갈 일은 무엇일까요? 생각을 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: 테슬라 2026 주주총회(12/3), 테슬라 AI 데이 2021, 테슬라 영국 X(12/4), 일론 머스크 X(2024.1), 테슬라 공식 옵티머스 영상. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
  "hook_promises": ["청사진의 첫 장이 왜 손인가", "5년 전 무대에서 춤을 춘 로봇의 정체", "일론 머스크가 스스로 없앤 돌아갈 길"],
  "hook_hide": ["로봇 옷", "하모닉", "1,400만", "마이크론", "보상안", "모델 S"],
  "visual_review": {"photos_viewed": "2026-12-07 00:4x: 쓰는 사진 전부를 모음 시트(work/sh/cand0~2, photos)로 직접 확인. 새로 만든 il_L261208o 3장 중 손 엑스레이는 손가락 수가 이상해 뺌. 실제 인물 사진 없음(옵티머스 전시 사진만). 영상 조각은 장면 모음(work/sh/A·B·C, op_*)으로 시각별 내용을 확인",
