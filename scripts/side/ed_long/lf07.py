@@ -18,7 +18,7 @@ TAG = "lf07"
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
 TEMPO = 0.82
 GAP = 2.0
-RETAKE = {}
+RETAKE = {"s068": 2, "s354": 2}   # 12/7 녹음 직후 조각 검사: s068 끝소리 끌기 1.28초, s354 느림 3.89자/초 → take 2·0.9
 TITLE = "잠들기 전 듣는 명상록 — 고마운 사람들 1시간 | 명상록"
 THESIS = "잠 못 드는 밤에는 고마운 사람을 하나씩 세어라"
 
@@ -573,13 +573,32 @@ THUMBS = {
  "lf7t_2": ("a wide view of an ancient Roman villa garden at sunset: a long stone path between tall dark cypress trees leading to a small round temple and a fountain, "
             "a vast glowing sky of rose, coral and gold filling the upper two thirds, warm sunset light on the stones, the garden small along the bottom. "
             "Photorealistic cinematic landscape film still, 35mm film look, horizontal 16:9. Ancient Roman setting only. No people, no modern objects, no text, no logos."),
+ "lf7t_4": ("an elderly Korean husband and wife in their seventies asleep peacefully side by side in a modern bedroom at early dawn, seen from above at a slight angle, centered in the frame, "
+            "the wife on the left with short permed grey hair and a soft round face, the husband on the right with short grey hair, holding hands on top of a white quilt, "
+            "soft cool blue dawn light from a window with a faint pink glow, calm gentle faces. "
+            "Photorealistic cinematic film still, soft and bright, 35mm film look, horizontal 16:9. Present-day Korea. No text, no logos, no ancient clothing."),
  "lf7t_3": ("an elderly Korean couple in their seventies asleep peacefully side by side in a modern bedroom at early dawn, seen from above at a slight angle, centered in the frame, "
             "holding hands on top of a white quilt, soft cool blue dawn light from a window with a faint pink glow, calm gentle faces, grey hair. "
             "Photorealistic cinematic film still, soft and bright, 35mm film look, horizontal 16:9. Present-day Korea. No text, no logos, no ancient clothing."),
 }
 
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
-REDO = {}
+# 12/7 격자 점검: 유리 랜턴·가로등·유리 벽등·유리창·현대 소파 → 다시 만든다(lf7r_). 썸네일 t3 는 두 사람이 모두 남자처럼 보여 t4 로 새로.
+NOLAMP = " No lanterns, no lamp posts, no wall lamps, no glass anywhere"
+REDO = {
+ "lf7e_004": f"{EMP} seated at a rough wooden camp table inside a leather army tent at night, holding a closed rolled scroll in both hands, a thoughtful grateful face, a {LAMP} on the table. No lanterns.",
+ "lf7e_039": f"{EMP} sitting on the edge of a low wooden bed in a quiet plastered Roman bedroom at night, hands clasped, a grieving but steady face, a {LAMP} on a wooden stool beside him. No lanterns.",
+ "lf7e_052": f"{EMP} seated on a stone bench on a Roman terrace at dusk with potted laurel, gesturing gently with an open palm as if kindly explaining something, a warm patient smile, a rose sky. No lanterns.",
+ "lf7s_058": "a small round stone fountain in a quiet garden at night, water softly spilling, moonlight on wet stones, laurel bushes, only stone, water and plants" + NOLAMP + NOP,
+ "lf7s_065": f"two simple clay cups on a stone table beside a garden bench in an ancient Roman garden at evening, a {LAMP} between them, dark cypress trees behind" + NOLAMP + NOP,
+ "lf7s_070": "a small rough wooden footbridge over a gentle brook in a wild meadow at night, warm moonlight on the water and stones, only nature" + NOLAMP + NOP,
+ "lf7s_071": "the empty stone steps and tall bronze doors of an ancient Roman temple-like senate house at evening, plain stone walls without windows, warm golden light on the steps" + NOLAMP + NOP,
+ "lf7e_072": f"{EMP} standing on a stone palace terrace at dusk looking out over the terracotta rooftops of ancient Rome, a serious hopeful face, a warm rose sky. No lanterns.",
+ "lf7s_074": f"an empty ancient Roman dining room at night: three wooden reclining couches with plain wool covers around a low wooden table with leftover grapes, painted plaster walls, a {LAMP} on the table" + NOLAMP + NOP,
+ "lf7s_079": "an open ancient Roman courtyard with a stone sundial on a pedestal at golden dusk, long soft shadows, potted laurel, plain stone columns" + NOLAMP + NOP,
+ "lf7e_085": f"{EMP} sitting inside a leather army tent at night with a scroll resting on his lap, eyes closed in quiet gratitude, a {LAMP} glowing on the ground beside him. No lanterns.",
+ "lf7s_107": f"a small ancient Roman garden at night with a round stone fountain basin, laurel bushes and a {LAMP} on the fountain rim, open sky with stars, no buildings" + NOLAMP + NOP,
+}
 
 
 def prompt_of(scene, kind):
@@ -671,7 +690,9 @@ def spec():
     import glob
     for k in vf:
         hit = sorted(glob.glob(os.path.join(ROOT, "social/side/voice_samples", TAG, f"voice_{TAG}_*_{k}.mp3")))
-        if hit: vf[k] = os.path.basename(hit[-1])
+        if hit:   # 다시 녹음(RETAKE)한 줄은 그 요청에서 번호가 가장 작게(01·02…) 붙는다 → 번호가 가장 작은 파일
+            num = lambda f: int(os.path.basename(f).split("_")[2])
+            vf[k] = os.path.basename(min(hit, key=num) if k in RETAKE and len(hit) > 1 else max(hit, key=num))
     subs = {r["k"]: subs_of(r["text"]) for r in R_}
     shots = [{"type": "black", "dur": 0.5, "fixed": True}]
     groups = {}
