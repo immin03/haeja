@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-07 12:24 대표: 큰 그림(일론 머스크가 그리는 세상) · 주주총회 옵티머스의 미래 · 자동차에서 로봇으로
-    dict(kind="face", file="thumb_a.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="일론 머스크가 그리는 세상", l1=[("로봇이 일하는 세상", "w")], l2=[("이 손에서 시작된다", "pink")]),
-    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.9, face=(.56, .70), fpos=.76, top="12월 3일 테슬라 주주총회", l1=[("테슬라 옵티머스", "w")], l2=[("일론 머스크의 청사진", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="모델 S·X 생산 종료", l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
+SETS = [   # 2026-12-07 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
+    dict(kind="full", file="thumb_a.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="일론 머스크의 계획", l1=[("당신의 일,", "w")], l2=[("이 손이 가져간다", "pink")]),
+    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="일론 머스크, 12월 3일 주주총회", l1=[("“테슬라의", "w")], l2=[("80%는 로봇”", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="commons_optimus_1.jpg", cy=.35, dim=.62, top="모델 S·X 단종, 그 라인의 목표", l1=[("로봇 ", "w"), ("100만 대", "pink")], l2=[]),
 ]
 
 
@@ -101,7 +101,7 @@ def grade_full(t):
     y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
     im = im.crop((x0, y0, x0 + TW, y0 + TH))
     # 2026-11-30 19:22 대표 "사진은 밝은 톤 유지해서": 색·밝기를 그대로 두고(흑백으로 죽이지 않는다) 글씨 자리만 아래에서 살짝 어둡게
-    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(1.0).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(t.get("dim", 1.0)).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
     g.alpha_composite(L)
