@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-07 옵티머스 손 편 — 테슬라 공식 옵티머스 영상 화면(Optimus - Gen 2)의 손 + 큰 두 줄
-    dict(kind="face", file="thumb_a.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.72, top="일론 머스크의 로봇 계획", l1=[("모든 걸 건 계획이", "w")], l2=[("이 손에 막혔다", "pink")]),
-    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.9, face=(.56, .70), fpos=.74, top="일론 머스크 · 80%를 건 로봇", l1=[("왜 하필", "w")], l2=[("손일까", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="로봇 100만 대의 조건", l1=[("부품 1,400만 개", "w")], l2=[("세계 생산량의 6배", "pink")]),
+SETS = [   # 2026-12-07 12:24 대표: 큰 그림(일론 머스크가 그리는 세상) · 주주총회 옵티머스의 미래 · 자동차에서 로봇으로
+    dict(kind="face", file="thumb_a.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="일론 머스크가 그리는 세상", l1=[("로봇이 일하는 세상", "w")], l2=[("이 손에서 시작된다", "pink")]),
+    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.9, face=(.56, .70), fpos=.76, top="12월 3일 테슬라 주주총회", l1=[("테슬라 옵티머스", "w")], l2=[("일론 머스크의 청사진", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="모델 S·X 생산 종료", l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
 ]
 
 
