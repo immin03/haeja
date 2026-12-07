@@ -582,6 +582,8 @@ THUMBS = {
             "Photorealistic cinematic film still, soft and bright, 35mm film look, horizontal 16:9. Present-day Korea. No text, no logos, no ancient clothing."),
 }
 
+# 12/7 재생성에서도 유리 랜턴·가로등·벽등이 다시 나온 4장: 그 부분을 잘라 낸 사본(lf7c_, 16:9 유지)을 쓴다 — 그림 생성은 jobs() 의 lf7r_ 그대로
+CROP = {"lf7r_072": "lf7c_072", "lf7r_058": "lf7c_058", "lf7r_070": "lf7c_070", "lf7r_079": "lf7c_079"}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 # 12/7 격자 점검: 유리 랜턴·가로등·유리 벽등·유리창·현대 소파 → 다시 만든다(lf7r_). 썸네일 t3 는 두 사람이 모두 남자처럼 보여 t4 로 새로.
 NOLAMP = " No lanterns, no lamp posts, no wall lamps, no glass anywhere"
@@ -623,6 +625,7 @@ def rows():
     for g, (scene, kind, lines) in enumerate(G, 1):
         img = imgs.get(prompt_of(scene, kind)) or f"lf7x_{g:03d}"
         if img in REDO: img, scene = "lf7r_" + img.split("_", 1)[1], REDO[img]
+        img = CROP.get(img, img)
         for t in lines:
             n += 1
             m = SRC_RE.search(t); src = m.group(1) if m else None; text = SRC_RE.sub("", t).strip()
@@ -634,7 +637,9 @@ def rows():
 
 def jobs():
     E_, S_ = [], []; seen = set()
+    INV = {v: k for k, v in CROP.items()}
     for r in rows():
+        r["img"] = INV.get(r["img"], r["img"])
         if r["img"] in seen: continue
         seen.add(r["img"])
         if r["kind"] == "e":
