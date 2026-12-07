@@ -7,10 +7,10 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-07 17:38 대표 "3번 썸네일 사진 다른 걸로, 이상해"(테슬라 공식 옵티머스 2세대 영상 40초 프레임) · "1안 일론 머스크의 무서운 계획 · 2안 첫째 줄 더 크게 테슬라 12월 3일 주주총회" · 17:37 대표 "3번째만 바꾸자. 모델S X 생산중단 / 테슬라는 이제 로봇 회사다" · 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
-    dict(kind="full", file="thumb_a.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="일론 머스크의 무서운 계획", l1=[("당신의 일,", "w")], l2=[("이 손이 가져간다", "pink")]),
-    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="테슬라 12월 3일 주주총회", ts=92, l1=[("“테슬라의", "w")], l2=[("80%는 로봇”", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="op_gen2_thumb_stand.jpg", cy=.30, dim=.78, zoom=1.45, cx=.52, top="모델 S·X 생산 중단", l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
+SETS = [   # 2026-12-07 17:40 대표 "폰트 크기 셋 다 맞춰라, 3안 첫째 줄도 키우고" → 위 줄 92·큰 글씨 120 통일 · 17:38 대표 "3번 썸네일 사진 다른 걸로, 이상해"(테슬라 공식 옵티머스 2세대 영상 40초 프레임) · "1안 일론 머스크의 무서운 계획 · 2안 첫째 줄 더 크게 테슬라 12월 3일 주주총회" · 17:37 대표 "3번째만 바꾸자. 모델S X 생산중단 / 테슬라는 이제 로봇 회사다" · 17:33 대표 "진짜 고민 많이 하고 썸네일 더 자극적으로" — 보는 사람의 일 · 일론 머스크 실제 발언 · 차 공장 자리에 로봇
+    dict(kind="full", file="thumb_a.jpg", photo="il_L261208o_hand_dark.png", cy=.45, top="일론 머스크의 무서운 계획", ts=92, bz=120, l1=[("당신의 일,", "w")], l2=[("이 손이 가져간다", "pink")]),
+    dict(kind="face", file="thumb_b.jpg", photo="op_gen2_thumb_egg.jpg", zoom=1.35, face=(.52, .60), fpos=.74, top="테슬라 12월 3일 주주총회", ts=92, bz=120, l1=[("“테슬라의", "w")], l2=[("80%는 로봇”", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="op_gen2_thumb_stand.jpg", cy=.30, dim=.78, zoom=1.45, cx=.52, top="모델 S·X 생산 중단", ts=92, bz=120, l1=[("테슬라는 이제", "w")], l2=[("로봇 회사다", "pink")]),
 ]
 
 
@@ -116,8 +116,8 @@ def render(t, out):
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
     ft = F("ExtraBold", t.get("ts") or (80 if t.get("kind") == "full" else 74))   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
-    z = 124
-    if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
+    z = t.get("bz", 124)
+    if t.get("kind") == "full": MAXW = TW - 2 * LX; z = t.get("bz", 120)   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
     fb = F("Heavy", z)
     y2 = TH - 64 - fb.size; y1 = y2 - 8 - fb.size
