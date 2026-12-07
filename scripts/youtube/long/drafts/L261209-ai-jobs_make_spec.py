@@ -406,7 +406,7 @@ CUTS = {
  "[4장] AI를 파는 사람": [["commons_amodei_1.jpg"]],
  "[4장] 밝게 그리는 사람": [[b("op_agm_enter", 12), "commons_optimus_1.jpg", b("op_werobot", 49)]],
  "[R4] 그 소득은 누가 주나": [[b("op_agm_enter", 40)],
-                     ["il_L261114t_giga_hall.png", b("op_gen2", 26), "il_L261111h_georgia_robots.jpeg"],
+                     ["il_L261114t_giga_hall.png", "il_L261111h_georgia_robots.jpeg"],
                      [b("aj_hinton_cam_b", 30), "commons_amodei_2.jpg", b("op_agm_enter", 30)],
                      [b("op_handslow", 5), "commons_optimus_wide.jpg"]],
  "[가짜 결말]": [["il_L261111h_robot_wave.jpeg", "il_L261202b_empty_stage.png"], ["il_L261107s_fork_road.jpeg"], ["il_L261202b_train_plains.png", "il_L261205b_hourglass_crop.png"]],
@@ -488,7 +488,7 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0",
 TITLE = "인간이 쓸모없어져야 오르는 AI 주식 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-ai-jobs-paradox",
- "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 2,
+ "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 3,
  "opening": "2016 힌턴 '영상의학과 의사는 절벽 너머 코요테' 실제 영상 → 10년 뒤 오히려 부족 → 2026.11 '제가 틀렸습니다' → 이 고백이 맞을수록 AI 주식이 위험 → 세 가지 질문",
  "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
  "endscreen_target": "L261208-optimus-hand", "endscreen_also": "L261204-ant-btc",
