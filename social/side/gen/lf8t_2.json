@@ -1,0 +1,33 @@
+{
+ "id": "lf8t_2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "extreme close-up of a short burning-down beeswax candle stub with a small wavering flame and a thin curl of smoke on a rough wooden table, placed on the right side of the frame, an empty plain wooden chair softly out of focus behind it, deep night darkness around, warm amber glow. Timeless still life. No modern objects, no glass, no text, no letters, no logos. Empty scene with no people at all.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a252f5-def4-79a9-a1a9-7b43c632fcf1",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f5-def4-79a9-a1a9-7b43c632fcf1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f5-def4-79a9-a1a9-7b43c632fcf1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a252f5-def4-79a9-a1a9-7b43c632fcf1",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f5-def4-79a9-a1a9-7b43c632fcf1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f5-def4-79a9-a1a9-7b43c632fcf1/cancel",
+  "expires_at": "2026-12-15T00:03:02.523910+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a252f5-def4-79a9-a1a9-7b43c632fcf1/de6b88e9-3444-4fac-8f74-cd2ba2b02f92.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf8t_2.png"
+}

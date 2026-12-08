@@ -1,0 +1,33 @@
+{
+ "id": "lf8t_3",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "wide landscape of the ancient Appian Way at sunset: an old stone-paved Roman road starting at the left foreground and curving into the distance, lined with weathered stone tombs and umbrella pines, a vivid orange and rose sunset sky over gentle Roman hills, long shadows. Ancient Roman setting only. No modern objects, no text, no letters, no logos. Empty scene with no people at all.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a252f5-f7ab-7fc2-832c-b8ae0cda3821",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f5-f7ab-7fc2-832c-b8ae0cda3821/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f5-f7ab-7fc2-832c-b8ae0cda3821/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a252f5-f7ab-7fc2-832c-b8ae0cda3821",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f5-f7ab-7fc2-832c-b8ae0cda3821/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f5-f7ab-7fc2-832c-b8ae0cda3821/cancel",
+  "expires_at": "2026-12-15T00:03:09.266778+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a252f5-f7ab-7fc2-832c-b8ae0cda3821/afb2bb48-751e-43d2-b3d1-50594157013b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf8t_3.png"
+}

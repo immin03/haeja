@@ -1,0 +1,33 @@
+{
+ "id": "lf8s_45",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 62 with greying short hair and a Korean woman about 60 with a short permed bob, a couple in their sixties, walking slowly hand in hand on a path covered with autumn leaves in warm afternoon light, seen from behind. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a252f5-a006-7884-b835-682de9cc813f",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f5-a006-7884-b835-682de9cc813f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f5-a006-7884-b835-682de9cc813f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a252f5-a006-7884-b835-682de9cc813f",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f5-a006-7884-b835-682de9cc813f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f5-a006-7884-b835-682de9cc813f/cancel",
+  "expires_at": "2026-12-15T00:02:46.301740+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a252f5-a006-7884-b835-682de9cc813f/f2240a37-5665-4092-99b7-1245d5c4dfab.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "social/side/gen/lf8s_45.png"
+}

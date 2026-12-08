@@ -1,0 +1,33 @@
+{
+ "id": "lf8s_23b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a hand holding a pen over a small open paper notebook on a wooden bedside table beside a warm lamp, the page blank, cozy evening Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a252f4-a3ec-700a-9831-58c917aa432d",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f4-a3ec-700a-9831-58c917aa432d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f4-a3ec-700a-9831-58c917aa432d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a252f4-a3ec-700a-9831-58c917aa432d",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f4-a3ec-700a-9831-58c917aa432d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f4-a3ec-700a-9831-58c917aa432d/cancel",
+  "expires_at": "2026-12-15T00:01:42.104253+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a252f4-a3ec-700a-9831-58c917aa432d/aa8c1649-6205-4ba8-8402-e4fc6842255c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf8s_23b.png"
+}

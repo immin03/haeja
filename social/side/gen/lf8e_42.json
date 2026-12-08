@@ -1,0 +1,36 @@
+{
+ "id": "lf8e_42",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting very still on a stone bench in a quiet Roman garden at golden hour, eyes lowered, holding a closed scroll, a serene face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a252f2-f72a-7438-98d5-aaa69006e30f",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f2-f72a-7438-98d5-aaa69006e30f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f2-f72a-7438-98d5-aaa69006e30f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a252f2-f72a-7438-98d5-aaa69006e30f",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f2-f72a-7438-98d5-aaa69006e30f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f2-f72a-7438-98d5-aaa69006e30f/cancel",
+  "expires_at": "2026-12-15T00:00:11.847293+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a252f2-f72a-7438-98d5-aaa69006e30f/d08bd66f-4b55-42aa-8afa-d3c53904edda.jpeg"
+   }
+  ]
+ },
+ "seconds": 31,
+ "file": "social/side/gen/lf8e_42.jpeg"
+}

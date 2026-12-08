@@ -1,0 +1,33 @@
+{
+ "id": "lf8s_15b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a weathered marble funerary relief on an ancient Roman tomb showing a carved husband and wife clasping right hands, soft golden afternoon light, moss in the cracks Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a252f4-3366-7f26-ac3d-2d42930e67d3",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f4-3366-7f26-ac3d-2d42930e67d3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f4-3366-7f26-ac3d-2d42930e67d3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a252f4-3366-7f26-ac3d-2d42930e67d3",
+  "status_url": "https://api.higgsfield.ai/requests/01a252f4-3366-7f26-ac3d-2d42930e67d3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a252f4-3366-7f26-ac3d-2d42930e67d3/cancel",
+  "expires_at": "2026-12-15T00:01:13.391569+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a252f4-3366-7f26-ac3d-2d42930e67d3/443f2fc2-b13f-444c-9788-0c33a9c2afa0.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf8s_15b.png"
+}
