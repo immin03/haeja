@@ -1123,7 +1123,7 @@ const GROUPS = [
   ['home', '홈', ['brief']],
   ['review', '회고', ['review']],
   ['blog', '블로그', ['blog']],
-  ['content', '콘텐츠', ['youtube', 'social', 'bench']],
+  ['content', '콘텐츠', ['youtube', 'social', 'bench', 'thumb']],
   ['member', '회원', ['users']],
 ];
 const PAGES = [
@@ -1137,6 +1137,7 @@ const PAGES = [
   ['users', '회원 목록'],
   ['improve', '개선'],
   ['bench', '벤치마킹·핫토픽'],
+  ['thumb', '썸네일 스튜디오'],   /* 2026-12-08 대표: 주제로 터진 썸네일을 모아 그 유형대로 시안 — thumb-studio.js */
   ['calendar', '일정'],
   ['rules', '운영 기준'],
   ['traffic', '유입·기기'],
@@ -3872,12 +3873,13 @@ function render(s){
   const sub = nav.querySelector('.sub'); sub.hidden = g[2].length < 2;
   sub.firstElementChild.innerHTML = g[2].map(id => `<a href="#${id}"${id === p ? ' aria-current="page"' : ''}>${title(id)}${badge(id)}</a>`).join('');
   document.title = 'ValueNote 관리자 · ' + g[1] + (g[2].length > 1 ? ' › ' + title(p) : '');
-  let html; try { html = p === 'brief' ? vBrief() : p === 'review' ? vReview() : p === 'improve' ? vImprove() : p === 'bench' ? vBenchTab() : p === 'sprint' ? vSprint() : p === 'survey' ? vSurvey(s) : p === 'users' ? vUsers() : p === 'mail' ? vMail() : p === 'stocks' ? vStocks() : p === 'traffic' ? vTraffic(s) : p === 'landing' ? vLanding() : p === 'dm' ? vDm() : p === 'column' ? vColumn() : p === 'qual' ? vQual() : p === 'social' ? vSocial() : p === 'youtube' ? vYoutube() : p === 'rules' ? vRules() : p === 'blog' ? vBlog() : p === 'calendar' ? vCalendar() : vOverview(s); } catch(e) { console.error(e); html = `<div class="card"><b>이 화면을 그리지 못했습니다.</b><div class="m">데이터 한 건이 형식에 맞지 않습니다: ${esc(e.message)} — 위 요청칸에 그대로 알려 주시면 고칩니다.</div></div>`; }
+  let html; try { html = p === 'brief' ? vBrief() : p === 'review' ? vReview() : p === 'improve' ? vImprove() : p === 'bench' ? vBenchTab() : p === 'thumb' ? (typeof vThumb === 'function' ? vThumb() : '<div class="empty">불러오는 중</div>') : p === 'sprint' ? vSprint() : p === 'survey' ? vSurvey(s) : p === 'users' ? vUsers() : p === 'mail' ? vMail() : p === 'stocks' ? vStocks() : p === 'traffic' ? vTraffic(s) : p === 'landing' ? vLanding() : p === 'dm' ? vDm() : p === 'column' ? vColumn() : p === 'qual' ? vQual() : p === 'social' ? vSocial() : p === 'youtube' ? vYoutube() : p === 'rules' ? vRules() : p === 'blog' ? vBlog() : p === 'calendar' ? vCalendar() : vOverview(s); } catch(e) { console.error(e); html = `<div class="card"><b>이 화면을 그리지 못했습니다.</b><div class="m">데이터 한 건이 형식에 맞지 않습니다: ${esc(e.message)} — 위 요청칸에 그대로 알려 주시면 고칩니다.</div></div>`; }
   $('#main').innerHTML = html;
   if(p === 'brief') bindBrief();
   if(p === 'review') bindReview();
   if(p === 'sprint') bindSprint();
   if(p === 'bench'){ bindHot(); bindOut(); }
+  if(p === 'thumb' && typeof bindThumb === 'function') bindThumb();
   if(p === 'users') bindUsers();
   if(p === 'survey') bindSurvey();
   if(p === 'mail') bindMail();
@@ -4031,7 +4033,8 @@ document.addEventListener('visibilitychange', () => { if(!document.hidden) __che
 load();
 /* 브리핑은 1분마다 조용히 새로 고친다 — 요청 처리 상태가 바로 보이게 (2026-10-30) */
 setInterval(async () => { if(document.hidden || $('#out').hidden || page() !== 'brief' || document.activeElement?.matches('input,textarea')) return; try{ await Promise.all([ytFetch(), opsLoad(), briefLoad()]); render(); }catch(_){} }, 60 * 1000);
-setInterval(() => { if(!document.hidden && !$('#out').hidden && !['brief', 'column', 'social', 'blog', 'youtube'].includes(page()) && !document.activeElement?.matches('input,textarea')) load(); }, 5 * 60 * 1000);
+setInterval(() => { if(!document.hidden && !$('#out').hidden && !['brief', 'column', 'social', 'blog', 'youtube', 'thumb'].includes(page()) && !document.activeElement?.matches('input,textarea')) load(); }, 5 * 60 * 1000);
 </script>
+<script src="/thumb-studio.js?v=261208a"></script>
 </body>
 </html>
