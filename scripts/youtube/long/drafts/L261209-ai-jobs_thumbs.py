@@ -1,20 +1,22 @@
-"""AI 일자리 역설 편 썸네일 A·B·C (2026-12-06) — 인물형(grade)\n사용: python3 scripts/youtube/long/drafts/L261209-ai-jobs_thumbs.py <out_dir>\n"""
+"""AI 일자리 편 썸네일 A·B·C (2026-12-08) — 앤트로픽·비트코인 편 JIT 결(대비형) 틀 그대로, 실제 영상 장면\n사용: python3 scripts/youtube/long/drafts/L261209-ai-jobs_thumbs.py <out_dir>\n"""
 import os, sys
-from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops
+from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops, ImageFont
 
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(HERE, ".."))
 import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-08 14:15 대표 "진짜 신중하게 제대로 해봐. 이거 아니잖아" — 12/7 보완(일론 머스크·월급→AI 회사 이익) 반영, 제목과 겹치지 않는 세 갈래 훅, 글씨 크기 통일(위 줄 92 · 큰 글씨 120)
-    # A 대결 + 영상의 결론: 두 사람을 반씩 나란히(동그라미 합성 대신)
-    dict(kind="versus", file="thumb_a.jpg", left=dict(photo="commons_hinton_1.jpg", c=(.50, .30), zoom=1.0), right=dict(photo="commons_jensenhuang_1.jpg", c=(.47, .38)),
-         top="AI의 대부 vs 젠슨 황", ts=92, bz=120, l1=[("일자리가 살면", "w")], l2=[("AI 주식이 죽는다", "pink")]),
-    # B 보는 사람의 월급: 영상 3장 추정(9조 달러를 사람을 대신해서 벌면 2032년 미국 임금의 20.7%)
-    dict(kind="full", file="thumb_b.jpg", photo="il_L261109p_box_exit.jpeg", cy=.42, dim=.85, top="9조 달러 AI 투자의 계산서", ts=92, bz=120, l1=[("미국 월급 5장 중 1장", "w")], l2=[("사라져야 본전", "pink")]),
-    # C AI의 대부의 고백(실제 영상 ②)
-    dict(kind="face", file="thumb_c.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.82, top="AI의 대부 · 2026년 11월", ts=92, bz=120, l1=[("“제가 틀렸습니다”", "w")], l2=[("그래서 더 무섭다", "pink")]),
+SETS = [   # 2026-12-08 14:27 대표 "JIT 식으로 최대한 바꿔서, 최근 우리 썸네일도 참고하고 사진도 더 신경써" — 앤트로픽·비트코인 편 대비형(핑크 따옴표 + 핵심어 핑크 크게 + 둘째 줄 흰색) · 실제 영상 장면 컬러 그대로
+    # A 힌턴 케임브리지 강연(2026-11, 실제 영상②의 그 강연) — 오른쪽에 서 있어 글자 자리가 비어 있음
+    dict(kind="contrast", file="thumb_a.jpg", photo="aj_thumb_hinton.jpg", cy=.40, shade=True, lshade=120, qmark=170, bottom=92, gap=4,
+         lines=[[("제가 틀렸습니다", "pink", 150)], [("AI의 대부, 10년 만의 고백", "w", 96)]]),
+    # B 젠슨 황 에즈라 클라인 쇼(2026-09, 실제 영상③) — 얼굴이 왼쪽이라 크게 당겨 얼굴은 위, 글자는 아래
+    dict(kind="contrast", file="thumb_b.jpg", photo="aj_thumb_jensen.jpg", cy=.40, zoom=1.55, cx=.30, cyf=.30, shade=True, shade_a=170, qmark=170, bottom=92, gap=4,
+         lines=[[("전부 틀렸다", "pink", 156)], [("젠슨 황이 AI의 대부에게", "w", 100)]]),
+    # C 다리오 아모데이(60분 인터뷰 장면, 오른쪽에 앉아 글자 자리가 빔) — 왼쪽 위 방송 로고는 흐리게
+    dict(kind="contrast", file="thumb_c.jpg", photo="aj_thumb_amodei.jpg", cy=.30, blur_box=(0, 0, .28, .32), shade=True, shade_a=170, qmark=170, bottom=92, gap=4,
+         lines=[[("AI 회사", "pink", 156), ("가 가져간다", "w", 96, 8)], [("앤트로픽 대표가 직접 말했다", "w", 100)]]),
 ]
 
 
@@ -100,49 +102,101 @@ def render_chips(t, out):
 
 
 def grade_full(t):
-    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB"); k = max(TW / im.width, TH / im.height)
+    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB")
+    if t.get("srch"): im = im.crop((0, 0, im.width, int(im.height * t["srch"])))   # 방송 하단 띠·로고는 아예 잘라 낸다
+    if t.get("blur_box"):   # 방송사 로고 자리를 흐리게(비율 좌표)
+        bx = [int(v * (im.width if i % 2 == 0 else im.height)) for i, v in enumerate(t["blur_box"])]
+        mk = Image.new("L", im.size, 0); ImageDraw.Draw(mk).rectangle(bx, fill=255)
+        im = Image.composite(im.filter(ImageFilter.GaussianBlur(70)), im, mk.filter(ImageFilter.GaussianBlur(30)))
+    k = max(TW / im.width, TH / im.height) * t.get("zoom", 1.0)
     im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
-    y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
+    if "cx" in t:   # 2026-12-08: 얼굴(cx, cyf)을 화면 가운데 위로 당긴다
+        x0 = min(max(0, int(im.width * t["cx"] - TW * .5)), im.width - TW); y0 = min(max(0, int(im.height * t["cyf"] - TH * .30)), im.height - TH)
+    else:
+        y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
     im = im.crop((x0, y0, x0 + TW, y0 + TH))
+    if t.get("blur_top"):   # 2026-12-05: 생성 사진 동전에 찍힌 가짜 글자를 읽히지 않게 위쪽만 흐리게
+        bl = im.filter(ImageFilter.GaussianBlur(t["blur_top"])); m = Image.new("L", (TW, TH), 0); ImageDraw.Draw(m).rectangle([0, 0, TW, int(TH * .45)], fill=255)
+        im = Image.composite(bl, im, m.filter(ImageFilter.GaussianBlur(40)))
     # 2026-11-30 19:22 대표 "사진은 밝은 톤 유지해서": 색·밝기를 그대로 두고(흑백으로 죽이지 않는다) 글씨 자리만 아래에서 살짝 어둡게
-    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(t.get("dim", 1.0)).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(t.get("bright", 1.0)).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
     g.alpha_composite(L)
+    if t.get("lshade"):   # 왼쪽을 가로로 어둡게(JIT 결) — 오른쪽 코인은 그대로
+        S2 = Image.new("RGBA", (TW, TH)); s2 = ImageDraw.Draw(S2)
+        for x in range(TW): s2.line([x, 0, x, TH], fill=(0, 0, 0, int(t["lshade"] * max(0, 1 - x / (TW * .70)) ** 1.2)))
+        g.alpha_composite(S2)
+    if t.get("shade"):   # 2026-12-05 14:18 대표 "글자 잘 보이게": 사진 밝기는 두고 왼쪽 아래 글자 자리만 한 번 더 어둡게
+        S = Image.new("RGBA", (TW, TH)); sd = ImageDraw.Draw(S)
+        for y in range(TH):
+            a = min(1, max(0, (y - TH * .36) / (TH * .30)))
+            for x0 in range(0, TW, 8):
+                k = max(0, 1 - max(0, x0 - TW * .62) / (TW * .30)); sd.line([x0, y, x0 + 8, y], fill=(0, 0, 0, int(t.get("shade_a", 150) * a * k)))
+        g.alpha_composite(S)
     # 2026-11-30 19:25 대표: 썸네일에 "AI 생성 이미지" 글씨는 쓰지 않는다 — 영상 설명란에 밝힌다
     return g
 
 
-def grade_versus(t):
-    """두 사람을 왼쪽·오른쪽 반씩. 흑백 + 차가운 톤, 가운데 핑크 가는 선, 아래는 글씨 자리로 어둡게."""
-    out = Image.new("RGB", (TW, TH), (10, 10, 12)); HW = TW // 2
-    for k, side in enumerate(("left", "right")):
-        p = t[side]; im = Image.open(os.path.join(LIB, p["photo"])).convert("RGB")
-        s = max(HW / im.width, TH / im.height) * p.get("zoom", 1.0)
-        im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
-        cx, cy = int(im.width * p["c"][0]), int(im.height * p["c"][1])
-        x0 = min(max(0, cx - HW // 2), im.width - HW); y0 = min(max(0, cy - int(TH * .36)), im.height - TH)
-        im = im.crop((x0, y0, x0 + HW, y0 + TH))
-        g = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(.12)).enhance(1.35)
-        g = Image.merge("RGB", [c.point(lambda v, kk=kk: int(v * kk)) for c, kk in zip(g.split(), (.92, .96, 1.06))])
-        out.paste(g, (k * HW, 0))
-    out = out.convert("RGBA")
+def render_cartel(t, out):
+    """제목을 위쪽에 — 아래쪽은 실루엣 줄. 동전에 찍힌 가짜 글자는 흐리게"""
+    im = Image.open(os.path.join(LIB, t["photo"])).convert("RGB"); k = max(TW / im.width, TH / im.height)
+    im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
+    im = im.crop(((im.width - TW) // 2, (im.height - TH) // 2, (im.width - TW) // 2 + TW, (im.height - TH) // 2 + TH))
+    bl = im.filter(ImageFilter.GaussianBlur(4)); m = Image.new("L", (TW, TH), 0); ImageDraw.Draw(m).rectangle([0, 0, TW, int(TH * .40)], fill=255)
+    im = Image.composite(bl, im, m.filter(ImageFilter.GaussianBlur(30)))
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(im).enhance(1.12)).enhance(1.12).convert("RGBA")
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
-    for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(235 * max(0, (y - TH * .34) / (TH * .66)) ** 1.15)))
-    out.alpha_composite(L)
-    ImageDraw.Draw(out).rectangle([HW - 3, 0, HW + 3, int(TH * .52)], fill=(*PINK, 255))
-    return out
+    for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(165 * max(0, 1 - y / (TH * .50)) ** 1.3)))
+    g.alpha_composite(L)
+    Lg = vn2.logo_layer(30); g.alpha_composite(Lg, (TW - 40 - Lg.width + 12, 34))
+    D = ImageDraw.Draw(g); LX = 60; MAXW = TW - 2 * LX - 40; z = 120
+    while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
+    fb = F("Heavy", z); ft = F("ExtraBold", 54); yt = 96
+    D.rectangle([LX, yt + 8, LX + 12, yt + ft.size + 4], fill=(*PINK, 255))
+    shadow_text(g, (LX + 30, yt), t["top"], ft, (235, 235, 240, 255), 10)
+    y1 = yt + ft.size + 26; y2 = y1 + fb.size + 6; COL = {"w": WHITE, "pink": (*PINK, 255)}
+    for parts, y in ((t["l1"], y1), (t["l2"], y2)):
+        x = LX
+        for txt, c in parts: shadow_text(g, (x, y), txt, fb, COL[c], 16); x += ImageDraw.Draw(g).textlength(txt, font=fb)
+    g.convert("RGB").save(out, quality=93); print(t["file"], "글씨", z)
+
+
+def render_contrast(t, out):
+    """2026-12-05 14:28 대표: 머리글 없이, 핵심어만 따옴표+핑크로 크게, 나머지는 흰색으로 조금 작게 — 크기·색 대비"""
+    th = grade_full(t)
+    L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
+    LX = 64; COL = {"w": WHITE, "pink": (*PINK, 255)}
+    lines = t["lines"]   # [[(text, color, size), ...], ...]
+    y = TH - t.get("bottom", 64)
+    for parts in reversed(lines):
+        h = max(pt[2] for pt in parts); y -= h
+        x = LX
+        for pt in parts:
+            txt, c, sz = pt[:3]; kx = pt[3] if len(pt) > 3 else 0; x += kx   # 따옴표 앞뒤 간격 좁히기
+            f = F("Heavy", sz); ty = y + (h - sz) * 0.82; tw = ImageDraw.Draw(th).textlength(txt, font=f)
+            if len(pt) > 4 and pt[4] == "ul":   # 밸류노트 시그니처: 로고와 같은 굵은 둥근 핑크 밑줄을 글자 아래쪽에 깔고 그 위에 글자
+                bb = ImageDraw.Draw(th).textbbox((x, ty), txt, font=f); uh = int(sz * .20)
+                ImageDraw.Draw(th).rounded_rectangle([x - 6, bb[3] - uh * .55, x + tw + 6, bb[3] - uh * .55 + uh], uh // 2, fill=(*PINK, 255))
+            shadow_text(th, (x, ty), txt, f, COL[c]); x += tw
+        y -= t.get("gap", 10)
+    if t.get("qmark"):   # 2026-12-05 14:29 대표: JIT 결 — 큰 제목 위에 작은 핑크 따옴표 기호
+        q = t["qmark"]; fq = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", q)   # 굵은 66 모양 따옴표 기호만(글자는 SUIT)
+        bb = ImageDraw.Draw(th).textbbox((0, 0), "“", font=fq)   # 기호 아래 끝이 첫 줄 위로 18px 떨어지게
+        shadow_text(th, (LX - bb[0], y + 84 - (bb[3] - bb[1]) - bb[1]), "“", fq, (*PINK, 255), 8)
+    th.convert("RGB").save(out, quality=93); print(t["file"], "대비형")
 
 
 def render(t, out):
+    if t.get("kind") == "contrast": return render_contrast(t, out)
+    if t.get("kind") == "cartel": return render_cartel(t, out)
     if t.get("kind") == "chips": return render_chips(t, out)
-    th = grade_full(t) if t.get("kind") == "full" else (grade_versus(t) if t.get("kind") == "versus" else grade(t))
+    th = grade_full(t) if t.get("kind") == "full" else grade(t)
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
-    ft = F("ExtraBold", t.get("ts") or (80 if t.get("kind") == "full" else 74))   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
-    z = t.get("bz", 124)
-    if t.get("bz"): MAXW = TW - 2 * LX
+    ft = F("ExtraBold", 80 if t.get("kind") == "full" else 74)   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
+    z = 124
     if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
     fb = F("Heavy", z)
@@ -150,10 +204,11 @@ def render(t, out):
     if not t["l2"]: y1 = y2   # 2026-11-30 23:39 대표 "한 줄로 쓰자": 큰 글씨 한 줄(흰색+핑크를 한 줄에)
     yt = y1 - 30 - ft.size
     # 위 작은 줄: 핑크 막대 + 회색 글씨
-    D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
-    zt = ft.size
-    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if (t.get("kind") == "full" or t.get("ts")) else TW * .66): zt -= 2
-    shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
+    if t.get("top"):   # 2026-12-05 대표: 위 작은 줄 없이 큰 문구만 쓰는 안도 있다
+        D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
+        zt = ft.size
+        while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if t.get("kind") == "full" else TW * .66): zt -= 2
+        shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
     for parts, y in ((t["l1"], y1), (t["l2"], y2)) if t["l2"] else ((t["l1"], y1),):
         x = LX
         for txt, c in parts:
