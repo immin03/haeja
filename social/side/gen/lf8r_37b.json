@@ -1,0 +1,33 @@
+{
+ "id": "lf8r_37b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a rough wooden table with closed wooden wax tablets and a bronze stylus beside a stone wall of an ancient Roman villa, a folded wool cloak on a three-legged stool, warm sunlight from a doorway, terracotta floor tiles Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25302-4e83-7f70-a0f3-7500899b435c",
+  "status_url": "https://api.higgsfield.ai/requests/01a25302-4e83-7f70-a0f3-7500899b435c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25302-4e83-7f70-a0f3-7500899b435c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25302-4e83-7f70-a0f3-7500899b435c",
+  "status_url": "https://api.higgsfield.ai/requests/01a25302-4e83-7f70-a0f3-7500899b435c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25302-4e83-7f70-a0f3-7500899b435c/cancel",
+  "expires_at": "2026-12-15T00:16:39.038861+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25302-4e83-7f70-a0f3-7500899b435c/e0956a02-f913-4f4e-bf15-a33ca2daa424.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf8r_37b.png"
+}
