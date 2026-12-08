@@ -256,6 +256,8 @@ REDO = {
  "lf8s_41": f"an ancient Roman country villa bedroom with stone walls and a terracotta floor in soft golden evening light, an old grey-haired Roman man resting on a low wooden bed under wool blankets with eyes closed and a calm faint smile, a few attendants in tunics standing quietly, a {LAMP} on a stone ledge. No lampshades, no modern furniture",
  "lf8s_41b": "a small gilded golden statue of the goddess Fortuna holding a rudder and a horn of plenty, standing on a marble pedestal beside a stone wall with a painted red fresco band in an ancient Roman bedchamber, a low wooden bed with wool covers, warm evening light. No modern furniture" + NOP,
 }
+# 다시 만든 그림에도 남은 원형 건초(r_08)·아스팔트(r_15) → 그 부분을 잘라 낸 사본(lf8c_)
+CROP = {"lf8r_08": "lf8c_08", "lf8r_15": "lf8c_15"}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
@@ -276,15 +278,16 @@ def rows():
             if g in ALT and i >= ALT[g][0]:
                 _, sc, kd = ALT[g]; gg = g * 10 + 1; im = f"lf8{'e' if kd == 'e' else 's'}_{g:02d}b"
                 if im in REDO: im, sc = "lf8r_" + im.split("_", 1)[1], REDO[im]
-            m = SRC_RE.search(t); src = m.group(1) if m else None
+            m = SRC_RE.search(t); src = m.group(1) if m else None; im = CROP.get(im, im)
             out.append({"k": f"d{n:03d}", "n": n, "g": gg, "img": im, "scene": sc, "kind": kd, "emp": True,
                         "text": SRC_RE.sub("", t).strip(), "src": src})
     return out
 
 
 def jobs():
-    E_, S_ = [], []; seen = set()
+    E_, S_ = [], []; seen = set(); INV = {v: k for k, v in CROP.items()}
     for r in rows():
+        r["img"] = INV.get(r["img"], r["img"])
         if r["kind"] == "c" or r["img"] in seen: continue
         seen.add(r["img"])
         p = prompt_of(r["scene"], r["kind"])
