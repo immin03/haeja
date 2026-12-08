@@ -246,7 +246,16 @@ ALT = {
  46: (2, "a wide river winding through green hills and olive groves in warm golden evening light" + NOP, "n"),
  47: (2, "the sun rising over layers of misty hills, golden rays spreading across a quiet valley" + NOP, "n"),
 }
-REDO = {}
+# 12/8 격자 점검: 강 위에 뜬 막사(e_02) · 현대 원형 건초 더미(s_08) · 아스팔트 길(s_15) · 유리창(s_27) · 현대 방(s_37b·s_41b) · 갓 씌운 전등(s_41) → 다시 만든다(lf8r_)
+REDO = {
+ "lf8e_02": f"{EMP} standing at the open flap of a leather army tent at dusk on a snowy riverbank camp, a long row of small campfires and tents stretching along the solid frozen ground behind him, calm grave face",
+ "lf8s_08": "a golden wheat field at harvest time in ancient Italy, half of it reaped by hand, small hand-tied upright sheaves of wheat stalks standing in rows, a wooden rake leaning on one, soft warm sky. No round bales, no machinery, no tractors" + NOP,
+ "lf8s_15": "an ancient Roman roadside of old stone tombs and family grave monuments under umbrella pines in soft golden afternoon light, beside an old road of large worn grey basalt paving stones, dry grass. No asphalt, no modern road" + NOP,
+ "lf8s_27": "a quiet ancient Roman bedroom with rough plastered stone walls in soft late afternoon light, a low wooden bed with neatly folded cream wool blankets, a small open window with wooden shutters and no glass, olive trees outside" + NOP,
+ "lf8s_37b": "a rough wooden table with closed wooden wax tablets and a bronze stylus beside a stone wall of an ancient Roman villa, a folded wool cloak on a three-legged stool, warm sunlight from a doorway, terracotta floor tiles" + NOP,
+ "lf8s_41": f"an ancient Roman country villa bedroom with stone walls and a terracotta floor in soft golden evening light, an old grey-haired Roman man resting on a low wooden bed under wool blankets with eyes closed and a calm faint smile, a few attendants in tunics standing quietly, a {LAMP} on a stone ledge. No lampshades, no modern furniture",
+ "lf8s_41b": "a small gilded golden statue of the goddess Fortuna holding a rudder and a horn of plenty, standing on a marble pedestal beside a stone wall with a painted red fresco band in an ancient Roman bedchamber, a low wooden bed with wool covers, warm evening light. No modern furniture" + NOP,
+}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 

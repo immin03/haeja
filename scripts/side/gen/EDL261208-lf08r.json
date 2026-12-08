@@ -1,0 +1,74 @@
+[
+ {
+  "id": "lf8r_02",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing at the open flap of a leather army tent at dusk on a snowy riverbank camp, a long row of small campfires and tents stretching along the solid frozen ground behind him, calm grave face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "lf8r_08",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a golden wheat field at harvest time in ancient Italy, half of it reaped by hand, small hand-tied upright sheaves of wheat stalks standing in rows, a wooden rake leaning on one, soft warm sky. No round bales, no machinery, no tractors Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf8r_15",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "an ancient Roman roadside of old stone tombs and family grave monuments under umbrella pines in soft golden afternoon light, beside an old road of large worn grey basalt paving stones, dry grass. No asphalt, no modern road Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf8r_27",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a quiet ancient Roman bedroom with rough plastered stone walls in soft late afternoon light, a low wooden bed with neatly folded cream wool blankets, a small open window with wooden shutters and no glass, olive trees outside Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf8r_37b",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a rough wooden table with closed wooden wax tablets and a bronze stylus beside a stone wall of an ancient Roman villa, a folded wool cloak on a three-legged stool, warm sunlight from a doorway, terracotta floor tiles Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf8r_41",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "an ancient Roman country villa bedroom with stone walls and a terracotta floor in soft golden evening light, an old grey-haired Roman man resting on a low wooden bed under wool blankets with eyes closed and a calm faint smile, a few attendants in tunics standing quietly, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a stone ledge. No lampshades, no modern furniture. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf8r_41b",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a small gilded golden statue of the goddess Fortuna holding a rudder and a horn of plenty, standing on a marble pedestal beside a stone wall with a painted red fresco band in an ancient Roman bedchamber, a low wooden bed with wool covers, warm evening light. No modern furniture Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ }
+]
