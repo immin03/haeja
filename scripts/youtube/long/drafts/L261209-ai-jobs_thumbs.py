@@ -7,13 +7,14 @@ import vn2
 LIB = os.path.join(HERE, "..", "..", "..", "blog", "media", "lib")
 TW, TH = 1280, 720; PINK = vn2.PINK; WHITE = (255, 255, 255, 255); GREY = (200, 200, 205, 255)
 
-SETS = [   # 2026-12-06 AI 일자리 역설 편 — A 기본안(대결 구도: 힌턴 얼굴 + 젠슨 황 작은 얼굴)
-    dict(kind="face", file="thumb_a.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.70, top="AI의 대부 vs 젠슨 황",
-         face2=dict(photo="commons_jensenhuang_1.jpg", c=(.45, .36), r=.30, size=300, at=(40, 40)),
-         l1=[("인간이 쓸모없어져야", "w")], l2=[("오르는 AI 주식", "pink")]),
-    dict(kind="face", file="thumb_d.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.70, top="AI의 대부 vs 젠슨 황", l1=[("내 일자리가 살면", "w")], l2=[("AI 주식이 죽는다", "pink")]),
-    dict(kind="face", file="thumb_b.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.70, top="AI의 대부 · 2026년 11월", l1=[("“제가 틀렸습니다”", "w")], l2=[("그래서 더 무섭다", "pink")]),
-    dict(kind="face", file="thumb_c.jpg", photo="commons_jensenhuang_1.jpg", zoom=1.0, face=(.45, .36), fpos=.70, top="젠슨 황 · 2026년 9월", l1=[("“전부 틀렸다”", "w")], l2=[("그럼 엔비디아는?", "pink")]),
+SETS = [   # 2026-12-08 14:15 대표 "진짜 신중하게 제대로 해봐. 이거 아니잖아" — 12/7 보완(일론 머스크·월급→AI 회사 이익) 반영, 제목과 겹치지 않는 세 갈래 훅, 글씨 크기 통일(위 줄 92 · 큰 글씨 120)
+    # A 대결 + 영상의 결론: 두 사람을 반씩 나란히(동그라미 합성 대신)
+    dict(kind="versus", file="thumb_a.jpg", left=dict(photo="commons_hinton_1.jpg", c=(.50, .30), zoom=1.0), right=dict(photo="commons_jensenhuang_1.jpg", c=(.47, .38)),
+         top="AI의 대부 vs 젠슨 황", ts=92, bz=120, l1=[("일자리가 살면", "w")], l2=[("AI 주식이 죽는다", "pink")]),
+    # B 보는 사람의 월급: 영상 3장 추정(9조 달러를 사람을 대신해서 벌면 2032년 미국 임금의 20.7%)
+    dict(kind="full", file="thumb_b.jpg", photo="il_L261109p_box_exit.jpeg", cy=.42, dim=.85, top="9조 달러 AI 투자의 계산서", ts=92, bz=120, l1=[("미국 월급 5장 중 1장", "w")], l2=[("사라져야 본전", "pink")]),
+    # C AI의 대부의 고백(실제 영상 ②)
+    dict(kind="face", file="thumb_c.jpg", photo="commons_hinton_1.jpg", zoom=1.0, face=(.50, .33), fpos=.82, top="AI의 대부 · 2026년 11월", ts=92, bz=120, l1=[("“제가 틀렸습니다”", "w")], l2=[("그래서 더 무섭다", "pink")]),
 ]
 
 
@@ -104,7 +105,7 @@ def grade_full(t):
     y0 = min(max(0, int(im.height * t.get("cy", .4) - TH * .4)), im.height - TH); x0 = (im.width - TW) // 2
     im = im.crop((x0, y0, x0 + TW, y0 + TH))
     # 2026-11-30 19:22 대표 "사진은 밝은 톤 유지해서": 색·밝기를 그대로 두고(흑백으로 죽이지 않는다) 글씨 자리만 아래에서 살짝 어둡게
-    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(1.0).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
+    g = ImageEnhance.Brightness(ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.05)).enhance(1.06)).enhance(t.get("dim", 1.0)).convert("RGBA")   # 19:25 대표 "아주 살짝만 어둡게"
     L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
     for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(215 * max(0, (y - TH * .42) / (TH * .58)) ** 1.25)))
     g.alpha_composite(L)
@@ -112,14 +113,36 @@ def grade_full(t):
     return g
 
 
+def grade_versus(t):
+    """두 사람을 왼쪽·오른쪽 반씩. 흑백 + 차가운 톤, 가운데 핑크 가는 선, 아래는 글씨 자리로 어둡게."""
+    out = Image.new("RGB", (TW, TH), (10, 10, 12)); HW = TW // 2
+    for k, side in enumerate(("left", "right")):
+        p = t[side]; im = Image.open(os.path.join(LIB, p["photo"])).convert("RGB")
+        s = max(HW / im.width, TH / im.height) * p.get("zoom", 1.0)
+        im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
+        cx, cy = int(im.width * p["c"][0]), int(im.height * p["c"][1])
+        x0 = min(max(0, cx - HW // 2), im.width - HW); y0 = min(max(0, cy - int(TH * .36)), im.height - TH)
+        im = im.crop((x0, y0, x0 + HW, y0 + TH))
+        g = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(.12)).enhance(1.35)
+        g = Image.merge("RGB", [c.point(lambda v, kk=kk: int(v * kk)) for c, kk in zip(g.split(), (.92, .96, 1.06))])
+        out.paste(g, (k * HW, 0))
+    out = out.convert("RGBA")
+    L = Image.new("RGBA", (TW, TH)); ld = ImageDraw.Draw(L)
+    for y in range(TH): ld.line([0, y, TW, y], fill=(0, 0, 0, int(235 * max(0, (y - TH * .34) / (TH * .66)) ** 1.15)))
+    out.alpha_composite(L)
+    ImageDraw.Draw(out).rectangle([HW - 3, 0, HW + 3, int(TH * .52)], fill=(*PINK, 255))
+    return out
+
+
 def render(t, out):
     if t.get("kind") == "chips": return render_chips(t, out)
-    th = grade_full(t) if t.get("kind") == "full" else grade(t)
+    th = grade_full(t) if t.get("kind") == "full" else (grade_versus(t) if t.get("kind") == "versus" else grade(t))
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
-    ft = F("ExtraBold", 80 if t.get("kind") == "full" else 74)   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
-    z = 124
+    ft = F("ExtraBold", t.get("ts") or (80 if t.get("kind") == "full" else 74))   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
+    z = t.get("bz", 124)
+    if t.get("bz"): MAXW = TW - 2 * LX
     if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
     fb = F("Heavy", z)
@@ -129,7 +152,7 @@ def render(t, out):
     # 위 작은 줄: 핑크 막대 + 회색 글씨
     D.rectangle([LX, yt + 10, LX + 12, yt + ft.size + 6], fill=(*PINK, 255))
     zt = ft.size
-    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if t.get("kind") == "full" else TW * .66): zt -= 2
+    while ImageDraw.Draw(th).textlength(t["top"], font=F("ExtraBold", zt)) > (TW - 2 * LX - 30 if (t.get("kind") == "full" or t.get("ts")) else TW * .66): zt -= 2
     shadow_text(th, (LX + 30, yt + (ft.size - zt)), t["top"], F("ExtraBold", zt), (235, 235, 240, 255), 10)
     for parts, y in ((t["l1"], y1), (t["l2"], y2)) if t["l2"] else ((t["l1"], y1),):
         x = LX
