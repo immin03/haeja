@@ -328,6 +328,8 @@ def set_design2(on):
 def _punch_win(b, lines):
     t0 = _t0(b, lines); hold = max(3.0, b.get("hold", PUNCH_HOLD), min(_scene_end(lines) - t0 - .3, 6.0))
     if b.get("until") is not None: return t0, max(.8, float(b["until"]) - t0 - .5)   # 사진이 바뀌기 직전에 사라진다
+    if b.get("until_line") and lines:   # 2026-12-10 대표(다이아몬드 시안 검수 "강조 글자가 다음 문장까지 남는다"): 그 문장이 끝나면 같이 사라진다
+        i = min(b.get("line", 0), len(lines) - 1); return t0, max(.8, lines[i][0] + lines[i][1] - t0 - .2)
     nx = b.get("_next_t0")   # 2026-11-22 대표 23:26 "하이라이트 글씨 겹침 제발 없게": 같은 장면 다음 강조가 뜨기 전에 완전히 사라진다
     if nx is not None: hold = max(.8, min(hold, nx - t0 - 1.0))
     return t0, hold
