@@ -1,6 +1,6 @@
 """lf09(세상이 너무 빨리 변해 따라가기 벅찰 때 7가지) 썸네일 3종 — 썸네일 전용 새 장면 lf9t_1~3(황제 얼굴 0장).
 12/6 대표 "썸네일 이미지 다 다르게": 구도(왼쪽 인물 허리 위 / 강물 클로즈업 / 넓은 시장 전경)·빛(낮 / 노을 / 새벽)을 서로 다르게, 글자 위치도 장면에 맞춰
-(t1 낮·왼쪽 키오스크 앞 인물 → 오른쪽 / t2 노을·강물 클로즈업 → 위 가운데 / t3 새벽·넓은 시장 → 왼쪽 아래). 글자 톤은 thumb_lf03 과 같다: 아이보리 + 샴페인 금, 왼쪽 위 「명상록」, 빨강·노랑·검은 테두리 없음.
+(t1 낮·키오스크 앞 인물(뒤집어 오른쪽) → 글자 왼쪽 위 / t2 노을·강물 클로즈업 → 위 가운데 / t3 새벽·넓은 시장 → 왼쪽 아래). 글자 톤은 thumb_lf03 과 같다: 아이보리 + 샴페인 금, 왼쪽 위 「명상록」, 빨강·노랑·검은 테두리 없음.
 저장소 루트에서: OUT=/home/claude/up/ python3 scripts/side/ed_long/thumb_lf09.py"""
 import os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -51,8 +51,9 @@ def ext(n): return n + ('.jpeg' if os.path.exists(G + n + '.jpeg') else '.png')
 
 
 o = []
-# t1 낮 · 왼쪽 키오스크 앞 인물 → 글자 오른쪽 아래
-o.append(put(bg(ext('lf9t_1'), 'right', 118), [('세상이 나만', SU(104), IVO), ('두고 가는 것 같을 때', SU(92), GOLD)], 'lf09_t1.jpg', align='left', anchor='bottom', x=500, edge=80))
+# t1 낮 · 키오스크 앞 인물(좌우 뒤집어 오른쪽에 둠 — 왼쪽 위 「명상록」 이 얼굴을 가리지 않게) → 글자 왼쪽 위
+from PIL import ImageOps
+o.append(put(ImageOps.mirror(bg(ext('lf9t_1'), 'top', 105)), [('세상이 나만', SU(100), IVO), ('두고 가는 것 같을 때', SU(90), GOLD)], 'lf09_t1.jpg', align='left', anchor='top', x=60, edge=205))
 # t2 노을 · 강물 클로즈업(위가 어둡다) → 글자 위 가운데
 o.append(put(bg(ext('lf9t_2'), 'top', 100, cy=.5, sat=1.05), [('늦은 게 아니라', SU(104), IVO), ('배우는 중이다', SU(136), GOLD)], 'lf09_t2.jpg', align='center', anchor='top', edge=150))
 # t3 새벽 · 넓은 로마 시장 → 글자 왼쪽 아래
