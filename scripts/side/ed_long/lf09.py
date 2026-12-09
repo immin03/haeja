@@ -251,7 +251,11 @@ ALT = {
  42: (2, "an ancient Roman road of large grey paving stones lined with umbrella pines at golden evening light" + NOP, "r"),
  43: (2, "the sun rising over a wide calm river valley, golden rays spreading over the water and the hills" + NOP, "n"),
 }
-REDO = {}
+# 12/9 격자 점검: 가짜 한글 간판(s_24b) · 돌판처럼 보이는 밀랍판과 펜 같은 철필(s_34) → 다시 만든다(lf9r_)
+REDO = {
+ "lf9s_24b": "a bright Korean community service center lobby with a long wooden staff counter, two friendly staff members at computers seen from a distance, rows of grey waiting chairs, soft daylight, plain blank walls with no signs, no lettering anywhere",
+ "lf9s_34": "a single ancient Roman wooden-framed wax writing tablet with a dark honey-coloured wax surface and one short scratched line, a thin pointed bronze stylus with a flat end lying beside it on a rough wooden table, soft morning sunlight. No pens, no paper" + NOP,
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
