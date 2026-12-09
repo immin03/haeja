@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_c17_premiere",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. Flashbulbs pop and searchlights sweep, the diamond ring sparkles on the gloved hand, slow push-in. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b67-a3e4-725d-a6fb-90208721aa42/637153ee-a598-447c-b986-8e51a3e6dcf7.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b76-bf8a-77ba-8391-becca7ac0ad9",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-bf8a-77ba-8391-becca7ac0ad9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-bf8a-77ba-8391-becca7ac0ad9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b76-bf8a-77ba-8391-becca7ac0ad9",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-bf8a-77ba-8391-becca7ac0ad9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-bf8a-77ba-8391-becca7ac0ad9/cancel",
+  "expires_at": "2026-12-16T15:44:00.899320+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b76-bf8a-77ba-8391-becca7ac0ad9/28955e54-23f6-4e95-a88e-09ba3fb5e2df.mp4"
+  }
+ },
+ "seconds": 205,
+ "file": "scripts/blog/media/lib/il_L261212d_v_c17_premiere.mp4"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_c16_invite",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. The hand slowly turns the sealed envelope over and breaks the wax seal, soft light shifts. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b67-a3df-7ce4-876c-3fd1124e11e0/9f3e1770-0802-4917-b753-53b6d10e8e29.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b76-bce3-7584-a87b-c3606f3f1674",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-bce3-7584-a87b-c3606f3f1674/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-bce3-7584-a87b-c3606f3f1674/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b76-bce3-7584-a87b-c3606f3f1674",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-bce3-7584-a87b-c3606f3f1674/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-bce3-7584-a87b-c3606f3f1674/cancel",
+  "expires_at": "2026-12-16T15:42:29.526587+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b76-bce3-7584-a87b-c3606f3f1674/8c62a8a9-d864-46fa-8cdf-e94d844bf88e.mp4"
+  }
+ },
+ "seconds": 118,
+ "file": "scripts/blog/media/lib/il_L261212d_v_c16_invite.mp4"
+}

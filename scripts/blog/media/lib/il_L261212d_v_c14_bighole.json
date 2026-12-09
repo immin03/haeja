@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_c14_bighole",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. Ropes and buckets move up and down across the pit, dust rises, camera slowly pans across the vast hole. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b67-a420-7aca-8a6e-6c5070891cff/c4162176-cc07-4302-a907-67d8f69153c0.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b76-a084-70b9-b1ee-95a887b8d30f",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-a084-70b9-b1ee-95a887b8d30f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-a084-70b9-b1ee-95a887b8d30f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b76-a084-70b9-b1ee-95a887b8d30f",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-a084-70b9-b1ee-95a887b8d30f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-a084-70b9-b1ee-95a887b8d30f/cancel",
+  "expires_at": "2026-12-16T15:44:03.828457+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b76-a084-70b9-b1ee-95a887b8d30f/67b4d0d5-ab7e-4f00-a51f-ffb3ecd09dd5.mp4"
+  }
+ },
+ "seconds": 217,
+ "file": "scripts/blog/media/lib/il_L261212d_v_c14_bighole.mp4"
+}

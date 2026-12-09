@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_c15_bank",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. The hands push the stacks of gold coins across the desk, coins glint, slow push-in. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b67-a437-7db9-9ffc-110ea1fdc0d3/6fb972da-66a8-4283-aa8b-11dda148c71d.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b76-a203-7f32-a143-b211a10a9c4c",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-a203-7f32-a143-b211a10a9c4c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-a203-7f32-a143-b211a10a9c4c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b76-a203-7f32-a143-b211a10a9c4c",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b76-a203-7f32-a143-b211a10a9c4c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b76-a203-7f32-a143-b211a10a9c4c/cancel",
+  "expires_at": "2026-12-16T15:44:33.743942+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b76-a203-7f32-a143-b211a10a9c4c/2a629917-0335-4c9c-8d8e-ad164a49d0a0.mp4"
+  }
+ },
+ "seconds": 248,
+ "file": "scripts/blog/media/lib/il_L261212d_v_c15_bank.mp4"
+}
