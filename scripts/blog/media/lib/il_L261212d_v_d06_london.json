@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_d06_london",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image, not an illustration, not a drawing, no watercolor. Slow drift forward through the fog toward the stone building, gas lamps flicker. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-73cf-7667-9fe8-f6e53f96e609/4c5331fc-75b7-4785-a26a-a6edb00b4853.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b30-644c-78dd-b858-36162895b6fd",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b30-644c-78dd-b858-36162895b6fd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b30-644c-78dd-b858-36162895b6fd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b30-644c-78dd-b858-36162895b6fd",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b30-644c-78dd-b858-36162895b6fd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b30-644c-78dd-b858-36162895b6fd/cancel",
+  "expires_at": "2026-12-16T14:27:51.397441+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b30-644c-78dd-b858-36162895b6fd/79a57d3e-13e7-4607-80b3-a15ba6e62c75.mp4"
+  }
+ },
+ "seconds": 247,
+ "file": "scripts/blog/media/lib/il_L261212d_v_d06_london.mp4"
+}

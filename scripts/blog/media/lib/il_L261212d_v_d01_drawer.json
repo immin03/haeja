@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_d01_drawer",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image, not an illustration, not a drawing, no watercolor. The drawer slides open slowly, camera gently pushes in toward the two velvet boxes. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-3f51-792e-a57c-c31b927959b5/9bdea339-da4b-48a6-a334-2a0311461fde.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b2c-548f-7adb-b8dd-12c3aa76e1d1",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b2c-548f-7adb-b8dd-12c3aa76e1d1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b2c-548f-7adb-b8dd-12c3aa76e1d1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b2c-548f-7adb-b8dd-12c3aa76e1d1",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b2c-548f-7adb-b8dd-12c3aa76e1d1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b2c-548f-7adb-b8dd-12c3aa76e1d1/cancel",
+  "expires_at": "2026-12-16T14:24:47.154912+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b2c-548f-7adb-b8dd-12c3aa76e1d1/4244f086-4c1e-4420-abd0-7a5bf1a72ea6.mp4"
+  }
+ },
+ "seconds": 326,
+ "file": "scripts/blog/media/lib/il_L261212d_v_d01_drawer.mp4"
+}

@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_d02_goldscale",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image, not an illustration, not a drawing, no watercolor. Slow orbit around the gold ring on the scale, light glints across the metal. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-3e78-7bff-aa13-e83861ac6168/cae37141-f1f3-4540-a480-4571aadc1a4d.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b2c-54d5-70c4-ac1b-c1566498339a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b2c-54d5-70c4-ac1b-c1566498339a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b2c-54d5-70c4-ac1b-c1566498339a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b2c-54d5-70c4-ac1b-c1566498339a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b2c-54d5-70c4-ac1b-c1566498339a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b2c-54d5-70c4-ac1b-c1566498339a/cancel",
+  "expires_at": "2026-12-16T14:23:13.685841+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b2c-54d5-70c4-ac1b-c1566498339a/1d6a94cf-7a89-4fd3-b49e-ca6f78c84eb6.mp4"
+  }
+ },
+ "seconds": 234,
+ "file": "scripts/blog/media/lib/il_L261212d_v_d02_goldscale.mp4"
+}
