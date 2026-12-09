@@ -488,7 +488,7 @@ spec["music"] = dict(spec["music"], bed=["social/music/own/bed_tension_a.mp3@0",
 TITLE = "인간이 쓸모없어져야 오르는 AI 주식 | 'AI 대부'와 젠슨 황의 10년 싸움, 9조 달러는 누구의 월급에서 나오나"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261208-ai-jobs-paradox",
- "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 3,
+ "scheduled_at": "2026-12-09T19:00:00+09:00", "manual": True, "qa_rev": 4,
  "opening": "2016 힌턴 '영상의학과 의사는 절벽 너머 코요테' 실제 영상 → 10년 뒤 오히려 부족 → 2026.11 '제가 틀렸습니다' → 이 고백이 맞을수록 AI 주식이 위험 → 세 가지 질문",
  "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
  "endscreen_target": "L261208-optimus-hand", "endscreen_also": "L261204-ant-btc",
@@ -511,8 +511,8 @@ spec.update({
  "orig_mode": "sot_test", "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
- "thumb_fixed": "2026-12-06 — 썸네일은 drafts/L261209-ai-jobs_thumbs.py에서 따로 만든다",
- "thumb": {"photo": "commons_hinton_1.jpg", "focus_x": 0.5, "l1": "인간이 쓸모없어져야", "l2": "오르는 AI 주식", "pos": "left"},
+ "thumb_fixed": "2026-12-09 — 썸네일은 관리자 썸네일 스튜디오(T261208-ai-jobs) 시안 2·4·1번, 대표 17:03~17:06 확정",
+ "thumb": {"photo": "aj_thumb_amodei.jpg", "focus_x": 0.5, "l1": "사무직 신입", "l2": "절반이 사라진다", "pos": "left"},
  "scenes": sc,
 })
 os.makedirs(os.path.dirname(OUT), exist_ok=True)

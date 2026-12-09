@@ -65,7 +65,7 @@
  "plan": "P261208-ai-jobs-paradox",
  "scheduled_at": "2026-12-09T19:00:00+09:00",
  "manual": true,
- "qa_rev": 3,
+ "qa_rev": 4,
  "opening": "2016 힌턴 '영상의학과 의사는 절벽 너머 코요테' 실제 영상 → 10년 뒤 오히려 부족 → 2026.11 '제가 틀렸습니다' → 이 고백이 맞을수록 AI 주식이 위험 → 세 가지 질문",
  "hook_type": "실제 영상 콜드 오픈(가벼운 과거 → 무거운 현재) + 역설 + 질문 세 개",
  "endscreen_target": "L261208-optimus-hand",
@@ -134,12 +134,12 @@
  "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
  "voice_speed": 1.0,
  "photo_lift": 1.25,
- "thumb_fixed": "2026-12-06 — 썸네일은 drafts/L261209-ai-jobs_thumbs.py에서 따로 만든다",
+ "thumb_fixed": "2026-12-09 — 썸네일은 관리자 썸네일 스튜디오(T261208-ai-jobs) 시안 2·4·1번, 대표 17:03~17:06 확정",
  "thumb": {
-  "photo": "commons_hinton_1.jpg",
+  "photo": "aj_thumb_amodei.jpg",
   "focus_x": 0.5,
-  "l1": "인간이 쓸모없어져야",
-  "l2": "오르는 AI 주식",
+  "l1": "사무직 신입",
+  "l2": "절반이 사라진다",
   "pos": "left"
  },
  "scenes": [
@@ -215,7 +215,7 @@
       "word": "대부로 불리"
      },
      {
-      "lib": "commons_hinton_1_wide.jpg",
+      "lib": "commons_hinton_1.jpg",
       "d": 3.21,
       "word": "2년 전 노"
      },
@@ -377,7 +377,7 @@
       "word": "누구의 월급"
      },
      {
-      "lib": "commons_jensenhuang_1_wide.jpg",
+      "lib": "commons_jensenhuang_1.jpg",
       "word": "일자리와 주"
      }
     ],
@@ -443,7 +443,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_jensenhuang_2_wide.jpg",
+      "lib": "commons_jensenhuang_2.jpg",
       "d": 3.1
      },
      {
@@ -555,7 +555,7 @@
       "d": 3.37
      },
      {
-      "lib": "commons_hinton_4_wide.jpg",
+      "lib": "commons_hinton_4.jpg",
       "d": 3.37,
       "word": "공개적으로"
      },
@@ -754,7 +754,7 @@
       "word": "막힐 수 있"
      },
      {
-      "lib": "commons_constructiondc_3_wide.jpg",
+      "lib": "commons_constructiondc_3.jpg",
       "word": "동시에 일자"
      }
     ],
@@ -798,7 +798,7 @@
       "d": 3.58
      },
      {
-      "lib": "commons_jensenhuang_3_wide.jpg",
+      "lib": "commons_jensenhuang_3.jpg",
       "word": "같은 인터뷰"
      }
     ],
@@ -910,7 +910,7 @@
       "d": 5.35
      },
      {
-      "lib": "commons_datacenter_3_wide.jpg",
+      "lib": "commons_datacenter_3.jpg",
       "d": 4.65,
       "word": "맞는 말일"
      },
@@ -1343,7 +1343,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_amodei_1_wide.jpg"
+      "lib": "commons_amodei_1.jpg"
      }
     ],
     "wash_amt": 0.85,
@@ -1472,7 +1472,7 @@
       "d": 3.64
      },
      {
-      "lib": "commons_optimus_1_wide.jpg",
+      "lib": "commons_optimus_1.jpg",
       "d": 3.64,
       "word": "머스크입니다"
      },
@@ -1885,7 +1885,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "commons_pearlstreet_1_wide.jpg",
+      "lib": "commons_pearlstreet_1.jpg",
       "d": 3.15
      },
      {
@@ -1894,7 +1894,7 @@
       "word": "돈이 앞서"
      },
      {
-      "lib": "commons_fibertrench_1_wide.jpg",
+      "lib": "commons_fibertrench_1.jpg",
       "d": 3.15,
       "word": "못해 무너지"
      },

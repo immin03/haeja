@@ -1,4 +1,5 @@
-"""AI 일자리 편 썸네일 A·B·C (2026-12-08) — 앤트로픽·비트코인 편 JIT 결(대비형) 틀 그대로, 실제 영상 장면\n사용: python3 scripts/youtube/long/drafts/L261209-ai-jobs_thumbs.py <out_dir>\n"""
+"""[2026-12-09 사용 안 함 — 확정 썸네일은 관리자 썸네일 스튜디오 T261208-ai-jobs 시안. 다시 돌리면 확정본을 덮어쓴다]
+AI 일자리 편 썸네일 A·B·C (2026-12-08) — 앤트로픽·비트코인 편 JIT 결(대비형) 틀 그대로, 실제 영상 장면\n사용: python3 scripts/youtube/long/drafts/L261209-ai-jobs_thumbs.py <out_dir>\n"""
 import os, sys
 from PIL import Image, ImageDraw, ImageFilter, ImageEnhance, ImageChops, ImageFont
 
