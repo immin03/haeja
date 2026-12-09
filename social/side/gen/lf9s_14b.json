@@ -1,0 +1,33 @@
+{
+ "id": "lf9s_14b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a bright modern Korean electronics store aisle with tablets and phones on display tables, warm light, screens not readable Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25820-41eb-79dc-82da-e82603412a44",
+  "status_url": "https://api.higgsfield.ai/requests/01a25820-41eb-79dc-82da-e82603412a44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25820-41eb-79dc-82da-e82603412a44/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25820-41eb-79dc-82da-e82603412a44",
+  "status_url": "https://api.higgsfield.ai/requests/01a25820-41eb-79dc-82da-e82603412a44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25820-41eb-79dc-82da-e82603412a44/cancel",
+  "expires_at": "2026-12-16T00:07:28.261590+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25820-41eb-79dc-82da-e82603412a44/1d7e68d1-4b84-4401-ad7a-57f506de6261.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf9s_14b.png"
+}

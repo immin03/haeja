@@ -1,0 +1,33 @@
+{
+ "id": "lf9t_3",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "wide view of an ancient Roman street market opening at dawn: merchants in wool tunics setting up wooden stalls with baskets of fruit, bread and clay jars along a stone-paved street, pale blue and soft pink dawn sky, the first golden sunlight touching the tops of brick buildings, people small in the frame. Ancient Roman setting only. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25822-ac04-7496-9869-01cb141a529a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25822-ac04-7496-9869-01cb141a529a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25822-ac04-7496-9869-01cb141a529a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25822-ac04-7496-9869-01cb141a529a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25822-ac04-7496-9869-01cb141a529a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25822-ac04-7496-9869-01cb141a529a/cancel",
+  "expires_at": "2026-12-16T00:10:04.601289+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25822-ac04-7496-9869-01cb141a529a/fc2c215d-372b-4628-a1e2-9c8882362bc6.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf9t_3.png"
+}

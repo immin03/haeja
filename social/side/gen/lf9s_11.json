@@ -1,0 +1,33 @@
+{
+ "id": "lf9s_11",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "rows of tiny green seedlings sprouting from dark soil in an ancient Roman terraced garden, clay pots and a wooden watering bucket, soft morning sunlight Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25820-078b-7388-800f-6055515dd938",
+  "status_url": "https://api.higgsfield.ai/requests/01a25820-078b-7388-800f-6055515dd938/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25820-078b-7388-800f-6055515dd938/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25820-078b-7388-800f-6055515dd938",
+  "status_url": "https://api.higgsfield.ai/requests/01a25820-078b-7388-800f-6055515dd938/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25820-078b-7388-800f-6055515dd938/cancel",
+  "expires_at": "2026-12-16T00:07:11.092858+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25820-078b-7388-800f-6055515dd938/7214044c-c2f7-40e4-8ea8-12b1d6bac3b1.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf9s_11.png"
+}

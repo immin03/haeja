@@ -1,0 +1,33 @@
+{
+ "id": "lf9s_31",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 63 with short grey hair and glasses sitting at a desk at night, overwhelmed, with a smartphone, a tablet and a thick instruction booklet spread out in front of him, rubbing his forehead, warm desk lamp. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25821-4e74-7230-8d15-994d06f50dcf",
+  "status_url": "https://api.higgsfield.ai/requests/01a25821-4e74-7230-8d15-994d06f50dcf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25821-4e74-7230-8d15-994d06f50dcf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25821-4e74-7230-8d15-994d06f50dcf",
+  "status_url": "https://api.higgsfield.ai/requests/01a25821-4e74-7230-8d15-994d06f50dcf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25821-4e74-7230-8d15-994d06f50dcf/cancel",
+  "expires_at": "2026-12-16T00:08:34.959584+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25821-4e74-7230-8d15-994d06f50dcf/7d8772d0-17db-4455-9497-8e20005f95d2.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf9s_31.png"
+}

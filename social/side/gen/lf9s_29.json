@@ -1,0 +1,33 @@
+{
+ "id": "lf9s_29",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with shoulder-length dark hair tied back walking out of a community center building with a small notebook in her hand, a proud quiet smile, bright afternoon sun. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25821-1be2-7f0a-be35-87556b18b1cc",
+  "status_url": "https://api.higgsfield.ai/requests/01a25821-1be2-7f0a-be35-87556b18b1cc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25821-1be2-7f0a-be35-87556b18b1cc/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25821-1be2-7f0a-be35-87556b18b1cc",
+  "status_url": "https://api.higgsfield.ai/requests/01a25821-1be2-7f0a-be35-87556b18b1cc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25821-1be2-7f0a-be35-87556b18b1cc/cancel",
+  "expires_at": "2026-12-16T00:08:21.678436+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25821-1be2-7f0a-be35-87556b18b1cc/2384dab9-ed13-4e36-bea8-22cd908e88de.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf9s_29.png"
+}
