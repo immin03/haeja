@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_c01_pit",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. Dust drifts across the pit, the man stands still, camera slowly cranes forward over his shoulder toward the vast mine. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b62-c8da-7843-9f75-c9aaceaa8f26/f668a12b-2f48-4222-bfee-dc44f951ddc3.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b6b-bad9-7e08-b8e7-90121e5d9aca",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b6b-bad9-7e08-b8e7-90121e5d9aca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b6b-bad9-7e08-b8e7-90121e5d9aca/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b6b-bad9-7e08-b8e7-90121e5d9aca",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b6b-bad9-7e08-b8e7-90121e5d9aca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b6b-bad9-7e08-b8e7-90121e5d9aca/cancel",
+  "expires_at": "2026-12-16T15:30:37.634183+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b6b-bad9-7e08-b8e7-90121e5d9aca/c48218a9-e267-490b-abe3-8751ae2369f6.mp4"
+  }
+ },
+ "seconds": 123,
+ "file": "scripts/blog/media/lib/il_L261212d_v_c01_pit.mp4"
+}

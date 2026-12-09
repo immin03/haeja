@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_e01_close",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. The velvet lid slowly closes over the ring, then the drawer slides shut and the frame goes dark. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b63-71a7-7693-ae1e-d2a10fb5cb62/c9c6bad2-38fb-4f5d-a04e-c423ff28135f.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b72-2eab-78ba-87a1-998c45038a2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b72-2eab-78ba-87a1-998c45038a2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b72-2eab-78ba-87a1-998c45038a2a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b72-2eab-78ba-87a1-998c45038a2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b72-2eab-78ba-87a1-998c45038a2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b72-2eab-78ba-87a1-998c45038a2a/cancel",
+  "expires_at": "2026-12-16T15:38:00.840097+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b72-2eab-78ba-87a1-998c45038a2a/269768a8-1210-45a6-bb59-a82bda505ece.mp4"
+  }
+ },
+ "seconds": 148,
+ "file": "scripts/blog/media/lib/il_L261212d_v_e01_close.mp4"
+}

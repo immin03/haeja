@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_c03_corridor",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image. The men walk slowly away from camera toward the door, camera follows at a steady distance. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b62-ca51-7758-badb-afa879afe5d0/e64369fb-ed59-409b-a20f-710fc44aa25e.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b6b-babc-7282-8515-0fbb97548c57",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b6b-babc-7282-8515-0fbb97548c57/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b6b-babc-7282-8515-0fbb97548c57/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b6b-babc-7282-8515-0fbb97548c57",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b6b-babc-7282-8515-0fbb97548c57/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b6b-babc-7282-8515-0fbb97548c57/cancel",
+  "expires_at": "2026-12-16T15:30:29.550047+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b6b-babc-7282-8515-0fbb97548c57/0bf8f961-4684-4c82-a6e8-a643ad4c1d99.mp4"
+  }
+ },
+ "seconds": 117,
+ "file": "scripts/blog/media/lib/il_L261212d_v_c03_corridor.mp4"
+}
