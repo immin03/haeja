@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       files: { description: '작업 파일 이름(확장자 빼고, 띄어쓰기 구분)', required: false, default: '' }
-      max_usd: { description: '이번 실행 비용 상한(달러)', required: false, default: '2' }
+      max_usd: { description: '이번 실행 비용 상한(달러, 최대 20)', required: false, default: '15' }
 permissions:
   contents: write
 concurrency: yt-illust
@@ -19,7 +19,7 @@ jobs:
       HF_API_KEY: ${{ secrets.HF_API_KEY }}
       HF_API_KEY_ID: ${{ secrets.HF_API_KEY_ID }}
       HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
-      YT_ILLUST_MAX_USD: ${{ github.event.inputs.max_usd || '2' }}
+      YT_ILLUST_MAX_USD: ${{ github.event.inputs.max_usd || '15' }}   # 2026-12-09 대표: 회차 나누지 말고 한 번에
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }

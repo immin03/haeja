@@ -20,13 +20,17 @@ STYLE = ("Editorial storybook illustration for a Korean finance explainer video.
 
 SPACE = " Composition: keep the left 40 percent of the frame as calm, nearly empty ivory paper wash (room for handwritten notes); place the main subject in the right 60 percent."
 
+# 2026-12-09 23:40 대표 "1,2,3회차 이런 거 하지 말고 바로 할 수 있게 조치해": 롱폼 그림·영상은 회당 3달러(사이드 채널 상한)에 묶지 않고
+# 한 번에 만든다. 롱폼 전용 상한 20달러(실행 입력 max_usd 로 낮출 수 있음). 사이드 채널 gen.py 상한 3달러는 그대로.
+ILLUST_HARD_CAP = 20.0
+
 KEEP_GROK = set()  # 11/13 대표님: 한 번 쓰고 마는 건 무조건 Z-Image
 
 
 def main(only=None):
     """4개씩 동시에 만든다 (한 장 30~100초)"""
     from concurrent.futures import ThreadPoolExecutor
-    H = hf.auth_headers(); spent = 0.0; cap = min(float(os.environ.get("YT_ILLUST_MAX_USD", "2")), gen.HARD_CAP); batch = []
+    H = hf.auth_headers(); spent = 0.0; cap = min(float(os.environ.get("YT_ILLUST_MAX_USD", "15")), ILLUST_HARD_CAP); batch = []
     for f in sorted(glob.glob(os.path.join(ROOT, "scripts", "youtube", "long", "illust", "*.json"))):
         if only and os.path.basename(f)[:-5] not in only: continue
         for j in json.load(open(f, encoding="utf-8")):
