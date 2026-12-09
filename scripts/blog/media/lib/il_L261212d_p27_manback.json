@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_p27_manback",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. A grey-haired man in a dark suit seen from behind standing at a tall window overlooking a city, hands behind his back. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b65-489a-71a7-b5d7-30da11c548fb",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b65-489a-71a7-b5d7-30da11c548fb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b65-489a-71a7-b5d7-30da11c548fb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b65-489a-71a7-b5d7-30da11c548fb",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b65-489a-71a7-b5d7-30da11c548fb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b65-489a-71a7-b5d7-30da11c548fb/cancel",
+  "expires_at": "2026-12-16T15:21:44.679391+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b65-489a-71a7-b5d7-30da11c548fb/16d58e21-df27-46cb-b2ca-f7a93d0705b3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_p27_manback.png"
+}

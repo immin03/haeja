@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_c03_corridor",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. 1930s period setting, sepia-tinted warm grade. A long dim marble corridor in a London office building, several men in dark overcoats and hats seen from behind walking toward a single tall wooden door at the far end, cold window light. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b62-ca51-7758-badb-afa879afe5d0",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b62-ca51-7758-badb-afa879afe5d0/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b62-ca51-7758-badb-afa879afe5d0/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b62-ca51-7758-badb-afa879afe5d0",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b62-ca51-7758-badb-afa879afe5d0/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b62-ca51-7758-badb-afa879afe5d0/cancel",
+  "expires_at": "2026-12-16T15:19:00.983132+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b62-ca51-7758-badb-afa879afe5d0/e64369fb-ed59-409b-a20f-710fc44aa25e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_c03_corridor.png"
+}

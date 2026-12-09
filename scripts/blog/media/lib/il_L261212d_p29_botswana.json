@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_p29_botswana",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. A vast open-pit diamond mine in the Kalahari desert of Botswana, huge haul trucks on spiral roads, hot afternoon light. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b65-7ab9-7b16-bb75-dd8c37d68787",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b65-7ab9-7b16-bb75-dd8c37d68787/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b65-7ab9-7b16-bb75-dd8c37d68787/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b65-7ab9-7b16-bb75-dd8c37d68787",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b65-7ab9-7b16-bb75-dd8c37d68787/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b65-7ab9-7b16-bb75-dd8c37d68787/cancel",
+  "expires_at": "2026-12-16T15:21:57.731341+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b65-7ab9-7b16-bb75-dd8c37d68787/f329ce20-2ad8-41e2-8273-7510001e4977.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_p29_botswana.png"
+}

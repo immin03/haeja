@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_c01_pit",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. 1880s period setting, dusty warm sepia grade. A lone man in a dark 19th-century suit and bowler hat seen from behind, standing at the edge of an enormous open-pit diamond mine at dusk, tiny workers far below, dust in the air. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b62-c8da-7843-9f75-c9aaceaa8f26",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b62-c8da-7843-9f75-c9aaceaa8f26/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b62-c8da-7843-9f75-c9aaceaa8f26/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b62-c8da-7843-9f75-c9aaceaa8f26",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b62-c8da-7843-9f75-c9aaceaa8f26/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b62-c8da-7843-9f75-c9aaceaa8f26/cancel",
+  "expires_at": "2026-12-16T15:18:59.584708+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b62-c8da-7843-9f75-c9aaceaa8f26/f668a12b-2f48-4222-bfee-dc44f951ddc3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_c01_pit.png"
+}

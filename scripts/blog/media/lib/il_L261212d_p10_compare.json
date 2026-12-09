@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_p10_compare",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Two hands at a jewelry counter holding two nearly identical diamond rings side by side for comparison, store light, faces out of frame. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b64-31b3-79b5-93ce-78525a849dcc",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b64-31b3-79b5-93ce-78525a849dcc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b64-31b3-79b5-93ce-78525a849dcc/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b64-31b3-79b5-93ce-78525a849dcc",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b64-31b3-79b5-93ce-78525a849dcc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b64-31b3-79b5-93ce-78525a849dcc/cancel",
+  "expires_at": "2026-12-16T15:20:34.592469+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b64-31b3-79b5-93ce-78525a849dcc/4b88d14b-3083-4a59-b482-bd72e37a19de.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_p10_compare.png"
+}

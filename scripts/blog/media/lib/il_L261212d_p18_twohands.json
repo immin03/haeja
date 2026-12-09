@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_p18_twohands",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. On a polishing table two rough diamonds side by side, one natural one lab-grown, a worker's hand hovering between them. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b64-a2e8-74bc-9335-6b717bb33fcf",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b64-a2e8-74bc-9335-6b717bb33fcf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b64-a2e8-74bc-9335-6b717bb33fcf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b64-a2e8-74bc-9335-6b717bb33fcf",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b64-a2e8-74bc-9335-6b717bb33fcf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b64-a2e8-74bc-9335-6b717bb33fcf/cancel",
+  "expires_at": "2026-12-16T15:21:18.099730+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b64-a2e8-74bc-9335-6b717bb33fcf/14111ffc-d2e0-4fea-94f6-d011daec30a8.png"
+   }
+  ]
+ },
+ "seconds": 32,
+ "file": "scripts/blog/media/lib/il_L261212d_p18_twohands.png"
+}

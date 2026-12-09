@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_p03_twostones",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Two identical rough raw diamonds side by side on a gloved palm in a lab, cold light, one slightly more frosted. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b63-d9a5-768e-b46d-4055a6133726",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b63-d9a5-768e-b46d-4055a6133726/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b63-d9a5-768e-b46d-4055a6133726/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b63-d9a5-768e-b46d-4055a6133726",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b63-d9a5-768e-b46d-4055a6133726/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b63-d9a5-768e-b46d-4055a6133726/cancel",
+  "expires_at": "2026-12-16T15:20:08.577699+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b63-d9a5-768e-b46d-4055a6133726/aeb1ac1a-f184-447a-b3e3-8ff79b0306a0.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_p03_twostones.png"
+}
