@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_d10_emptyshop",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. An empty luxury jewelry store at night, glass display cases lit but no customers, a closed sign on the door, lonely mood. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b00-a9da-7af9-b328-337b5b830cb4",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-a9da-7af9-b328-337b5b830cb4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-a9da-7af9-b328-337b5b830cb4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b00-a9da-7af9-b328-337b5b830cb4",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-a9da-7af9-b328-337b5b830cb4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-a9da-7af9-b328-337b5b830cb4/cancel",
+  "expires_at": "2026-12-16T13:31:50.111168+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-a9da-7af9-b328-337b5b830cb4/f59e98c1-bd02-47a0-8ef0-16ff292da3bc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_d10_emptyshop.png"
+}

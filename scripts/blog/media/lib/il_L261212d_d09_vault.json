@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_d09_vault",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. period-accurate 1870s-1930s, sepia-warm grade. A massive round steel bank vault door slowly opening in a dark underground room, light spilling from inside, dramatic. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b00-a8fa-78fa-942f-c35b11f2c8cf",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-a8fa-78fa-942f-c35b11f2c8cf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-a8fa-78fa-942f-c35b11f2c8cf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b00-a8fa-78fa-942f-c35b11f2c8cf",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-a8fa-78fa-942f-c35b11f2c8cf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-a8fa-78fa-942f-c35b11f2c8cf/cancel",
+  "expires_at": "2026-12-16T13:31:49.481108+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-a8fa-78fa-942f-c35b11f2c8cf/b1c013a8-c302-49de-8447-0dfdd6f2eb52.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_d09_vault.png"
+}

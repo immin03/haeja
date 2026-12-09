@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_d13_pour",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. period-accurate 1870s-1930s, sepia-warm grade. Rough uncut diamonds poured like gravel into an open palm and spilling over, dusty sunlight, close-up. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b00-df3f-7d60-8a0c-6b29a7df4d29",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-df3f-7d60-8a0c-6b29a7df4d29/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-df3f-7d60-8a0c-6b29a7df4d29/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b00-df3f-7d60-8a0c-6b29a7df4d29",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-df3f-7d60-8a0c-6b29a7df4d29/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-df3f-7d60-8a0c-6b29a7df4d29/cancel",
+  "expires_at": "2026-12-16T13:32:05.599184+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-df3f-7d60-8a0c-6b29a7df4d29/5fdc2c3e-f6f6-499e-b68a-5328ecd7e38e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_d13_pour.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_d11c_typewriter",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. period-accurate 1870s-1930s, sepia-warm grade. An old 1940s typewriter on a wooden desk in a dark office at night, a sheet of paper in it, desk lamp glow, the typed words blurred and unreadable. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b00-de44-7aef-9960-f65827fc8a6e",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-de44-7aef-9960-f65827fc8a6e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-de44-7aef-9960-f65827fc8a6e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b00-de44-7aef-9960-f65827fc8a6e",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-de44-7aef-9960-f65827fc8a6e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-de44-7aef-9960-f65827fc8a6e/cancel",
+  "expires_at": "2026-12-16T13:32:03.778421+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-de44-7aef-9960-f65827fc8a6e/32fbe50f-600b-4fd1-952d-a8aa20397bdf.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_d11c_typewriter.png"
+}

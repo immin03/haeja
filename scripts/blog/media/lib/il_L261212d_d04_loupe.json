@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_d04_loupe",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Close-up of an appraiser's hand setting down a jeweler's loupe on a black velvet pad next to a diamond ring, the appraiser blurred far in the background, tense quiet mood. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b00-3e55-7a42-90af-34e98276aab5",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-3e55-7a42-90af-34e98276aab5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-3e55-7a42-90af-34e98276aab5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b00-3e55-7a42-90af-34e98276aab5",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-3e55-7a42-90af-34e98276aab5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-3e55-7a42-90af-34e98276aab5/cancel",
+  "expires_at": "2026-12-16T13:31:22.068414+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-3e55-7a42-90af-34e98276aab5/f013ea8a-051d-4834-9157-e51e2c5c0105.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "scripts/blog/media/lib/il_L261212d_d04_loupe.png"
+}

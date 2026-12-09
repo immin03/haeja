@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_d11d_reactor",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Inside a laboratory diamond growth reactor viewed through a small round window, a glowing pink-violet plasma, steel chamber, high-tech. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b00-dea4-7cd7-98f9-434996eef5f7",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-dea4-7cd7-98f9-434996eef5f7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-dea4-7cd7-98f9-434996eef5f7/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b00-dea4-7cd7-98f9-434996eef5f7",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b00-dea4-7cd7-98f9-434996eef5f7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b00-dea4-7cd7-98f9-434996eef5f7/cancel",
+  "expires_at": "2026-12-16T13:32:04.232901+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-dea4-7cd7-98f9-434996eef5f7/f905c85c-afd3-406b-9281-25a057d240bd.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "scripts/blog/media/lib/il_L261212d_d11d_reactor.png"
+}
