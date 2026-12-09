@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_d08b_drawer3",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image, not an illustration, not a drawing, no watercolor. The hand opens the drawer and rests on the ring box, soft slow movement. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-a8f3-7716-bfa0-9e1268ba26ff/4c625202-8b09-4197-b939-4064dcd192a5.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b46-5457-7a2e-bb31-0fd2280527d0",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b46-5457-7a2e-bb31-0fd2280527d0/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b46-5457-7a2e-bb31-0fd2280527d0/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b46-5457-7a2e-bb31-0fd2280527d0",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b46-5457-7a2e-bb31-0fd2280527d0/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b46-5457-7a2e-bb31-0fd2280527d0/cancel",
+  "expires_at": "2026-12-16T14:50:09.251455+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b46-5457-7a2e-bb31-0fd2280527d0/61014d8f-07b1-41eb-84e5-794410abec3e.mp4"
+  }
+ },
+ "seconds": 149,
+ "file": "scripts/blog/media/lib/il_L261212d_v_d08b_drawer3.mp4"
+}

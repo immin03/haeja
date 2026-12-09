@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_d15_stall",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image, not an illustration, not a drawing, no watercolor. Slow lateral move along the stall, hands of traders moving over the heaps of stones. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b01-138d-7825-bc6e-ccba8be434e4/0ed5dd7d-eb26-4cc4-a01d-fe6abbd17d1a.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b4c-c381-7293-9fc1-68703fcb1c6a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b4c-c381-7293-9fc1-68703fcb1c6a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b4c-c381-7293-9fc1-68703fcb1c6a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b4c-c381-7293-9fc1-68703fcb1c6a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b4c-c381-7293-9fc1-68703fcb1c6a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b4c-c381-7293-9fc1-68703fcb1c6a/cancel",
+  "expires_at": "2026-12-16T14:57:41.885003+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b4c-c381-7293-9fc1-68703fcb1c6a/dd267829-968c-478b-b3a7-333f3d5149c3.mp4"
+  }
+ },
+ "seconds": 181,
+ "file": "scripts/blog/media/lib/il_L261212d_v_d15_stall.mp4"
+}

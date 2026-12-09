@@ -1,0 +1,34 @@
+{
+ "id": "il_L261212d_v_d11c_typewriter",
+ "endpoint": "alibaba/wan-3.0/image-to-video",
+ "body": {
+  "prompt": "Photorealistic live-action cinematic film footage, keep exactly the look, colors and lighting of the start image, not an illustration, not a drawing, no watercolor. The desk lamp flickers slightly, slow push-in on the typewriter, faint dust in the light. Slow, subtle motion, minimal camera shake, no text, no faces visible.",
+  "duration": 5,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "image_url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b00-de44-7aef-9960-f65827fc8a6e/32fbe50f-600b-4fd1-952d-a8aa20397bdf.png"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.5,
+ "usd_hf": null,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b/cancel",
+  "expires_at": "2026-12-16T14:54:40.256622+00:00",
+  "video": {
+   "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b49-b0c0-7fb7-bcb1-b052c8fbd28b/c3db0b01-bbc4-4ae4-9b94-2d24300bf09e.mp4"
+  }
+ },
+ "seconds": 199,
+ "file": "scripts/blog/media/lib/il_L261212d_v_d11c_typewriter.mp4"
+}
