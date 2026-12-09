@@ -65,23 +65,28 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261212d_v_d01_drawer.mp4"
+      "lib": "il_L261212d_v_d01_drawer.mp4",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d02_goldscale.mp4",
-      "word": "하나는 금반지"
+      "word": "하나는 금반지",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d03_counter.mp4",
-      "word": "다른 하나는"
+      "word": "다른 하나는",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d04_loupe.mp4",
-      "word": "감정사는"
+      "word": "감정사는",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d05_palm.mp4",
-      "word": "결혼할 때"
+      "word": "결혼할 때",
+      "allow_anim": true
      }
     ],
     "wash_amt": 0.85,
@@ -119,15 +124,18 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261212d_v_d06_london.mp4"
+      "lib": "il_L261212d_v_d06_london.mp4",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d07_contract.mp4",
-      "word": "그런데 그 회사"
+      "word": "그런데 그 회사",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d08b_drawer3.mp4",
-      "word": "혹시 서랍"
+      "word": "혹시 서랍",
+      "allow_anim": true
      }
     ],
     "wash_amt": 0.85,
@@ -163,25 +171,30 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261212d_v_d09_vault.mp4"
+      "lib": "il_L261212d_v_d09_vault.mp4",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d10_emptyshop.mp4",
-      "word": "왜 지금은"
+      "word": "왜 지금은",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d11b_shelves.mp4",
       "word": "금고,",
-      "d": 1.0
+      "d": 1.0,
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d11c_typewriter.mp4",
       "word": "광고 한 줄",
-      "d": 1.0
+      "d": 1.0,
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d11d_reactor.mp4",
-      "word": "실험실까지"
+      "word": "실험실까지",
+      "allow_anim": true
      }
     ],
     "wash_amt": 0.85,
@@ -230,15 +243,18 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261212d_v_d13_pour.mp4"
+      "lib": "il_L261212d_v_d13_pour.mp4",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d14_mine.mp4",
-      "word": "남아프리카"
+      "word": "남아프리카",
+      "allow_anim": true
      },
      {
       "lib": "il_L261212d_v_d15_stall.mp4",
-      "word": "너무 많이"
+      "word": "너무 많이",
+      "allow_anim": true
      }
     ],
     "wash_amt": 0.85,
@@ -267,5 +283,6 @@
    ],
    "note": "[1장] 흔한 돌"
   }
- ]
+ ],
+ "allow_anim_note": "2026-12-10 00:1x: il_L261212d_v_* 16컷 모두 프레임 점검으로 실사 확인. 프롬프트의 부정문('not an illustration, no watercolor')이 그림체 검사에 걸린 오탐이라 allow_anim. 다음 편부터 프롬프트에 그 단어를 쓰지 않는다."
 }
