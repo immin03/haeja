@@ -184,7 +184,7 @@ def render(t, out):
     D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
     COL = {"w": WHITE, "pink": (*PINK, 255)}
     ft = F("ExtraBold", 80 if t.get("kind") == "full" else 74)   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
-    z = 124
+    z = t.get("z", 124)   # 2026-12-08 대표 "세 안은 글씨 크기를 서로 맞출 것": 세트마다 같은 값을 넣는다
     if t.get("kind") == "full": MAXW = TW - 2 * LX; z = 120   # 2026-11-30 19:25 대표 "폰트 크기는 일정하게 똑같이 크게, 왔다 갔다 하지 말고" → 120 고정(넘치면 문구를 줄인다)
     while max(D.textlength("".join(p for p, _ in t["l1"]), font=F("Heavy", z)), D.textlength("".join(p for p, _ in t["l2"]), font=F("Heavy", z))) > MAXW: z -= 4
     fb = F("Heavy", z)
