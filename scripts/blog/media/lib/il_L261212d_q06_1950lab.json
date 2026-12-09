@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_q06_1950lab",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. 1930s period setting, sepia-tinted warm grade. A 1950s industrial research laboratory with an enormous hydraulic press machine, two scientists in white coats seen from behind, cables and gauges, fluorescent light. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b68-1481-7518-80de-3c9b21c1f407",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b68-1481-7518-80de-3c9b21c1f407/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b68-1481-7518-80de-3c9b21c1f407/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b68-1481-7518-80de-3c9b21c1f407",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b68-1481-7518-80de-3c9b21c1f407/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b68-1481-7518-80de-3c9b21c1f407/cancel",
+  "expires_at": "2026-12-16T15:24:47.119961+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b68-1481-7518-80de-3c9b21c1f407/bd2bea6f-2273-403b-be64-164074a0f19e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_q06_1950lab.png"
+}

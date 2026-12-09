@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_c15_bank",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. 1880s period setting, dusty warm sepia grade. A Victorian London banker's office, gloved hands counting stacks of gold sovereign coins and pushing them across a leather desk, gas lamp light, faces out of frame. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b67-a437-7db9-9ffc-110ea1fdc0d3",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b67-a437-7db9-9ffc-110ea1fdc0d3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b67-a437-7db9-9ffc-110ea1fdc0d3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b67-a437-7db9-9ffc-110ea1fdc0d3",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b67-a437-7db9-9ffc-110ea1fdc0d3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b67-a437-7db9-9ffc-110ea1fdc0d3/cancel",
+  "expires_at": "2026-12-16T15:24:30.567206+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b67-a437-7db9-9ffc-110ea1fdc0d3/6fb972da-66a8-4283-aa8b-11dda148c71d.png"
+   }
+  ]
+ },
+ "seconds": 26,
+ "file": "scripts/blog/media/lib/il_L261212d_c15_bank.png"
+}

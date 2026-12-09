@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_q25_colonial",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. 1880s period setting, dusty warm sepia grade. A colonial-era study with a large plain globe, a brass telescope by the window and stacks of leather-bound books, warm lamp light, nobody present. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b69-3e39-78ee-9bd0-be0d3bd2feca",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b69-3e39-78ee-9bd0-be0d3bd2feca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b69-3e39-78ee-9bd0-be0d3bd2feca/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b69-3e39-78ee-9bd0-be0d3bd2feca",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b69-3e39-78ee-9bd0-be0d3bd2feca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b69-3e39-78ee-9bd0-be0d3bd2feca/cancel",
+  "expires_at": "2026-12-16T15:26:01.362885+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b69-3e39-78ee-9bd0-be0d3bd2feca/033411ec-768b-48e7-bba2-2afadf2d83c8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_q25_colonial.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_q13_ledger",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. A hand holding a red pen striking a line through a column of a blurred printed ledger on a dark desk, unreadable, dramatic lamp light. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b68-9d07-7569-8a62-80bc3285cfd6",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b68-9d07-7569-8a62-80bc3285cfd6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b68-9d07-7569-8a62-80bc3285cfd6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b68-9d07-7569-8a62-80bc3285cfd6",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b68-9d07-7569-8a62-80bc3285cfd6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b68-9d07-7569-8a62-80bc3285cfd6/cancel",
+  "expires_at": "2026-12-16T15:25:31.329296+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b68-9d07-7569-8a62-80bc3285cfd6/e8c9eda6-7e1b-4e1b-b898-4b532006905a.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/il_L261212d_q13_ledger.png"
+}

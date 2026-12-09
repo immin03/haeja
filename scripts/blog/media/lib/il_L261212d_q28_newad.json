@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_q28_newad",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. A modern advertising shoot, a model's hand wearing a diamond ring under bright studio lights, camera crew seen from behind, monitors glowing, faces out of frame. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b69-7646-7950-82e1-460b63248b7d",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b69-7646-7950-82e1-460b63248b7d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b69-7646-7950-82e1-460b63248b7d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b69-7646-7950-82e1-460b63248b7d",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b69-7646-7950-82e1-460b63248b7d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b69-7646-7950-82e1-460b63248b7d/cancel",
+  "expires_at": "2026-12-16T15:26:22.563541+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b69-7646-7950-82e1-460b63248b7d/d45dd2fc-33bb-4c3a-aeaf-f8db3e3410ab.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261212d_q28_newad.png"
+}

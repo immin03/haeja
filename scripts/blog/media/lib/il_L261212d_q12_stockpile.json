@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_q12_stockpile",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Long vault shelves packed full with small sealed parcels and boxes stacked to the ceiling, dim overhead light, dust. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25b68-8082-735b-9ce4-c4f623d543ec",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b68-8082-735b-9ce4-c4f623d543ec/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b68-8082-735b-9ce4-c4f623d543ec/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25b68-8082-735b-9ce4-c4f623d543ec",
+  "status_url": "https://api.higgsfield.ai/requests/01a25b68-8082-735b-9ce4-c4f623d543ec/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25b68-8082-735b-9ce4-c4f623d543ec/cancel",
+  "expires_at": "2026-12-16T15:25:22.391124+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25b68-8082-735b-9ce4-c4f623d543ec/4b2b2ad2-fe45-4af4-b232-620e92c825a6.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261212d_q12_stockpile.png"
+}
