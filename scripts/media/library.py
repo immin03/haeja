@@ -59,7 +59,14 @@ def _usage():
 
 def build():
     P = _prompts(); U = _usage(); cat = []
-    for f in sorted(os.listdir(LIB)):
+    # 2026-12-09: 생성 작업이 라이브러리를 일부만 받는(sparse) 환경에서도 목록이 줄지 않게 — 폴더에 있는 파일 + git 이 아는 파일 전체
+    names = set(os.listdir(LIB)) if os.path.isdir(LIB) else set()
+    try:
+        import subprocess
+        r = subprocess.run(["git", "ls-files", "scripts/blog/media/lib"], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode == 0: names |= {os.path.basename(x) for x in r.stdout.split()}
+    except Exception: pass
+    for f in sorted(names):
         if not f.startswith("il_") or not re.search(r"\.(jpe?g|png)$", f): continue
         meta = P.get(f.rsplit(".", 1)[0], {})
         pr = meta.get("prompt", "")

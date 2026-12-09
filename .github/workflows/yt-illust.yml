@@ -21,8 +21,19 @@ jobs:
       HF_API_KEY_SECRET: ${{ secrets.HF_API_KEY_SECRET }}
       YT_ILLUST_MAX_USD: ${{ github.event.inputs.max_usd || '15' }}   # 2026-12-09 대표: 회차 나누지 말고 한 번에
     steps:
+      # 2026-12-09 대표 "작업마다 저장소 내려받는 거 안 하기로 하지 않았어?": yt-long 처럼 큰 폴더(라이브러리 5GB·docs·naver·사이드)는 빼고 받고,
+      # 아래 '작업 자료만 받기'가 이번 작업 파일이 쓰는 라이브러리 파일(결과·입력 그림)만 추가로 받는다 (전체 받기 10분 → 1분 안팎)
       - uses: actions/checkout@v4
-        with: { fetch-depth: 2 }
+        with:
+          fetch-depth: 2
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/docs/
+            !/naver/
+            !/social/side/
+            !/scripts/blog/media/lib/
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: 대상
@@ -31,6 +42,21 @@ jobs:
           f="${{ github.event.inputs.files }}"
           if [ "${{ github.event_name }}" = "push" ]; then f=$(git diff --name-only HEAD~1 HEAD -- 'scripts/youtube/long/illust/*.json' | xargs -r -n1 basename | sed 's/\.json$//' | tr '\n' ' '); fi
           echo "files=$f" >> $GITHUB_OUTPUT
+      - name: 작업 자료만 받기
+        if: steps.pick.outputs.files != ''
+        run: |
+          python3 - ${{ steps.pick.outputs.files }} <<'EOF'
+          import json, os, subprocess, sys
+          pats = set()
+          for n in sys.argv[1:]:
+              for j in json.load(open(f'scripts/youtube/long/illust/{n}.json', encoding='utf-8')):
+                  pats.add('/scripts/blog/media/lib/' + j['id'] + '.*')
+                  for k in ('image', 'ref'):
+                      if j.get(k): pats.add('/' + os.path.splitext(j[k])[0] + '.*')
+          print(len(pats), '개 패턴')
+          if pats: subprocess.run(['git', 'sparse-checkout', 'add', *sorted(pats)], check=True)
+          EOF
+          ls scripts/blog/media/lib 2>/dev/null | wc -l
       - name: 생성
         if: steps.pick.outputs.files != ''
         run: python3 scripts/youtube/long/illust.py ${{ steps.pick.outputs.files }}
@@ -46,6 +72,6 @@ jobs:
         run: |
           git config user.name "valuenote-bot"; git config user.email "bot@valuenote.co.kr"
           python3 scripts/media/library.py build || true   # 2026-11-13 공용 이미지 라이브러리 목록 갱신
-          git add -A scripts/blog/media/lib scripts/media/catalog.json; git diff --cached --quiet && exit 0
+          git add --sparse -A scripts/blog/media/lib scripts/media/catalog.json; git diff --cached --quiet && exit 0
           git commit -qm "롱폼 일러스트 $(TZ=Asia/Seoul date '+%F %H:%M')"
           for i in 1 2 3 4 5 6 7 8 9 10; do git pull --rebase -X theirs -q && git push -q && exit 0; sleep $((i*6)); done; exit 1   # 11/13 푸시 실패로 생성 이미지(유료)를 잃은 일 → 재시도 10번
