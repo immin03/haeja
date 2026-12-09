@@ -45,6 +45,9 @@ def main(only=None):
             b = dict(j.get("body", {})); b.setdefault("aspect_ratio", "16:9")
             if not j.get("raw_prompt"): b["prompt"] = STYLE + b.get("prompt", "") + (SPACE if j.get("space", True) else "")
             j["body"] = b
+            # 2026-12-09: 이미 만든 결과는 비용 계산에서 뺀다 (만든 것까지 상한에 세어 새 컷을 하나도 못 만들고 끝난 일)
+            if any(os.path.exists(os.path.join(gen.OUT, j["id"] + e)) for e in (".mp4", ".png", ".jpg", ".jpeg", ".webp")):
+                print(f"[{j['id']}] 이미 있음 — 건너뜀"); continue
             c = gen.est(j)
             if spent + c > cap: print(f"[{j['id']}] 상한 {cap}달러 초과 — 건너뜀"); continue
             spent += c; batch.append(j)
