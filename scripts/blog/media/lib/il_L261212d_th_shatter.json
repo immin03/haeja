@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_th_shatter",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic photograph, 35mm, crisp high detail, bright dramatic key light, deep black background, high contrast, photorealistic, horizontal 16:9. A single huge brilliant-cut diamond in mid-air cracking apart and shattering into many sparkling fragments and fine glittering dust, falling onto a heap of loose diamonds below, frozen motion, brilliant reflections. Subject placed on the right two-thirds of the frame, left third darker empty space. No text, no letters, no logos, no watermark, no faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d32-0be0-7759-aa87-71c0574fcee3",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d32-0be0-7759-aa87-71c0574fcee3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d32-0be0-7759-aa87-71c0574fcee3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d32-0be0-7759-aa87-71c0574fcee3",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d32-0be0-7759-aa87-71c0574fcee3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d32-0be0-7759-aa87-71c0574fcee3/cancel",
+  "expires_at": "2026-12-16T23:44:57.727177+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d32-0be0-7759-aa87-71c0574fcee3/11de5b77-1dfd-4f56-bea5-26b95dbbc7f8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_th_shatter.png"
+}

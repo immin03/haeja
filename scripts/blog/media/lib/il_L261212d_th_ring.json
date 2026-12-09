@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_th_ring",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic photograph, 35mm, crisp high detail, bright dramatic key light, deep black background, high contrast, photorealistic, horizontal 16:9. Close-up of an open palm holding a diamond engagement ring whose large center stone is crumbling into glittering dust that drifts away, warm rim light, black background. Subject placed on the right two-thirds of the frame, left third darker empty space. No text, no letters, no logos, no watermark, no faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44/cancel",
+  "expires_at": "2026-12-16T23:45:01.289059+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d32-0d7a-70c8-bdc0-72ccd1e3aa44/ce6cc8b0-e6d8-4d28-b7e3-259656fe84dc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_th_ring.png"
+}

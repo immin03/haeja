@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_th_avalanche",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic photograph, 35mm, crisp high detail, bright dramatic key light, deep black background, high contrast, photorealistic, horizontal 16:9. A tall pile of hundreds of sparkling loose diamonds collapsing and sliding down like a sand avalanche across a black glass surface, diamonds tumbling, motion frozen, brilliant sparkle. Subject placed on the right two-thirds of the frame, left third darker empty space. No text, no letters, no logos, no watermark, no faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d32-0c01-74f1-a42d-69936a5b7535",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d32-0c01-74f1-a42d-69936a5b7535/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d32-0c01-74f1-a42d-69936a5b7535/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d32-0c01-74f1-a42d-69936a5b7535",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d32-0c01-74f1-a42d-69936a5b7535/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d32-0c01-74f1-a42d-69936a5b7535/cancel",
+  "expires_at": "2026-12-16T23:45:00.867503+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d32-0c01-74f1-a42d-69936a5b7535/0686a938-abfd-4d43-9f09-145baf750e28.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_th_avalanche.png"
+}
