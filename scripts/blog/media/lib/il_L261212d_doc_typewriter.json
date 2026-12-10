@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_doc_typewriter",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color, subtle film grain, photorealistic, horizontal 16:9. 1940s period setting, sepia-tinted warm grade. Close-up from slightly above of a vintage typewriter with a completely blank clean sheet of cream paper rolled in, the empty paper filling the center of the frame, desk lamp light falling on the paper, dark office around. The paper is completely blank with no writing at all. No text, no letters, no logos, no watermark, no faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25e0a-0815-74cd-a21b-9991ec656cb6",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e0a-0815-74cd-a21b-9991ec656cb6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e0a-0815-74cd-a21b-9991ec656cb6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25e0a-0815-74cd-a21b-9991ec656cb6",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e0a-0815-74cd-a21b-9991ec656cb6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e0a-0815-74cd-a21b-9991ec656cb6/cancel",
+  "expires_at": "2026-12-17T03:40:53.913719+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25e0a-0815-74cd-a21b-9991ec656cb6/19f1471c-3bcf-4358-8bc1-367af35cdf3e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_doc_typewriter.png"
+}
