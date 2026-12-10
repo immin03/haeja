@@ -1,0 +1,33 @@
+{
+ "id": "lf10t_1",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "extreme close-up on the right half of the frame of a richly ringed hand gripping and lifting a heavy fold of shimmering deep purple silk embroidered with gold thread, pale blue and soft pink dawn light falling from a window on the right, the left half of the frame a soft dark blurred stone wall, ancient Roman palace. Ancient Roman setting only. No modern objects, no glass, no text, no letters, no logos. Only one hand visible, no faces.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4e-4c97-7049-a918-8176677aec9f",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4e-4c97-7049-a918-8176677aec9f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4e-4c97-7049-a918-8176677aec9f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4e-4c97-7049-a918-8176677aec9f",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4e-4c97-7049-a918-8176677aec9f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4e-4c97-7049-a918-8176677aec9f/cancel",
+  "expires_at": "2026-12-17T00:15:49.015044+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4e-4c97-7049-a918-8176677aec9f/7246034e-6fa4-4d5a-952e-3f5487999195.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10t_1.png"
+}

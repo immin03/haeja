@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_05",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of a folded length of deep purple woollen cloth on a rough wooden table beside a heap of spiky sea snail shells and a small clay bowl of purple dye, soft morning light in an ancient Roman dye workshop Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4b-9a70-75e3-839f-617a1c89243b",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4b-9a70-75e3-839f-617a1c89243b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4b-9a70-75e3-839f-617a1c89243b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4b-9a70-75e3-839f-617a1c89243b",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4b-9a70-75e3-839f-617a1c89243b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4b-9a70-75e3-839f-617a1c89243b/cancel",
+  "expires_at": "2026-12-17T00:12:54.409955+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4b-9a70-75e3-839f-617a1c89243b/4152b72d-7e66-4532-b979-33ba2994f509.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_05.png"
+}

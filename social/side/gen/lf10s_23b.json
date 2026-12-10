@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_23b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a crowd of Roman courtiers in togas whispering and bowing in a bright marble palace hall, seen from a distance. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4c-99bd-72c1-99d0-1ca47545cad4",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4c-99bd-72c1-99d0-1ca47545cad4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4c-99bd-72c1-99d0-1ca47545cad4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4c-99bd-72c1-99d0-1ca47545cad4",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4c-99bd-72c1-99d0-1ca47545cad4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4c-99bd-72c1-99d0-1ca47545cad4/cancel",
+  "expires_at": "2026-12-17T00:13:59.357210+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4c-99bd-72c1-99d0-1ca47545cad4/ed639edf-c08a-49e5-8f31-790d7258da46.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_23b.png"
+}

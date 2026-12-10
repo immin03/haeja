@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_24b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "the empty stone speaker's platform of an ancient Athenian assembly on a hillside at sunset Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4c-bd28-7950-94b1-13e640879d97",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4c-bd28-7950-94b1-13e640879d97/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4c-bd28-7950-94b1-13e640879d97/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4c-bd28-7950-94b1-13e640879d97",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4c-bd28-7950-94b1-13e640879d97/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4c-bd28-7950-94b1-13e640879d97/cancel",
+  "expires_at": "2026-12-17T00:14:08.032877+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4c-bd28-7950-94b1-13e640879d97/b45fe5e6-8470-4eff-8ba2-fd7a442d9e76.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_24b.png"
+}

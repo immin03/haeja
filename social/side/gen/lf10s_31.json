@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_31",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a calm wheat field at sunrise with a single wooden plough resting at the edge and morning mist Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4d-2cb2-706c-91b3-823213e418ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-2cb2-706c-91b3-823213e418ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-2cb2-706c-91b3-823213e418ad/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4d-2cb2-706c-91b3-823213e418ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-2cb2-706c-91b3-823213e418ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-2cb2-706c-91b3-823213e418ad/cancel",
+  "expires_at": "2026-12-17T00:14:38.010068+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4d-2cb2-706c-91b3-823213e418ad/8bd3099b-6f1e-407c-9e76-379803b685ba.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_31.png"
+}

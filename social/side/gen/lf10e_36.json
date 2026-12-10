@@ -1,0 +1,36 @@
+{
+ "id": "lf10e_36",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing in a quiet Roman hall of ancestor busts at dusk, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a stone ledge, looking at the stone faces with a reflective expression. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4a-dd4b-70ce-b504-ced691946d17",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4a-dd4b-70ce-b504-ced691946d17/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4a-dd4b-70ce-b504-ced691946d17/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4a-dd4b-70ce-b504-ced691946d17",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4a-dd4b-70ce-b504-ced691946d17/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4a-dd4b-70ce-b504-ced691946d17/cancel",
+  "expires_at": "2026-12-17T00:12:26.144319+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4a-dd4b-70ce-b504-ced691946d17/fd429bcd-8673-469b-87a4-f23f4317987b.jpeg"
+   }
+  ]
+ },
+ "seconds": 31,
+ "file": "social/side/gen/lf10e_36.jpeg"
+}

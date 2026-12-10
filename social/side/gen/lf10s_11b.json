@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_11b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Roman street at evening outside a theatre, a few people carrying a man on a plank stretcher out through a side door, others glancing back, warm dusk light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4c-0eff-7907-8a83-b87abdced105",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4c-0eff-7907-8a83-b87abdced105/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4c-0eff-7907-8a83-b87abdced105/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4c-0eff-7907-8a83-b87abdced105",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4c-0eff-7907-8a83-b87abdced105/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4c-0eff-7907-8a83-b87abdced105/cancel",
+  "expires_at": "2026-12-17T00:13:25.067439+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4c-0eff-7907-8a83-b87abdced105/f67a7471-c1f7-4d2c-8ce8-3878ca563699.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_11b.png"
+}

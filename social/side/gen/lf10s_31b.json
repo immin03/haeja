@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_31b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of a farmer's hands resting on the wooden handle of an old plough in a field at sunrise. Only hands visible, no faces.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4d-330d-76d9-a311-c256e14ddf64",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-330d-76d9-a311-c256e14ddf64/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-330d-76d9-a311-c256e14ddf64/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4d-330d-76d9-a311-c256e14ddf64",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-330d-76d9-a311-c256e14ddf64/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-330d-76d9-a311-c256e14ddf64/cancel",
+  "expires_at": "2026-12-17T00:14:37.580842+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4d-330d-76d9-a311-c256e14ddf64/7481b240-3cc5-4a10-a8a8-6d1f0182b31b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_31b.png"
+}

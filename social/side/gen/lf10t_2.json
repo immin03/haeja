@@ -1,0 +1,33 @@
+{
+ "id": "lf10t_2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "wide symmetrical view from the centre of a vast empty ancient Roman banquet hall at night: long low dining couches with crumpled purple cushions, tables scattered with half-eaten fruit, toppled bronze cups and spilled wine, dozens of small terracotta oil lamps burning low along the walls, painted columns, a deep warm golden glow and dark shadows above. Empty scene with no people at all. Ancient Roman setting only. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4e-520a-73dc-acc7-0f4c33fa5c85",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4e-520a-73dc-acc7-0f4c33fa5c85/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4e-520a-73dc-acc7-0f4c33fa5c85/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4e-520a-73dc-acc7-0f4c33fa5c85",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4e-520a-73dc-acc7-0f4c33fa5c85/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4e-520a-73dc-acc7-0f4c33fa5c85/cancel",
+  "expires_at": "2026-12-17T00:15:50.587021+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4e-520a-73dc-acc7-0f4c33fa5c85/8d6f1491-66cb-4f67-90b6-42a9249c7376.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10t_2.png"
+}

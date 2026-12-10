@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_01",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 52 with a short bob haircut and a beige coat sitting alone at a table in an elegant restaurant, holding up her phone to photograph a beautifully plated dish she has not touched, her face tired and empty, warm candlelight and soft daylight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4b-5ec9-72e6-b5f6-846d748ae7f8",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4b-5ec9-72e6-b5f6-846d748ae7f8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4b-5ec9-72e6-b5f6-846d748ae7f8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4b-5ec9-72e6-b5f6-846d748ae7f8",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4b-5ec9-72e6-b5f6-846d748ae7f8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4b-5ec9-72e6-b5f6-846d748ae7f8/cancel",
+  "expires_at": "2026-12-17T00:12:37.279063+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4b-5ec9-72e6-b5f6-846d748ae7f8/9e7f7e55-40af-498e-a7c3-3563ff4d09a1.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_01.png"
+}

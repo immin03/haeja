@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_30b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Roman banquet scene at evening seen from a distance, guests reclining on couches, servants carrying platters, warm lamplight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4d-24f4-7b33-ae84-184cfdd417ce",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-24f4-7b33-ae84-184cfdd417ce/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-24f4-7b33-ae84-184cfdd417ce/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4d-24f4-7b33-ae84-184cfdd417ce",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-24f4-7b33-ae84-184cfdd417ce/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-24f4-7b33-ae84-184cfdd417ce/cancel",
+  "expires_at": "2026-12-17T00:14:34.921957+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4d-24f4-7b33-ae84-184cfdd417ce/c806d2f2-d22b-4612-b6da-04c010288480.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_30b.png"
+}

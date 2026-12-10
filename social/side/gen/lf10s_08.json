@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_08",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 52 with a short bob haircut and a beige coat sitting on a park bench in autumn sunlight with a simple canvas bag beside her, eating a sandwich and smiling at the trees, relaxed. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4b-d51b-743c-b5b8-d664543d0909",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4b-d51b-743c-b5b8-d664543d0909/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4b-d51b-743c-b5b8-d664543d0909/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4b-d51b-743c-b5b8-d664543d0909",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4b-d51b-743c-b5b8-d664543d0909/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4b-d51b-743c-b5b8-d664543d0909/cancel",
+  "expires_at": "2026-12-17T00:13:08.060020+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4b-d51b-743c-b5b8-d664543d0909/4b8b69ab-b251-4884-ad5a-09bf3220ff02.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_08.png"
+}

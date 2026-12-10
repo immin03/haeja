@@ -1,0 +1,33 @@
+{
+ "id": "lf10s_40",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 52 with a short bob haircut and a beige coat at home in the evening, putting away her expensive clothes into a closet and changing into a soft old cardigan, a relieved small smile, warm lamp light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d4d-d2c0-7500-b564-f4f7e3da4d2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-d2c0-7500-b564-f4f7e3da4d2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-d2c0-7500-b564-f4f7e3da4d2a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d4d-d2c0-7500-b564-f4f7e3da4d2a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d4d-d2c0-7500-b564-f4f7e3da4d2a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d4d-d2c0-7500-b564-f4f7e3da4d2a/cancel",
+  "expires_at": "2026-12-17T00:15:17.886343+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d4d-d2c0-7500-b564-f4f7e3da4d2a/528f7f3d-22ce-429c-8ba7-63d4081ffd22.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10s_40.png"
+}
