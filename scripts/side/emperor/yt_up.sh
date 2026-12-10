@@ -55,7 +55,9 @@ split -b 33554432 -d -a 3 "$F" $T/p
 N=$(ls $T/p* | wc -l); TOTAL=$(stat -c%s "$F")
 R=$(call "{\"key\":\"$K\",\"action\":\"sign\",\"prefix\":\"$ID\",\"n\":$N}")
 i=0; for u in $(echo "$R" | python3 -c "import sys,json;print('\n'.join(json.load(sys.stdin)['urls']))"); do
-  curl -s -m 300 -X PUT "$u" -H "Content-Type: application/octet-stream" -H "x-upsert: true" --data-binary @$T/p$(printf %03d $i) >/dev/null; i=$((i+1)); done
+  # 2026-12-10: 조각 PUT 이 조용히 실패한 일(12/9 lf09 '조각 받기 실패') — 응답 코드를 보고 최대 4번 다시 보낸다
+  ok=; for a in 1 2 3 4; do c=$(curl -s -o /dev/null -w '%{http_code}' -m 300 -X PUT "$u" -H "Content-Type: application/octet-stream" -H "x-upsert: true" --data-binary @$T/p$(printf %03d $i)); case "$c" in 2*) ok=1; break;; esac; echo "조각 $i 올리기 응답 $c — 다시 ($a)"; sleep 5; done
+  [ -n "$ok" ] || { echo "조각 $i 올리기 실패"; exit 1; }; i=$((i+1)); done
 python3 - "$K" "$ID" "$TOTAL" "$SKEY" "$M" "$F" > $T/start.json <<'P'
 import json,sys
 k,i,t,s,m,f=sys.argv[1:]; d=json.load(open(m)); d.update({"key":k,"action":"start","prefix":i,"total":int(t),"state_key":s,"category":"27","voice_qa":json.load(open(f+".voiceqa.json"))["ed_posts_voice_qa"]}); print(json.dumps(d,ensure_ascii=False))
