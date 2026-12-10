@@ -480,7 +480,7 @@ def _doc4(im, b, u, lines):
             if b.get("sub"): _ptxt(d2, (tx, ty + 70 + 10 * (1 - r)), b["sub"], F("Medium", 36), (225, 225, 225), r)
     elif k == "typed":   # 실사 문서 위에 한 글자씩 타이핑 → 핑크 형광펜이 쓸고 지나감
         L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); x, y = b["xy"]; f = _docfont(b.get("font", "typewriter"), b.get("size", 64))   # 2026-12-10 대표 "필기체나 세리프체로"
-        t = b["text"]; n = min(len(t), int(p / .07) + 1); tw = d.textlength(t, font=f); done = len(t) * .07
+        cps = float(b.get("cps", .05)); t = b["text"]; n = min(len(t), int(p / cps) + 1); tw = d.textlength(t, font=f); done = len(t) * cps
         h = eout((p - done - .2) / .5)
         if h > 0: d.rectangle([x - 14, y - 4, x - 14 + (tw + 28) * h, y + b.get("size", 64) * 1.25], fill=(*PINK, 150))
         d.text((x, y), t[:n], font=f, fill=(32, 26, 22, 235))
