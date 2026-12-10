@@ -52,11 +52,12 @@ def ext(n): return n + ('.jpeg' if os.path.exists(G + n + '.jpeg') else '.png')
 
 o = []
 # t1 새벽 · 자줏빛 비단을 쥔 손(오른쪽 클로즈업, 왼쪽이 어둡다) → 글자 왼쪽 가운데
-o.append(put(bg(ext('lf10r_t1'), 'left', 100, sat=1.0), [('황제는 비단옷을', SU(96), IVO), ('경매에 내놓았다', SU(112), GOLD)], 'lf10_t1.jpg', align='left', anchor='middle', x=60, edge=20))
+o.append(put(bg(ext('lf10r_t1'), 'left', 100, sat=1.0), [('황제는 궁전 비단을', SU(96), IVO), ('경매에 내놓았다', SU(112), GOLD)], 'lf10_t1.jpg', align='left', anchor='middle', x=60, edge=20))
 # t2 밤 · 텅 빈 연회장 가운데 전경(위가 어둡다) → 글자 위 가운데
 o.append(put(bg(ext('lf10t_2'), 'top', 92, sat=1.0), [('박수가 끝나면', SU(104), IVO), ('아무도 없다', SU(140), GOLD)], 'lf10_t2.jpg', align='center', anchor='top', edge=140))
-# t3 낮 · 사진만 찍는 손님(왼쪽) → 글자 오른쪽 아래
-o.append(put(bg(ext('lf10t_3'), 'right', 108), [('보여 주는 삶은', SU(96), IVO), ('왜 허전할까', SU(124), GOLD)], 'lf10_t3.jpg', align='right', anchor='bottom', x=60, edge=70))
+# t3 낮 · 사진만 찍는 손님(좌우 뒤집어 왼쪽 가운데 — lf09_t1 오른쪽 인물과 구도를 달리) → 글자 오른쪽 아래
+from PIL import ImageOps
+o.append(put(ImageOps.mirror(bg(ext('lf10t_3'), 'left', 104)), [('보여 주는 삶은', SU(96), IVO), ('왜 허전할까', SU(124), GOLD)], 'lf10_t3.jpg', align='right', anchor='bottom', x=60, edge=70))
 s = Image.new('RGB', (3 * 644 + 4, 364 + 150), (22, 22, 22))
 for i, n in enumerate(o):
     t = Image.open(O + n); s.paste(t.resize((640, 360), Image.LANCZOS), (4 + i * 644, 4)); s.paste(t.resize((246, 138), Image.LANCZOS), (4 + i * 644, 372))
