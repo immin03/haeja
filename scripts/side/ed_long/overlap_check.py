@@ -3,6 +3,7 @@
 쓰는 법
   python3 overlap_check.py ledger            # 지금까지 롱폼 인용 장부 + 편별 겹침률 표
   python3 overlap_check.py check lf07.py     # 새 대본 검사. 통과 못 하면 종료 코드 1 → 녹음·그림 요청 금지
+  python3 overlap_check.py copy "<제목>" "<t1 문구>" "<t2 문구>" "<t3 문구>"   # 썸네일 문구 검사(12/10)
   python3 overlap_check.py thumbs a.jpg b.jpg c.jpg   # 새 썸네일 3장 검사(서로·지난 롱폼 썸네일 전부와 비교). 실패면 업로드 금지
 
 규칙 (프로젝트 문서 LONGFORM-NO-OVERLAP-2026-12-06)
@@ -139,7 +140,37 @@ def thumbs(new_files, past_glob=None):
     return 0
 
 
+def copy_check(title, texts):
+    """썸네일 문구 검사 (2026-12-10 대표: "황제가 귀중품을 팔았다, 이걸 사람들이 뭘 보고 클릭해야겠니?").
+    썸네일 글자는 시청자의 문제·욕구를 찌르는 말이어야 한다. 역사 이야기·황제 이야기로 시작하는 문구, 제목 핵심어가 없는 문구는 실패."""
+    import re as _re
+    core = _re.sub(r"\s*\|.*$", "", title)
+    words = [w for w in _re.findall(r"[가-힣]{2,}", core) if w not in ("가지", "기억할", "때", "사람들의", "사람의")]
+    fails = []
+    hit_any = False
+    for i, t in enumerate(texts, 1):
+        flat = _re.sub(r"\s", "", t)
+        if _re.match(r"(황제|마르쿠스|로마|이천\s*년|아우렐리우스|명상록은)", t.strip()):
+            fails.append(f"t{i}「{t}」: 황제·역사 이야기로 시작 — 시청자의 문제·결과로 시작할 것")
+        if len(flat) > 22:
+            fails.append(f"t{i}「{t}」: {len(flat)}자 — 22자 이하(두 줄, 줄당 8~11자)")
+        if any(w[:2] in flat for w in words):
+            hit_any = True
+        if not _re.search(r"\d|왜|\?|마라|하지|말고|된다|진다|않는|없다|이유|착각|순간|때", t):
+            fails.append(f"t{i}「{t}」: 숫자·질문·명령·결론이 없는 설명문 — 왜 눌러야 하는지 안 보임")
+    if not hit_any:
+        fails.append(f"3장 어디에도 제목 핵심어({' '.join(words[:4])})가 없음")
+    print(f"썸네일 문구 {len(texts)}장 검사")
+    if fails:
+        print("실패:\n- " + "\n- ".join(fails))
+        return 1
+    print("통과")
+    return 0
+
+
 if __name__ == "__main__":
+    if len(sys.argv) >= 4 and sys.argv[1] == "copy":
+        sys.exit(copy_check(sys.argv[2], sys.argv[3:]))
     if len(sys.argv) >= 3 and sys.argv[1] == "thumbs":
         sys.exit(thumbs(sys.argv[2:]))
     if len(sys.argv) >= 2 and sys.argv[1] == "ledger":
