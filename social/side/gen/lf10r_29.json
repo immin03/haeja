@@ -1,0 +1,33 @@
+{
+ "id": "lf10r_29",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an elderly Roman man in a white tunic lying on an ancient Roman wooden couch with carved legs and a simple wool blanket in a Roman house atrium, his household servants in plain wool tunics standing around him pretending to weep, daylight from the open roof over a small rain pool. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d5f-36a3-7f1d-87b8-e39f67c78424",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d5f-36a3-7f1d-87b8-e39f67c78424/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d5f-36a3-7f1d-87b8-e39f67c78424/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d5f-36a3-7f1d-87b8-e39f67c78424",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d5f-36a3-7f1d-87b8-e39f67c78424/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d5f-36a3-7f1d-87b8-e39f67c78424/cancel",
+  "expires_at": "2026-12-17T00:34:18.197279+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d5f-36a3-7f1d-87b8-e39f67c78424/89478473-c167-47eb-9ea0-289ce3c6b3b2.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf10r_29.png"
+}
