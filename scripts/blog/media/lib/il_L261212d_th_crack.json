@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_th_crack",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic photograph, 35mm, crisp high detail, dramatic key light, high contrast, photorealistic, horizontal 16:9. A large brilliant-cut diamond resting on black velvet with a deep jagged crack running through its center, a few chips broken off, single hard spotlight, deep black surroundings. No text, no letters, no logos, no watermark."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d55-0f02-76bb-a075-1389e355940a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d55-0f02-76bb-a075-1389e355940a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d55-0f02-76bb-a075-1389e355940a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d55-0f02-76bb-a075-1389e355940a",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d55-0f02-76bb-a075-1389e355940a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d55-0f02-76bb-a075-1389e355940a/cancel",
+  "expires_at": "2026-12-17T00:23:13.220859+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d55-0f02-76bb-a075-1389e355940a/45a847fa-20ef-4bc8-8206-4dcbe72309af.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_th_crack.png"
+}

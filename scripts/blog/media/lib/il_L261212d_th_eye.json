@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_th_eye",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic photograph, 35mm, crisp high detail, dramatic key light, high contrast, photorealistic, horizontal 16:9. Extreme close-up of a jeweler's eye looking through a black loupe, the large diamond reflected sharply in the loupe glass and in the eye, only the eye and part of the brow visible, dark background, cold rim light. No text, no letters, no logos, no watermark."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25d55-0f03-7cb6-80ab-534882fb641c",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d55-0f03-7cb6-80ab-534882fb641c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d55-0f03-7cb6-80ab-534882fb641c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25d55-0f03-7cb6-80ab-534882fb641c",
+  "status_url": "https://api.higgsfield.ai/requests/01a25d55-0f03-7cb6-80ab-534882fb641c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25d55-0f03-7cb6-80ab-534882fb641c/cancel",
+  "expires_at": "2026-12-17T00:23:14.964759+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25d55-0f03-7cb6-80ab-534882fb641c/ba4a5170-a663-4612-aa1a-893deafe0271.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_th_eye.png"
+}
