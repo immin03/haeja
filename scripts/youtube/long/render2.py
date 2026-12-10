@@ -1624,7 +1624,7 @@ NOSUB = set()
 def subtitle2(img, text, u_in, dur, y=None):
     """아래 자막: 어두운 띠 위 흰 글씨, 한 번에 한 줄. 말하는 길이에 맞춰 다음 줄로 넘어간다"""
     if not text: return
-    if text in NOSUB: return   # 2026-12-10 대표 "자막이랑 같은 문구를 위에서 반복하는 게 싫다": 한 문장 카드(card)로 보여 주는 줄은 자막을 끈다
+    if text in NOSUB: return   # (D2 아닌 경로) 2026-12-10 대표 "자막이랑 같은 문구를 위에서 반복하는 게 싫다": 한 문장 카드(card)로 보여 주는 줄은 자막을 끈다
     d = AD(img); f = F("Bold", 44); pages = sub_pages(d, text, f)
     tot = sum(len(p) for p in pages); acc = 0; pi = 0; start = 0.0
     for pi, pg in enumerate(pages):
@@ -2177,7 +2177,7 @@ def notebook_video(spec, V, timeline, total, enc, tmp, wav, out, only_sc, cold, 
                 d.text((62, fy + 2), foot, font=F("Medium", 21), fill=(0, 0, 0, 150)); d.text((60, fy), foot, font=F("Medium", 21), fill=(232, 226, 212, 230))
             cur = next((l for l in reversed(x["lines"]) if u >= l[0] - .05), None)
             if D2[0]:
-                if cur and u <= cur[0] + cur[1] + .25 and typ != "end" and not sc["v"].get("ident"):   # 2026-11-16 21:34 대표: 자막은 항상 떠 있고 강조는 그 위에
+                if cur and u <= cur[0] + cur[1] + .25 and typ != "end" and not sc["v"].get("ident") and cur[2] not in sc.get("_nosub", ()):   # 12/10 한 문장 카드 줄은 자막 끔(작업 프로세스로도 넘어가게 장면에 표시)   # 2026-11-16 21:34 대표: 자막은 항상 떠 있고 강조는 그 위에
                     sub_v2(im, cur[2], u - cur[0], cur[1])   # 2026-11-20 14:44 대표 "원음 자막이 왜 달라져, 다른 자막과 똑같이" → 원음·뉴스 구간도 같은 자막 틀
             elif cur and u <= cur[0] + cur[1] + .25 and typ != "end":
                 subtitle2(im, cur[2], u - cur[0], cur[1], y=(H - 200) if sc["v"].get("cine") else (H - 160) - int(round(40 * bars)))   # 2026-11-16 대표님: 인트로 자막이 하단 띠와 겹침 → 극장 띠 바로 위로   # 2026-11-03 대표님: 시네마틱 구간 자막은 확 올리고, 본편부터 원래 자리
@@ -2507,7 +2507,9 @@ def main():
     NOSUB.clear()
     for sc_ in spec["scenes"]:
         for b_ in sc_.get("sketch", []) or []:
-            if b_.get("kind") == "card" and sc_.get("lines"): NOSUB.add(sc_["lines"][min(b_.get("line", 0), len(sc_["lines"]) - 1)])
+            if b_.get("kind") == "card" and sc_.get("lines"):
+                for l_ in sc_["lines"]:
+                    if any(k_ and k_ in l_ for k_ in [b_.get("say"), b_.get("until_say")] + b_.get("rows", [])): NOSUB.add(l_); sc_.setdefault("_nosub", []).append(l_)
     # 1) 음성
     if not fake: from tts import speak
     timeline = []; t = 0.0; audio = []; TLOG = []

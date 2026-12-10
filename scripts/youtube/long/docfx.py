@@ -406,14 +406,20 @@ def _docfont(name, s):
 def _tw(b, lines):
     """다큐 4종 시작 시각: say(그 낱말)를 말하는 순간 — 줄 안 글자 위치 비율로 어림. 없으면 줄 시작 + at초"""
     if not lines: return float(b.get("at", 0))
+    if b.get("say"):   # 줄 번호 대신 낱말로 찾는다(줄 번호는 렌더에서 바뀔 수 있음)
+        for a0, d0, txt in lines:
+            if b["say"] in txt: return a0 + d0 * txt.index(b["say"]) / max(1, len(txt)) - .1 + float(b.get("at", 0))
     i = min(b.get("line", 0), len(lines) - 1); a0, d0, txt = lines[i][0], lines[i][1], lines[i][2]
-    if b.get("say") and b["say"] in txt: return a0 + d0 * txt.index(b["say"]) / max(1, len(txt)) - .1
     return a0 + float(b.get("at", 0))
 
 
 def _tend(b, lines, t0, mn=3.0):
     """끝 시각: 그 줄이 끝날 때(최소 mn초). until_scene 이면 장면 끝까지"""
     if b.get("until_scene") or not lines: return max(t0 + mn, _scene_end(lines) - .2)
+    key = b.get("until_say") or b.get("say")
+    if key:
+        for a0, d0, txt in lines:
+            if key in txt: return max(t0 + mn, a0 + d0 + float(b.get("tail", .3)))
     i = min(b.get("line", 0), len(lines) - 1); return max(t0 + mn, lines[i][0] + lines[i][1] + float(b.get("tail", .3)))
 
 
@@ -445,7 +451,9 @@ def _doc4(im, b, u, lines):
         q = eout(p / .3); d.rectangle([x, y, x + 70 * q, y + 5], fill=(*PINK, int(255 * fade)))
         t = b["text"]; n = min(len(t), int(max(0, p - .15) / .05) + 1)
         _ptxt(d, (x, y + 22), t[:n], F("ExtraBold", 62), WHITE, fade)
-        if b.get("sub"): _ptxt(d, (x + 2, y + 102), b["sub"], MFont("Light", 54), (225, 225, 225), fade * eout((p - .5) / .5))
+        if b.get("sub"):
+            sf = MFont("Light", 54) if b["sub"].isascii() else F("Medium", 44)   # 한글 설명은 SUIT (몬트세랏엔 한글 없음)
+            _ptxt(d, (x + 2, y + 102), b["sub"], sf, (225, 225, 225), fade * eout((p - .5) / .5))
     elif k == "callout":   # 코드 선 효과: 모양(타원·사각) 테두리 → 지시선 → 이름표
         L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); q = eout(p / .7)
         if b.get("ellipse"):
