@@ -9,8 +9,8 @@ LIB = os.environ.get("VN_LIB") or os.path.join(HERE, "..", "..", "..", "blog", "
 TW, TH = 1280, 720; PINK = (255, 77, 109); GREEN = (61, 245, 160); WHITE = (255, 255, 255)
 def S(w, z): return ImageFont.truetype(os.path.join(FD, f"SUIT-{w}.ttf"), z)
 def M(w, z): return ImageFont.truetype(os.path.join(FD, f"Montserrat-{w}.ttf"), z)
-def photo(n, w=TW, h=TH, fx=.5, fy=.5):
-    im = Image.open(os.path.join(LIB, n)).convert("RGB"); k = max(w / im.width, h / im.height); im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
+def photo(n, w=TW, h=TH, fx=.5, fy=.5, zoom=1.0):
+    im = Image.open(os.path.join(LIB, n)).convert("RGB"); k = max(w / im.width, h / im.height) * zoom; im = im.resize((int(im.width * k) + 1, int(im.height * k) + 1), Image.LANCZOS)
     x = int(min(max(0, im.width * fx - w / 2), im.width - w)); y = int(min(max(0, im.height * fy - h / 2), im.height - h)); return im.crop((x, y, x + w, y + h))
 def sh(im, xy, t, f, fill=WHITE, r=10, op=230):
     L = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(L).text(xy, t, font=f, fill=(0, 0, 0, op)); L = L.filter(ImageFilter.GaussianBlur(r))
@@ -21,13 +21,13 @@ def left_dark(im, frac=.6, a=230):
     im.alpha_composite(L)
 def logo(im): L = vn2.logo_layer(30); im.alpha_composite(L, (TW - 40 - L.width + 12, 34))
 
-def forever(out):   # A: 광고 문구에 취소선
-    im = ImageEnhance.Color(photo("il_L261212d_th_shatter.png", fx=.62, fy=.45)).enhance(.25); im = ImageEnhance.Brightness(im).enhance(1.15).convert("RGBA"); left_dark(im, .58)
+def forever(out, bg="il_L261212d_th_shatter.png", l1="영원은", l2="거짓말이었다", fx=.62, fy=.45, zoom=1.0, mirror=False):   # A: 광고 문구에 취소선
+    im = photo(bg, fx=fx, fy=fy, zoom=zoom); im = im.transpose(Image.FLIP_LEFT_RIGHT) if mirror else im; im = ImageEnhance.Color(im).enhance(.25); im = ImageEnhance.Brightness(im).enhance(1.15).convert("RGBA"); left_dark(im, .58)
     D = ImageDraw.Draw(im); x = 60
     sh(im, (x, 150), "A DIAMOND IS", M("ExtraBold", 58), (225, 225, 230))
     f = M("ExtraBold", 150); sh(im, (x - 6, 205), "FOREVER", f); w = D.textlength("FOREVER", font=f)
     D.rounded_rectangle((x - 16, 300, x + w + 10, 322), radius=11, fill=PINK)   # 취소선
-    sh(im, (x, 430), "영원은", S("Heavy", 112)); sh(im, (x, 560), "거짓말이었다", S("Heavy", 112), PINK)
+    sh(im, (x, 430), l1, S("Heavy", 112)); sh(im, (x, 560), l2, S("Heavy", 112), PINK)
     logo(im); im.convert("RGB").save(out, quality=93)
 
 def two_rings(out):   # B: 같은 날 산 두 반지 — 좌우 대비
@@ -59,7 +59,16 @@ def eye(out):   # C: 감정사의 눈
     sh(im, (x, 380), "감정사가", S("Heavy", 120)); sh(im, (x, 520), "말을 잃었다", S("Heavy", 120), PINK)
     logo(im); im.convert("RGB").save(out, quality=93)
 
-if __name__ == "__main__":
+A_SETS = [   # 2026-12-10 09:26 대표 "A안만 마음에 든다 — A안에 희소성 하나, 다이아몬드의 몰락 하나, 3개"
+    dict(file="thumb3_a.jpg", bg="il_L261212d_th_shatter.png", l1="영원은", l2="거짓말이었다"),
+    dict(file="thumb3_b.jpg", bg="il_L261212d_th_avalanche.png", l1="희소성이 깨지면", l2="값도 깨진다", fx=.7),
+    dict(file="thumb3_c.jpg", bg="il_L261212d_th_crack.png", l1="다이아몬드의", l2="몰락", fx=.28, fy=.5, zoom=1.35),
+]
+
+if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "A":
+    o = sys.argv[1]; os.makedirs(o, exist_ok=True)
+    for t in A_SETS: t = dict(t); f = t.pop("file"); forever(os.path.join(o, f), **t); print("ok", f)
+elif __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
     for fn, n in ((forever, "thumb2_a.jpg"), (two_rings, "thumb2_b.jpg"), (eye, "thumb2_c.jpg"), (crack, "thumb2_d.jpg")):
         try: fn(os.path.join(o, n)); print("ok", n)
