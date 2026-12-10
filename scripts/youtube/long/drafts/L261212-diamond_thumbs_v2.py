@@ -24,10 +24,14 @@ def logo(im): L = vn2.logo_layer(30); im.alpha_composite(L, (TW - 40 - L.width +
 def forever(out, bg="il_L261212d_th_shatter.png", l1="영원은", l2="거짓말이었다", fx=.62, fy=.45, zoom=1.0, mirror=False):   # A: 광고 문구에 취소선
     im = photo(bg, fx=fx, fy=fy, zoom=zoom); im = im.transpose(Image.FLIP_LEFT_RIGHT) if mirror else im; im = ImageEnhance.Color(im).enhance(.25); im = ImageEnhance.Brightness(im).enhance(1.15).convert("RGBA"); left_dark(im, .58)
     D = ImageDraw.Draw(im); x = 60
-    sh(im, (x, 150), "A DIAMOND IS", M("ExtraBold", 58), (225, 225, 230))
-    f = M("ExtraBold", 150); sh(im, (x - 6, 205), "FOREVER", f); w = D.textlength("FOREVER", font=f)
-    D.rounded_rectangle((x - 16, 300, x + w + 10, 322), radius=11, fill=PINK)   # 취소선
-    sh(im, (x, 430), l1, S("Heavy", 112)); sh(im, (x, 560), l2, S("Heavy", 112), PINK)
+    sh(im, (x, 160), "A DIAMOND IS", M("ExtraBold", 52), (225, 225, 230))
+    f = M("ExtraBold", 134); sh(im, (x - 5, 210), "FOREVER", f); w = D.textlength("FOREVER", font=f)
+    D.rounded_rectangle((x - 12, 298, x + w + 8, 310), radius=6, fill=PINK)   # 취소선 (17:01 대표: 더 얇게, FOREVER 잘 보이게)
+    if isinstance(l1, list):   # 한 줄에 흰·핑크 섞어 쓰기 (17:01 대표 "다이아몬드의 몰락은 한 줄에")
+        xx = x
+        for t_, c_ in l1: sh(im, (xx, 470), t_, S("Heavy", 112), PINK if c_ == "pink" else WHITE); xx += D.textlength(t_, font=S("Heavy", 112))
+    else:
+        sh(im, (x, 430), l1, S("Heavy", 112)); sh(im, (x, 560), l2, S("Heavy", 112), PINK)
     logo(im); im.convert("RGB").save(out, quality=93)
 
 def two_rings(out):   # B: 같은 날 산 두 반지 — 좌우 대비
@@ -62,7 +66,7 @@ def eye(out):   # C: 감정사의 눈
 A_SETS = [   # 2026-12-10 09:26 대표 "A안만 마음에 든다 — A안에 희소성 하나, 다이아몬드의 몰락 하나, 3개"
     dict(file="thumb3_a.jpg", bg="il_L261212d_th_shatter.png", l1="영원은", l2="거짓말이었다"),
     dict(file="thumb3_b.jpg", bg="il_L261212d_th_avalanche.png", l1="희소성이 깨지면", l2="값도 깨진다", fx=.7),
-    dict(file="thumb3_c.jpg", bg="il_L261212d_th_crack.png", l1="다이아몬드의", l2="몰락", fx=.28, fy=.5, zoom=1.35),
+    dict(file="thumb3_c.jpg", bg="il_L261212d_th_crack.png", l1=[("다이아몬드의 ", "w"), ("몰락", "pink")], l2="", fx=.28, fy=.5, zoom=1.35),
 ]
 
 if __name__ == "__main__" and len(sys.argv) > 2 and sys.argv[2] == "A":
