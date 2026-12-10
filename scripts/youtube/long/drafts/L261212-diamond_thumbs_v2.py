@@ -31,7 +31,7 @@ def forever(out, bg="il_L261212d_th_shatter.png", l1="영원은", l2="거짓말�
     f = M("ExtraBold", 134); sh(im, (x - 5, 210), "FOREVER", f); w = D.textlength("FOREVER", font=f)
     if MARK[0] == "x":   # 17:02 대표 "X를 하는 건 어때": 취소선 대신 FOREVER 위에 크게 X
         cx_ = x + w / 2; L_ = Image.new("RGBA", im.size); ld = ImageDraw.Draw(L_)
-        for (x0_, y0_, x1_, y1_) in ((cx_ - 135, 226, cx_ + 135, 344), (cx_ + 135, 226, cx_ - 135, 344)): ld.line((x0_, y0_, x1_, y1_), fill=PINK, width=13)
+        for (x0_, y0_, x1_, y1_) in ((cx_ - 215, 214, cx_ + 215, 362), (cx_ + 215, 214, cx_ - 215, 362)): ld.line((x0_, y0_, x1_, y1_), fill=PINK, width=16)   # 17:03 대표 "X 더 크게": 단어 전체를 덮는 X
         im.alpha_composite(L_)
     else:
         D.rounded_rectangle((x - 12, 298, x + w + 8, 310), radius=6, fill=PINK)   # 취소선 (17:01 대표: 더 얇게, FOREVER 잘 보이게)
