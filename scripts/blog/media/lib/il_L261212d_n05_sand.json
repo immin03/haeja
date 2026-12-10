@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_n05_sand",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Many sparkling diamonds slipping through the fingers of an open hand and falling like sand onto a dark table, slow-motion feel, dramatic side light. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25e0d-e7b8-7225-aace-f87df27a5f0e",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e0d-e7b8-7225-aace-f87df27a5f0e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e0d-e7b8-7225-aace-f87df27a5f0e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25e0d-e7b8-7225-aace-f87df27a5f0e",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e0d-e7b8-7225-aace-f87df27a5f0e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e0d-e7b8-7225-aace-f87df27a5f0e/cancel",
+  "expires_at": "2026-12-17T03:45:07.211134+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25e0d-e7b8-7225-aace-f87df27a5f0e/43d56b11-6b43-400c-949f-9d8cd65a7053.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_n05_sand.png"
+}

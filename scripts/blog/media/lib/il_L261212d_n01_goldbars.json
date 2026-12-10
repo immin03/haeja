@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_n01_goldbars",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic film still, 35mm photograph, shallow depth of field, low-key lighting with warm practical lights, deep blacks, muted color with gold and cool steel accents, subtle film grain, photorealistic, horizontal 16:9. modern, neutral cool grade. Rows of gold bullion bars being stacked by gloved hands on a vault trolley, warm overhead light reflecting on the gold. No text, no letters, no numbers, no logos, no watermark, no visible faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25e0d-b123-75d1-a3cf-1ed43452ff42",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e0d-b123-75d1-a3cf-1ed43452ff42/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e0d-b123-75d1-a3cf-1ed43452ff42/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25e0d-b123-75d1-a3cf-1ed43452ff42",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e0d-b123-75d1-a3cf-1ed43452ff42/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e0d-b123-75d1-a3cf-1ed43452ff42/cancel",
+  "expires_at": "2026-12-17T03:44:53.529921+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25e0d-b123-75d1-a3cf-1ed43452ff42/f08fb4ee-2ab2-4061-a47b-191e4ef24306.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_n01_goldbars.png"
+}
