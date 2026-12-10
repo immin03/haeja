@@ -397,6 +397,12 @@ def MFont(w, s):
     return MF[k]
 PINK = (255, 77, 109)
 DOCF = {"typewriter": "SpecialElite-Regular.ttf", "serif": "PlayfairDisplay-Italic.ttf"}
+def _serif(s):
+    k = ("serif", s)
+    if k not in MF: MF[k] = ImageFont.truetype(os.path.join(FD, "NotoSerifKR-SemiBold.ttf"), s)
+    return MF[k]
+
+
 def _docfont(name, s):
     k = ("doc", name, s)
     if k not in MF: MF[k] = ImageFont.truetype(os.path.join(FD, DOCF.get(name, DOCF["typewriter"])), s)
@@ -489,19 +495,28 @@ def _doc4(im, b, u, lines):
         im.alpha_composite(L.filter(ImageFilter.GaussianBlur(.6)))
     elif k == "card":   # 한 문장 카드: 화면을 어둡게·흐리게, 큰 글씨, 핵심에 핑크 밑줄 — 이 줄은 자막을 끈다(render2 NOSUB)
         g = eout(p / .45) * fade
-        dim = im.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(dim).astype(np.float32); a[..., :3] *= .25
+        dim = im.filter(ImageFilter.GaussianBlur(3)); a = np.asarray(dim).astype(np.float32)
+        yy, xx = np.mgrid[0:H, 0:W]; vg = 1 - .55 * np.clip(((xx - W / 2) / (W * .62)) ** 2 + ((yy - H / 2) / (H * .62)) ** 2, 0, 1)   # 가운데는 사진이 비치고 가장자리는 어둡게
+        a[..., :3] *= (.36 * vg)[..., None]
         dim = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA"); im = Image.blend(im, dim, g)
-        d = ImageDraw.Draw(im, "RGBA"); f = F("Bold", 96); rows = b["rows"]; y0 = H // 2 - 66 * len(rows)
+        # 2026-12-10 13:46 대표: 고딕 대신 세리프(노토 세리프, 조금 두껍게) + 밑줄 없이 문장 앞뒤 따옴표 — 다큐 인용구처럼
+        d = ImageDraw.Draw(im, "RGBA"); f = _serif(84); sp = 6; rows = list(b["rows"]); y0 = H // 2 - 70 * len(rows)
+        if b.get("quote", True): rows[0] = "“" + rows[0]; rows[-1] = rows[-1] + "”"
         for i, t in enumerate(rows):
             r = eout((p - .2 - i * .5) / .45) * fade
             if r <= 0: continue
-            w = d.textlength(t, font=f); x = (W - w) / 2; y = y0 + i * 130 + 10 * (1 - r)
-            last = i == len(rows) - 1
-            d.text((x, y), t, font=f, fill=(255, 255, 255, int(255 * r)) if last else (200, 200, 205, int(255 * r)))
-            m = b.get("mark")
-            if m and m in t:
-                x0 = x + d.textlength(t[:t.index(m)], font=f); x1 = x0 + d.textlength(m, font=f); q = eout((p - .2 - i * .5 - .5) / .5)
-                if q > 0: d.rounded_rectangle([x0, y + 118, x0 + (x1 - x0) * q, y + 130], 6, fill=(*PINK, int(255 * fade)))
+            w = sum(d.textlength(c, font=f) + sp for c in t) - sp; x = (W - w) / 2; y = y0 + i * 140 + 10 * (1 - r)
+            col = (255, 255, 255) if i == len(rows) - 1 else (218, 218, 222)
+            for c in t:
+                d.text((x + 2, y + 3), c, font=f, fill=(0, 0, 0, int(120 * r))); d.text((x, y), c, font=f, fill=(*col, int(255 * r))); x += d.textlength(c, font=f) + sp
+        # 13:48 대표 "너무 썰렁" → 다큐 인용 카드 디테일: 가는 선 + 출처(누가·언제) + 비네트
+        yb = y0 + len(rows) * 140 + 40; r = eout((p - .4 - len(rows) * .5) / .5) * fade
+        if r > 0 and b.get("by"):
+            fb = F("SemiBold", 40); bw = d.textlength(b["by"], font=fb)   # 13:49 대표: 하단 줄 조금 더 잘 보이게
+            d.line([(W / 2 - 40 * r, yb), (W / 2 + 40 * r, yb)], fill=(255, 255, 255, int(210 * r)), width=2)
+            d.text(((W - bw) / 2 + 2, yb + 28), b["by"], font=fb, fill=(0, 0, 0, int(140 * r))); d.text(((W - bw) / 2, yb + 26), b["by"], font=fb, fill=(222, 222, 228, int(255 * r)))
+        if b.get("tag"):   # 왼쪽 위 작은 장소·연도 (카드도 장면의 일부라는 느낌)
+            ft_ = MFont("Light", 30); d.text((120, 110), b["tag"], font=ft_, fill=(200, 200, 205, int(200 * g)))
     return im
 
 

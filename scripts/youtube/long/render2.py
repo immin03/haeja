@@ -1223,7 +1223,7 @@ def cuts_source(v, n_frames, seed):
         if j != st["j"]:
             if st["src"] is not None and hasattr(st["src"], "close"): st["src"].close()
             a, b, c = edges[j]; nf = int(round(((max(b, total) - a) if j == len(edges) - 1 else (b - a)) * FPS)) + 2
-            st["src"] = full_source({"lib": c["lib"], "wash": c.get("wash", "none"), "start": c.get("start", 0), "crop": c.get("crop")}, nf, seed * 7 + j); st["j"] = j; st["a"] = a   # start: 원음 영상 컷을 더빙과 같은 지점부터 (2026-11-20)
+            st["src"] = full_source({"lib": c["lib"], "wash": c.get("wash", "none"), "start": c.get("start", 0), "crop": c.get("crop"), "still": c.get("still")}, nf, seed * 7 + j); st["j"] = j; st["a"] = a   # start: 원음 영상 컷을 더빙과 같은 지점부터 (2026-11-20)
         return st["src"](max(0.0, u - st["a"]))
     return get
 
@@ -1479,6 +1479,7 @@ def full_source(v, n_frames, seed):
     def get(u):
         t = min(1.0, u * FPS / dur); t = t * t * (3 - 2 * t); z = (1.0 + .06 * t) if zin else (1.06 - .06 * t)   # 2026-11-21: 부드러운 가감속
         if PHOTO_STILL[0]: t = .5; z = 1.0   # 2026-11-29 대표: 사진을 줌인하지 말고 가만히
+        if v.get("still"): t = .5; z = 1.0   # 2026-12-10 대표 "코드는 가만히 있고 화면이 움직이면 이상하다": 선 효과를 얹는 사진은 고정
         # 2026-11-04 금 편: 16:9보다 넓은/좁은 사진에서 자를 칸이 사진 밖으로 나가 렌더가 멈춰, 짧은 변 기준으로 맞추고 안쪽으로 묶음
         sc = min(bw / W, bh / H) / (1.1 * z); cw = W * sc; ch = H * sc
         cx = (bw - cw) / 2 + dx * (bw - cw) / 2 * (t - .5); cy = (bh - ch) / 2 + dy * (bh - ch) / 2 * (t - .5)
