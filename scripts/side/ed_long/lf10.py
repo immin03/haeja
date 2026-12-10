@@ -230,8 +230,8 @@ G = [
 # 썸네일 전용 새 장면(황제 얼굴 0장) — 구도·빛 서로 다르게:
 # t1 새벽 창빛·오른쪽 클로즈업(자줏빛 비단을 쥔 손) / t2 밤 등잔·넓은 가운데 전경(텅 빈 연회장) / t3 낮·왼쪽 인물 허리 위(사진만 찍는 손님)
 THUMBS = {
- f"{PFX}t_1": "extreme close-up on the right half of the frame of a richly ringed hand gripping and lifting a heavy fold of shimmering deep purple silk embroidered with gold thread, "
-              "pale blue and soft pink dawn light falling from a window on the right, the left half of the frame a soft dark blurred stone wall, ancient Roman palace. "
+ f"{PFX}r_t1": "extreme close-up on the right half of the frame of a richly ringed hand gripping and lifting a heavy fold of shimmering deep purple silk embroidered with gold thread, "
+              "a single man's hand with one gold ring, seen from the wrist only, the silk spilling over the fingers, pale blue and soft pink dawn light falling from an open arched stone window on the right with no window frame and no glass, the left half of the frame a soft dark blurred stone wall, ancient Roman palace. "
               "Ancient Roman setting only. No modern objects, no glass, no text, no letters, no logos. Only one hand visible, no faces.",
  f"{PFX}t_2": "wide symmetrical view from the centre of a vast empty ancient Roman banquet hall at night: long low dining couches with crumpled purple cushions, tables scattered with "
               "half-eaten fruit, toppled bronze cups and spilled wine, dozens of small terracotta oil lamps burning low along the walls, painted columns, "
@@ -265,7 +265,12 @@ ALT = {
  43: (2, "a plain undyed wool tunic and a simple leather belt laid on a wooden bench in a bare stone room at dawn" + NOP, "r"),
  45: (2, "a peaceful ancient Roman garden path with cypress trees and a stone bench at golden evening light" + NOP, "r"),
 }
-REDO = {}
+# 12/10 격자 점검: 침상이 현대 소파(s_29) · 강단이 현대 연설대(s_24) · 학생들 민소매 티셔츠(s_43) · 썸네일 t1 유리창·손 모양 → 다시 만든다(lf10r_)
+REDO = {
+ f"{PFX}s_29": "an elderly Roman man in a white tunic lying on an ancient Roman wooden couch with carved legs and a simple wool blanket in a Roman house atrium, his household servants in plain wool tunics standing around him pretending to weep, daylight from the open roof over a small rain pool",
+ f"{PFX}s_24": "an ancient Athenian assembly on a sunny rocky hillside, a stern older statesman in a plain wool cloak standing on a bare cut-stone speaker's platform with no lectern, a large crowd of citizens in wool cloaks below cheering and applauding",
+ f"{PFX}s_43": "a limping old Greek teacher with a white beard in a plain wool cloak sitting on a stone bench in a sunny ancient courtyard, speaking gently to a few young men in long wool tunics and cloaks sitting on the stone ground before him",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
