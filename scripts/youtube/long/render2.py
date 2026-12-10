@@ -1618,9 +1618,13 @@ def _sub_pages_plain(d, text, f, maxw=1480):
     return out
 
 
+NOSUB = set()
+
+
 def subtitle2(img, text, u_in, dur, y=None):
     """아래 자막: 어두운 띠 위 흰 글씨, 한 번에 한 줄. 말하는 길이에 맞춰 다음 줄로 넘어간다"""
     if not text: return
+    if text in NOSUB: return   # 2026-12-10 대표 "자막이랑 같은 문구를 위에서 반복하는 게 싫다": 한 문장 카드(card)로 보여 주는 줄은 자막을 끈다
     d = AD(img); f = F("Bold", 44); pages = sub_pages(d, text, f)
     tot = sum(len(p) for p in pages); acc = 0; pi = 0; start = 0.0
     for pi, pg in enumerate(pages):
@@ -2500,6 +2504,10 @@ def main():
                 q = p.replace(".png", "_" + k + ".png")
                 if os.path.exists(q): SHOTS[img + ":" + k] = Image.open(q).convert("RGB")
     split_end(spec)
+    NOSUB.clear()
+    for sc_ in spec["scenes"]:
+        for b_ in sc_.get("sketch", []) or []:
+            if b_.get("kind") == "card" and sc_.get("lines"): NOSUB.add(sc_["lines"][min(b_.get("line", 0), len(sc_["lines"]) - 1)])
     # 1) 음성
     if not fake: from tts import speak
     timeline = []; t = 0.0; audio = []; TLOG = []

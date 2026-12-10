@@ -127,7 +127,7 @@ def draw(img, beats, u, lines):
             img = im_.convert("RGB"); beats = [b for b in beats if b not in v2k]
     bs = [b for b in beats if b.get("kind") in ("print", "write", "chart", "bars", "pct", "table", "icon")]
     pu = [b for b in beats if b.get("kind") == "punch"]
-    ov_ = [b for b in beats if b.get("kind") in ("inset", "stamp", "lower", "quote", "acct", "tag")]   # inset: 2026-11-30 대표 워시 편 "관련 사진·보도를 위에 얹어 풍부하게"   # 2026-11-06 방송국 다큐 연출: 장소·날짜 도장, 하단 자막띠, 인용 카드
+    ov_ = [b for b in beats if b.get("kind") in ("inset", "stamp", "lower", "quote", "acct", "tag", "slate", "callout", "typed", "card", "chapcard")]   # 2026-12-10 다큐 4종(대표 12:39 확정): 장소·시대 / 코드 선 효과 / 실사 문서 형광펜 / 한 문장 카드 / 장 제목 카드   # inset: 2026-11-30 대표 워시 편 "관련 사진·보도를 위에 얹어 풍부하게"   # 2026-11-06 방송국 다큐 연출: 장소·날짜 도장, 하단 자막띠, 인용 카드
     # 2026-11-20 12:22 대표 "스샷처럼 겹쳐진 곳들 안 나오게" (3:21 큰 숫자 위에 꼬리표·출처가 겹침): 강조(펀치)가 떠 있는 동안
     # 같은 왼쪽 아래 자리를 쓰는 꼬리표(tag)·도장(stamp)은 그리지 않는다. 펀치가 끝나면 다시 나온다.
     if pu and ov_ and punch_active(pu, u, lines):
@@ -390,8 +390,117 @@ def _inset_card(b):
     _INSET[key] = out; return out
 
 
+MF = {}
+def MFont(w, s):
+    k = (w, s)
+    if k not in MF: MF[k] = ImageFont.truetype(os.path.join(FD, f"Montserrat-{w}.ttf"), s)
+    return MF[k]
+PINK = (255, 77, 109)
+DOCF = {"typewriter": "SpecialElite-Regular.ttf", "serif": "PlayfairDisplay-Italic.ttf"}
+def _docfont(name, s):
+    k = ("doc", name, s)
+    if k not in MF: MF[k] = ImageFont.truetype(os.path.join(FD, DOCF.get(name, DOCF["typewriter"])), s)
+    return MF[k]
+
+
+def _tw(b, lines):
+    """다큐 4종 시작 시각: say(그 낱말)를 말하는 순간 — 줄 안 글자 위치 비율로 어림. 없으면 줄 시작 + at초"""
+    if not lines: return float(b.get("at", 0))
+    i = min(b.get("line", 0), len(lines) - 1); a0, d0, txt = lines[i][0], lines[i][1], lines[i][2]
+    if b.get("say") and b["say"] in txt: return a0 + d0 * txt.index(b["say"]) / max(1, len(txt)) - .1
+    return a0 + float(b.get("at", 0))
+
+
+def _tend(b, lines, t0, mn=3.0):
+    """끝 시각: 그 줄이 끝날 때(최소 mn초). until_scene 이면 장면 끝까지"""
+    if b.get("until_scene") or not lines: return max(t0 + mn, _scene_end(lines) - .2)
+    i = min(b.get("line", 0), len(lines) - 1); return max(t0 + mn, lines[i][0] + lines[i][1] + float(b.get("tail", .3)))
+
+
+def _ptxt(d, xy, t, f, fill, a, sh=True):
+    if sh:
+        for dx, dy in ((2, 3), (0, 2)): d.text((xy[0] + dx, xy[1] + dy), t, font=f, fill=(0, 0, 0, int(150 * a)))
+    d.text(xy, t, font=f, fill=(*fill[:3], int(255 * a)))
+
+
+def _doc4(im, b, u, lines):
+    k = b["kind"]; t0 = _tw(b, lines); p = u - t0
+    if p < 0: return im
+    if k == "chapcard":   # 장 제목 카드: 검은 화면 + 제N장 + 제목 + 핑크 밑줄 (장면 전체)
+        end_ = t0 + float(b.get("dur", 2.0)); a = eout(p / .5) * (1 - eio((u - (end_ - .4)) / .4))   # 장면 lead(말 앞 무음) 동안만 — 말이 시작되기 직전에 걷힌다
+        if a <= 0: return im
+        bg = Image.new("RGBA", im.size, (8, 8, 10, int(255 * min(1, eout(p / .25)) * (1 - eio((u - (end_ - .4)) / .4)))))
+        im.alpha_composite(bg); d = ImageDraw.Draw(im, "RGBA")
+        f1 = F("Medium", 44); f2 = F("Bold", 140); t1 = b.get("no", ""); t2 = b["text"]
+        w2 = d.textlength(t2, font=f2); x2 = (W - w2) / 2
+        d.text(((W - d.textlength(t1, font=f1)) / 2, 410), t1, font=f1, fill=(170, 170, 175, int(255 * a)))
+        d.text((x2, 470 + 14 * (1 - eout(p / .6))), t2, font=f2, fill=(255, 255, 255, int(255 * a)))
+        q = eout((p - .35) / .5)
+        if q > 0: d.rounded_rectangle([x2, 660, x2 + w2 * q, 672], 6, fill=(*PINK, int(255 * a)))
+        return im
+    end = _tend(b, lines, t0, b.get("min", 3.0)); fade = 1 - eio((u - end) / .45)
+    if fade <= 0: return im
+    if k == "slate":   # 장소·시대: 왼쪽 위 — 핑크 짧은 선 → 이름이 한 글자씩 → 연도
+        d = ImageDraw.Draw(im, "RGBA"); x, y = 120, 128
+        q = eout(p / .3); d.rectangle([x, y, x + 70 * q, y + 5], fill=(*PINK, int(255 * fade)))
+        t = b["text"]; n = min(len(t), int(max(0, p - .15) / .05) + 1)
+        _ptxt(d, (x, y + 22), t[:n], F("ExtraBold", 62), WHITE, fade)
+        if b.get("sub"): _ptxt(d, (x + 2, y + 102), b["sub"], MFont("Light", 54), (225, 225, 225), fade * eout((p - .5) / .5))
+    elif k == "callout":   # 코드 선 효과: 모양(타원·사각) 테두리 → 지시선 → 이름표
+        L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); q = eout(p / .7)
+        if b.get("ellipse"):
+            x0, y0, x1, y1 = b["ellipse"]; d.arc([x0, y0, x1, y1], -90, -90 + 360 * q, fill=(*PINK, 255), width=5)
+        if b.get("rect"):
+            x0, y0, x1, y1 = b["rect"]; per = [(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)]; tot = 2 * ((x1 - x0) + (y1 - y0)); left = tot * q
+            for (ax, ay), (bx, by) in zip(per, per[1:]):
+                sl = math.hypot(bx - ax, by - ay); r = min(1, left / sl) if sl else 1
+                if r <= 0: break
+                d.line([(ax, ay), (ax + (bx - ax) * r, ay + (by - ay) * r)], fill=(*PINK, 255), width=5); left -= sl
+        pts = b.get("path") or []
+        if pts:
+            ql = eout((p - .45) / .5); segs = list(zip(pts, pts[1:])); tot = sum(math.hypot(bx - ax, by - ay) for (ax, ay), (bx, by) in segs) or 1; left = tot * ql
+            if ql > 0: d.ellipse([pts[0][0] - 9, pts[0][1] - 9, pts[0][0] + 9, pts[0][1] + 9], fill=(*PINK, 255))
+            for (ax, ay), (bx, by) in segs:
+                sl = math.hypot(bx - ax, by - ay); r = min(1, left / sl) if sl else 1
+                if r <= 0: break
+                d.line([(ax, ay), (ax + (bx - ax) * r, ay + (by - ay) * r)], fill=(255, 255, 255, 255), width=3); left -= sl
+        if fade < 1: al = np.asarray(L).copy(); al[..., 3] = (al[..., 3] * fade).astype(np.uint8); L = Image.fromarray(al, "RGBA")
+        im.alpha_composite(L.filter(ImageFilter.GaussianBlur(7))); im.alpha_composite(L)
+        if b.get("title"):
+            r = eout((p - .9) / .45) * fade; tx, ty = b.get("tpos", (pts[-1][0] - 300, pts[-1][1] - 140) if pts else (120, 120)); d2 = ImageDraw.Draw(im, "RGBA")
+            _ptxt(d2, (tx, ty + 10 * (1 - r)), b["title"], F("ExtraBold", 54), WHITE, r)
+            if b.get("sub"): _ptxt(d2, (tx, ty + 70 + 10 * (1 - r)), b["sub"], F("Medium", 36), (225, 225, 225), r)
+    elif k == "typed":   # 실사 문서 위에 한 글자씩 타이핑 → 핑크 형광펜이 쓸고 지나감
+        L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); x, y = b["xy"]; f = _docfont(b.get("font", "typewriter"), b.get("size", 64))   # 2026-12-10 대표 "필기체나 세리프체로"
+        t = b["text"]; n = min(len(t), int(p / .07) + 1); tw = d.textlength(t, font=f); done = len(t) * .07
+        h = eout((p - done - .2) / .5)
+        if h > 0: d.rectangle([x - 14, y - 4, x - 14 + (tw + 28) * h, y + b.get("size", 64) * 1.25], fill=(*PINK, 150))
+        d.text((x, y), t[:n], font=f, fill=(32, 26, 22, 235))
+        L = L.rotate(b.get("angle", 0), center=(x, y), resample=Image.BICUBIC)
+        if fade < 1: al = np.asarray(L).copy(); al[..., 3] = (al[..., 3] * fade).astype(np.uint8); L = Image.fromarray(al, "RGBA")
+        im.alpha_composite(L.filter(ImageFilter.GaussianBlur(.6)))
+    elif k == "card":   # 한 문장 카드: 화면을 어둡게·흐리게, 큰 글씨, 핵심에 핑크 밑줄 — 이 줄은 자막을 끈다(render2 NOSUB)
+        g = eout(p / .45) * fade
+        dim = im.filter(ImageFilter.GaussianBlur(4)); a = np.asarray(dim).astype(np.float32); a[..., :3] *= .25
+        dim = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA"); im = Image.blend(im, dim, g)
+        d = ImageDraw.Draw(im, "RGBA"); f = F("Bold", 96); rows = b["rows"]; y0 = H // 2 - 66 * len(rows)
+        for i, t in enumerate(rows):
+            r = eout((p - .2 - i * .5) / .45) * fade
+            if r <= 0: continue
+            w = d.textlength(t, font=f); x = (W - w) / 2; y = y0 + i * 130 + 10 * (1 - r)
+            last = i == len(rows) - 1
+            d.text((x, y), t, font=f, fill=(255, 255, 255, int(255 * r)) if last else (200, 200, 205, int(255 * r)))
+            m = b.get("mark")
+            if m and m in t:
+                x0 = x + d.textlength(t[:t.index(m)], font=f); x1 = x0 + d.textlength(m, font=f); q = eout((p - .2 - i * .5 - .5) / .5)
+                if q > 0: d.rounded_rectangle([x0, y + 118, x0 + (x1 - x0) * q, y + 130], 6, fill=(*PINK, int(255 * fade)))
+    return im
+
+
 def _broadcast(im, beats, u, lines):
     for b in beats:
+        if b.get("kind") in ("slate", "callout", "typed", "card", "chapcard"):
+            im = _doc4(im, b, u, lines); continue
         if b.get("kind") == "inset":
             p = u - _t0(b, lines)
             if p < 0: continue
