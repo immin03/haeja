@@ -21,12 +21,20 @@ def left_dark(im, frac=.6, a=230):
     im.alpha_composite(L)
 def logo(im): L = vn2.logo_layer(30); im.alpha_composite(L, (TW - 40 - L.width + 12, 34))
 
+MARK = ["line"]
+
+
 def forever(out, bg="il_L261212d_th_shatter.png", l1="영원은", l2="거짓말이었다", fx=.62, fy=.45, zoom=1.0, mirror=False):   # A: 광고 문구에 취소선
     im = photo(bg, fx=fx, fy=fy, zoom=zoom); im = im.transpose(Image.FLIP_LEFT_RIGHT) if mirror else im; im = ImageEnhance.Color(im).enhance(.25); im = ImageEnhance.Brightness(im).enhance(1.15).convert("RGBA"); left_dark(im, .58)
     D = ImageDraw.Draw(im); x = 60
     sh(im, (x, 160), "A DIAMOND IS", M("ExtraBold", 52), (225, 225, 230))
     f = M("ExtraBold", 134); sh(im, (x - 5, 210), "FOREVER", f); w = D.textlength("FOREVER", font=f)
-    D.rounded_rectangle((x - 12, 298, x + w + 8, 310), radius=6, fill=PINK)   # 취소선 (17:01 대표: 더 얇게, FOREVER 잘 보이게)
+    if MARK[0] == "x":   # 17:02 대표 "X를 하는 건 어때": 취소선 대신 FOREVER 위에 크게 X
+        cx_ = x + w / 2; L_ = Image.new("RGBA", im.size); ld = ImageDraw.Draw(L_)
+        for (x0_, y0_, x1_, y1_) in ((cx_ - 135, 226, cx_ + 135, 344), (cx_ + 135, 226, cx_ - 135, 344)): ld.line((x0_, y0_, x1_, y1_), fill=PINK, width=13)
+        im.alpha_composite(L_)
+    else:
+        D.rounded_rectangle((x - 12, 298, x + w + 8, 310), radius=6, fill=PINK)   # 취소선 (17:01 대표: 더 얇게, FOREVER 잘 보이게)
     if isinstance(l1, list):   # 한 줄에 흰·핑크 섞어 쓰기 (17:01 대표 "다이아몬드의 몰락은 한 줄에")
         xx = x
         for t_, c_ in l1: sh(im, (xx, 470), t_, S("Heavy", 112), PINK if c_ == "pink" else WHITE); xx += D.textlength(t_, font=S("Heavy", 112))
