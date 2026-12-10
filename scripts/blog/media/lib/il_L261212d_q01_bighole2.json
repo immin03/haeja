@@ -1,0 +1,33 @@
+{
+ "id": "il_L261212d_q01_bighole2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "cinematic photograph, 35mm, crisp detail, natural daylight, photorealistic, horizontal 16:9. Aerial view of the Big Hole in Kimberley, South Africa: an enormous perfectly round open pit with sheer vertical reddish-brown rock walls dropping far down to dark turquoise-green water at the bottom, a cantilevered steel viewing platform jutting over the rim, an old iron mine headframe and corrugated-iron mining buildings at the edge, low town rooftops and dry grass around, bright clear afternoon sun. No text, no letters, no logos, no watermark, no people's faces."
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a25e47-bd74-752a-b7c6-c5dcf2c09f56",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e47-bd74-752a-b7c6-c5dcf2c09f56/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e47-bd74-752a-b7c6-c5dcf2c09f56/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a25e47-bd74-752a-b7c6-c5dcf2c09f56",
+  "status_url": "https://api.higgsfield.ai/requests/01a25e47-bd74-752a-b7c6-c5dcf2c09f56/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a25e47-bd74-752a-b7c6-c5dcf2c09f56/cancel",
+  "expires_at": "2026-12-17T04:48:17.888229+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a25e47-bd74-752a-b7c6-c5dcf2c09f56/763d7761-8992-4bdf-8cb1-4cf094226052.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261212d_q01_bighole2.png"
+}
