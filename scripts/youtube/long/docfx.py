@@ -454,12 +454,12 @@ def _doc4(im, b, u, lines):
     if fade <= 0: return im
     if k == "slate":   # 장소·시대: 왼쪽 위 — 핑크 짧은 선 → 이름이 한 글자씩 → 연도
         d = ImageDraw.Draw(im, "RGBA"); x, y = 120, 128
-        q = eout(p / .3); d.rectangle([x, y, x + 70 * q, y + 5], fill=(*PINK, int(255 * fade)))
+        q = eout(p / .3); d.rectangle([x, y, x + 56 * q, y + 4], fill=(255, 255, 255, int(200 * fade)))   # 12/10 15:35 대표: 핑크 빼고, 글자 80%
         t = b["text"]; n = min(len(t), int(max(0, p - .15) / .05) + 1)
-        _ptxt(d, (x, y + 22), t[:n], F("ExtraBold", 62), WHITE, fade)
+        _ptxt(d, (x, y + 20), t[:n], F("ExtraBold", 50), WHITE, fade)
         if b.get("sub"):
-            sf = MFont("Light", 54) if b["sub"].isascii() else F("Medium", 44)   # 한글 설명은 SUIT (몬트세랏엔 한글 없음)
-            _ptxt(d, (x + 2, y + 102), b["sub"], sf, (225, 225, 225), fade * eout((p - .5) / .5))
+            sf = MFont("Light", 44) if b["sub"].isascii() else F("Medium", 35)   # 한글 설명은 SUIT (몬트세랏엔 한글 없음)
+            _ptxt(d, (x + 2, y + 84), b["sub"], sf, (225, 225, 225), fade * eout((p - .5) / .5))
     elif k == "callout":   # 코드 선 효과: 모양(타원·사각) 테두리 → 지시선 → 이름표
         L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); q = eout(p / .7)
         if b.get("ellipse"):
@@ -488,7 +488,7 @@ def _doc4(im, b, u, lines):
         L = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(L); x, y = b["xy"]; f = _docfont(b.get("font", "typewriter"), b.get("size", 64))   # 2026-12-10 대표 "필기체나 세리프체로"
         cps = float(b.get("cps", .05)); t = b["text"]; n = min(len(t), int(p / cps) + 1); tw = d.textlength(t, font=f); done = len(t) * cps
         h = eout((p - done - .2) / .5)
-        if h > 0: d.rectangle([x - 14, y - 4, x - 14 + (tw + 28) * h, y + b.get("size", 64) * 1.25], fill=(*PINK, 150))
+        if h > 0 and b.get("highlight"): d.rectangle([x - 14, y - 4, x - 14 + (tw + 28) * h, y + b.get("size", 64) * 1.25], fill=(*PINK, 150))   # 15:35 대표: 핑크 형광펜 기본 끔
         d.text((x, y), t[:n], font=f, fill=(32, 26, 22, 235))
         L = L.rotate(b.get("angle", 0), center=(x, y), resample=Image.BICUBIC)
         if fade < 1: al = np.asarray(L).copy(); al[..., 3] = (al[..., 3] * fade).astype(np.uint8); L = Image.fromarray(al, "RGBA")
@@ -500,21 +500,21 @@ def _doc4(im, b, u, lines):
         a[..., :3] *= (.36 * vg)[..., None]
         dim = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA"); im = Image.blend(im, dim, g)
         # 2026-12-10 13:46 대표: 고딕 대신 세리프(노토 세리프, 조금 두껍게) + 밑줄 없이 문장 앞뒤 따옴표 — 다큐 인용구처럼
-        d = ImageDraw.Draw(im, "RGBA"); f = _serif(84); sp = 6; rows = list(b["rows"]); y0 = H // 2 - 70 * len(rows)
+        d = ImageDraw.Draw(im, "RGBA"); f = _serif(68); sp = 5; rows = list(b["rows"]); y0 = H // 2 - 57 * len(rows)   # 15:35 대표 "하이라이트가 너무 커, 80%로"
         if b.get("quote", True): rows[0] = "“" + rows[0]; rows[-1] = rows[-1] + "”"
         for i, t in enumerate(rows):
             r = eout((p - .2 - i * .5) / .45) * fade
             if r <= 0: continue
-            w = sum(d.textlength(c, font=f) + sp for c in t) - sp; x = (W - w) / 2; y = y0 + i * 140 + 10 * (1 - r)
+            w = sum(d.textlength(c, font=f) + sp for c in t) - sp; x = (W - w) / 2; y = y0 + i * 112 + 10 * (1 - r)
             col = (255, 255, 255) if i == len(rows) - 1 else (218, 218, 222)
             for c in t:
                 d.text((x + 2, y + 3), c, font=f, fill=(0, 0, 0, int(120 * r))); d.text((x, y), c, font=f, fill=(*col, int(255 * r))); x += d.textlength(c, font=f) + sp
         # 13:48 대표 "너무 썰렁" → 다큐 인용 카드 디테일: 가는 선 + 출처(누가·언제) + 비네트
-        yb = y0 + len(rows) * 140 + 40; r = eout((p - .4 - len(rows) * .5) / .5) * fade
+        yb = y0 + len(rows) * 112 + 32; r = eout((p - .4 - len(rows) * .5) / .5) * fade
         if r > 0 and b.get("by"):
-            fb = F("SemiBold", 40); bw = d.textlength(b["by"], font=fb)   # 13:49 대표: 하단 줄 조금 더 잘 보이게
-            d.line([(W / 2 - 40 * r, yb), (W / 2 + 40 * r, yb)], fill=(255, 255, 255, int(210 * r)), width=2)
-            d.text(((W - bw) / 2 + 2, yb + 28), b["by"], font=fb, fill=(0, 0, 0, int(140 * r))); d.text(((W - bw) / 2, yb + 26), b["by"], font=fb, fill=(222, 222, 228, int(255 * r)))
+            fb = F("SemiBold", 32); bw = d.textlength(b["by"], font=fb)   # 13:49 대표: 하단 줄 조금 더 잘 보이게
+            d.line([(W / 2 - 32 * r, yb), (W / 2 + 32 * r, yb)], fill=(255, 255, 255, int(210 * r)), width=2)
+            d.text(((W - bw) / 2 + 2, yb + 24), b["by"], font=fb, fill=(0, 0, 0, int(140 * r))); d.text(((W - bw) / 2, yb + 22), b["by"], font=fb, fill=(222, 222, 228, int(255 * r)))
         if b.get("tag"):   # 왼쪽 위 작은 장소·연도 (카드도 장면의 일부라는 느낌)
             ft_ = MFont("Light", 30); d.text((120, 110), b["tag"], font=ft_, fill=(200, 200, 205, int(200 * g)))
     return im
