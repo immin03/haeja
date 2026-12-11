@@ -1,0 +1,33 @@
+{
+ "id": "lf11s_29",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Greek open-air stone theatre in bright daylight, the audience laughing at a comic actor in a grotesque mask on stage, and in the middle of the stone seats one barefoot old man with a snub nose standing up calmly. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26268-b7e2-798a-b3b4-b79023a0506e",
+  "status_url": "https://api.higgsfield.ai/requests/01a26268-b7e2-798a-b3b4-b79023a0506e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-b7e2-798a-b3b4-b79023a0506e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26268-b7e2-798a-b3b4-b79023a0506e",
+  "status_url": "https://api.higgsfield.ai/requests/01a26268-b7e2-798a-b3b4-b79023a0506e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-b7e2-798a-b3b4-b79023a0506e/cancel",
+  "expires_at": "2026-12-18T00:02:47.787944+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26268-b7e2-798a-b3b4-b79023a0506e/490cc6c3-6fe7-493b-81a7-bf09ab30649a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_29.png"
+}

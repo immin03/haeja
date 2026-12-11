@@ -1,0 +1,33 @@
+{
+ "id": "lf11s_18",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a limping old Greek teacher in a plain wool cloak with a walking stick, standing in a sunny stone courtyard before a small circle of listeners in wool cloaks, seen from a distance. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26268-41fa-721a-87f0-6847e35e739d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26268-41fa-721a-87f0-6847e35e739d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-41fa-721a-87f0-6847e35e739d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26268-41fa-721a-87f0-6847e35e739d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26268-41fa-721a-87f0-6847e35e739d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-41fa-721a-87f0-6847e35e739d/cancel",
+  "expires_at": "2026-12-18T00:02:16.451016+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26268-41fa-721a-87f0-6847e35e739d/4502e94a-bb3c-446f-9f3f-c7fdd83f1e7c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_18.png"
+}

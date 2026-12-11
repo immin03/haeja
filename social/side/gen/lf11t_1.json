@@ -1,0 +1,33 @@
+{
+ "id": "lf11t_1",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 58 with short greying hair and a grey cardigan, close-up of his face, eyes red and wet with held-back tears, lips pressed tight, brows raised in hurt, looking slightly down to the left, warm golden late-afternoon sunlight on his face, background a blurred warm orange city street. Present-day Korea, photorealistic. Extreme close-up portrait: the face fills the right 40 percent of a horizontal 16:9 frame, eyes level with the upper third, the left 60 percent of the frame a soft out-of-focus plain background with no objects. Bright vivid saturated colours, crisp sharp detail on the skin and eyes, strong emotional expression. No text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26269-cb0a-71b3-830b-cf6ab2306faa",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-cb0a-71b3-830b-cf6ab2306faa/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-cb0a-71b3-830b-cf6ab2306faa/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26269-cb0a-71b3-830b-cf6ab2306faa",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-cb0a-71b3-830b-cf6ab2306faa/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-cb0a-71b3-830b-cf6ab2306faa/cancel",
+  "expires_at": "2026-12-18T00:03:57.117372+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26269-cb0a-71b3-830b-cf6ab2306faa/ae475d50-4a5f-4804-8ed4-e915cdee150a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11t_1.png"
+}

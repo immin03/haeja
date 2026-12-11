@@ -1,0 +1,33 @@
+{
+ "id": "lf11s_40",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 58 with short greying hair and a grey cardigan and a Korean woman about 56 with shoulder-length permed hair and a cream knit sweater, a couple in their late fifties, sitting in their small apartment at night after an argument about money, both silent, looking away from each other, dim warm light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26269-5b56-7851-ba4c-9e2a001ff74c",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-5b56-7851-ba4c-9e2a001ff74c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-5b56-7851-ba4c-9e2a001ff74c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26269-5b56-7851-ba4c-9e2a001ff74c",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-5b56-7851-ba4c-9e2a001ff74c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-5b56-7851-ba4c-9e2a001ff74c/cancel",
+  "expires_at": "2026-12-18T00:03:29.530860+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26269-5b56-7851-ba4c-9e2a001ff74c/0f025a79-2897-47ae-bf9d-79bc40514a28.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_40.png"
+}

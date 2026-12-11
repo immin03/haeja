@@ -1,0 +1,33 @@
+{
+ "id": "lf11s_26",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 56 with shoulder-length permed hair and a cream knit sweater wiping the counter of her small bakery at closing time and smiling at the last loaf of bread left on the shelf, warm evening light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26268-b26e-7381-acda-e63310a0a263",
+  "status_url": "https://api.higgsfield.ai/requests/01a26268-b26e-7381-acda-e63310a0a263/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-b26e-7381-acda-e63310a0a263/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26268-b26e-7381-acda-e63310a0a263",
+  "status_url": "https://api.higgsfield.ai/requests/01a26268-b26e-7381-acda-e63310a0a263/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-b26e-7381-acda-e63310a0a263/cancel",
+  "expires_at": "2026-12-18T00:02:47.264582+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26268-b26e-7381-acda-e63310a0a263/beabfa11-dd82-43a0-8035-aada47090c18.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_26.png"
+}

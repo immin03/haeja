@@ -1,0 +1,33 @@
+{
+ "id": "lf11s_35",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a young Roman official in a fine toga standing still before a tall bronze statue of a young conqueror king in a dim ancient temple in Hispania, his face troubled, warm light from a high opening. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26269-0999-7593-a945-21dceb5c914f",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-0999-7593-a945-21dceb5c914f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-0999-7593-a945-21dceb5c914f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26269-0999-7593-a945-21dceb5c914f",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-0999-7593-a945-21dceb5c914f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-0999-7593-a945-21dceb5c914f/cancel",
+  "expires_at": "2026-12-18T00:03:10.368103+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26269-0999-7593-a945-21dceb5c914f/f8089235-0a23-4080-a2a3-ecbbc909d44e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_35.png"
+}

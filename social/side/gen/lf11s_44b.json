@@ -1,0 +1,33 @@
+{
+ "id": "lf11s_44b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of a Korean man about 58 with short greying hair and a grey cardigan at the top of a hill trail at sunrise, smiling with closed eyes as the wind blows, a wide bright sky behind him. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26269-9927-705a-a4e9-2f3416ce1f6a",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-9927-705a-a4e9-2f3416ce1f6a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-9927-705a-a4e9-2f3416ce1f6a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26269-9927-705a-a4e9-2f3416ce1f6a",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-9927-705a-a4e9-2f3416ce1f6a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-9927-705a-a4e9-2f3416ce1f6a/cancel",
+  "expires_at": "2026-12-18T00:03:44.482594+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26269-9927-705a-a4e9-2f3416ce1f6a/22911602-82c9-4a03-ad00-7d28d061bffc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_44b.png"
+}

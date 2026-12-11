@@ -1,0 +1,33 @@
+{
+ "id": "lf11t_3",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 56 with shoulder-length permed hair and a cream knit sweater, close-up of her face with a bitter, wistful half-smile and glistening eyes, head slightly tilted, soft bright cool morning window light, background a blurred pale teal living room. Present-day Korea, photorealistic. Extreme close-up portrait: the face fills the right 40 percent of a horizontal 16:9 frame, eyes level with the upper third, the left 60 percent of the frame a soft out-of-focus plain background with no objects. Bright vivid saturated colours, crisp sharp detail on the skin and eyes, strong emotional expression. No text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26269-d04f-7d12-b15d-4559f44c916e",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-d04f-7d12-b15d-4559f44c916e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-d04f-7d12-b15d-4559f44c916e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26269-d04f-7d12-b15d-4559f44c916e",
+  "status_url": "https://api.higgsfield.ai/requests/01a26269-d04f-7d12-b15d-4559f44c916e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26269-d04f-7d12-b15d-4559f44c916e/cancel",
+  "expires_at": "2026-12-18T00:03:58.019282+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26269-d04f-7d12-b15d-4559f44c916e/65cf023c-ec77-476b-8934-60aee97d8931.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "social/side/gen/lf11t_3.png"
+}
