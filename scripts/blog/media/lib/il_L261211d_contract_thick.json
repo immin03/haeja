@@ -1,0 +1,33 @@
+{
+ "id": "il_L261211d_contract_thick",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A very thick bound contract lying on a polished conference table with a fountain pen on top, window light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26297-d210-76af-9227-673deff5c377",
+  "status_url": "https://api.higgsfield.ai/requests/01a26297-d210-76af-9227-673deff5c377/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26297-d210-76af-9227-673deff5c377/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26297-d210-76af-9227-673deff5c377",
+  "status_url": "https://api.higgsfield.ai/requests/01a26297-d210-76af-9227-673deff5c377/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26297-d210-76af-9227-673deff5c377/cancel",
+  "expires_at": "2026-12-18T00:54:14.780513+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26297-d210-76af-9227-673deff5c377/5ed21a8e-2c48-46a2-bacd-476926a01421.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261211d_contract_thick.png"
+}
