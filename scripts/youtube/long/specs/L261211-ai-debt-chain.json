@@ -1,0 +1,1715 @@
+{
+ "format": 2,
+ "world": "notebook",
+ "notebook": {
+  "cold_open": 0,
+  "stamps": {},
+  "desk": "walnut"
+ },
+ "overlay": "doc",
+ "look": {
+  "paper": "grain",
+  "dark": "charcoal",
+  "accent": "red"
+ },
+ "roadmap": true,
+ "hook": {
+  "bpm": 75.0,
+  "style": "basstaiko",
+  "cut": "bar",
+  "pulse": false,
+  "ident_fx": false
+ },
+ "music": {
+  "intro": "social/music/own/intro_conspiracy.mp3",
+  "intro_offset": 0.0,
+  "end_on_logo": true,
+  "bed": [
+   "social/music/own/bed_tension_a.mp3@0",
+   "social/music/own/bed_tension_b2.mp3@0",
+   "social/music/own/bed_tension_b1.mp3@0"
+  ],
+  "hits": [
+   0.09,
+   5.85,
+   11.31,
+   16.9,
+   23.75,
+   26.91,
+   31.46,
+   34.97,
+   38.13,
+   41.1,
+   44.93,
+   49.48,
+   55.05,
+   58.4,
+   63.99,
+   67.29,
+   70.1,
+   75.91,
+   81.2,
+   86.26
+  ],
+  "bed_gain_db": 3.5,
+  "bed_hp": 120,
+  "note": "자체 제작 곡(2026-12-05 대표 '우리가 만든 걸로') · 순서 a→b2→b1",
+  "intro_by_owner": "2026-12-03 00:32 대표: 인트로하고 메인이 조금 지루해서 맨날 하는 것 같아서 조금 더 우리가 직접 만들었던 것 중에 조금 더 긴박하게 할 만한 거 있나?"
+ },
+ "design": "v2",
+ "synthetic_media": true,
+ "id": "L261211-ai-debt-chain",
+ "company": "",
+ "no_data": true,
+ "series": "",
+ "plan": "P261211-ai-debt-chain",
+ "scheduled_at": "2026-12-11T18:00:00+09:00",
+ "manual": true,
+ "qa_rev": 1,
+ "opening": "보유자 호명(삼전닉스·SOXL, 새벽 나스닥 -3%) → 일론 머스크 '부채 위기는 이미 왔다' 인용 카드 → CNBC 실제 영상(공사 중단) → 59조 원 계약은 그대로, 멈춘 건 대출(PF 비유) → 돈줄을 끝까지 따라간다",
+ "hook_type": "대상 호명 + 권위자 한마디 + 실제 영상 + 통념 뒤집기",
+ "endscreen_target": "L261209-ai-jobs",
+ "endscreen_also": "L261208-optimus-hand",
+ "title": "일론 머스크 \"부채 위기, 이미 왔다\" | 39조 원 공사가 멈춘 날, 한 곳이 흔들리면 번지는 AI 빚의 사슬",
+ "doc_title": "AI 빚의 사슬",
+ "title_en": "\"The debt crisis is already here\": a $30 billion AI data center stops, and where the debt chain leads",
+ "description_head": "12월 10일 미국 증시가 3% 안팎 급락했습니다. 방아쇠는 앤트로픽용 데이터센터를 짓던 엔스케일의 공사 중단이었습니다. 일론 머스크는 \"부채 위기는 이미 왔다\"고 썼습니다.\n그런데 이 데이터센터를 쓰겠다는 59조 원 규모의 약정은 그대로입니다. 멈춘 건 그 계약서로 받으려던 대출입니다. 분양은 끝났는데 PF 대출이 막힌 아파트 현장과 같습니다.\n이 공사장 하나의 돈줄을 따라갑니다. 도장을 미룬 보증인 엔비디아, 같은 손님을 둔 스페이스X, 장부 밖에 빚을 둔 빅테크, 그리고 그 채권을 들고 있는 운용사까지. CNBC와 연방준비제도 기자회견 실제 영상과 함께 봅니다.\n\n※ 해석 구간은 제작진의 의견입니다. 원화 환산은 1달러 1,321원 기준입니다.\n※ 이 영상의 원고 작성에 쓰인 AI(Claude)는 앤트로픽이 만든 모델입니다. 앤트로픽 관련 내용은 공개된 보도만 옮겼고 평가하지 않았습니다.\n※ 일부 장면은 AI로 생성한 이미지입니다. 매수·매도 권유가 아닙니다.",
+ "description_en": "On Dec. 10 U.S. stocks fell about 3% after Nscale paused its $30 billion Monarch data center built for Anthropic. Elon Musk wrote that the debt crisis is already here. The $45 billion customer commitment is still there; what stopped was the loan. We follow the money: the guarantor that held back, the rival with the same customer, off-balance-sheet debt at Big Tech, and who holds the bonds. Real footage from CNBC and the Fed press conference with Korean subtitles. Interpretation is ours. The script was written with Claude, made by Anthropic. Not investment advice.",
+ "pinned_comment": "이 사슬에서 어느 고리가 가장 먼저 끊어질 거라고 보십니까? ① 시행사 엔스케일 ② 보증인 엔비디아 ③ 손님 앤트로픽 ④ 빅테크의 장부 밖 빚 ⑤ 채권을 든 운용사\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: CNBC 2026.12.10, 연방준비제도 2026.12.9 기자회견. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
+ "hook_promises": [
+  "누가 보증을 미뤘나",
+  "이 빚을 마지막에 누가 들고 있나",
+  "돈줄을 끝까지"
+ ],
+ "hook_hide": [
+  "엔비디아",
+  "스페이스X",
+  "메타",
+  "핌코",
+  "블랙록",
+  "코어위브"
+ ],
+ "visual_review": {
+  "photos_viewed": "2026-12-11 10:00~10:31: 새로 만든 il_L261211d 사진 전부와 기존 commons·il 사진을 모음 시트(/tmp/sh/n0~n5, c0~c2)로 직접 확인. 토끼 귀가 달린 방진복(fab_clean)·글자나 숫자가 보이는 사진(stamp_hover·lease_keys·board_blur·trading_red·contract_clause)·행사 로고가 보이는 아모데이 사진은 뺌. AI 인물 사진 없음",
+  "line_map": "2026-12-11 10:31: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음. 영상 조각(아모데이 60 Minutes 40·58초, 젠슨 황 팟캐스트 a 24초·b 30초)은 그 인물이 나오는 장면인지 눈으로 확인",
+  "ai_person_ok": []
+ },
+ "viewer_question": "39조 원 공사는 왜 멈췄고, AI에 쌓인 빚은 마지막에 누가 들고 있나",
+ "tags": [
+  "AI 버블",
+  "AI 데이터센터",
+  "엔스케일",
+  "일론 머스크",
+  "엔비디아",
+  "앤트로픽",
+  "부채 위기",
+  "미국 증시 급락",
+  "SK하이닉스",
+  "삼성전자",
+  "SOXL",
+  "코어위브",
+  "메타",
+  "사모대출",
+  "금리 인상",
+  "케빈 워시"
+ ],
+ "search_keywords": [
+  "AI 버블",
+  "미국 증시 급락",
+  "엔스케일",
+  "AI 데이터센터 부채",
+  "엔비디아 전망"
+ ],
+ "sources": [
+  "CNBC 2026.12.10 · 연방준비제도 2026.12.9 기자회견",
+  "이데일리·연합뉴스·SBS Biz 2026.12.10~11 · KBRA 2027년 전망 · 파이낸셜타임스(골드만삭스 분석) · 한국경제 2026.6.11"
+ ],
+ "format_note": "2026-12-11 대표 09:30 'AI 데이터센터 빚폭탄' · 09:32 '하나로 쭉 전개, 오늘 저녁 6시, 겹치지 않게·개연성 있고 재밌게·잘된 사례 다 넣게·폭넓게' · 09:37 '바로 렌더링' · 09:55 한국경제 '5200조 공포' 기사 참고 — 경제두바퀴식 전개(예상 → 숫자로 뒤집기) + 공사장 한 곳의 돈줄을 PF 비유로 끝까지",
+ "orig_mode": "sot_test",
+ "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
+ "voice_speed": 1.0,
+ "photo_lift": 1.25,
+ "thumb": {
+  "photo": "il_L261211d_site_halted.png",
+  "focus_x": 0.6,
+  "l1": "39조 공사 중단",
+  "l2": "AI 빚폭탄 시작?",
+  "pos": "left"
+ },
+ "thumb_note": "임시 — 썸네일은 대표가 나중에 정함(12/11 09:37). 실제 인물 사진은 넣지 않음",
+ "scenes": [
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_phone_dawn.png",
+      "d": 3.04
+     },
+     {
+      "lib": "il_L261211d_window_trader_dawn.png",
+      "d": 3.04,
+      "word": "분이라면 오"
+     },
+     {
+      "lib": "il_L261211d_dawn_desk_charts.png",
+      "d": 3.04,
+      "word": "나스닥이 하"
+     },
+     {
+      "lib": "commons_musk_8_wide.jpg",
+      "d": 2.76,
+      "word": "같은 날,"
+     },
+     {
+      "lib": "il_L261211d_post_glow.png",
+      "word": "올렸습니다."
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕 증시 2026-12-10 종가(연합뉴스·뉴스핌 2026-12-11) · 일론 머스크 엑스 2026-12-10(연합뉴스 2026-12-11)",
+   "sketch": [
+    {
+     "kind": "quote",
+     "rows": [
+      "부채 위기는",
+      "이미 왔다"
+     ],
+     "by": "일론 머스크 · 2026.12.10 엑스",
+     "line": 1,
+     "at": 0.55
+    }
+   ],
+   "lines": [
+    "삼성전자, SK하이닉스, SOXL을 들고 계신 분이라면 오늘 새벽 미국 증시를 보셨을 겁니다. 나스닥이 하루 만에 3% 빠졌습니다.",
+    "같은 날, 일론 머스크는 엑스에 이런 글을 올렸습니다. 부채 위기는, 이미 왔다."
+   ],
+   "note": "[훅] 새벽의 3%"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_newsroom.png",
+      "d": 3.42
+     },
+     {
+      "lib": "il_L261211d_site_halted.png",
+      "d": 3.42,
+      "word": "짓던 회사"
+     },
+     {
+      "lib": "il_L261211d_crane_fog.png",
+      "word": "돈을 다 구"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "엔스케일 2026-12-09 발표 · 이데일리 2026-12-10 · 테크크런치 2026-12-10",
+   "sketch": [],
+   "lines": [
+    "12월 9일, 앤트로픽에 공급할 초대형 데이터센터를 짓던 회사 엔스케일이 공사를 멈춘다고 밝혔습니다. 돈을 다 구하지 못했다는 이유였습니다."
+   ],
+   "note": "[훅] 공사 중단(해설)"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_servers_blue.png",
+      "d": 3.99
+     },
+     {
+      "lib": "il_L261211d_contract_thick.png",
+      "d": 3.99,
+      "word": "쓰겠다는 5"
+     },
+     {
+      "lib": "il_L261211d_doc_pullback.png",
+      "d": 3.99,
+      "word": "멈춘 건 그"
+     },
+     {
+      "lib": "il_L261211d_apt_skeleton.png",
+      "d": 3.99,
+      "word": "PF 대출이"
+     },
+     {
+      "lib": "il_L261211d_string_board.png",
+      "d": 2.96,
+      "word": "오늘은 이"
+     },
+     {
+      "lib": "il_L261211d_pipeline_valve.png",
+      "d": 2.96,
+      "word": "누가 보증을"
+     },
+     {
+      "lib": "il_L261211d_dominoes.png",
+      "word": "빚을 마지막"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "이데일리 2026-12-10(앤트로픽 450억 달러 약정, 1달러 1,321원)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "59조 원",
+     "sub": "계약은 그대로 · 멈춘 건 대출",
+     "line": 0,
+     "at": 0.5,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "AI 거품이 꺼져서 멈춘 걸까요? 아닙니다. 이 데이터센터를 쓰겠다는 59조 원 규모의 계약은 그대로 있습니다.",
+    "멈춘 건 그 계약서로 받으려던 대출입니다. 분양은 끝났는데 PF 대출이 막혀 공사가 선 아파트 현장과 같습니다.",
+    "오늘은 이 공사장의 돈줄을 끝까지 따라갑니다. 누가 보증을 미뤘는지, 그리고 이 빚을 마지막에 누가 들고 있는지입니다."
+   ],
+   "note": "[훅] 계약은 그대로 · [약속] 돈줄을 끝까지",
+   "pause_after": {
+    "2": 0.4
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261116p_wallst_red.png"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "ident": true
+   },
+   "lines": [
+    "현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "dur": 6.0,
+   "note": "[로고 인트로] 시그니처"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_river_town.png",
+      "d": 2.99
+     },
+     {
+      "lib": "il_L261211d_wv_aerial.png",
+      "d": 2.99,
+      "word": "회사 엔스케"
+     },
+     {
+      "lib": "il_L261211d_steel_close.png",
+      "d": 2.99,
+      "word": "데이터센터를"
+     },
+     {
+      "lib": "il_L261211d_gas_engines.png",
+      "d": 3.25,
+      "word": "전력 규모"
+     },
+     {
+      "lib": "il_L261211d_hall_empty.png",
+      "d": 3.25,
+      "word": "300억 달"
+     },
+     {
+      "lib": "il_L261211d_gate_closed.png",
+      "d": 3.1,
+      "word": "12월 9일"
+     },
+     {
+      "lib": "il_L261211d_workers_leave.png",
+      "d": 3.1,
+      "word": "줄이고 일시"
+     },
+     {
+      "lib": "il_L261211d_parking_empty.png",
+      "word": "조달이 아직"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "엔스케일 2026-12-09 발표 · 이데일리 2026-12-10 · 테크크런치 2026-12-10",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "39조 원",
+     "sub": "완공까지 최소 300억 달러",
+     "line": 1,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "미국 동부 웨스트버지니아주입니다. 영국 회사 엔스케일이 이곳에 모나크 컴퓨트 캠퍼스라는 데이터센터를 짓고 있었습니다.",
+    "전력 규모 8기가와트, 완공까지 드는 돈이 최소 300억 달러, 우리 돈 약 39조 원입니다.",
+    "12월 9일, 엔스케일은 공사를 단계적으로 줄이고 일시 중단한다고 밝혔습니다. 자금 조달이 아직 끝나지 않았다는 이유였습니다."
+   ],
+   "note": "[1장] 현장",
+   "chapter": "멈춘 공사장"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_ai_office.png",
+      "d": 3.04
+     },
+     {
+      "lib": "ab_amodei_60m__40_6.mp4",
+      "d": 3.04,
+      "word": "쓸 회사가"
+     },
+     {
+      "lib": "il_L261211d_rack_delivery.png",
+      "d": 3.04,
+      "word": "인공지능 클"
+     },
+     {
+      "lib": "il_L261117n_contract_hand.png",
+      "d": 3.48,
+      "word": "앤트로픽은"
+     },
+     {
+      "lib": "il_L261211d_calendar_wall.png",
+      "d": 3.48,
+      "word": "59조 원을"
+     },
+     {
+      "lib": "il_L261211d_crane_close.png",
+      "word": "제때 짓지"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "이데일리 2026-12-10",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "450억 달러",
+     "sub": "앤트로픽 약정 · 6년 · 약 59조 원",
+     "line": 1,
+     "at": 0.3,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "손님이 없어서일까요? 정반대입니다. 이 데이터센터는 쓸 회사가 정해져 있었습니다. 인공지능 클로드를 만드는 앤트로픽입니다.",
+    "앤트로픽은 1단계에만 6년 동안 450억 달러, 약 59조 원을 쓰기로 약정했습니다. 다만 엔스케일이 제때 짓지 못하면 계약을 취소할 수 있습니다."
+   ],
+   "note": "[1장] 손님은 있다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_gap.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "이데일리 2026-12-10 · 엔스케일 2026-12-09 발표",
+   "sketch": [],
+   "lines": [
+    "정리하면 이렇습니다. 쓰겠다는 약정이 59조 원, 짓는 데 드는 돈이 최소 39조 원입니다.",
+    "손님도 있고 계약서도 있는데, 지을 돈을 빌리지 못한 겁니다."
+   ],
+   "note": "[1장] 약정과 공사비",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_london_dusk.png",
+      "d": 4.23
+     },
+     {
+      "lib": "il_L261211d_exchange_rain.png",
+      "d": 4.23,
+      "word": "상장해 돈을"
+     },
+     {
+      "lib": "il_L261211d_invoices.png",
+      "d": 2.35,
+      "word": "협력사에 줄"
+     },
+     {
+      "lib": "il_L261211d_desks_dark.png",
+      "d": 2.35,
+      "word": "사람을 뽑는"
+     },
+     {
+      "lib": "il_L261211d_safe_empty.png",
+      "d": 4.24,
+      "word": "분양 계약서"
+     },
+     {
+      "lib": "il_L261211d_boardroom_wait.png",
+      "word": "회사가 기대"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그 2026-12-10(SBS Biz 2026-12-11 인용) · 위키백과 '엔스케일'(2026-12 확인)",
+   "sketch": [],
+   "lines": [
+    "엔스케일은 2024년에 세워진 회사입니다. 올해 뉴욕 증시에 상장해 돈을 모을 계획이었지만 내년으로 미뤘습니다.",
+    "협력사에 줄 대금을 늦추고, 새로 사람을 뽑는 것도 멈췄습니다.",
+    "분양 계약서는 두둑한데 통장은 빈 시행사입니다. 그런 이 회사가 기대던 곳이 한 군데 있었습니다. 어디였을까요."
+   ],
+   "note": "[R1] 기대던 곳",
+   "pause_after": {
+    "2": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_site_one_light.png",
+      "d": 3.15
+     },
+     {
+      "lib": "il_L261211d_guarantee_table.png",
+      "d": 3.15,
+      "word": "받을 수 있"
+     },
+     {
+      "lib": "il_L261211d_loan_pause_desk.png",
+      "word": "협상을 해"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "엔스케일 2026-12-09 발표 · 이데일리 2026-12-10 · 테크크런치 2026-12-10",
+   "sketch": [],
+   "lines": [
+    "엔스케일이 기대던 곳은 엔비디아였습니다. 대출을 받을 수 있게 엔비디아가 보증을 서 주는 협상을 해 왔는데, 이 협상이 길어졌습니다."
+   ],
+   "note": "[2장] 보증 협상(해설)",
+   "chapter": "도장을 미룬 보증인"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "commons_nvidiahq_2.jpg",
+      "d": 3.5
+     },
+     {
+      "lib": "il_L261211d_chip_hand.png",
+      "d": 3.5,
+      "word": "그동안 엔비"
+     },
+     {
+      "lib": "il_L261211d_sign_close.png",
+      "d": 3.64,
+      "word": "데이터센터"
+     },
+     {
+      "lib": "il_L261211d_vault_servers.png",
+      "d": 3.64,
+      "word": "안 팔린 물"
+     },
+     {
+      "lib": "aj_jensen_ek_a__24_6.mp4",
+      "word": "미국 언론은"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "테크크런치 2026-12-10",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "엔비디아 은행",
+     "sub": "지분 · 보증 · 구매 약정",
+     "line": 1,
+     "at": 0.75,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "칩을 파는 엔비디아가 왜 남의 대출에 보증을 설까요. 그동안 엔비디아는 칩만 판 게 아니었습니다.",
+    "데이터센터 회사의 지분을 사고, 대출에 보증을 서고, 안 팔린 물량을 대신 사 주겠다는 약속까지 했습니다. 미국 언론은 이걸 엔비디아 은행이라고 불렀습니다."
+   ],
+   "note": "[2장] 엔비디아 은행"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_bank.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "머니투데이 2026-10-25(악시오스 2026-10-16 인용)",
+   "sketch": [],
+   "lines": [
+    "대표적인 곳이 데이터센터 임대 회사 코어위브입니다. 엔비디아는 이 회사의 2대 주주입니다.",
+    "동시에 칩을 파는 공급자이고,",
+    "코어위브가 팔지 못한 연산 용량을 2032년까지 63억 달러 규모로 사 주기로 한 고객이기도 합니다."
+   ],
+   "note": "[2장] 세 자리",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "commons_jensenhuang_4.jpg",
+      "d": 2.76
+     },
+     {
+      "lib": "il_L261211d_hourglass.png",
+      "d": 2.76,
+      "word": "돈이 없어서"
+     },
+     {
+      "lib": "il_L261211d_filing_night.png",
+      "d": 3.35,
+      "word": "12월 9일"
+     },
+     {
+      "lib": "il_L261211d_racks_idle.png",
+      "d": 3.35,
+      "word": "적었습니다."
+     },
+     {
+      "lib": "il_L261211d_gpu_boxes.png",
+      "d": 3.35,
+      "word": "바꾸고 있고"
+     },
+     {
+      "lib": "aj_jensen_ek_b__30_6.mp4",
+      "d": 3.35,
+      "word": "직접 사야"
+     },
+     {
+      "lib": "il_L261105k_cin_ledger.jpeg",
+      "word": "보증을 설수"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "엔비디아 분기보고서 2026-12-09(SBS Biz 2026-12-11 인용) · 테크크런치 2026-12-10",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "새 위험 요인",
+     "sub": "엔비디아 분기보고서 · 12월 9일",
+     "line": 1,
+     "at": 0.2,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "그런 엔비디아가 왜 이번에는 도장을 미뤘을까요. 돈이 없어서가 아닙니다.",
+    "12월 9일 엔비디아는 분기보고서에 새 위험 요인을 적었습니다. 협력사들이 자금 조달 계획을 미루거나 바꾸고 있고, 그들이 팔지 못한 용량을 엔비디아가 직접 사야 할 수도 있다는 내용입니다.",
+    "보증을 설수록 자기 장부가 위험해지는 단계에 온 겁니다."
+   ],
+   "note": "[2장] 새 위험 요인"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_capex.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그 인텔리전스(SBS Biz 2026-12-11 인용)",
+   "sketch": [],
+   "lines": [
+    "같은 날 블룸버그 인텔리전스는 이런 데이터센터 임대 회사들의 2027년부터 2030년까지 설비투자 전망을, 1조 2,700억 달러에서 7,548억 달러로 낮췄습니다. 약 40%입니다."
+   ],
+   "note": "[2장] 전망 40% 하향",
+   "pause_after": {
+    "0": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_pf.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "이데일리 2026-12-10 · 밸류노트의 해석",
+   "sketch": [],
+   "lines": [
+    "아파트 PF에 그대로 옮겨 보겠습니다. 시행사가 엔스케일입니다.",
+    "분양 계약이 앤트로픽의 59조 원 약정이고,",
+    "시공사가 서 주던 보증이 엔비디아의 신용보증입니다.",
+    "보증인이 발을 빼면, 계약서가 아무리 커도 대출은 나오지 않습니다."
+   ],
+   "note": "[2장] PF로 옮기면",
+   "pause_after": {
+    "3": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "commons_musk_3_wide.jpg",
+      "d": 3.83
+     },
+     {
+      "lib": "il_L261211d_stage_silhouette.png",
+      "word": "머스크입니다"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "이 소식에 가장 먼저 입을 연 사람이 맨 처음 보신 일론 머스크입니다. 그런데 그도, 이 판의 선수입니다."
+   ],
+   "note": "[R2] [콜백] 이 판의 선수",
+   "pause_after": {
+    "0": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_typing_dark.png",
+      "d": 4.21
+     },
+     {
+      "lib": "commons_metahq_2.jpg",
+      "d": 4.15,
+      "word": "현금이 폭포"
+     },
+     {
+      "lib": "il_L261211d_server_dark_one.png",
+      "word": "등급도 다른"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "일론 머스크 엑스 2026-12-10(연합뉴스 2026-12-11)",
+   "sketch": [
+    {
+     "kind": "quote",
+     "rows": [
+      "메타조차 빚 내기가 어렵다면",
+      "투자 등급도 다른 수입원도 없는 회사에는",
+      "희망이 거의 없다"
+     ],
+     "by": "일론 머스크 · 2026.12.10 엑스",
+     "line": 1,
+     "at": 0.1
+    }
+   ],
+   "lines": [
+    "12월 10일, 일론 머스크는 엑스에 이렇게 썼습니다.",
+    "현금이 폭포처럼 쏟아지는 메타조차 빚 내기가 어렵다면, 투자 등급도 다른 수입원도 없는 회사에는 희망이 거의 없다."
+   ],
+   "note": "[3장] 희망이 거의 없다",
+   "chapter": "일론 머스크의 한마디"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_big_dc_night.png",
+      "d": 4.32
+     },
+     {
+      "lib": "commons_datacenter_2.jpg",
+      "d": 4.32,
+      "word": "스페이스X는"
+     },
+     {
+      "lib": "il_L261114s_contract_desk.jpeg",
+      "d": 3.99,
+      "word": "앤트로픽의"
+     },
+     {
+      "lib": "ab_amodei_60m__58_6.mp4",
+      "d": 3.99,
+      "word": "최대 1,2"
+     },
+     {
+      "lib": "il_L261211d_meeting_tense.png",
+      "d": 2.99,
+      "word": "스페이스X는 3분"
+     },
+     {
+      "lib": "il_L261211d_cash_vault.png",
+      "d": 2.99,
+      "word": "한 곳에서"
+     },
+     {
+      "lib": "commons_msftdc_3.jpg",
+      "d": 2.99,
+      "word": "그 고객이"
+     },
+     {
+      "lib": "il_L261211d_two_dc.png",
+      "d": 3.0,
+      "word": "엔스케일이"
+     },
+     {
+      "lib": "il_L261211d_trucks_racks.png",
+      "word": "있는 곳 가"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "앤트로픽 상장 신고서 2026-10-26 · 블룸버그 2026-10-29(더구루 인용)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "159조 원",
+     "sub": "스페이스X · 앤트로픽 계약 · 2029년까지 최대",
+     "line": 1,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "제3자의 경고처럼 들립니다. 정말 그럴까요. 일론 머스크의 스페이스X는, 앤트로픽에 연산 자원을 빌려주는 회사입니다.",
+    "앤트로픽의 상장 신고서를 보면 두 회사의 계약은 2029년까지 최대 1,205억 달러, 약 159조 원입니다.",
+    "스페이스X는 3분기 매출의 약 35%가 고객 한 곳에서 나왔다고 밝혔고, 블룸버그는 그 고객이 앤트로픽이라고 보도했습니다.",
+    "엔스케일이 짓지 못하면, 그 물량이 갈 수 있는 곳 가운데 하나가 스페이스X입니다."
+   ],
+   "note": "[3장] 같은 손님"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_reply_thread.png",
+      "d": 3.37
+     },
+     {
+      "lib": "il_L261211d_handshake_break.png",
+      "d": 3.37,
+      "word": "유리한 말을"
+     },
+     {
+      "lib": "il_L261211d_scale_empty.png",
+      "d": 3.37,
+      "word": "사실을 말하"
+     },
+     {
+      "lib": "il_L261211d_bridge_gap.png",
+      "d": 3.7,
+      "word": "어느 쪽이"
+     },
+     {
+      "lib": "il_L261211d_ladder_gap.png",
+      "d": 3.7,
+      "word": "사실입니다."
+     },
+     {
+      "lib": "il_L261211d_cash_vs_debt.png",
+      "d": 3.7,
+      "word": "회사가 그"
+     },
+     {
+      "lib": "il_L261211d_seoul_dawn.png",
+      "d": 5.14,
+      "word": "오늘 새벽"
+     },
+     {
+      "lib": "il_L261211d_wafer_gold.png",
+      "word": "실적이 좋았"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "미디어펜 2026-12-11 · 뉴스핌 2026-12-11(브로드컴 +1.99%)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "빚으로 짓는 쪽",
+     "sub": "현금으로 짓는 쪽",
+     "line": 1,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "실제로 엑스에서 한 투자자가 물었습니다. 경쟁자라서 유리한 말을 하는 것 아니냐고요. 일론 머스크는, 사실을 말하고 있을 뿐이라고 답했습니다.",
+    "어느 쪽이 맞는지는 단정하지 않겠습니다. 다만 두 가지는 사실입니다. 빚으로 짓던 회사가 멈췄고, 현금으로 짓는 회사가 그 손님을 받을 수 있는 자리에 있습니다.",
+    "오늘 새벽 기술주가 줄줄이 빠진 가운데 브로드컴만 2% 가까이 올랐습니다. 실적이 좋았고, 2027 회계연도 AI 반도체 매출 전망을 올렸습니다."
+   ],
+   "note": "[3장] 사실을 말할 뿐"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_tap_dry.png",
+      "d": 4.4
+     },
+     {
+      "lib": "il_L261211d_cliff_edge_site.png",
+      "d": 4.4,
+      "word": "같은 곳만"
+     },
+     {
+      "lib": "commons_metahq_1.jpg",
+      "d": 3.99,
+      "word": "그런데 일론"
+     },
+     {
+      "lib": "commons_msftdc_4.jpg",
+      "word": "돈을 가장"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "여기까지 보면 체력이 약한 회사 몇 곳의 문제로 보입니다. 엔스케일 같은 곳만 조심하면 될 것 같습니다. 정말 그럴까요.",
+    "그런데 일론 머스크가 예로 든 회사를 다시 보시죠. 광고로 돈을 가장 잘 버는 회사 가운데 하나, 메타입니다."
+   ],
+   "note": "[가짜 결말] 약한 회사만의 문제",
+   "pause_after": {
+    "0": 0.5,
+    "1": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_farm_dc.png",
+      "d": 3.17
+     },
+     {
+      "lib": "il_L261211d_dc_dusk_cranes.png",
+      "d": 3.17,
+      "word": "초대형 데이"
+     },
+     {
+      "lib": "il_L261211d_shell_office.png",
+      "d": 3.97,
+      "word": "그런데 이"
+     },
+     {
+      "lib": "il_L261211d_bond_stack.png",
+      "d": 3.97,
+      "word": "운용사 블루"
+     },
+     {
+      "lib": "il_L261211d_loan_office.png",
+      "d": 3.97,
+      "word": "달러, 약"
+     },
+     {
+      "lib": "il_L261211d_office_lights_night.png",
+      "d": 3.42,
+      "word": "메타는 이"
+     },
+     {
+      "lib": "il_L261211d_ledger_fold.png",
+      "d": 3.42,
+      "word": "약정했습니다"
+     },
+     {
+      "lib": "il_L261211d_iceberg.png",
+      "word": "이 빚은 메"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "한국경제 2026-06-11 · 파이낸셜타임스 2026-08-10(골드만삭스 분석, 한겨레 인용)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "36조 원",
+     "sub": "메타 장부 밖 · 273억 달러 채권",
+     "line": 1,
+     "at": 0.7,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "메타는 미국 루이지애나주에 하이페리온이라는 초대형 데이터센터를 짓고 있습니다.",
+    "그런데 이 공사비는 누가 빌렸을까요. 메타가 아닙니다. 사모대출 운용사 블루아울과 따로 회사를 세우고, 그 회사가 273억 달러, 약 36조 원 규모의 채권을 발행했습니다.",
+    "메타는 이 데이터센터를 20년 이상 빌려 쓰기로 약정했습니다. 임차료로 사실상 빚을 갚는 구조인데, 이 빚은 메타의 재무제표에 잡히지 않습니다."
+   ],
+   "note": "[4장] 하이페리온",
+   "chapter": "장부에 없는 빚"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_offbs.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "파이낸셜타임스 2026-08-10(골드만삭스 분석, 한겨레 인용)",
+   "sketch": [],
+   "lines": [
+    "메타만이 아닙니다. 파이낸셜타임스가 인용한 골드만삭스 분석을 보면, 빅테크가 데이터센터를 빌려 쓰겠다고 약정한 돈이 약 1조 5천억 달러입니다.",
+    "그 가운데 약 1조 달러, 우리 돈 1,300조 원가량이 아직 재무제표에 잡히지 않았습니다."
+   ],
+   "note": "[4장] 1조 달러",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_round_tower.png",
+      "d": 3.37
+     },
+     {
+      "lib": "il_L261211d_bond_desk.png",
+      "d": 3.37,
+      "word": "따르면 올해"
+     },
+     {
+      "lib": "il_L261211d_rating_office.png",
+      "d": 3.37,
+      "word": "1,700억"
+     },
+     {
+      "lib": "il_L261211d_coin_meter.png",
+      "d": 4.03,
+      "word": "빌리려는 회"
+     },
+     {
+      "lib": "il_L261211d_treasury_steps.png",
+      "d": 4.03,
+      "word": "이자를 더"
+     },
+     {
+      "lib": "il_L261211d_paper_stack_interest.png",
+      "word": "150억 달"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "국제결제은행 2026-12-07 분기 보고서(파이낸셜타임스 인용) · 파이낸셜뉴스 2026-11-04",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "8배",
+     "sub": "빅테크 장기 채권 발행 · 2023년 대비",
+     "line": 0,
+     "at": 0.8,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "장부에 잡히는 빚도 빠르게 늘었습니다. 국제결제은행에 따르면 올해 빅테크의 장기 채권 발행은 약 1,700억 달러, 2023년의 8배입니다.",
+    "빌리려는 회사가 한꺼번에 몰리자, 채권시장은 최고 등급 회사에도 이자를 더 달라고 하기 시작했습니다. 메타는 11월에 150억 달러를 빌리면서 금리를 더 얹어 줬습니다."
+   ],
+   "note": "[4장] 채권 8배"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_kbra.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "KBRA 2027년 전망 보고서(블룸버그 2026-12-08, 연합뉴스 2026-12-09 인용)",
+   "sketch": [],
+   "lines": [
+    "앞으로는 더 늘어납니다. 미국 신용평가사 KBRA는 전 세계 AI 관련 빚 발행이 올해 4,750억 달러에서 내년 5,500억 달러로 늘어날 것으로 봤습니다.",
+    "2027년부터 2029년까지 3년을 합치면 1조 9천억 달러, 우리 돈 약 2,500조 원입니다."
+   ],
+   "note": "[4장] 3년간 2,500조 원",
+   "pause_after": {
+    "1": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "commons_eccles_1.jpg",
+      "d": 4.23
+     },
+     {
+      "lib": "il_L261211d_press_podium.png",
+      "d": 4.23,
+      "word": "미국 연방준"
+     },
+     {
+      "lib": "il_L261211d_lever_wall.png",
+      "d": 2.85,
+      "word": "케빈 워시"
+     },
+     {
+      "lib": "il_L261211d_debt_papers_hand.png",
+      "d": 2.85,
+      "word": "지나친 위험"
+     },
+     {
+      "lib": "il_L261211d_bank_corridor.png",
+      "d": 2.85,
+      "word": "누그러뜨리고"
+     },
+     {
+      "lib": "il_L261211d_dc_gate_night.png",
+      "word": "기준을 높일"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "연방준비제도 2026-12-09 기자회견(연준 공식 영상)",
+   "sketch": [],
+   "lines": [
+    "그리고 12월 9일, 빚의 값을 정하는 곳이 움직였습니다. 미국 연방준비제도가 기준금리를 0.25%포인트 올렸습니다.",
+    "케빈 워시 의장은 기자회견에서, 긴축이 투자자의 지나친 위험 감수와 늘어난 차입을 누그러뜨리고, 일부 기업에는 은행의 대출 기준을 높일 수 있다고 설명했습니다."
+   ],
+   "note": "[4장] 빚의 값(해설)"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_counter_closed.png",
+      "d": 4.4
+     },
+     {
+      "lib": "il_L261211d_crane_storm.png",
+      "d": 4.4,
+      "word": "데이터센터를"
+     },
+     {
+      "lib": "il_L261211d_server_install.png",
+      "d": 3.59,
+      "word": "아까 본 코"
+     },
+     {
+      "lib": "il_L261211d_fuse_lit.png",
+      "d": 3.59,
+      "word": "이자로 냈습"
+     },
+     {
+      "lib": "il_L261211d_coins_fall.png",
+      "d": 3.59,
+      "word": "지금보다 더"
+     },
+     {
+      "lib": "il_L261211d_warehouse_empty.png",
+      "d": 4.57,
+      "word": "가장 약한"
+     },
+     {
+      "lib": "il_L261211d_banker_window.png",
+      "word": "내기 시작했"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "머니투데이 2026-10-25(코어위브 2분기 실적) · 연방준비제도 2026-12-09 기자회견(연준 공식 영상)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "21.7%",
+     "sub": "코어위브 2분기 · 매출 대비 이자",
+     "line": 1,
+     "at": 0.3,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "과도한 차입을 누르고, 일부 기업에는 대출 기준을 높인다. 빚으로 데이터센터를 짓는 회사들이 정확히 그 자리에 서 있습니다.",
+    "아까 본 코어위브는 올해 2분기에 매출의 21.7%를 이자로 냈습니다. 연준 위원들은 내년 말 기준금리가 지금보다 더 높은 4.6%가 될 것으로 내다봤습니다.",
+    "가장 약한 회사에서는 공사가 멈췄고, 가장 센 회사는 이자를 더 내기 시작했습니다. 그러면 이 빚은, 지금 누가 들고 있을까요."
+   ],
+   "note": "[R3] [콜백] 누가 들고 있나",
+   "pause_after": {
+    "2": 0.5
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_fund_floor.png",
+      "d": 3.75
+     },
+     {
+      "lib": "il_L261211d_bond_vault.png",
+      "d": 3.75,
+      "word": "있습니다."
+     },
+     {
+      "lib": "il_L261211d_fund_chairs.png",
+      "d": 3.75,
+      "word": "달러, 블랙"
+     },
+     {
+      "lib": "il_L261211d_pension_building.png",
+      "d": 3.26,
+      "word": "연금과 보험"
+     },
+     {
+      "lib": "il_L261211d_pension_hands.png",
+      "d": 3.26,
+      "word": "굴러갑니다."
+     },
+     {
+      "lib": "il_L261211d_couple_sea.png",
+      "word": "이 줄의 끝"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "한국경제 2026-06-11",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "180억 달러",
+     "sub": "핌코 인수 · 하이페리온 채권",
+     "line": 0,
+     "at": 0.6,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "메타 하이페리온 채권 273억 달러를 누가 샀는지는 알려져 있습니다. 세계적인 채권 운용사 핌코가 약 180억 달러, 블랙록이 약 30억 달러를 인수했습니다.",
+    "연금과 보험, 퇴직계좌의 돈도 이런 운용사를 거쳐 굴러갑니다. AI 주식을 한 주도 사지 않은 사람도, 이 줄의 끝에 서 있을 수 있다는 뜻입니다."
+   ],
+   "note": "[5장] 핌코와 블랙록",
+   "chapter": "빚을 든 사람들"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_bond_red.png",
+      "d": 4.15
+     },
+     {
+      "lib": "il_L261211d_retiree_laptop.png",
+      "d": 4.15,
+      "word": "빅테크 채권"
+     },
+     {
+      "lib": "il_L261211d_cabinet_closed.png",
+      "d": 4.48,
+      "word": "주식은 떨어"
+     },
+     {
+      "lib": "il_L261211d_mail_statements.png",
+      "word": "값이 매일"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "블룸버그 2026-12-08(연합뉴스 2026-12-09 인용)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "60%",
+     "sub": "올해 발행된 빅테크 채권 중 손실",
+     "line": 0,
+     "at": 0.55,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "이미 손실도 나고 있습니다. 블룸버그에 따르면 올해 발행된 빅테크 채권의 약 60%가 투자자에게 손실을 안겼습니다.",
+    "주식은 떨어지면 그날 바로 보입니다. 하지만 사모대출과 이런 채권은 값이 매일 찍히지 않습니다. 문제가 생겨도 늦게 보입니다."
+   ],
+   "note": "[5장] 늦게 보인다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_chain.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "돈줄을 처음부터 다시 따라가 보겠습니다. 돈이 없어 멈춘 시행사 엔스케일,",
+    "도장을 미룬 보증인 엔비디아,",
+    "계약을 옮길 수 있는 손님 앤트로픽,",
+    "장부 밖에 빚을 쌓은 빅테크,",
+    "그리고 그 채권을 들고 있는 운용사와 연금입니다."
+   ],
+   "note": "[마무리] 빚의 사슬",
+   "pause_after": {
+    "4": 1.0
+   },
+   "chapter": "빚의 사슬"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_chain_crack.png",
+      "d": 3.86
+     },
+     {
+      "lib": "il_L261211d_night_city_wide.png",
+      "d": 3.86,
+      "word": "회사가 같은"
+     },
+     {
+      "lib": "il_L261211d_insurer_lobby.png",
+      "word": "흔들리면 손"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "KBRA 2027년 전망 보고서(블룸버그 2026-12-08, 연합뉴스 2026-12-09 인용)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "한 곳이 흔들리면",
+     "sub": "손실이 연쇄적으로 번진다 · KBRA",
+     "line": 0,
+     "at": 0.5,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "KBRA는 이 구조를 순환 금융이라고 불렀습니다. 여러 회사가 같은 거래처에 얽혀 있어서, 주요 업체 한 곳이 흔들리면 손실이 연쇄적으로 번질 수 있다는 경고입니다."
+   ],
+   "note": "[마무리] 순환 금융"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_site_sunrise.png",
+      "d": 3.59
+     },
+     {
+      "lib": "il_L261211d_workers_return.png",
+      "d": 3.59,
+      "word": "엔스케일은"
+     },
+     {
+      "lib": "il_L261211d_alarm_light.png",
+      "d": 3.59,
+      "word": "다시 시작하"
+     },
+     {
+      "lib": "il_L261211d_contract_intact.png",
+      "d": 3.25,
+      "word": "앤트로픽의"
+     },
+     {
+      "lib": "il_L261211d_morning_commute.png",
+      "d": 3.25,
+      "word": "쓰겠다는 수"
+     },
+     {
+      "lib": "il_L261211d_chain_links.png",
+      "word": "터진 게 아"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "엔스케일 2026-12-09 발표(이데일리 2026-12-10)",
+   "sketch": [
+    {
+     "kind": "punch",
+     "text": "첫 고리",
+     "sub": "터진 게 아니라 소리가 난 단계",
+     "line": 2,
+     "at": 0.3,
+     "color": "red",
+     "hold": 2.6,
+     "sync": false
+    }
+   ],
+   "lines": [
+    "그렇다면 빚폭탄은 이미 터진 걸까요. 아직 아닙니다. 엔스케일은 내년 1분기에 자금 조달을 마치면 공사를 다시 시작하고 속도를 높이겠다고 밝혔습니다.",
+    "앤트로픽의 59조 원 약정도 그대로입니다. AI를 쓰겠다는 수요가 사라진 건 아닙니다.",
+    "터진 게 아니라, 사슬의 첫 고리에서 소리가 난 단계입니다."
+   ],
+   "note": "[마무리] 아직 아닙니다"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "globe_L261211d_fx_watch.mp4"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "sketch": [],
+   "lines": [
+    "앞으로 확인할 건 세 가지입니다. 엔스케일의 자금 조달이 내년 1분기에 정말 닫히는지,",
+    "엔비디아가 다시 보증을 서는지,",
+    "그리고 앤트로픽이 계약을 취소하거나 다른 곳으로 옮기는지입니다."
+   ],
+   "note": "[볼 것] 세 가지",
+   "pause_after": {
+    "2": 1.0
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "il_L261211d_road_fork.png",
+      "d": 4.07
+     },
+     {
+      "lib": "commons_datacenter_3.jpg",
+      "d": 4.07,
+      "word": "빚으로 짓던"
+     },
+     {
+      "lib": "il_L261211d_portfolio_night.png",
+      "d": 2.83,
+      "word": "내 계좌의"
+     },
+     {
+      "lib": "il_L261211d_cash_building.png",
+      "d": 2.83,
+      "word": "걸려 있는지"
+     },
+     {
+      "lib": "il_L261211d_debt_building.png",
+      "d": 2.83,
+      "word": "있는지, 한"
+     },
+     {
+      "lib": "il_L261211d_investor_checks.png",
+      "d": 4.07,
+      "word": "맨 처음 본"
+     },
+     {
+      "lib": "il_L261211d_kitchen_papers.png",
+      "d": 4.07,
+      "word": "했습니다."
+     },
+     {
+      "lib": "il_L261211d_sofa_typing.png",
+      "word": "끊어질 거라"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "뉴욕 증시 2026-12-10 종가(연합뉴스·뉴스핌 2026-12-11)",
+   "sketch": [],
+   "lines": [
+    "오늘 새벽의 3% 하락은 AI가 끝났다는 신호가 아닙니다. 빚으로 짓던 쪽의 돈줄이 처음으로 끊겼다는 신호입니다.",
+    "내 계좌의 종목이 현금으로 짓는 고객에 걸려 있는지, 빚으로 짓는 고객에 걸려 있는지, 한 번쯤 확인해 볼 때입니다.",
+    "맨 처음 본 글에서 일론 머스크는 부채 위기가 이미 왔다고 했습니다. 여러분은 이 사슬에서 어느 고리가 가장 먼저 끊어질 거라고 보십니까? 생각을 댓글로 남겨 주세요."
+   ],
+   "note": "[마무리] [북엔드] [콜백] 새벽의 3%",
+   "pause_after": {
+    "1": 0.5,
+    "2": 0.8
+   }
+  },
+  {
+   "v": {
+    "type": "end",
+    "sub": "",
+    "btn_at": [
+     "0:거시적",
+     "0:거시적",
+     "0:거시적"
+    ],
+    "note": {
+     "text": ""
+    },
+    "dark_end": true,
+    "end_v2": true,
+    "slogan": [
+     "시장의 흐름 뒤",
+     "숨은 이야기를 읽는 채널",
+     "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"
+    ]
+   },
+   "lines": [
+    "거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."
+   ],
+   "sketch_add": [],
+   "asof": false,
+   "src": "",
+   "note": "[북엔드] 끝 화면"
+  }
+ ],
+ "draft": true,
+ "draft_note": "실제 영상(CNBC·연준) 도착 전 시안 — 그 자리는 같은 내용을 해설로 채움"
+}
