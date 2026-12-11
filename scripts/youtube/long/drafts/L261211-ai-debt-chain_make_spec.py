@@ -353,7 +353,7 @@ sc.append(CH(HOLD(FX("chain", "chain", {"kicker": "39조 원 공사장의 돈의
      "계약을 옮길 수 있는 손님 앤트로픽,",
      "장부 밖에 빚을 쌓은 빅테크,",
      "그리고 그 채권을 들고 있는 운용사와 연금입니다."],
-    "", "[마무리] 빚의 사슬", at=[("돈이 없어", 0), ("도장을", 1), ("계약을", 2), ("장부 밖에", 3), ("그리고 그", 4)], at_abs=[3.35, 5.35, 7.35, 9.85, 12.35])), "빚의 사슬"))   # 실제 음성이 추정보다 빨라 한 칸씩 늦게 떴다(12/11 최종본 검수) → 당김
+    "", "[마무리] 빚의 사슬", at=[("돈이 없어", 0), ("도장을", 1), ("계약을", 2), ("장부 밖에", 3), ("그리고 그", 4)], at_abs=[3.35, 5.35, 7.35, 10.5, 12.5])), "빚의 사슬"))   # 실제 음성이 추정보다 빨라 한 칸씩 늦게 떴다(12/11 최종본 검수) → 당김
 sc.append(S([],
     ["KBRA는 이 구조를 순환 금융이라고 불렀습니다. 여러 회사가 같은 거래처에 얽혀 있어서, 주요 업체 한 곳이 흔들리면 손실이 연쇄적으로 번질 수 있다는 경고입니다."],
     [P("한 곳이 흔들리면", s="손실이 연쇄적으로 번진다 · KBRA", line=0, at=0.5, sync=False)],
@@ -421,8 +421,8 @@ CUTS = {
                  [I("seoul_dawn"), I("wafer_gold")]],
  "[가짜 결말]": [[I("tap_dry"), I("cliff_edge_site")],
             ["commons_metahq_1.jpg", "commons_msftdc_4.jpg"]],
- "[4장] 하이페리온": [[I("farm_dc"), I("dc_dusk_cranes")],
-               [I("shell_office"), I("bond_stack"), I("loan_office")],
+ "[4장] 하이페리온": [["ad_meta_hyperion_site_a.mp4"],
+               [I("farm_dc"), "ad_meta_hyperion_site_b.mp4", I("dc_dusk_cranes")],
                [I("office_lights_night"), I("ledger_fold"), I("iceberg")],
                ["commons_datacenter_4.jpg"]],
  "[4장] 채권 8배": [[I("round_tower"), I("bond_desk"), I("rating_office")],
