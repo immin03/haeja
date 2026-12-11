@@ -25,7 +25,7 @@ DAY = "261211"
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
-RETAKE = {}
+RETAKE = {"d033": 2, "d042": 2}   # 12/11 조각 검사: 소리 끌림 0.67·0.72초 → take 2 · 0.9
 TITLE = "내가 한없이 작게 느껴질 때 7가지 | 명상록"
 THESIS = "누구나 우주 앞에서는 작으니, 남과 재지 말고 내 자리에서 내 몫을 다하면 그것으로 온전하다"
 
@@ -263,7 +263,13 @@ ALT = {
  42: (2, "a wide valley seen from a high Roman villa terrace at sunset, tiny farms, winding roads and a small distant town" + NOP, "r"),
  44: (1, f"close-up of {M} at the top of a hill trail at sunrise, smiling with closed eyes as the wind blows, a wide bright sky behind him", "m"),
 }
-REDO = {}
+# 12/11 격자 점검: 빈 베이지 화면(s_05b) · 흐린 갈색 바다(s_07b) · 현대 종이·공책(s_24b) · 흙빛으로 뭉개진 밤하늘(s_43) → 다시 만든다(lf11r_)
+REDO = {
+ f"{PFX}s_05b": "the view from a very high mountain summit above a sea of white clouds at sunrise, tiny distant valleys and rivers far below, a vast bright sky, awe-inspiring scale" + NOP,
+ f"{PFX}s_07b": "a vast bright blue ocean at sunrise seen from very high above, a few tiny green islands like dots scattered on the shining water, clear sky" + NOP,
+ f"{PFX}s_24b": "close-up of an old man's hands unrolling a small rolled papyrus petition tied with a cord on a rough wooden desk beside a clay ink pot, soft morning light from a stone window, the writing blurred and unreadable, ancient Roman study." + HANDS,
+ f"{PFX}s_43": "a deep blue twilight sky full of bright stars over a quiet green valley with a winding river reflecting the sky, a few tiny warm lights of a distant village, clear and luminous" + NOP,
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
