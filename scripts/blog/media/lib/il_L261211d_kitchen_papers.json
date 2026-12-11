@@ -1,0 +1,33 @@
+{
+ "id": "il_L261211d_kitchen_papers",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A middle-aged couple seen from behind at a kitchen table going through household papers and a laptop in the evening.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2629c-4475-7523-9247-f92d4795dd5c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2629c-4475-7523-9247-f92d4795dd5c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2629c-4475-7523-9247-f92d4795dd5c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2629c-4475-7523-9247-f92d4795dd5c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2629c-4475-7523-9247-f92d4795dd5c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2629c-4475-7523-9247-f92d4795dd5c/cancel",
+  "expires_at": "2026-12-18T00:59:05.946661+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2629c-4475-7523-9247-f92d4795dd5c/504a2b43-48b5-482e-94f1-ff84823be0bc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261211d_kitchen_papers.png"
+}

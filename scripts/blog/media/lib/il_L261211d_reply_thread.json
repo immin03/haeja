@@ -1,0 +1,33 @@
+{
+ "id": "il_L261211d_reply_thread",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Over-the-shoulder view of a person scrolling a blurred social media reply thread on a phone in a cafe at night.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2629b-a204-7da3-be27-40f1acbd2b92",
+  "status_url": "https://api.higgsfield.ai/requests/01a2629b-a204-7da3-be27-40f1acbd2b92/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2629b-a204-7da3-be27-40f1acbd2b92/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2629b-a204-7da3-be27-40f1acbd2b92",
+  "status_url": "https://api.higgsfield.ai/requests/01a2629b-a204-7da3-be27-40f1acbd2b92/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2629b-a204-7da3-be27-40f1acbd2b92/cancel",
+  "expires_at": "2026-12-18T00:58:24.234920+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2629b-a204-7da3-be27-40f1acbd2b92/59746d6e-0505-4909-b069-5b05b9e5b9aa.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261211d_reply_thread.png"
+}
