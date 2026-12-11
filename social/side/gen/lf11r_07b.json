@@ -1,0 +1,33 @@
+{
+ "id": "lf11r_07b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a vast bright blue ocean at sunrise seen from very high above, a few tiny green islands like dots scattered on the shining water, clear sky Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26280-8ec6-763f-8369-958bd7985a5d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26280-8ec6-763f-8369-958bd7985a5d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26280-8ec6-763f-8369-958bd7985a5d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26280-8ec6-763f-8369-958bd7985a5d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26280-8ec6-763f-8369-958bd7985a5d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26280-8ec6-763f-8369-958bd7985a5d/cancel",
+  "expires_at": "2026-12-18T00:28:52.337947+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26280-8ec6-763f-8369-958bd7985a5d/5ddfb5ee-4ce0-4d07-b5fa-9d06afe7d501.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11r_07b.png"
+}

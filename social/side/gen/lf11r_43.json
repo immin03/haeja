@@ -1,0 +1,33 @@
+{
+ "id": "lf11r_43",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a deep blue twilight sky full of bright stars over a quiet green valley with a winding river reflecting the sky, a few tiny warm lights of a distant village, clear and luminous Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26280-8edb-71d4-b3de-b87bbe342345",
+  "status_url": "https://api.higgsfield.ai/requests/01a26280-8edb-71d4-b3de-b87bbe342345/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26280-8edb-71d4-b3de-b87bbe342345/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26280-8edb-71d4-b3de-b87bbe342345",
+  "status_url": "https://api.higgsfield.ai/requests/01a26280-8edb-71d4-b3de-b87bbe342345/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26280-8edb-71d4-b3de-b87bbe342345/cancel",
+  "expires_at": "2026-12-18T00:28:54.516520+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26280-8edb-71d4-b3de-b87bbe342345/80115255-ec7e-457d-a1f3-ea0e781c3091.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf11r_43.png"
+}
