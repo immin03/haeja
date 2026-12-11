@@ -106,7 +106,7 @@ def PRES(clip, line, note):
     return {"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": clip}], "wash_amt": 0.85, "cine": False},
             "sketch_add": [], "asof": False, "src": "", "sketch": [], "lines": [line], "note": note}
 
-def P(t, s="", line=0, at=0.4, color="red", **kw): return dict({"kind": "punch", "text": t, "sub": s, "line": line, "at": at, "color": color, "hold": 2.6}, **kw)
+def P(t, s="", line=0, at=0.4, color="red", **kw): return dict({"kind": "punch", "text": t, "sub": s, "line": line, "at": at, "color": color, "hold": 2.6}, **(dict(clock=True, **kw) if t[:1].isdigit() else kw))   # 숫자는 세어 올라가지 않게(중간 숫자가 잘못 읽힘 — 12/11 시안 검수)
 def quote(rows, by, line=0, at=0.2, **kw): return dict({"kind": "quote", "rows": rows, "by": by, "line": line, "at": at}, **kw)
 def INS(img=None, head=None, src="", cap="", line=0, at=0.1, pos="right", w=600, rot=-1.5, dur=4.0, y="low"):
     if img and not os.path.exists(LIB + img): PENDING.add(img)
@@ -218,7 +218,7 @@ else:
 sc.append(S([],
     ["칩을 파는 엔비디아가 왜 남의 대출에 보증을 설까요. 그동안 엔비디아는 칩만 판 게 아니었습니다.",
      "데이터센터 회사의 지분을 사고, 대출에 보증을 서고, 안 팔린 물량을 대신 사 주겠다는 약속까지 했습니다. 미국 언론은 이걸 엔비디아 은행이라고 불렀습니다."],
-    [P("엔비디아 은행", s="지분 · 보증 · 구매 약정", line=1, at=0.75, sync=False)],
+    [P("엔비디아 은행", s="칩도 팔고 보증도 서는 회사", line=1, at=0.75, sync=False)],
     "테크크런치 2026-12-10", "[2장] 엔비디아 은행"))
 sc.append(HOLD(FX("bank", "docs", {"kicker": "엔비디아와 코어위브", "title": "한 회사가 맡은 세 자리", "cols": 1, "cw": 1300, "ch": 92, "y0": 290, "fs": 2.0,
     "docs": [{"tag": "주주", "title": "지분 약 33억 달러 · 2대 주주", "date": ""},
@@ -231,13 +231,15 @@ sc.append(HOLD(FX("bank", "docs", {"kicker": "엔비디아와 코어위브", "ti
 sc.append(S([],
     ["그런 엔비디아가 왜 이번에는 도장을 미뤘을까요. 돈이 없어서가 아닙니다.",
      "12월 9일 엔비디아는 분기보고서에 새 위험 요인을 적었습니다. 협력사들이 자금 조달 계획을 미루거나 바꾸고 있고, 그들이 팔지 못한 용량을 엔비디아가 직접 사야 할 수도 있다는 내용입니다.",
-     "보증을 설수록 자기 장부가 위험해지는 단계에 온 겁니다."],
+     "보증을 설수록 자기 장부가 위험해지는 단계에 온 겁니다.",
+     "같은 날 블룸버그 인텔리전스도 이 업계의 전망을 낮췄습니다."],
     [P("새 위험 요인", s="엔비디아 분기보고서 · 12월 9일", line=1, at=0.2, sync=False)],
-    SRC_NV, "[2장] 새 위험 요인"))
+    SRC_NV + " · " + SRC_BI, "[2장] 새 위험 요인"))
 sc.append(HOLD(FX("capex", "vs2", {"kicker": "데이터센터 임대 회사 설비투자 전망 · 2027~2030년", "title": "40% 낮아진 전망", "y0": 340, "items": [
         {"k": "기존 전망", "big": "1조 2,700억", "unit": "달러", "bs": 92},
         {"k": "새 전망", "big": "7,548억", "unit": "달러", "bs": 92, "sub": "약 40% 하향", "color": "red"}]},
-    ["같은 날 블룸버그 인텔리전스는 이런 데이터센터 임대 회사들의 2027년부터 2030년까지 설비투자 전망을, 1조 2,700억 달러에서 7,548억 달러로 낮췄습니다. 약 40%입니다."],
+    ["기존 전망 1조 2,700억 달러가 7,548억 달러로 내려갔습니다. 약 40%입니다.",
+     "데이터센터 임대 회사들이 2027년부터 2030년까지 쓸 것으로 본 설비투자 전망입니다."],
     SRC_BI, "[2장] 전망 40% 하향", hl=[("1조 2,700억", 0), ("7,548억", 1)])))
 sc.append(HOLD(FX("pf", "docs", {"kicker": "아파트 PF로 옮기면", "title": "누가 어느 자리에 있나", "cols": 1, "cw": 1300, "ch": 86, "y0": 280, "fs": 2.0,
     "docs": [{"tag": "시행사", "title": "엔스케일 · 땅과 계획", "date": ""},
@@ -281,25 +283,27 @@ sc.append(S([],
 sc.append(CH(S([],
     ["메타는 미국 루이지애나주에 하이페리온이라는 초대형 데이터센터를 짓고 있습니다.",
      "그런데 이 공사비는 누가 빌렸을까요. 메타가 아닙니다. 사모대출 운용사 블루아울과 따로 회사를 세우고, 그 회사가 273억 달러, 약 36조 원 규모의 채권을 발행했습니다.",
-     "메타는 이 데이터센터를 20년 이상 빌려 쓰기로 약정했습니다. 임차료로 사실상 빚을 갚는 구조인데, 이 빚은 메타의 재무제표에 잡히지 않습니다."],
+     "메타는 이 데이터센터를 20년 이상 빌려 쓰기로 약정했습니다. 임차료로 사실상 빚을 갚는 구조인데, 이 빚은 메타의 재무제표에 잡히지 않습니다.",
+     "메타만이 아닙니다."],
     [P("36조 원", s="메타 장부 밖 · 273억 달러 채권", line=1, at=0.7, sync=False)],
     SRC_META, "[4장] 하이페리온"), "장부에 없는 빚"))
 sc.append(HOLD(FX("offbs", "vs2", {"kicker": "빅테크 데이터센터 임차 약정 · 골드만삭스 분석", "title": "장부 밖에 있는 약정", "y0": 340, "items": [
         {"k": "임차 약정 전체", "big": "1조 5천억", "unit": "달러", "bs": 92},
         {"k": "아직 장부 밖", "big": "1조", "unit": "달러", "bs": 92, "sub": "약 1,300조 원", "color": "red"}]},
-    ["메타만이 아닙니다. 파이낸셜타임스가 인용한 골드만삭스 분석을 보면, 빅테크가 데이터센터를 빌려 쓰겠다고 약정한 돈이 약 1조 5천억 달러입니다.",
+    ["약 1조 5천억 달러. 빅테크가 데이터센터를 빌려 쓰겠다고 약정한 돈입니다. 파이낸셜타임스가 인용한 골드만삭스 분석입니다.",
      "그 가운데 약 1조 달러, 우리 돈 1,300조 원가량이 아직 재무제표에 잡히지 않았습니다."],
     "파이낸셜타임스 2026-08-10(골드만삭스 분석, 한겨레 인용)", "[4장] 1조 달러", hl=[("1조 5천억", 0), ("1조 달러,", 1)])))
 sc.append(S([],
     ["장부에 잡히는 빚도 빠르게 늘었습니다. 국제결제은행에 따르면 올해 빅테크의 장기 채권 발행은 약 1,700억 달러, 2023년의 8배입니다.",
-     "빌리려는 회사가 한꺼번에 몰리자, 채권시장은 최고 등급 회사에도 이자를 더 달라고 하기 시작했습니다. 메타는 11월에 150억 달러를 빌리면서 금리를 더 얹어 줬습니다."],
+     "빌리려는 회사가 한꺼번에 몰리자, 채권시장은 최고 등급 회사에도 이자를 더 달라고 하기 시작했습니다. 메타는 11월에 150억 달러를 빌리면서 금리를 더 얹어 줬습니다.",
+     "앞으로는 더 늘어납니다."],
     [P("8배", s="빅테크 장기 채권 발행 · 2023년 대비", line=0, at=0.8, sync=False)],
     SRC_BIS, "[4장] 채권 8배"))
 sc.append(HOLD(FX("kbra", "vs2", {"kicker": "전 세계 AI 관련 빚 발행 전망 · 신용평가사 KBRA", "title": "3년 동안 1조 9천억 달러", "y0": 340, "items": [
         {"k": "2026년", "big": "4,750억", "unit": "달러", "bs": 92},
         {"k": "2027년", "big": "5,500억", "unit": "달러", "bs": 92},
         {"k": "2027~2029년 합계", "big": "1조 9천억", "unit": "달러", "bs": 92, "sub": "약 2,500조 원", "color": "red"}]},
-    ["앞으로는 더 늘어납니다. 미국 신용평가사 KBRA는 전 세계 AI 관련 빚 발행이 올해 4,750억 달러에서 내년 5,500억 달러로 늘어날 것으로 봤습니다.",
+    ["올해 4,750억 달러, 내년 5,500억 달러. 미국 신용평가사 KBRA가 내다본 전 세계 AI 관련 빚 발행 규모입니다.",
      "2027년부터 2029년까지 3년을 합치면 1조 9천억 달러, 우리 돈 약 2,500조 원입니다."],
     SRC_KBRA, "[4장] 3년간 2,500조 원", hl=[("4,750억", 0), ("5,500억", 1), ("1조 9천억", 2)])))
 if NO_SOT:
@@ -344,7 +348,7 @@ sc.append(CH(HOLD(FX("chain", "chain", {"kicker": "39조 원 공사장의 돈줄
      "계약을 옮길 수 있는 손님 앤트로픽,",
      "장부 밖에 빚을 쌓은 빅테크,",
      "그리고 그 채권을 들고 있는 운용사와 연금입니다."],
-    "", "[마무리] 빚의 사슬", at=[("시행사 엔스케일", 0), ("보증인 엔비디아", 1), ("손님 앤트로픽", 2), ("쌓은 빅테크", 3), ("운용사와", 4)])), "빚의 사슬"))
+    "", "[마무리] 빚의 사슬", at=[("돈이 없어", 0), ("도장을", 1), ("계약을", 2), ("장부 밖에", 3), ("그리고 그", 4)], at_scale=1.08)), "빚의 사슬"))
 sc.append(S([],
     ["KBRA는 이 구조를 순환 금융이라고 불렀습니다. 여러 회사가 같은 거래처에 얽혀 있어서, 주요 업체 한 곳이 흔들리면 손실이 연쇄적으로 번질 수 있다는 경고입니다."],
     [P("한 곳이 흔들리면", s="손실이 연쇄적으로 번진다 · KBRA", line=0, at=0.5, sync=False)],
@@ -387,7 +391,7 @@ CUTS = {
  "[1장] 현장": [[I("river_town"), I("wv_aerial"), I("steel_close")],
             [I("gas_engines"), I("hall_empty")],
             [I("gate_closed"), I("workers_leave"), I("parking_empty")]],
- "[1장] 손님은 있다": [[I("ai_office"), b("ab_amodei_60m", 40), I("rack_delivery")],
+ "[1장] 손님은 있다": [[I("ai_office"), "commons_msftdc_1.jpg", I("rack_delivery")],
                ["il_L261117n_contract_hand.png", I("calendar_wall"), I("crane_close")]],
  "[R1] 기대던 곳": [[I("london_dusk"), I("exchange_rain")],
               [I("invoices"), I("desks_dark")],
@@ -397,12 +401,13 @@ CUTS = {
                 [I("sign_close"), I("vault_servers"), b("aj_jensen_ek_a", 24)]],
  "[2장] 새 위험 요인": [["commons_jensenhuang_4.jpg", I("hourglass")],
                 [I("filing_night"), I("racks_idle"), I("gpu_boxes"), b("aj_jensen_ek_b", 30)],
-                ["il_L261105k_cin_ledger.jpeg"]],
+                ["il_L261105k_cin_ledger.jpeg"],
+                ["commons_msftdc_2.jpg"]],
  "[R2] [콜백] 이 판의 선수": [["commons_musk_3_wide.jpg", I("stage_silhouette")]],
  "[3장] 희망이 거의 없다": [[I("typing_dark")],
                   ["commons_metahq_2.jpg", I("server_dark_one")]],
- "[3장] 같은 손님": [[I("big_dc_night"), "commons_datacenter_2.jpg"],
-              ["il_L261114s_contract_desk.jpeg", b("ab_amodei_60m", 58)],
+ "[3장] 같은 손님": [[I("big_dc_night"), I("hangar_racks")],
+              ["il_L261114s_contract_desk.jpeg", I("prospectus_binder")],
               [I("meeting_tense"), I("cash_vault"), "commons_msftdc_3.jpg"],
               [I("two_dc"), I("trucks_racks")]],
  "[3장] 사실을 말할 뿐": [[I("reply_thread"), I("handshake_break"), I("scale_empty")],
@@ -412,9 +417,11 @@ CUTS = {
             ["commons_metahq_1.jpg", "commons_msftdc_4.jpg"]],
  "[4장] 하이페리온": [[I("farm_dc"), I("dc_dusk_cranes")],
                [I("shell_office"), I("bond_stack"), I("loan_office")],
-               [I("office_lights_night"), I("ledger_fold"), I("iceberg")]],
+               [I("office_lights_night"), I("ledger_fold"), I("iceberg")],
+               ["commons_datacenter_4.jpg"]],
  "[4장] 채권 8배": [[I("round_tower"), I("bond_desk"), I("rating_office")],
-              [I("coin_meter"), I("treasury_steps"), I("paper_stack_interest")]],
+              [I("coin_meter"), I("treasury_steps"), I("paper_stack_interest")],
+              ["commons_constructiondc_2.jpg"]],
  "[4장] 빚의 값": [["commons_eccles_1.jpg", b("ad_fomc1209_dots", 2)]],
  "[4장] 어디를 누르나": [[b("ad_fomc1209_dots", 16)]],
  "[R3] [콜백] 누가 들고 있나": [[I("counter_closed"), I("crane_storm")],
@@ -424,10 +431,10 @@ CUTS = {
                 [I("pension_building"), I("pension_hands"), I("couple_sea")]],
  "[5장] 늦게 보인다": [[I("bond_red"), I("retiree_laptop")],
                [I("cabinet_closed"), I("mail_statements")]],
- "[마무리] 순환 금융": [[I("chain_crack"), I("night_city_wide"), I("insurer_lobby")]],
- "[마무리] 아직 아닙니다": [[I("site_sunrise"), I("workers_return"), I("alarm_light")],
+ "[마무리] 순환 금융": [[I("chain_crack"), I("night_city_wide"), I("chain_links")]],
+ "[마무리] 아직 아닙니다": [[I("site_sunrise"), I("workers_return"), I("dc_rows_dawn")],
                  [I("contract_intact"), I("morning_commute")],
-                 [I("chain_links")]],
+                 [I("alarm_light")]],
  "[마무리] [북엔드]": [[I("road_fork"), "commons_datacenter_3.jpg"],
                 [I("portfolio_night"), I("cash_building"), I("debt_building")],
                 [I("investor_checks"), I("kitchen_papers"), I("sofa_typing")]],
@@ -521,7 +528,7 @@ spec.update({
  "pinned_comment": "이 사슬에서 어느 고리가 가장 먼저 끊어질 거라고 보십니까? ① 시행사 엔스케일 ② 보증인 엔비디아 ③ 손님 앤트로픽 ④ 빅테크의 장부 밖 빚 ⑤ 채권을 든 운용사\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: CNBC 2026.12.10, 연방준비제도 2026.12.9 기자회견. 해석은 제작진의 의견입니다. 매수·매도 권유가 아닙니다.",
  "hook_promises": ["누가 보증을 미뤘나", "이 빚을 마지막에 누가 들고 있나", "돈줄을 끝까지"],
  "hook_hide": ["엔비디아", "스페이스X", "메타", "핌코", "블랙록", "코어위브"],
- "visual_review": {"photos_viewed": "2026-12-11 10:00~10:31: 새로 만든 il_L261211d 사진 전부와 기존 commons·il 사진을 모음 시트(/tmp/sh/n0~n5, c0~c2)로 직접 확인. 토끼 귀가 달린 방진복(fab_clean)·글자나 숫자가 보이는 사진(stamp_hover·lease_keys·board_blur·trading_red·contract_clause)·행사 로고가 보이는 아모데이 사진은 뺌. AI 인물 사진 없음", "line_map": "2026-12-11 10:31: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음. 영상 조각(아모데이 60 Minutes 40·58초, 젠슨 황 팟캐스트 a 24초·b 30초)은 그 인물이 나오는 장면인지 눈으로 확인", "ai_person_ok": []},
+ "visual_review": {"photos_viewed": "2026-12-11 10:00~11:00: 새로 만든 il_L261211d 사진 전부와 기존 commons·il 사진을 모음 시트(/tmp/sh/n0~n7, c0~c2)로 직접 확인. 토끼 귀가 달린 방진복(fab_clean)·글자나 숫자가 보이는 사진(stamp_hover·lease_keys·board_blur·trading_red·contract_clause)·행사·방송 로고가 보이는 아모데이 사진·영상은 뺌. AI 인물 사진 없음", "line_map": "2026-12-11 11:00: 시안(10:50, 2초·4초 간격 전체 검수) 뒤 고친 판. 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음. 영상 조각(젠슨 황 팟캐스트 a 24초·b 30초)은 그 인물이 나오는 장면인지 눈으로 확인", "ai_person_ok": []},
  "viewer_question": "39조 원 공사는 왜 멈췄고, AI에 쌓인 빚은 마지막에 누가 들고 있나",
  "tags": ["AI 버블", "AI 데이터센터", "엔스케일", "일론 머스크", "엔비디아", "앤트로픽", "부채 위기", "미국 증시 급락", "SK하이닉스", "삼성전자", "SOXL", "코어위브", "메타", "사모대출", "금리 인상", "케빈 워시"],
  "search_keywords": ["AI 버블", "미국 증시 급락", "엔스케일", "AI 데이터센터 부채", "엔비디아 전망"],
