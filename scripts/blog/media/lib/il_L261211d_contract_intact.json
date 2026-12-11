@@ -1,0 +1,33 @@
+{
+ "id": "il_L261211d_contract_intact",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A signed contract in a leather folder lying safely inside an open desk drawer, warm lamp light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2629d-be19-78ee-bcd7-d3aa9fd22aae",
+  "status_url": "https://api.higgsfield.ai/requests/01a2629d-be19-78ee-bcd7-d3aa9fd22aae/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2629d-be19-78ee-bcd7-d3aa9fd22aae/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2629d-be19-78ee-bcd7-d3aa9fd22aae",
+  "status_url": "https://api.higgsfield.ai/requests/01a2629d-be19-78ee-bcd7-d3aa9fd22aae/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2629d-be19-78ee-bcd7-d3aa9fd22aae/cancel",
+  "expires_at": "2026-12-18T01:00:41.976995+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2629d-be19-78ee-bcd7-d3aa9fd22aae/4ac7a0c4-0b6d-45bb-9419-cae6e46bf298.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261211d_contract_intact.png"
+}
