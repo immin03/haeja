@@ -1,0 +1,33 @@
+{
+ "id": "il_L261211d_handshake_break",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Two businessmen's hands just separating after a handshake over a table with documents, tense mood.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a262a7-1835-772b-8860-8d6f76ffc05d",
+  "status_url": "https://api.higgsfield.ai/requests/01a262a7-1835-772b-8860-8d6f76ffc05d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a262a7-1835-772b-8860-8d6f76ffc05d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a262a7-1835-772b-8860-8d6f76ffc05d",
+  "status_url": "https://api.higgsfield.ai/requests/01a262a7-1835-772b-8860-8d6f76ffc05d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a262a7-1835-772b-8860-8d6f76ffc05d/cancel",
+  "expires_at": "2026-12-18T01:10:55.978247+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a262a7-1835-772b-8860-8d6f76ffc05d/d1cfbab9-d63d-46e5-8116-187d2f411cfc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261211d_handshake_break.png"
+}
