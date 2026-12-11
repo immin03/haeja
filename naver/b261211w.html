@@ -1,0 +1,174 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 워렌 버핏의 버크셔는 왜 에버노트 공짜 메모를 줄인 회사에 1조 원을 넣었을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">거장의 투자</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">워렌 버핏의 버크셔는 왜 에버노트 공짜 메모를 줄인 회사에 1조 원을 넣었을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261211w/01.jpg" alt="노트북 자판 위에서 글을 쓰는 두 손" width="720"></p>
+<p><br></p>
+<p><span style="color:#000000">에버노트를 써 본 분이라면 2023년 말에 받은 공지를 기억하실지 모르겠어요. 돈을 내지 않는 사용자는 메모 50개, 공책 한 권까지만 쓸 수 있다는 내용이었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">메모를 몇 년씩 쌓아 둔 사람에게는 돈을 내든지 떠나든지 고르라는 말이었죠. 이 공지를 보낸 곳은 그 전해에 에버노트를 사들인 이탈리아 회사 벤딩스푼스였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 지난달 이 회사 이름이 버크셔 해서웨이의 3분기 주식 보유 보고서(13F)에 올라왔습니다. 사람들이 &#39;워렌 버핏 포트폴리오&#39;라고 부르는 그 목록에서 새로 들어온 이름은 이것 하나였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">버크셔는 7월 이 회사가 미국 나스닥에 상장할 때 6억 달러어치를 샀고, 10월에 3억 3천만 달러를 더 넣었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">두 번 넣은 돈을 합치면 우리 돈 1조 원이 훌쩍 넘어요. 공짜 메모를 줄였다가 욕을 먹은 회사에 버크셔가 이만한 돈을 건 이유, 그게 오늘 이야기입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">짚어 둘 것이 하나 있습니다. 보고서에는 무엇을 샀는지만 있고 누가 골랐는지는 없어요. 버크셔는 올해 1월부터 그레그 에이블이 이끌고 있습니다. 그래도 이 선택 뒤에는 워렌 버핏이 50여 년 전 초콜릿 상자에서 찾은 원리가 그대로 보입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">에버노트, 비메오, AOL까지 한 회사 밑으로 모였다</span></b></span></p>
+
+<p><span style="color:#000000">벤딩스푼스는 2013년 덴마크에서 젊은 창업자 다섯 명이 시작해 이탈리아 밀라노에 자리 잡은 회사예요. 에버노트는 한때 공동 창업자 필 리빈이 &#39;100년 가는 스타트업&#39;을 만들겠다던 앱이었는데, 지금은 이 회사의 여러 앱 가운데 하나가 됐습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 회사가 사들인 목록은 한 시대의 인터넷 역사 같습니다. 에버노트, 큰 파일을 보내 주던 위트랜스퍼, 동영상 사이트 비메오, 행사 예약 사이트 이벤트브라이트가 있어요. 11월에는 이메일 마케팅 도구 메일침프를 사겠다고 발표했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">가장 극적인 이름은 AOL입니다. 한때 미디어 그룹 타임워너와 합쳤다가 경제지 포천이 실패한 거래의 교과서로 꼽은 회사예요. 그 AOL도 2025년 벤딩스푼스의 앱 목록에 이름 하나로 들어갔습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">사고 나서 하는 일도 닮았습니다. 에버노트는 2023년 미국 직원을 모두 내보내고 운영을 유럽으로 옮겼어요. 위트랜스퍼는 2024년 직원 4분의 3을 줄이겠다고 발표했고요. 그다음은 값을 올리거나 공짜 기능을 줄이는 차례였습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">제가 흥미롭게 본 건 이 회사가 사는 물건의 정체예요. 회사의 몸값은 무너져도 그 서비스를 쓰던 사람들의 습관은 한동안 남습니다. 벤딩스푼스는 그 남은 습관을 싸게 사들이는 회사입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">1972년 워렌 버핏이 초콜릿 상자에서 본 것</span></b></span></p>
+
+<p><span style="color:#000000">버크셔에도 닮은 거래가 하나 있습니다. 1972년 워렌 버핏은 캘리포니아의 초콜릿 회사 씨즈캔디를 샀어요. 이 회사는 해마다 값을 조금씩 올렸는데도 사람들은 그 상자를 계속 샀습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">워렌 버핏은 2010년 미국 금융위기조사위원회 면담에서 이 생각을 한 문장으로 정리했어요. 기업을 평가할 때 가장 중요한 하나가 가격 결정력이라고요. 값을 올리기 전에 기도부터 해야 하는 회사라면 형편없는 사업이라는 말도 남겼습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">가격 결정력은 값을 올려도 고객이 크게 줄지 않는 힘입니다. 씨즈캔디에서는 그 힘이 오래 쌓인 맛과 이름에서 나왔어요. 오래된 앱에서는 &#39;옮겨 가는 비용&#39;에서 나옵니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">몇 년 치 메모를 다른 앱으로 옮기고, 거래처에 새 주소를 알리고, 손에 익은 사용법을 다시 배우는 수고죠. 이 수고가 구독료 인상분보다 크다고 느끼는 사람이 많을수록 값을 올린 회사가 이깁니다. 버크셔가 이 회사에서 본 것도 결국 이 힘일 거예요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">2004년 1월, 휴대폰 번호를 들고 떠날 수 있게 된 날</span></b></span></p>
+
+<p><span style="color:#000000">한국에도 이 비용을 나라가 직접 없앤 일이 있습니다. 2004년 1월 1일 전까지는 휴대폰 통신사를 바꾸면 전화번호도 바꿔야 했어요. 거래처와 친구들에게 새 번호를 하나하나 알려야 했던 거죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그날 번호이동 제도가 시작됐습니다. SK텔레콤 번호를 쓰던 사람부터 번호를 그대로 들고 다른 통신사로 옮길 수 있게 됐어요. 첫 나흘 동안 옮긴 사람만 3만 명이 넘었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">당시 기사들은 그동안 사람들이 번호 때문에 통신사를 잘 바꾸지 않았다고 썼습니다. 그래서 통신사들이 서비스보다 가입자 수 늘리기에 매달렸다는 거예요. 옮겨 가는 비용이 사라지자 경쟁하는 방식이 바뀐 겁니다. 나라가 제도를 만들어야 했을 만큼 이 비용은 힘이 셉니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">앱에는 이런 제도가 없습니다. 메모를 들고 떠날 수 있게 해 주는 법은 아직 없으니까요. 벤딩스푼스가 오래된 앱을 고르는 이유가 여기 있습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">유튜브 구독료가 오른 날, 우리는 떠났을까</span></b></span></p>
+
+<p><span style="color:#000000">유튜브는 2023년 12월 한국의 프리미엄 구독료를 한 달 10,450원에서 14,900원으로 올렸어요. 당시 기사들은 이 소식을 &#39;구독 물가&#39;라는 말로 전했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">불만은 컸습니다. 그런데 그때 실제로 구독을 끊은 사람이 주변에 몇 명이나 있었나요? 광고 없이 보고 화면을 꺼도 음악이 나오는 데 익숙해진 손가락을 되돌리기는 쉽지 않거든요. 값을 올린 쪽은 바로 그 습관을 계산에 넣었을 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">저는 세계 소프트웨어 업계가 &#39;새 사용자를 모으는 시대&#39;에서 &#39;이미 있는 사용자에게서 더 받는 시대&#39;로 넘어가고 있다고 봅니다. 벤딩스푼스는 그 흐름을 가장 노골적으로 사업 모델로 만든 회사예요.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261211w/02.png" alt="벤딩스푼스 한 해 매출" width="720"></p><p><span style="color:#555555;font-size:14px">벤딩스푼스 한 해 매출</span></p>
+<p><br></p>
+<p><span style="color:#000000">숫자도 빨리 불어났습니다. 회사가 밝힌 2025년 매출은 13억 1천만 달러로 1년 전의 두 배쯤 됐어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">직원을 내보내고 값을 올리는 회사에 기대도 될까</span></b></span></p>
+
+<p><span style="color:#000000">반대로 볼 이유도 분명합니다. 에버노트가 공짜로 쓰던 범위를 줄였을 때 다른 메모 앱을 찾는 사용자가 많다는 기사가 줄줄이 나왔어요. 한 기술 매체 기자는 자기도 갈아타겠다며 대안 앱 목록을 내놓았을 정도였죠. 값을 올리는 전략은 사용자가 떠나기 전까지만 통합니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">매출이 두 배가 된 것도 대부분 회사를 계속 사들인 덕분이에요. 사들이는 회사가 커질수록 갚을 돈과 합칠 조직도 함께 늘어납니다. 11월에 사겠다고 발표한 메일침프는 이 회사가 지금까지 산 것 가운데 가장 큰 거래예요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">넷플릭스에도 쿠팡에도 통하는 질문 하나</span></b></span></p>
+
+<p><span style="color:#000000">다른 회사에도 써먹을 질문이 있습니다. &#39;이 회사가 값을 올리면 사용자는 떠날까.&#39; 넷플릭스든 쿠팡 멤버십이든 똑같이 통하는 질문이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">벤딩스푼스라면 두 가지만 보면 됩니다. 하나는 분기 실적 발표에서 새로 사들인 회사를 뺀 매출이 늘고 있는지예요. 이게 늘어야 값을 올려도 사람들이 남는 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다른 하나는 실적표 위쪽의 영업이익과 맨 아래 순이익 사이의 거리예요. 이 거리가 좁혀져야 회사를 사들이는 데 쓴 돈을 감당할 수 있습니다. 2025년에는 영업이익이 3천억 원을 넘었는데 순이익은 거의 0이었거든요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">필 리빈이 100년을 꿈꾼 앱은 지금 메모 50개까지만 공짜로 쓰게 해 주는 앱이 됐습니다. 그리고 그 값을 매긴 회사에 버크셔가 큰돈을 걸었어요. 버크셔가 산 건 낡은 앱이 아니라, 값이 올라도 떠나지 않는 사람들의 숫자였습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">버크셔가 들고 있는 회사들의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/c/brk-b?utm_source=naver&amp;utm_campaign=b261211w">버크셔 해서웨이 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#워렌버핏 #워렌버핏포트폴리오 #버크셔해서웨이 #벤딩스푼스 #에버노트 #AOL #가격결정력 #씨즈캔디 #구독료 #13F</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 버크셔 보유 내역은 미국 증권거래위원회 13F(2026년 11월 16일 제출)를 정리한 헤지펀드알파·엑센트, 벤딩스푼스의 역사와 인수·실적·상장은 위키백과·인베스팅닷컴·포웍MBA, 에버노트 이야기는 패스트컴퍼니·테크크런치·엔가젯, AOL은 포천, 워렌 버핏의 가격 결정력 발언은 미국 금융위기조사위원회 면담 기록(2010년), 번호이동 제도는 서울신문·레이디경향(2004년), 유튜브 구독료는 뉴시스를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261211w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261211w/01.jpg" download="valuenote-b261211w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261211w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261211w/02.png" download="valuenote-b261211w-2.png"><img src="https://www.valuenote.co.kr/naver/b261211w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-11 10:18</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-11 10:18</b> · 새 글 (v9)</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 노트북 자판 위에서 글을 쓰는 두 손]\n\n에버노트를 써 본 분이라면 2023년 말에 받은 공지를 기억하실지 모르겠어요. 돈을 내지 않는 사용자는 메모 50개, 공책 한 권까지만 쓸 수 있다는 내용이었습니다.\n\n메모를 몇 년씩 쌓아 둔 사람에게는 돈을 내든지 떠나든지 고르라는 말이었죠. 이 공지를 보낸 곳은 그 전해에 에버노트를 사들인 이탈리아 회사 벤딩스푼스였어요.\n\n그런데 지난달 이 회사 이름이 버크셔 해서웨이의 3분기 주식 보유 보고서(13F)에 올라왔습니다. 사람들이 '워렌 버핏 포트폴리오'라고 부르는 그 목록에서 새로 들어온 이름은 이것 하나였어요.\n\n버크셔는 7월 이 회사가 미국 나스닥에 상장할 때 6억 달러어치를 샀고, 10월에 3억 3천만 달러를 더 넣었습니다.\n\n두 번 넣은 돈을 합치면 우리 돈 1조 원이 훌쩍 넘어요. 공짜 메모를 줄였다가 욕을 먹은 회사에 버크셔가 이만한 돈을 건 이유, 그게 오늘 이야기입니다.\n\n짚어 둘 것이 하나 있습니다. 보고서에는 무엇을 샀는지만 있고 누가 골랐는지는 없어요. 버크셔는 올해 1월부터 그레그 에이블이 이끌고 있습니다. 그래도 이 선택 뒤에는 워렌 버핏이 50여 년 전 초콜릿 상자에서 찾은 원리가 그대로 보입니다.\n\n■ 에버노트, 비메오, AOL까지 한 회사 밑으로 모였다\n\n벤딩스푼스는 2013년 덴마크에서 젊은 창업자 다섯 명이 시작해 이탈리아 밀라노에 자리 잡은 회사예요. 에버노트는 한때 공동 창업자 필 리빈이 '100년 가는 스타트업'을 만들겠다던 앱이었는데, 지금은 이 회사의 여러 앱 가운데 하나가 됐습니다.\n\n이 회사가 사들인 목록은 한 시대의 인터넷 역사 같습니다. 에버노트, 큰 파일을 보내 주던 위트랜스퍼, 동영상 사이트 비메오, 행사 예약 사이트 이벤트브라이트가 있어요. 11월에는 이메일 마케팅 도구 메일침프를 사겠다고 발표했습니다.\n\n가장 극적인 이름은 AOL입니다. 한때 미디어 그룹 타임워너와 합쳤다가 경제지 포천이 실패한 거래의 교과서로 꼽은 회사예요. 그 AOL도 2025년 벤딩스푼스의 앱 목록에 이름 하나로 들어갔습니다.\n\n사고 나서 하는 일도 닮았습니다. 에버노트는 2023년 미국 직원을 모두 내보내고 운영을 유럽으로 옮겼어요. 위트랜스퍼는 2024년 직원 4분의 3을 줄이겠다고 발표했고요. 그다음은 값을 올리거나 공짜 기능을 줄이는 차례였습니다.\n\n제가 흥미롭게 본 건 이 회사가 사는 물건의 정체예요. 회사의 몸값은 무너져도 그 서비스를 쓰던 사람들의 습관은 한동안 남습니다. 벤딩스푼스는 그 남은 습관을 싸게 사들이는 회사입니다.\n\n■ 1972년 워렌 버핏이 초콜릿 상자에서 본 것\n\n버크셔에도 닮은 거래가 하나 있습니다. 1972년 워렌 버핏은 캘리포니아의 초콜릿 회사 씨즈캔디를 샀어요. 이 회사는 해마다 값을 조금씩 올렸는데도 사람들은 그 상자를 계속 샀습니다.\n\n워렌 버핏은 2010년 미국 금융위기조사위원회 면담에서 이 생각을 한 문장으로 정리했어요. 기업을 평가할 때 가장 중요한 하나가 가격 결정력이라고요. 값을 올리기 전에 기도부터 해야 하는 회사라면 형편없는 사업이라는 말도 남겼습니다.\n\n가격 결정력은 값을 올려도 고객이 크게 줄지 않는 힘입니다. 씨즈캔디에서는 그 힘이 오래 쌓인 맛과 이름에서 나왔어요. 오래된 앱에서는 '옮겨 가는 비용'에서 나옵니다.\n\n몇 년 치 메모를 다른 앱으로 옮기고, 거래처에 새 주소를 알리고, 손에 익은 사용법을 다시 배우는 수고죠. 이 수고가 구독료 인상분보다 크다고 느끼는 사람이 많을수록 값을 올린 회사가 이깁니다. 버크셔가 이 회사에서 본 것도 결국 이 힘일 거예요.\n\n■ 2004년 1월, 휴대폰 번호를 들고 떠날 수 있게 된 날\n\n한국에도 이 비용을 나라가 직접 없앤 일이 있습니다. 2004년 1월 1일 전까지는 휴대폰 통신사를 바꾸면 전화번호도 바꿔야 했어요. 거래처와 친구들에게 새 번호를 하나하나 알려야 했던 거죠.\n\n그날 번호이동 제도가 시작됐습니다. SK텔레콤 번호를 쓰던 사람부터 번호를 그대로 들고 다른 통신사로 옮길 수 있게 됐어요. 첫 나흘 동안 옮긴 사람만 3만 명이 넘었습니다.\n\n당시 기사들은 그동안 사람들이 번호 때문에 통신사를 잘 바꾸지 않았다고 썼습니다. 그래서 통신사들이 서비스보다 가입자 수 늘리기에 매달렸다는 거예요. 옮겨 가는 비용이 사라지자 경쟁하는 방식이 바뀐 겁니다. 나라가 제도를 만들어야 했을 만큼 이 비용은 힘이 셉니다.\n\n앱에는 이런 제도가 없습니다. 메모를 들고 떠날 수 있게 해 주는 법은 아직 없으니까요. 벤딩스푼스가 오래된 앱을 고르는 이유가 여기 있습니다.\n\n■ 유튜브 구독료가 오른 날, 우리는 떠났을까\n\n유튜브는 2023년 12월 한국의 프리미엄 구독료를 한 달 10,450원에서 14,900원으로 올렸어요. 당시 기사들은 이 소식을 '구독 물가'라는 말로 전했습니다.\n\n불만은 컸습니다. 그런데 그때 실제로 구독을 끊은 사람이 주변에 몇 명이나 있었나요? 광고 없이 보고 화면을 꺼도 음악이 나오는 데 익숙해진 손가락을 되돌리기는 쉽지 않거든요. 값을 올린 쪽은 바로 그 습관을 계산에 넣었을 겁니다.\n\n저는 세계 소프트웨어 업계가 '새 사용자를 모으는 시대'에서 '이미 있는 사용자에게서 더 받는 시대'로 넘어가고 있다고 봅니다. 벤딩스푼스는 그 흐름을 가장 노골적으로 사업 모델로 만든 회사예요.\n\n[사진: 벤딩스푼스 한 해 매출]\n\n숫자도 빨리 불어났습니다. 회사가 밝힌 2025년 매출은 13억 1천만 달러로 1년 전의 두 배쯤 됐어요.\n\n■ 직원을 내보내고 값을 올리는 회사에 기대도 될까\n\n반대로 볼 이유도 분명합니다. 에버노트가 공짜로 쓰던 범위를 줄였을 때 다른 메모 앱을 찾는 사용자가 많다는 기사가 줄줄이 나왔어요. 한 기술 매체 기자는 자기도 갈아타겠다며 대안 앱 목록을 내놓았을 정도였죠. 값을 올리는 전략은 사용자가 떠나기 전까지만 통합니다.\n\n매출이 두 배가 된 것도 대부분 회사를 계속 사들인 덕분이에요. 사들이는 회사가 커질수록 갚을 돈과 합칠 조직도 함께 늘어납니다. 11월에 사겠다고 발표한 메일침프는 이 회사가 지금까지 산 것 가운데 가장 큰 거래예요.\n\n■ 넷플릭스에도 쿠팡에도 통하는 질문 하나\n\n다른 회사에도 써먹을 질문이 있습니다. '이 회사가 값을 올리면 사용자는 떠날까.' 넷플릭스든 쿠팡 멤버십이든 똑같이 통하는 질문이에요.\n\n벤딩스푼스라면 두 가지만 보면 됩니다. 하나는 분기 실적 발표에서 새로 사들인 회사를 뺀 매출이 늘고 있는지예요. 이게 늘어야 값을 올려도 사람들이 남는 거예요.\n\n다른 하나는 실적표 위쪽의 영업이익과 맨 아래 순이익 사이의 거리예요. 이 거리가 좁혀져야 회사를 사들이는 데 쓴 돈을 감당할 수 있습니다. 2025년에는 영업이익이 3천억 원을 넘었는데 순이익은 거의 0이었거든요.\n\n필 리빈이 100년을 꿈꾼 앱은 지금 메모 50개까지만 공짜로 쓰게 해 주는 앱이 됐습니다. 그리고 그 값을 매긴 회사에 버크셔가 큰돈을 걸었어요. 버크셔가 산 건 낡은 앱이 아니라, 값이 올라도 떠나지 않는 사람들의 숫자였습니다.\n\n버크셔가 들고 있는 회사들의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n버크셔 해서웨이 더 보기 https://www.valuenote.co.kr/c/brk-b?utm_source=naver&utm_campaign=b261211w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 버크셔 보유 내역은 미국 증권거래위원회 13F(2026년 11월 16일 제출)를 정리한 헤지펀드알파·엑센트, 벤딩스푼스의 역사와 인수·실적·상장은 위키백과·인베스팅닷컴·포웍MBA, 에버노트 이야기는 패스트컴퍼니·테크크런치·엔가젯, AOL은 포천, 워렌 버핏의 가격 결정력 발언은 미국 금융위기조사위원회 면담 기록(2010년), 번호이동 제도는 서울신문·레이디경향(2004년), 유튜브 구독료는 뉴시스를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#워렌버핏 #워렌버핏포트폴리오 #버크셔해서웨이 #벤딩스푼스 #에버노트 #AOL #가격결정력 #씨즈캔디 #구독료 #13F";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261211w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
