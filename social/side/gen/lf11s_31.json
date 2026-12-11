@@ -8,21 +8,26 @@
  "submit_http": 200,
  "submit": {
   "status": "queued",
-  "request_id": "01a26268-ed97-7582-9afe-78ac90a39e28",
-  "status_url": "https://api.higgsfield.ai/requests/01a26268-ed97-7582-9afe-78ac90a39e28/status",
-  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-ed97-7582-9afe-78ac90a39e28/cancel",
+  "request_id": "01a2626b-61d0-7685-ada6-8c0b3905aca7",
+  "status_url": "https://api.higgsfield.ai/requests/01a2626b-61d0-7685-ada6-8c0b3905aca7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2626b-61d0-7685-ada6-8c0b3905aca7/cancel",
   "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "failed",
+ "status": "completed",
  "result": {
-  "status": "failed",
-  "error": "This model is temporarily unavailable. Please try again later or contact support.",
-  "request_id": "01a26268-ed97-7582-9afe-78ac90a39e28",
-  "status_url": "https://api.higgsfield.ai/requests/01a26268-ed97-7582-9afe-78ac90a39e28/status",
-  "cancel_url": "https://api.higgsfield.ai/requests/01a26268-ed97-7582-9afe-78ac90a39e28/cancel",
-  "expires_at": "2026-12-18T00:02:58.103276+00:00"
+  "status": "completed",
+  "request_id": "01a2626b-61d0-7685-ada6-8c0b3905aca7",
+  "status_url": "https://api.higgsfield.ai/requests/01a2626b-61d0-7685-ada6-8c0b3905aca7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2626b-61d0-7685-ada6-8c0b3905aca7/cancel",
+  "expires_at": "2026-12-18T00:05:42.570512+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2626b-61d0-7685-ada6-8c0b3905aca7/a923cc82-13cd-4537-98d5-e765178920e7.png"
+   }
+  ]
  },
- "seconds": 6
+ "seconds": 13,
+ "file": "social/side/gen/lf11s_31.png"
 }
