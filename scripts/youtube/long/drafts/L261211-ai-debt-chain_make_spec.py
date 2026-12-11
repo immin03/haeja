@@ -126,9 +126,10 @@ def _hl(lines, hl):
         before = sum(ch[:li]) + len(lines[li][:lines[li].index(frag)].replace(' ', ''))
         out.append([round(before / rate + .2 * li - .15, 2), idx])
     return out
-def FX(name, mode, cfg, lines, src="", note="", hl=None, at=None, sketch=None, at_scale=1.0):
+def FX(name, mode, cfg, lines, src="", note="", hl=None, at=None, sketch=None, at_scale=1.0, at_abs=None):
     if hl: cfg = dict(cfg, hl=_hl(lines, hl))
     if at: cfg = dict(cfg, at=[round(t * at_scale, 2) for t, _ in _hl(lines, at)])
+    if at_abs: cfg = dict(cfg, at=at_abs)   # 렌더본에서 잰 실제 말 시작 시각(초)
     sec = sum(len(l.replace(' ', '')) for l in lines) / 6.1 + 0.6 * len(lines) + 1.2
     json.dump({"page": "fx_bw.html", "mode": mode, "secs": round(sec + 2.5), "cfg": cfg}, open(GL + name + '.json', 'w'), ensure_ascii=False, indent=1)
     clip = f"globe_{TAG}_fx_{name}.mp4"
@@ -348,7 +349,7 @@ sc.append(CH(HOLD(FX("chain", "chain", {"kicker": "39조 원 공사장의 돈줄
      "계약을 옮길 수 있는 손님 앤트로픽,",
      "장부 밖에 빚을 쌓은 빅테크,",
      "그리고 그 채권을 들고 있는 운용사와 연금입니다."],
-    "", "[마무리] 빚의 사슬", at=[("돈이 없어", 0), ("도장을", 1), ("계약을", 2), ("장부 밖에", 3), ("그리고 그", 4)], at_scale=0.8)), "빚의 사슬"))   # 실제 음성이 추정보다 빨라 한 칸씩 늦게 떴다(12/11 최종본 검수) → 당김
+    "", "[마무리] 빚의 사슬", at=[("돈이 없어", 0), ("도장을", 1), ("계약을", 2), ("장부 밖에", 3), ("그리고 그", 4)], at_abs=[2.9, 4.9, 6.9, 9.4, 11.9])), "빚의 사슬"))   # 실제 음성이 추정보다 빨라 한 칸씩 늦게 떴다(12/11 최종본 검수) → 당김
 sc.append(S([],
     ["KBRA는 이 구조를 순환 금융이라고 불렀습니다. 여러 회사가 같은 거래처에 얽혀 있어서, 주요 업체 한 곳이 흔들리면 손실이 연쇄적으로 번질 수 있다는 경고입니다."],
     [P("한 곳이 흔들리면", s="손실이 연쇄적으로 번진다 · KBRA", line=0, at=0.5, sync=False)],
