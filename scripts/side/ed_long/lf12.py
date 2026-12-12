@@ -25,7 +25,7 @@ DAY = "261212"
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
-RETAKE = {}
+RETAKE = {"d032": 2, "d048": 2}   # 12/12 조각 검사: d032 끝소리 끌기 1.35초 · d048 소리 끌림 0.94초 → take 2 · 0.9
 TITLE = "왜 하필 나에게, 운명이 원망스러울 때 7가지 | 명상록"
 THESIS = "일어난 일은 나에게 내려진 처방이니, 왜 나냐고 묻는 대신 내 몫으로 받아 그 안에서 할 일을 하라"
 
@@ -239,17 +239,14 @@ ALT = {
  16: (1, "a Roman stone bench under an olive tree in a sunny market square, ordinary people of every age passing by, seen from a distance", "r"),
  20: (1, "a busy ancient Greek market square at noon with stalls, clay jars and a few dogs, sunlight and long shadows, seen from a distance", "g"),
  21: (1, "close-up of a hand placing a wax tablet face down on a wooden table beside a small clay cup in a Roman tent, morning light." + HANDS, "r"),
- 25: (3, "a sunny Roman road leading out of the city toward the green Alban hills and a small town on a lake, a light horse-drawn wagon on the road" + NOP, "r"),
- 26: (1, "a garlanded pig pulling back stubbornly on a rope held by a Roman temple servant in a plain tunic in a sunny temple courtyard, smoke from a stone altar in the distance", "r"),
- 30: (2, "the ruins of a city wall with smoke drifting at dusk, an old philosopher's walking stick lying on the stones" + NOP, "g"),
- 31: (2, "a green field after summer rain, the sky clearing with a bright sunbeam, drops of water shining on grass and wildflowers" + NOP, "n"),
- 35: (2, "a small Roman child's wooden toy horse and a folded tiny tunic on a stone bench in a quiet courtyard at dawn" + NOP, "r"),
- 36: (1, f"{M} and {W} sitting on the floor of a small new apartment among unpacked boxes, sharing a simple meal and smiling, warm evening light", "m"),
  37: (4, "a narrow country road after a storm at sunset, puddles reflecting golden light, the clouds parting" + NOP, "n"),
  38: (2, "a vast evening sky after rain over a quiet valley, the last clouds glowing pink and the first stars appearing" + NOP, "n"),
 }
 REDO = {}
-CROP = {}
+# 12/12 09:06 Higgsfield 크레딧 소진(not_enough_credits)으로 18장이 안 만들어짐 → 대신 쓸 그림(라이브러리 + 이 편 새 그림), 빈 ALT 6개는 뺐다.
+CROP = {"lf12s_25": "cep1i_senate", "lf12s_27": "e7c_curtain", "lf12s_29": "lf3r_027", "lf12s_30": "cep1i_city",
+        "lf12s_32": "lf3r_068", "lf12s_34": "lf12s_07", "lf12s_36": "lf7s_030", "lf12s_37": "lf5s_21",
+        "lf12s_37b": "lf8s_46", "lf12s_38b": "lf8s_22b"}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
