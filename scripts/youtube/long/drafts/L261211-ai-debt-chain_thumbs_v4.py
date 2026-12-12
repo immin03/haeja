@@ -9,10 +9,10 @@ from PIL import Image
 def land(n, h=900, x=680, y=-60):   # 세로 사진을 가로 판(1280x720)에 얼굴이 오른쪽에 오도록 놓는다
     src = Image.open(os.path.join(T.LIB, n)).convert("RGB"); k = h / src.height; src = src.resize((int(src.width * k), h), Image.LANCZOS)
     bg = Image.new("RGB", (1280, 720), (12, 12, 14)); bg.paste(src, (x, y)); out = "/tmp/_land_" + n; bg.save(out, quality=95); return out
-T.SETS = [
-    dict(kind="face", file="thumb_a.jpg", photo=land("commons_musk_8.jpg"), zoom=1.0, face=(.72, .38), fpos=.72, top="일론 머스크 · 12월 10일", ts=92, bz=120, l1=[("“부채 위기", "w")], l2=[("이미 왔다”", "pink")]),
-    dict(kind="full", file="thumb_b.jpg", photo="il_L261211d_site_halted.png", cy=.45, top="AI발 2,500조 빚폭탄", ts=92, bz=120, l1=[("39조 공사가", "w")], l2=[("멈췄다", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="il_L261211d_chain_crack.png", cy=.5, top="엔비디아도 보증을 미뤘다", ts=92, bz=120, l1=[("AI 빚의 사슬", "w")], l2=[("끊어지나", "pink")]),
+T.SETS = [   # 2026-12-12 12:00 대표 "처음 잡았던 안으로": 일론 머스크 "~" + AI발 2,500조 금융위기 신호
+    dict(kind="full", file="thumb_a.jpg", photo=land("commons_musk_8.jpg"), cy=.4, top="일론 머스크 “부채 위기, 이미 왔다”", ts=72, bz=104, l1=[("AI발 2,500조", "w")], l2=[("금융위기 신호 떴다", "pink")]),
+    dict(kind="full", file="thumb_b.jpg", photo="il_L261211d_site_halted.png", cy=.45, top="일론 머스크 “부채 위기, 이미 왔다”", ts=72, bz=104, l1=[("AI발 2,500조", "w")], l2=[("금융위기 시작되나", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="il_L261211d_chain_crack.png", cy=.5, top="일론 머스크 “부채 위기, 이미 왔다”", ts=72, bz=104, l1=[("AI발 2,500조 빚", "w")], l2=[("금융위기 신호 떴다", "pink")]),
 ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
