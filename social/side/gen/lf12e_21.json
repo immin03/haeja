@@ -1,0 +1,36 @@
+{
+ "id": "lf12e_21",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting at a wooden table in a Roman army tent at morning, a stack of wax tablets with bad news beside him, looking up with a calm, steady expression. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2678f-ca55-7ef6-bb0e-fac9e8feee81",
+  "status_url": "https://api.higgsfield.ai/requests/01a2678f-ca55-7ef6-bb0e-fac9e8feee81/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2678f-ca55-7ef6-bb0e-fac9e8feee81/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2678f-ca55-7ef6-bb0e-fac9e8feee81",
+  "status_url": "https://api.higgsfield.ai/requests/01a2678f-ca55-7ef6-bb0e-fac9e8feee81/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2678f-ca55-7ef6-bb0e-fac9e8feee81/cancel",
+  "expires_at": "2026-12-19T00:04:09.555026+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2678f-ca55-7ef6-bb0e-fac9e8feee81/4bd5862f-1799-4139-b2b5-9c7f44912fb8.jpeg"
+   }
+  ]
+ },
+ "seconds": 43,
+ "file": "social/side/gen/lf12e_21.jpeg"
+}

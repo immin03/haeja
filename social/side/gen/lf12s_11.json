@@ -1,0 +1,33 @@
+{
+ "id": "lf12s_11",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a broken ancient merchant ship lying on its side on rocks near a rocky Greek shore after a storm, torn sails, clay jars and bundles of purple cloth washed up on the sand, morning light breaking through clouds Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26791-21fa-7f27-975a-654b09c6d4fc",
+  "status_url": "https://api.higgsfield.ai/requests/01a26791-21fa-7f27-975a-654b09c6d4fc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26791-21fa-7f27-975a-654b09c6d4fc/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26791-21fa-7f27-975a-654b09c6d4fc",
+  "status_url": "https://api.higgsfield.ai/requests/01a26791-21fa-7f27-975a-654b09c6d4fc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26791-21fa-7f27-975a-654b09c6d4fc/cancel",
+  "expires_at": "2026-12-19T00:05:01.864469+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26791-21fa-7f27-975a-654b09c6d4fc/30f1d447-cd84-4990-8590-bf1453af5d73.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf12s_11.png"
+}

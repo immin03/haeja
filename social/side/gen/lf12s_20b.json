@@ -1,0 +1,33 @@
+{
+ "id": "lf12s_20b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a busy ancient Greek market square at noon with stalls, clay jars and a few dogs, sunlight and long shadows, seen from a distance. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26791-a892-7567-bba0-646a66ce2a0b",
+  "status_url": "https://api.higgsfield.ai/requests/01a26791-a892-7567-bba0-646a66ce2a0b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26791-a892-7567-bba0-646a66ce2a0b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26791-a892-7567-bba0-646a66ce2a0b",
+  "status_url": "https://api.higgsfield.ai/requests/01a26791-a892-7567-bba0-646a66ce2a0b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26791-a892-7567-bba0-646a66ce2a0b/cancel",
+  "expires_at": "2026-12-19T00:05:38.711050+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26791-a892-7567-bba0-646a66ce2a0b/d4474f9b-3f2a-4bd5-a1c1-c4ee756c1508.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf12s_20b.png"
+}
