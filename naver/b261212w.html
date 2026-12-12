@@ -1,0 +1,178 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 아우디는 한 해 3만 대 팔던 한국에서 어떻게 테슬라의 20분의 1이 됐을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">아우디는 한 해 3만 대 팔던 한국에서 어떻게 테슬라의 20분의 1이 됐을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261212w/01.jpg" alt="밤에 차가 거의 다니지 않는 넓은 도로" width="720"></p>
+<p><br></p>
+<p><b><span style="color:#000000">요약</span></b></p><p><span style="color:#000000">· 아우디는 판매 정지가 풀린 뒤에도 왜 한국에서 예전 숫자로 돌아가지 못했을까요. 디젤 사태 뒤에 벌어진 일에 답이 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2016년 8월 3일 서울 강남의 한 폭스바겐 전시장에는 차가 한 대도 없었습니다. 직원 세 명이 빈 전시장을 지키고 있었어요. 다른 전시장 직원은 본사에서 판매에 관한 지침이 아직 내려오지 않았다고 말했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">길 건너 아우디 전시장도 사정이 비슷했습니다. 가장 잘 팔리던 세단 두 종류가 판매 정지에 걸렸거든요. 그 빈 곳은 한 단계 비싼 고성능 모델이 채웠습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">바로 전날 환경부가 아우디·폭스바겐 차 8만 3,000대의 인증을 취소했습니다. 이 차를 한국에서 팔아도 된다는 정부 허가를 거둬들인 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2014년 아우디는 한국에서 한 해 3만 2천 대 넘게 팔았습니다. 2017년에는 962대였어요. 하루에 세 대도 못 판 해입니다.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261212w/02.png" alt="아우디가 한국에서 판 차, 한 해 기준" width="720"></p><p><span style="color:#555555;font-size:14px">아우디가 한국에서 판 차, 한 해 기준</span></p>
+<p><br></p>
+<p><span style="color:#000000">물론 962대는 판매 정지가 만든 숫자입니다. 판매가 풀린 뒤 숫자는 다시 늘었어요. 그런데 이상한 일이 있습니다. 판매 정지가 풀린 지 오래인데도 예전 숫자로는 끝내 돌아가지 못했거든요. 저는 그 이유가 디젤 사태 그 자체보다 그다음에 벌어진 일에 있다고 봅니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">시험장에서만 깨끗했던 디젤차</span></b></span></p>
+
+<p><span style="color:#000000">시작은 미국이었습니다. 2015년 9월 18일 미국 환경보호청은 폭스바겐 디젤차에 시험을 받을 때만 배출가스를 제대로 줄이는 소프트웨어가 들어 있다고 발표했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">도로를 달릴 때는 그 기능이 약해졌습니다. 시험장에서만 모범생이었던 차였죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">폭스바겐은 며칠 뒤 이런 차가 세계에 약 1,100만 대라고 밝혔습니다. 사람들은 이 일을 디젤게이트라고 부릅니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국에서는 문제가 하나 더 나왔습니다. 환경부 조사에서 아우디폭스바겐코리아가 2009년부터 배출가스와 소음 시험 성적서를 고쳐 인증을 받은 사실이 드러났어요. 독일에서 다른 모델로 받은 성적서를 한국에 들여온 차의 서류로 낸 경우도 있었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 2016년 여름의 인증 취소가 나왔습니다. 이미 팔린 차 상당수까지 인증을 잃었어요. 이미 산 사람은 계속 탈 수 있었지만 되팔기는 어려워졌습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">아우디를 더 오래 붙잡은 건 날마다 바뀌는 값이었다</span></b></span></p>
+
+<p><span style="color:#000000">판매가 다시 시작된 뒤 아우디가 꺼낸 카드는 할인이었습니다. 뉴데일리경제는 아우디가 살아나지 못한 이유로 디젤 사태, 서비스, 신차 부족과 함께 들쭉날쭉한 할인을 꼽았어요. 같은 차 값이 날에 따라 1,000만 원 넘게 차이 났다고 합니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">새 차를 싸게 사면 좋은 일 같죠. 그런데 먼저 산 사람에게는 반대입니다. 어제 정가에 산 차가 오늘은 훨씬 싼 차가 되니까요. 그 차를 중고차로 내놓을 때 받는 값도 같이 내려갑니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그러면 다음에 살 사람은 생각합니다. 조금만 기다리면 더 깎아 주겠지. 그래서 할인을 한 만큼 사는 사람이 늘지 않고, 회사는 또 할인을 합니다. 제가 보기에 아우디가 한국에서 오래 빠져나오지 못한 건 이 고리였습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">한국 수입차 판매 1위는 이제 테슬라다</span></b></span></p>
+
+<p><span style="color:#000000">그사이 한국 수입차 시장은 완전히 바뀌었습니다. 지난달 새로 등록된 수입차 가운데 38.5%가 테슬라였어요. 테슬라 한 회사가 BMW와 메르세데스벤츠를 합친 것보다 많이 팔았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">같은 달 테슬라가 1만 2천 대 넘게 팔 때 아우디는 563대였습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2014년의 아우디는 BMW, 메르세데스벤츠와 함께 한국 수입차 시장을 이끌던 독일 브랜드 세 곳 가운데 하나였죠. 지금은 한 달 판매가 테슬라의 20분의 1에도 못 미칩니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">가장 큰 시장 중국에서는 고리까지 뗐다</span></b></span></p>
+
+<p><span style="color:#000000">아우디의 고민은 한국만의 일이 아닙니다. 지난해 아우디가 가장 큰 시장인 중국에서 판 차는 그 전 해보다 5% 줄었습니다. 중국 전기차 회사들과의 경쟁이 거세졌기 때문이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그러자 아우디는 2024년 11월 중국에서 낯선 결정을 했습니다. 상하이자동차와 새 브랜드를 만들었는데, 이름은 그대로 AUDI인데 네 개의 고리가 없습니다. 차 앞에는 고리 대신 영어 글자에 불이 들어와요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 고리는 1932년 대공황 속에서 생겼습니다. 작센주 은행의 주도로 아우디와 호르히, DKW, 반더러의 자동차 사업이 아우토 우니온으로 묶였고, 네 개의 고리는 이 네 회사가 떨어질 수 없는 하나라는 표시였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">아우디라는 이름에도 사연이 있습니다. 아우구스트 호르히는 1899년 쾰른에서 자기 이름을 건 자동차 회사를 세웠다가, 몇 년 뒤 다른 경영진과 뜻이 맞지 않아 회사를 나왔어요. 새 회사에는 호르히라는 이름을 다시 쓸 수 없었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">아우디 쪽 기록에 따르면 옆에서 숙제를 하던 동업자의 아들이 답을 냈습니다. 독일어 호르히는 &#39;들어 봐&#39;라는 뜻이고, 같은 뜻의 라틴어가 아우디예요. 빼앗긴 이름을 번역해서 시작한 회사가 이제 가장 큰 시장에서는 상징까지 내려놓은 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">물론 아우디가 끝났다고 보기는 이릅니다. 아우디코리아는 올해 10월에 이미 한 해 판매 1만 대를 넘겼어요. 지난해보다 한 달 빠릅니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국에서 쌓인 판매도 큽니다. 누적 30만 대를 넘긴 수입 브랜드는 메르세데스벤츠와 BMW뿐인데, 아우디가 세 번째를 앞두고 있어요. 디젤게이트를 겪고도 아우디를 다시 고른 사람이 적지 않았습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">새 차 값보다 중고차 값을 먼저 보는 이유</span></b></span></p>
+
+<p><span style="color:#000000">자동차 회사를 볼 때 저는 새 차 값보다 몇 년 뒤 중고차 값을 먼저 봅니다. 이걸 잔존가치라고 부릅니다. 새 차 값 가운데 몇 년 뒤에도 남아 있는 값의 비율이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">잔존가치가 높은 브랜드는 할인을 크게 하지 않아도 팔립니다. 사는 사람이 나중에 돌려받을 돈까지 계산하거든요. 할인이 잦은 브랜드는 이 계산에서 늘 손해를 봅니다. 새 차를 산 날부터 중고차 값이 빨리 빠지는 브랜드라는 인식이 붙으면, 그 인식은 할인을 멈춘 뒤에도 한동안 남습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 저는 어떤 브랜드든 질문 하나를 던집니다. 이 회사가 값을 깎지 않아도 사람들이 살까. 깎아야만 팔린다면 그 회사는 물건이 아니라 가격으로 경쟁하고 있는 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">아우디가 돌아오는지는 두 숫자로 볼 수 있습니다. 첫째는 한국 판매예요. 아우디는 올해 9월까지 한 달 평균 1,000대 넘게 팔았는데, 지난달은 그 절반을 조금 넘었습니다. 한 해로 보면 회복 중이지만 연말 들어 다시 주춤한 거예요. 다시 1,000대 위로 올라오는지가 첫 신호입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">둘째는 본사가 차를 팔아 남기는 돈입니다. 아우디는 지난해 차를 100만 원어치 팔 때마다 약 5만 원을 이익으로 남겼어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2024년에는 6만 원이었습니다. 지난해에는 미국 관세가 이 돈을 크게 깎았습니다. 그래도 한국 같은 시장에서 할인을 많이 할수록 이 돈은 더 줄어듭니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 숫자가 다시 올라간다면 값을 지키는 힘이 돌아오고 있다고 읽을 수 있어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2016년 여름 강남의 빈 전시장에서 사라진 건 차였습니다. 차는 다시 돌아왔지만 정가를 믿고 사던 사람들은 아직 다 돌아오지 않았어요. 아우구스트 호르히는 이름을 빼앗기고도 라틴어로 다시 시작했습니다. 아우디가 한국에서 다시 찾아야 하는 건 새 이름이 아니라 이 값이 맞다는 믿음입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국 수입차 판매 1위가 된 테슬라의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/c/tsla?utm_source=naver&amp;utm_campaign=b261212w">테슬라 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#아우디 #폭스바겐 #디젤게이트 #수입차 #테슬라 #잔존가치 #중고차 #호르히 #환경부 #상하이자동차</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 아우디 이름과 아우토 우니온의 역사는 아우디 공식 역사 자료와 보도자료(2022년 6월 21일), 디젤 사태는 미국 환경보호청(2015년 9월 18일)과 미국 의회조사국, 한국 인증 취소와 전시장 모습은 머니투데이(2016년 8월 2~3일)·코리아중앙데일리, 아우디 한국 판매와 할인 이야기는 뉴데일리경제(2025년 9월 18일)·위드뉴스(2026년 1월 31일)·토픽트리(2026년 11월 4일), 11월 수입차 등록은 카가이·오토뷰(2026년 12월 3일)·뉴스와(2026년 12월 7일), 중국 새 브랜드는 카스쿱스(2024년 11월 7일), 아우디 실적은 아우디 2025년 판매·실적 발표(2026년 1월 14일·3월 17일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261212w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261212w/01.jpg" download="valuenote-b261212w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261212w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261212w/02.png" download="valuenote-b261212w-2.png"><img src="https://www.valuenote.co.kr/naver/b261212w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-12 10:04</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-12 10:04</b> · 새 글 (v9)</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 밤에 차가 거의 다니지 않는 넓은 도로]\n\n요약\n· 아우디는 판매 정지가 풀린 뒤에도 왜 한국에서 예전 숫자로 돌아가지 못했을까요. 디젤 사태 뒤에 벌어진 일에 답이 있습니다.\n\n2016년 8월 3일 서울 강남의 한 폭스바겐 전시장에는 차가 한 대도 없었습니다. 직원 세 명이 빈 전시장을 지키고 있었어요. 다른 전시장 직원은 본사에서 판매에 관한 지침이 아직 내려오지 않았다고 말했습니다.\n\n길 건너 아우디 전시장도 사정이 비슷했습니다. 가장 잘 팔리던 세단 두 종류가 판매 정지에 걸렸거든요. 그 빈 곳은 한 단계 비싼 고성능 모델이 채웠습니다.\n\n바로 전날 환경부가 아우디·폭스바겐 차 8만 3,000대의 인증을 취소했습니다. 이 차를 한국에서 팔아도 된다는 정부 허가를 거둬들인 거예요.\n\n2014년 아우디는 한국에서 한 해 3만 2천 대 넘게 팔았습니다. 2017년에는 962대였어요. 하루에 세 대도 못 판 해입니다.\n\n[사진: 아우디가 한국에서 판 차, 한 해 기준]\n\n물론 962대는 판매 정지가 만든 숫자입니다. 판매가 풀린 뒤 숫자는 다시 늘었어요. 그런데 이상한 일이 있습니다. 판매 정지가 풀린 지 오래인데도 예전 숫자로는 끝내 돌아가지 못했거든요. 저는 그 이유가 디젤 사태 그 자체보다 그다음에 벌어진 일에 있다고 봅니다.\n\n■ 시험장에서만 깨끗했던 디젤차\n\n시작은 미국이었습니다. 2015년 9월 18일 미국 환경보호청은 폭스바겐 디젤차에 시험을 받을 때만 배출가스를 제대로 줄이는 소프트웨어가 들어 있다고 발표했습니다.\n\n도로를 달릴 때는 그 기능이 약해졌습니다. 시험장에서만 모범생이었던 차였죠.\n\n폭스바겐은 며칠 뒤 이런 차가 세계에 약 1,100만 대라고 밝혔습니다. 사람들은 이 일을 디젤게이트라고 부릅니다.\n\n한국에서는 문제가 하나 더 나왔습니다. 환경부 조사에서 아우디폭스바겐코리아가 2009년부터 배출가스와 소음 시험 성적서를 고쳐 인증을 받은 사실이 드러났어요. 독일에서 다른 모델로 받은 성적서를 한국에 들여온 차의 서류로 낸 경우도 있었습니다.\n\n그래서 2016년 여름의 인증 취소가 나왔습니다. 이미 팔린 차 상당수까지 인증을 잃었어요. 이미 산 사람은 계속 탈 수 있었지만 되팔기는 어려워졌습니다.\n\n■ 아우디를 더 오래 붙잡은 건 날마다 바뀌는 값이었다\n\n판매가 다시 시작된 뒤 아우디가 꺼낸 카드는 할인이었습니다. 뉴데일리경제는 아우디가 살아나지 못한 이유로 디젤 사태, 서비스, 신차 부족과 함께 들쭉날쭉한 할인을 꼽았어요. 같은 차 값이 날에 따라 1,000만 원 넘게 차이 났다고 합니다.\n\n새 차를 싸게 사면 좋은 일 같죠. 그런데 먼저 산 사람에게는 반대입니다. 어제 정가에 산 차가 오늘은 훨씬 싼 차가 되니까요. 그 차를 중고차로 내놓을 때 받는 값도 같이 내려갑니다.\n\n그러면 다음에 살 사람은 생각합니다. 조금만 기다리면 더 깎아 주겠지. 그래서 할인을 한 만큼 사는 사람이 늘지 않고, 회사는 또 할인을 합니다. 제가 보기에 아우디가 한국에서 오래 빠져나오지 못한 건 이 고리였습니다.\n\n■ 한국 수입차 판매 1위는 이제 테슬라다\n\n그사이 한국 수입차 시장은 완전히 바뀌었습니다. 지난달 새로 등록된 수입차 가운데 38.5%가 테슬라였어요. 테슬라 한 회사가 BMW와 메르세데스벤츠를 합친 것보다 많이 팔았습니다.\n\n같은 달 테슬라가 1만 2천 대 넘게 팔 때 아우디는 563대였습니다.\n\n2014년의 아우디는 BMW, 메르세데스벤츠와 함께 한국 수입차 시장을 이끌던 독일 브랜드 세 곳 가운데 하나였죠. 지금은 한 달 판매가 테슬라의 20분의 1에도 못 미칩니다.\n\n■ 가장 큰 시장 중국에서는 고리까지 뗐다\n\n아우디의 고민은 한국만의 일이 아닙니다. 지난해 아우디가 가장 큰 시장인 중국에서 판 차는 그 전 해보다 5% 줄었습니다. 중국 전기차 회사들과의 경쟁이 거세졌기 때문이에요.\n\n그러자 아우디는 2024년 11월 중국에서 낯선 결정을 했습니다. 상하이자동차와 새 브랜드를 만들었는데, 이름은 그대로 AUDI인데 네 개의 고리가 없습니다. 차 앞에는 고리 대신 영어 글자에 불이 들어와요.\n\n이 고리는 1932년 대공황 속에서 생겼습니다. 작센주 은행의 주도로 아우디와 호르히, DKW, 반더러의 자동차 사업이 아우토 우니온으로 묶였고, 네 개의 고리는 이 네 회사가 떨어질 수 없는 하나라는 표시였어요.\n\n아우디라는 이름에도 사연이 있습니다. 아우구스트 호르히는 1899년 쾰른에서 자기 이름을 건 자동차 회사를 세웠다가, 몇 년 뒤 다른 경영진과 뜻이 맞지 않아 회사를 나왔어요. 새 회사에는 호르히라는 이름을 다시 쓸 수 없었습니다.\n\n아우디 쪽 기록에 따르면 옆에서 숙제를 하던 동업자의 아들이 답을 냈습니다. 독일어 호르히는 '들어 봐'라는 뜻이고, 같은 뜻의 라틴어가 아우디예요. 빼앗긴 이름을 번역해서 시작한 회사가 이제 가장 큰 시장에서는 상징까지 내려놓은 겁니다.\n\n물론 아우디가 끝났다고 보기는 이릅니다. 아우디코리아는 올해 10월에 이미 한 해 판매 1만 대를 넘겼어요. 지난해보다 한 달 빠릅니다.\n\n한국에서 쌓인 판매도 큽니다. 누적 30만 대를 넘긴 수입 브랜드는 메르세데스벤츠와 BMW뿐인데, 아우디가 세 번째를 앞두고 있어요. 디젤게이트를 겪고도 아우디를 다시 고른 사람이 적지 않았습니다.\n\n■ 새 차 값보다 중고차 값을 먼저 보는 이유\n\n자동차 회사를 볼 때 저는 새 차 값보다 몇 년 뒤 중고차 값을 먼저 봅니다. 이걸 잔존가치라고 부릅니다. 새 차 값 가운데 몇 년 뒤에도 남아 있는 값의 비율이에요.\n\n잔존가치가 높은 브랜드는 할인을 크게 하지 않아도 팔립니다. 사는 사람이 나중에 돌려받을 돈까지 계산하거든요. 할인이 잦은 브랜드는 이 계산에서 늘 손해를 봅니다. 새 차를 산 날부터 중고차 값이 빨리 빠지는 브랜드라는 인식이 붙으면, 그 인식은 할인을 멈춘 뒤에도 한동안 남습니다.\n\n그래서 저는 어떤 브랜드든 질문 하나를 던집니다. 이 회사가 값을 깎지 않아도 사람들이 살까. 깎아야만 팔린다면 그 회사는 물건이 아니라 가격으로 경쟁하고 있는 겁니다.\n\n아우디가 돌아오는지는 두 숫자로 볼 수 있습니다. 첫째는 한국 판매예요. 아우디는 올해 9월까지 한 달 평균 1,000대 넘게 팔았는데, 지난달은 그 절반을 조금 넘었습니다. 한 해로 보면 회복 중이지만 연말 들어 다시 주춤한 거예요. 다시 1,000대 위로 올라오는지가 첫 신호입니다.\n\n둘째는 본사가 차를 팔아 남기는 돈입니다. 아우디는 지난해 차를 100만 원어치 팔 때마다 약 5만 원을 이익으로 남겼어요.\n\n2024년에는 6만 원이었습니다. 지난해에는 미국 관세가 이 돈을 크게 깎았습니다. 그래도 한국 같은 시장에서 할인을 많이 할수록 이 돈은 더 줄어듭니다.\n\n이 숫자가 다시 올라간다면 값을 지키는 힘이 돌아오고 있다고 읽을 수 있어요.\n\n2016년 여름 강남의 빈 전시장에서 사라진 건 차였습니다. 차는 다시 돌아왔지만 정가를 믿고 사던 사람들은 아직 다 돌아오지 않았어요. 아우구스트 호르히는 이름을 빼앗기고도 라틴어로 다시 시작했습니다. 아우디가 한국에서 다시 찾아야 하는 건 새 이름이 아니라 이 값이 맞다는 믿음입니다.\n\n한국 수입차 판매 1위가 된 테슬라의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n테슬라 더 보기 https://www.valuenote.co.kr/c/tsla?utm_source=naver&utm_campaign=b261212w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 아우디 이름과 아우토 우니온의 역사는 아우디 공식 역사 자료와 보도자료(2022년 6월 21일), 디젤 사태는 미국 환경보호청(2015년 9월 18일)과 미국 의회조사국, 한국 인증 취소와 전시장 모습은 머니투데이(2016년 8월 2~3일)·코리아중앙데일리, 아우디 한국 판매와 할인 이야기는 뉴데일리경제(2025년 9월 18일)·위드뉴스(2026년 1월 31일)·토픽트리(2026년 11월 4일), 11월 수입차 등록은 카가이·오토뷰(2026년 12월 3일)·뉴스와(2026년 12월 7일), 중국 새 브랜드는 카스쿱스(2024년 11월 7일), 아우디 실적은 아우디 2025년 판매·실적 발표(2026년 1월 14일·3월 17일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#아우디 #폭스바겐 #디젤게이트 #수입차 #테슬라 #잔존가치 #중고차 #호르히 #환경부 #상하이자동차";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261212w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
