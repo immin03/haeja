@@ -3,13 +3,14 @@
 
 남기는 것(벤치마크에서 통한 것): 감정이 보이는 얼굴 하나를 크게 · 글자는 화면 절반 가까이 크게 · 문구는 시청자 상황 + 약속.
 바꾸는 것: 색은 아이보리 + 금색 두 가지만(빨강 띠·노랑·검은 외곽선 없음) · 글자 뒤는 외곽선 대신 어두운 그라데이션 ·
-왼쪽 위에 항상 같은 「명상록 | 황제의 일기」 표식(채널 목록에서 한 묶음으로 보이게) · 강조 줄 아래 가는 금색 선.
+왼쪽 위에 항상 같은 「명상록 | 아우렐리우스 황제」 표식(채널 목록에서 한 묶음으로 보이게) · 강조 줄 아래 가는 금색 선.
 
 쓰는 법(저장소 루트): python3 scripts/side/ed_long/thumb_brand.py <spec.json> <출력 폴더>
 그림은 그 편의 상황 속 황제(12/13 대표: "명상록을 강조하려면 황제 썸네일, 황제를 그 상황에 맞게").
 spec = [{"out":"lf13_e1.jpg","bg":"social/side/gen/thv_lf13.jpeg","flip":false,"zoom":1.2,"cx":0.62,"cy":0.45,"to":0.76,"bright":1.2,
          "lines":[["돈 앞에서","w"],["양심 지키는 법","g"]]}, ...]
   글자는 큰 두 줄(길면 세 줄)만 — 작은 보조 줄은 쓰지 않는다.
+  금색 줄에 'N가지'를 넣는다(영상 속 실제 항목 수와 같게). 예: 「한없이 작아지는 날 / 극복하는 7가지」. 수면 편만 '1시간'.
   cx, cy = 원본에서 얼굴 중심(0~1) · to = 그 얼굴을 화면 가로 어디에 둘지 · 색: w 아이보리 · g 금색(강조, 편당 한 줄)
 """
 import json, os, sys
@@ -87,17 +88,18 @@ def put(im, xy, text, font, color, shadow=0.75):
 
 
 def brand(im):
-    """왼쪽 위 고정 표식: 금색 세로 막대 + 「명상록」(명조, 금색) + 가는 선 + '황제의 일기'."""
+    """왼쪽 위 고정 표식: 금색 세로 막대 + 「명상록」(명조, 금색) + 가는 선 + '아우렐리우스 황제'
+    (12/14 대표: '황제의 일기' 대신 '명상록 | 아우렐리우스 황제')."""
     d = ImageDraw.Draw(im)
     x, y = LEFT, 44
     x, y = LEFT, 38
     d.rectangle((x, y + 4, x + 8, y + 84), fill=GOLD_BOT)
     f1 = ImageFont.truetype(F_SERIF, 76)
     b = put(im, (x + 28, y - 18), "명상록", f1, "gold", shadow=0.6)
-    f2 = ImageFont.truetype(F_SUB, 40)
+    f2 = ImageFont.truetype(F_SUB, 48)
     x2 = b[2] + 24
     d.rectangle((x2, y + 18, x2 + 2, y + 72), fill=(214, 160, 62))
-    put(im, (x2 + 24, y + 22), "황제의 일기", f2, IVORY, shadow=0.6)
+    put(im, (x2 + 22, y + 16), "아우렐리우스 황제", f2, IVORY, shadow=0.6)
 
 
 def make(spec, outdir):
@@ -107,7 +109,7 @@ def make(spec, outdir):
     max_w = int(W * spec.get("width", 0.58))
     lines = spec["lines"]
     sub = None   # 12/13 대표: 작은 보조 줄은 어르신들 눈에 안 보인다 — 없애고 큰 글자에 전부 몰아 준다
-    start = spec.get("size", 190 if len(lines) <= 2 else 140)
+    start = spec.get("size", 190 if len(lines) <= 2 else 150)
     # 모든 줄 같은 크기(가장 긴 줄에 맞춤) — 강조는 크기가 아니라 금색으로
     size = min(fit(d, t, F_HEAD, max_w, start).size for t, _ in lines)
     f = ImageFont.truetype(F_HEAD, size)
@@ -117,7 +119,7 @@ def make(spec, outdir):
     fs = ImageFont.truetype(F_SUB, 46) if sub else None
     sub_h = (fs.size + 28) if sub else 0
     total = sum(b[3] - b[1] for *_, b in rows) + gap * (len(rows) - 1) + rule_h + sub_h
-    top, bottom = 160, H - 46            # 표식 아래 ~ 아래 여백
+    top, bottom = 150, H - 40            # 표식 아래 ~ 아래 여백
     y = top + max(0, (bottom - top - total) // 2)
     for t, c, f, b in rows:
         h = b[3] - b[1]
