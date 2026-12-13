@@ -6,8 +6,10 @@
 왼쪽 위에 항상 같은 「명상록 | 황제의 일기」 표식(채널 목록에서 한 묶음으로 보이게) · 강조 줄 아래 가는 금색 선.
 
 쓰는 법(저장소 루트): python3 scripts/side/ed_long/thumb_brand.py <spec.json> <출력 폴더>
-spec = [{"out":"lf13_v1.jpg","bg":"social/side/gen/lf4s_18.png","flip":false,"zoom":1.25,"cx":0.72,"cy":0.40,"to":0.74,
-         "lines":[["돈 앞에서","w"],["무너지지 않는 사람","g"]],"sub":"양심을 지키는 7가지 기준"}, ...]
+그림은 그 편의 상황 속 황제(12/13 대표: "명상록을 강조하려면 황제 썸네일, 황제를 그 상황에 맞게").
+spec = [{"out":"lf13_e1.jpg","bg":"social/side/gen/thv_lf13.jpeg","flip":false,"zoom":1.2,"cx":0.62,"cy":0.45,"to":0.76,"bright":1.2,
+         "lines":[["돈 앞에서","w"],["양심 지키는 법","g"]]}, ...]
+  글자는 큰 두 줄(길면 세 줄)만 — 작은 보조 줄은 쓰지 않는다.
   cx, cy = 원본에서 얼굴 중심(0~1) · to = 그 얼굴을 화면 가로 어디에 둘지 · 색: w 아이보리 · g 금색(강조, 편당 한 줄)
 """
 import json, os, sys
@@ -26,7 +28,7 @@ INK = np.array([10, 9, 8], dtype=np.float32)
 LEFT = 60  # 글자 왼쪽 여백
 
 
-def bg(path, flip=False, zoom=1.25, cx=0.5, cy=0.4, to=0.74, ty=0.44):
+def bg(path, flip=False, zoom=1.25, cx=0.5, cy=0.4, to=0.74, ty=0.44, bright=1.0):
     src = Image.open(path).convert("RGB")
     if flip:
         src = ImageOps.mirror(src)
@@ -39,7 +41,8 @@ def bg(path, flip=False, zoom=1.25, cx=0.5, cy=0.4, to=0.74, ty=0.44):
     ox = min(int(W * 0.34), max(W - big.width, ox))
     oy = min(0, max(H - big.height, oy))
     base.paste(big, (ox, oy))
-    im = ImageEnhance.Contrast(base).enhance(1.10)
+    im = ImageEnhance.Brightness(base).enhance(bright)   # 밤 장면은 1.15~1.3
+    im = ImageEnhance.Contrast(im).enhance(1.10)
     im = ImageEnhance.Color(im).enhance(1.08)
     a = np.asarray(im).astype(np.float32)
     xx = np.linspace(0, 1, W)[None, :, None]
@@ -99,17 +102,17 @@ def brand(im):
 
 def make(spec, outdir):
     im = bg(spec["bg"], spec.get("flip", False), spec.get("zoom", 1.25), spec.get("cx", 0.5),
-            spec.get("cy", 0.4), spec.get("to", 0.74), spec.get("ty", 0.44))
+            spec.get("cy", 0.4), spec.get("to", 0.74), spec.get("ty", 0.44), spec.get("bright", 1.0))
     d = ImageDraw.Draw(im)
-    max_w = int(W * spec.get("width", 0.56))
+    max_w = int(W * spec.get("width", 0.58))
     lines = spec["lines"]
-    sub = spec.get("sub")
-    start = spec.get("size", 150 if len(lines) <= 2 else 118)
+    sub = None   # 12/13 대표: 작은 보조 줄은 어르신들 눈에 안 보인다 — 없애고 큰 글자에 전부 몰아 준다
+    start = spec.get("size", 190 if len(lines) <= 2 else 140)
     # 모든 줄 같은 크기(가장 긴 줄에 맞춤) — 강조는 크기가 아니라 금색으로
     size = min(fit(d, t, F_HEAD, max_w, start).size for t, _ in lines)
     f = ImageFont.truetype(F_HEAD, size)
     rows = [(t, c, f, d.textbbox((0, 0), t, font=f)) for t, c in lines]
-    gap = 20
+    gap = 26
     rule_h = 30 if any(c == "g" for _, c, _, _ in rows) else 0
     fs = ImageFont.truetype(F_SUB, 46) if sub else None
     sub_h = (fs.size + 28) if sub else 0
