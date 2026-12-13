@@ -10,7 +10,7 @@ def land(n, h=900, x=680, y=-60, tag=""):
     bg = Image.new("RGB", (1280, 720), (12, 12, 14))
     m = Image.new("L", src.size, 255); g = Image.linear_gradient("L").rotate(90).resize((300, src.height)); m.paste(g, (0, 0))   # 사진 왼쪽 끝을 배경으로 풀어 경계선이 안 보이게
     bg.paste(src, (x, y), m); out = "/tmp/_land_" + tag + n; bg.save(out, quality=95); return out
-TOP = "래리 엘리슨 “제발 우리 돈을 가져가세요”"
+TOP = "오라클 창업자 래리 엘리슨"
 PH = dict(a=("commons_ellison_2.jpg", 900, 420, -40), b=("commons_ellison_1.jpg", 900, 560, -30), c=("commons_ellison_4.jpg", 1900, 460, -514))
 def sets():
     return [
