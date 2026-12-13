@@ -25,7 +25,7 @@ DAY = "261213"
 EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
-RETAKE = {}
+RETAKE = {"d035": 2}   # 12/13 조각 검사: d035 끝소리 끌기 1.48초 → 문장을 동사로 끝나게 바꿔 take 2 · 0.9
 TITLE = "이익 앞에서 양심을 지키는 사람의 7가지 | 명상록"
 THESIS = "약속과 양심을 깨게 하는 이익은 이익이 아니니, 숨길 곳이 필요한 일은 하지 말고 손해보다 옳은지를 먼저 물어라"
 
@@ -109,7 +109,7 @@ G = [
  # ── 3. 정의보다 큰 이익은 없다 [3.6]
  ("c3", "c", ["세 번째. 정의보다 큰 이익은, 없습니다."]),
  (f"{M} sitting across a meeting table from a smiling businessman who slides a thick white envelope toward him, {M} leaning back with a wary, stiff face, bright office light", "m", [
-  "예를 들어 결재 서류를 넘기는데, 상대가 조용히 두툼한 봉투를 내밉니다. 잘 좀 봐 달라는 말과 함께.",
+  "예를 들어 결재 서류를 넘기는데, 상대가 잘 좀 봐 달라며 조용히 두툼한 봉투를 내밉니다.",
   "받아도 아무도 모를 것 같고, 거절하면 일이 껄끄러워질 것 같습니다."]),
  ("inside a large ancient war tent, a proud Greek king in a bronze crown and rich purple cloak offering an open wooden chest of gold coins to a plain, lean Roman envoy in a simple wool toga who refuses with a calm raised hand, warm lamp light", "g", [
   "그리스의 왕 피로스가 로마와 싸우던 때, 로마의 사절 파브리키우스가 포로 문제로 그의 진영을 찾았습니다.",
