@@ -128,6 +128,10 @@
   "l2": "15개월 만에 -336조",
   "pos": "left"
  },
+ "visual_review": {
+  "photos_viewed": "2026-12-13 22:40~23:10: 새로 만든 il_L261214e 사진 127장 전부를 모음 시트(/tmp/v/il0~il6)로 직접 확인. 깨진 글자가 보이는 사진(할리우드 간판·졸업식 현수막·거래소 전광판·서류 머리글 등)과 시대가 안 맞는 화면(1970년대 전산실의 평면 모니터) 15장을 _v2로, 그래도 글자가 남은 2장(스튜디오 정문·붉은 전광판)을 _v3로 다시 만들어 교체. 실제 영상 6개는 구간 화면을 직접 보고 워터마크가 있는 청문회 영상은 잘라 냄.",
+  "line_map": "2026-12-13 23:10: CUTS에 문장마다 화면을 지정(자동 채움 없음). 생성기 검사에서 문장 수와 묶음 수 일치, 사진 중복 없음, 한 장 1.9~5.4초 확인."
+ },
  "thumb_note": "3안은 drafts/L261214-ellison_thumbs.py 로 따로 만든다(대표 선택)",
  "scenes": [
   {
@@ -202,7 +206,7 @@
       "word": "젠슨 황에게"
      },
      {
-      "lib": "il_L261214e_traders_applaud.png",
+      "lib": "il_L261214e_traders_applaud_v2.png",
       "d": 3.1,
       "word": "1년 뒤인"
      },
@@ -459,7 +463,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261214e_commencement_crowd.png",
+      "lib": "il_L261214e_commencement_crowd_v2.png",
       "d": 2.76
      },
      {
@@ -542,7 +546,7 @@
       "d": 4.08
      },
      {
-      "lib": "il_L261214e_mainframe_room_1970s.png",
+      "lib": "il_L261214e_mainframe_room_1970s_v2.png",
       "d": 4.08,
       "word": "동료 두 명"
      },
@@ -594,7 +598,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261214e_trading_floor_1986.png",
+      "lib": "il_L261214e_trading_floor_1986_v2.png",
       "d": 3.31
      },
      {
@@ -669,7 +673,7 @@
       "word": "2년 뒤 새"
      },
      {
-      "lib": "il_L261214e_safe_deposit_key.png",
+      "lib": "il_L261214e_safe_deposit_key_v2.png",
       "d": 3.48,
       "word": "그리고 그의"
      },
@@ -891,7 +895,7 @@
       "d": 3.26
      },
      {
-      "lib": "il_L261214e_loan_papers_pen.png",
+      "lib": "il_L261214e_loan_papers_pen_v2.png",
       "d": 3.26,
       "word": "맡기고 빌리"
      },
@@ -1127,7 +1131,7 @@
       "word": "뛰었습니다."
      },
      {
-      "lib": "il_L261214e_nyse_floor_green.png",
+      "lib": "il_L261214e_nyse_floor_green_v2.png",
       "word": "1992년"
      }
     ],
@@ -1239,7 +1243,7 @@
       "word": "날이었습니다. 그"
      },
      {
-      "lib": "il_L261214e_hollywood_hills_dusk.png",
+      "lib": "il_L261214e_hollywood_hills_dusk_v2.png",
       "word": "한 번 더"
      }
     ],
@@ -1271,7 +1275,7 @@
       "d": 3.47
      },
      {
-      "lib": "il_L261214e_studio_gate_arch.png",
+      "lib": "il_L261214e_studio_gate_arch_v3.png",
       "d": 3.47,
       "word": "2025년"
      },
@@ -1317,7 +1321,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261214e_signature_close.png",
+      "lib": "il_L261214e_signature_close_v2.png",
       "d": 4.13
      },
      {
@@ -1516,7 +1520,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261214e_stock_exchange_bell.png",
+      "lib": "il_L261214e_stock_exchange_bell_v2.png",
       "d": 3.97
      },
      {
@@ -1558,7 +1562,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "il_L261214e_newsroom_night.png",
+      "lib": "il_L261214e_newsroom_night_v2.png",
       "d": 4.35
      },
      {
@@ -1582,7 +1586,7 @@
       "word": "6% 넘게"
      },
      {
-      "lib": "il_L261214e_nyse_red_close.png",
+      "lib": "il_L261214e_nyse_red_close_v3.png",
       "word": "떨어져 97"
      }
     ],
@@ -1659,7 +1663,7 @@
       "word": "오는 오라클"
      },
      {
-      "lib": "il_L261214e_lender_pen_hesitate.png",
+      "lib": "il_L261214e_lender_pen_hesitate_v2.png",
       "word": "돈을 빌려주"
      }
     ],
@@ -1969,7 +1973,7 @@
       "word": "오라클 주식"
      },
      {
-      "lib": "il_L261214e_ticker_fall_reflection.png",
+      "lib": "il_L261214e_ticker_fall_reflection_v2.png",
       "d": 4.13,
       "word": "주가가 먼저"
      },

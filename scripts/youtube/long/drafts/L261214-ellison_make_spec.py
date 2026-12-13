@@ -423,7 +423,7 @@ b = lambda n, t: (n, t)
 I = lambda k: G(f"il_L261214e_{k}")
 CUTS = {
  "[훅] 세계 1위": [["commons_ellison_2.jpg", I("sushi_three_seats")],
-               [I("traders_applaud"), I("campus_towers_lagoon"), I("yacht_sunset")]],
+               [I("traders_applaud_v2"), I("campus_towers_lagoon"), I("yacht_sunset")]],
  "[훅] 사라진 336조": [[I("ticker_red_wall"), I("empty_vault_light")],
                  [I("share_certs_safe"), I("banker_folder_slide")]],
  "[훅] 왜 팔지 않고 빌렸나": [[I("old_man_window_back")],
@@ -431,36 +431,36 @@ CUTS = {
  "[1장] 브롱크스": [[I("bronx_1940s_street"), I("hospital_crib_1940s"), I("train_chicago_1940s")],
               [I("chicago_southside_1950s"), I("boy_back_stoop"), I("ellis_island_hall")]],
  "[1장] 두 번의 중퇴": [[I("univ_quad_1960s"), I("empty_lecture_hall"), I("suitcase_bus_station")]],
- "[1장] 2,000달러": [[I("california_highway_1970s"), I("mainframe_room_1970s"), I("three_desks_1977")],
+ "[1장] 2,000달러": [[I("california_highway_1970s"), I("mainframe_room_1970s_v2"), I("three_desks_1977")],
                 ["commons_cialangley_1.jpg", I("tape_reels_close")]],
- "[2장] 1990년": [[I("trading_floor_1986"), I("office_park_1980s"), I("sales_floor_1989")],
+ "[2장] 1990년": [[I("trading_floor_1986_v2"), I("office_park_1980s"), I("sales_floor_1989")],
               [I("auditors_boxes"), I("empty_cubicles_1990")]],
  "[2장] 방식이 굳어지다": [[I("man_back_empty_office_1990"), I("stock_cert_drawer"), I("credit_line_signing")],
-                  [I("software_boxes_1992"), I("safe_deposit_key"), I("handshake_banker_vault")]],
+                  [I("software_boxes_1992"), I("safe_deposit_key_v2"), I("handshake_banker_vault")]],
  "[2장] 9억 달러와 섬": [[I("accountant_crt_2000"), I("trading_screen_2001"), I("courthouse_steps")],
                  [I("gavel_settlement"), I("superyacht_aerial"), I("lanai_aerial"), I("lanai_resort_cliff")]],
- "[R1] 주가가 버텨야 한다": [[I("private_bank_lounge"), I("loan_papers_pen"), I("stock_chart_tablet")],
+ "[R1] 주가가 버텨야 한다": [[I("private_bank_lounge"), I("loan_papers_pen_v2"), I("stock_chart_tablet")],
                     ["commons_ellison_3.jpg"]],
  "[3장] 3,000억 달러 계약": [["commons_openaihq_2.jpg", "commons_altman_1.jpg", I("contract_signing_glass")],
-                    [I("dc_hall_endless"), I("ticker_green_surge"), I("nyse_floor_green")]],
- "[4장] 아들의 인수전": [[I("film_set_crane"), I("studio_gate_arch"), I("streaming_tv_remote"), I("studio_water_tower")],
+                    [I("dc_hall_endless"), I("ticker_green_surge"), I("nyse_floor_green_v2")]],
+ "[4장] 아들의 인수전": [[I("film_set_crane"), I("studio_gate_arch_v3"), I("streaming_tv_remote"), I("studio_water_tower")],
                  [I("boardroom_skeptic"), I("phone_call_night_office")]],
- "[4장] 404억 달러 보증": [[I("signature_close"), I("bank_syndicate_table"), I("studio_handshake")]],
+ "[4장] 404억 달러 보증": [[I("signature_close_v2"), I("bank_syndicate_table"), I("studio_handshake")]],
  "[R3] 주가가 무너진다": [[I("storm_over_campus")]],
  "[5장] 정크 바로 위": [[I("debt_papers_stack"), I("dc_cranes_many")],
                 [I("rating_office"), I("bond_trader_amber")],
                 ["commons_openaihq_1.jpg", I("startup_office_night")]],
- "[가짜 결말] 돈은 다 구했다": [[I("stock_exchange_bell"), I("bond_roadshow_room"), I("laptop_statement_night")],
+ "[가짜 결말] 돈은 다 구했다": [[I("stock_exchange_bell_v2"), I("bond_roadshow_room"), I("laptop_statement_night")],
                      [I("empty_floor_dawn")]],
- "[5장] 오픈AI 매출 정체": [[I("newsroom_night"), I("phone_chat_blur"), I("flat_line_monitor")],
-                   [I("seoul_exchange_red"), I("korea_fab_night"), I("nyse_red_close")]],
- "[5장] 채권 금리 8.9%": [[I("bond_desk_night"), I("cds_trader_phone"), I("yield_wall"), I("lender_pen_hesitate")]],
+ "[5장] 오픈AI 매출 정체": [[I("newsroom_night_v2"), I("phone_chat_blur"), I("flat_line_monitor")],
+                   [I("seoul_exchange_red"), I("korea_fab_night"), I("nyse_red_close_v3")]],
+ "[5장] 채권 금리 8.9%": [[I("bond_desk_night"), I("cds_trader_phone"), I("yield_wall"), I("lender_pen_hesitate_v2")]],
  "[5장] 마이클 버리": [["thumbsrc_L261121e_burry_wv.jpg", I("telecom_cables_2002"), I("abandoned_telecom_office")],
                 [I("fiber_trench_night"), I("analyst_spreadsheet_dark")]],
  "[5장] 이사회의 설명": [[I("board_table_docs"), I("broker_terminal_alert"), I("mansion_gate_garden")],
                  [I("sealed_envelope"), I("vault_door_closed")]],
  "[반전] 팔기 어려운 자리": [["commons_ellison_1.jpg", I("hand_hover_sell")],
-                   [I("shareholder_hall"), I("ticker_fall_reflection"), I("bankers_pitch")],
+                   [I("shareholder_hall"), I("ticker_fall_reflection_v2"), I("bankers_pitch")],
                    [I("dc_power_on_blue"), I("dc_control_room")]],
  "[R5] 첫 번째 단서": [[I("clock_market_close"), I("earnings_headset")]],
  "[6장] 실적 발표": [[I("austin_campus_dusk"), I("seoul_subway_phone"), I("earnings_room_screens")],
@@ -477,14 +477,14 @@ else:
     CUTS["[3장] [콜백] 참가비 1,000억 달러"] = [[I("japanese_restaurant_night"), I("sushi_counter_chef"), I("gpu_rack_gold")],
                            [I("database_servers_old"), I("dc_construction_texas"), I("gpu_racks_install")]]
 CUTS["[R2] 81세의 세계 1위"] = [["commons_ellison_4.jpg"] if HAVE("richest") else ["commons_ellison_4.jpg", I("champagne_office_night")],
-                    [I("yacht_deck_sunset"), I("father_son_back_studio"), I("hollywood_hills_dusk")]]
+                    [I("yacht_deck_sunset"), I("father_son_back_studio"), I("hollywood_hills_dusk_v2")]]
 if HAVE("beg"):
     pass
 else:
     CUTS["[훅] 세계 1위(해설)"] = CUTS.pop("[훅] 세계 1위")
     CUTS["[훅] 세계 1위(해설)"][0] = [I("japanese_restaurant_dusk2"), "commons_ellison_2.jpg"]
 if HAVE("usc"):
-    CUTS["[1장] 졸업식 예고"] = [[I("commencement_crowd"), b("le_usc_a", 3)]]
+    CUTS["[1장] 졸업식 예고"] = [[I("commencement_crowd_v2"), b("le_usc_a", 3)]]
 if HAVE("frank"):
     CUTS["[2장] CNBC 예고"] = [[I("tv_studio_monitors"), b("le_cnbc_frank_borrow", 1)]]
 if HAVE("stargate"):
@@ -588,7 +588,9 @@ spec.update({
  "orig_mode": "sot_test", "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기로 확정.",
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
- "thumb": {"photo": "commons_ellison_2.jpg", "focus_x": 0.72, "l1": "래리 엘리슨 “제발 우리 돈 가져가라”", "l2": "15개월 만에 -336조", "pos": "left"},
+ "thumb": {"photo": "commons_ellison_2.jpg", "focus_x": 0.72, "l1": "래리 엘리슨 “제발 우리 돈을 가져가세요”", "l2": "15개월 만에 -336조", "pos": "left"},
+ "visual_review": {"photos_viewed": "2026-12-13 22:40~23:10: 새로 만든 il_L261214e 사진 127장 전부를 모음 시트(/tmp/v/il0~il6)로 직접 확인. 깨진 글자가 보이는 사진(할리우드 간판·졸업식 현수막·거래소 전광판·서류 머리글 등)과 시대가 안 맞는 화면(1970년대 전산실의 평면 모니터) 15장을 _v2로, 그래도 글자가 남은 2장(스튜디오 정문·붉은 전광판)을 _v3로 다시 만들어 교체. 실제 영상 6개는 구간 화면을 직접 보고 워터마크가 있는 청문회 영상은 잘라 냄.",
+  "line_map": "2026-12-13 23:10: CUTS에 문장마다 화면을 지정(자동 채움 없음). 생성기 검사에서 문장 수와 묶음 수 일치, 사진 중복 없음, 한 장 1.9~5.4초 확인."},
  "thumb_note": "3안은 drafts/L261214-ellison_thumbs.py 로 따로 만든다(대표 선택)",
  "scenes": sc,
 })
