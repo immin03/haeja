@@ -1,9 +1,6 @@
 {
 "_about": "황제의 일기 공용 그림·영상 라이브러리. library.py build 로 다시 만든다(손으로 고치지 않는다).",
 "_recent_eps": [
-"ep63",
-"enc25",
-"enc26",
 "ep64",
 "enc27",
 "enc28",
@@ -20,6 +17,7 @@
 "enc34",
 "enc35",
 "ep70",
+"ep71",
 "enc36",
 "enc37",
 "enc38",
@@ -29,7 +27,7 @@
 "enc42",
 "enc43"
 ],
-"_built": "2026-12-12 00:07:30 UTC",
+"_built": "2026-12-13 00:08:15 UTC",
 "items": [
 {
 "file": "c1_burn.jpeg",
@@ -280,8 +278,8 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-cine01",
 "ep30",
 "en12",
@@ -308,8 +306,8 @@
 "job": "EDL261109-cine01v3",
 "used": [
 "enc27a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-cine01",
 "ep27",
 "ep31",
@@ -336,9 +334,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
-"enc25a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
+"enc25a",
 "L-cine01",
 "ep26",
 "ep33",
@@ -365,9 +363,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v2",
 "used": [
+"L-cine_ep01_en",
 "enc13a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "L-cine01",
 "ep27",
 "en31",
@@ -394,11 +392,11 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"enc14a",
-"en34",
-"L-mix_tmp",
 "enc20a",
+"en34",
 "L-cine_ep01_en",
+"enc14a",
+"L-mix_tmp",
 "L-cine01",
 "ep30",
 "ep32",
@@ -424,9 +422,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
-"enc34a",
 "ep29",
 "enc03a",
+"enc34a",
 "L-cine01",
 "ep35",
 "enc03",
@@ -451,9 +449,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
+"L-cine_ep01_en",
 "L-mix_tmp",
 "enc26a",
-"L-cine_ep01_en",
 "L-cine01",
 "ep31",
 "en23",
@@ -479,9 +477,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"L-mix_tmp",
 "enc04a",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-cine01",
 "ep27",
 "ep31",
@@ -506,9 +504,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v2",
 "used": [
-"L-mix_tmp",
-"enc30a",
 "L-cine_ep01_en",
+"enc30a",
+"L-mix_tmp",
 "L-cine01",
 "ep27",
 "en23",
@@ -535,10 +533,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v6",
 "used": [
-"L-mix_tmp",
-"enc30a",
 "L-lf02",
 "L-cine_ep01_en",
+"enc30a",
+"L-mix_tmp",
 "ep26",
 "ep31",
 "en21",
@@ -564,17 +562,18 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v2",
 "used": [
-"enc14a",
-"en34",
 "enc21a",
-"L-mix_tmp",
 "ep29",
+"en34",
 "L-cine_ep01_en",
+"enc14a",
+"L-mix_tmp",
 "ep31",
 "enc14",
-"enc21"
+"enc21",
+"ep71"
 ],
-"n_used": 9,
+"n_used": 10,
 "usd": 0.75
 },
 {
@@ -639,8 +638,8 @@
 "job": "EDL261110-cep01v1",
 "used": [
 "enc35a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep37",
 "en31",
 "en20",
@@ -666,10 +665,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"enc28a",
-"L-mix_tmp",
 "enc02a",
 "L-cine_ep01_en",
+"enc28a",
+"L-mix_tmp",
 "ep37",
 "enc02",
 "ep47",
@@ -695,9 +694,9 @@
 "job": "EDL261110-cep01v6",
 "used": [
 "enc35a",
-"L-mix_tmp",
 "enc02a",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "enc02",
 "ep47",
@@ -722,14 +721,14 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v4",
 "used": [
-"enc19a",
-"en34",
-"L-mix_tmp",
-"L-lf02",
-"en30",
-"enc22a",
 "enc16a",
+"en30",
+"L-lf02",
+"enc22a",
+"en34",
+"enc19a",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-lf01",
 "ep26",
 "en24",
@@ -759,8 +758,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v4",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-lf01",
 "ep27",
 "ep30",
@@ -812,10 +811,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
 "enc20a",
 "enc15a",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep34",
 "ep37",
 "enc15",
@@ -840,10 +839,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
+"L-cine_ep01_en",
 "enc24a",
 "L-mix_tmp",
 "enc17a",
-"L-cine_ep01_en",
 "ep35",
 "en29",
 "enc17",
@@ -867,14 +866,15 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
+"L-cine_ep01_en",
 "enc13a",
 "L-mix_tmp",
-"L-cine_ep01_en",
 "ep31",
 "en35",
-"enc13"
+"enc13",
+"ep71"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.1
 },
 {
@@ -916,8 +916,8 @@
 "job": "EDL261110-cep01v9",
 "used": [
 "enc27a",
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep35",
 "en12",
 "ep50",
@@ -942,9 +942,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
 "L-lf02",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep33",
 "en31",
 "en35",
@@ -970,10 +970,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
-"ep29",
 "enc42a",
+"ep29",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep36",
 "en13",
 "ep47",
@@ -1000,14 +1000,15 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "en32",
 "ep46",
-"ep59"
+"ep59",
+"ep71"
 ],
-"n_used": 6,
+"n_used": 7,
 "usd": 0.1
 },
 {
@@ -1051,10 +1052,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"enc34a",
-"L-mix_tmp",
-"L-cine_ep01_en",
 "enc03a",
+"L-cine_ep01_en",
+"L-mix_tmp",
+"enc34a",
 "ep36",
 "enc03",
 "ep53",
@@ -1079,8 +1080,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v2",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "en32",
 "ep47",
@@ -1105,9 +1106,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
 "enc29a",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-lf01",
 "ep27",
 "ep31",
@@ -1136,9 +1137,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
-"enc32a",
 "L-cine_ep01_en",
+"enc32a",
+"L-mix_tmp",
 "ep33",
 "en35",
 "en20",
@@ -1164,10 +1165,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-mix_tmp",
 "L-lf02",
-"enc17a",
 "L-cine_ep01_en",
+"L-mix_tmp",
+"enc17a",
 "ep35",
 "enc17",
 "ep61"
@@ -1215,9 +1216,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-mix_tmp",
 "enc16a",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep27",
 "ep30",
 "ep45",
@@ -1241,8 +1242,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-mix_tmp",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "ep31",
 "en32",
 "ep46",
@@ -1293,10 +1294,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-mix_tmp",
 "enc01a",
 "L-lf02",
 "L-cine_ep01_en",
+"L-mix_tmp",
 "L-lf01",
 "ep36",
 "enc01",
@@ -1320,8 +1321,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1341,8 +1342,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1362,8 +1363,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1383,8 +1384,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1422,8 +1423,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1479,8 +1480,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1554,8 +1555,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1574,8 +1575,10 @@
 "ok": true,
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.05
 },
 {
@@ -1611,8 +1614,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1722,8 +1725,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1743,8 +1746,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1800,8 +1803,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1947,8 +1950,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1968,8 +1971,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2061,8 +2064,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2118,8 +2121,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2139,8 +2142,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2160,10 +2163,11 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
+"L-cine_ep01_en",
 "L-mix_tmp",
-"L-cine_ep01_en"
+"L-lf12"
 ],
-"n_used": 2,
+"n_used": 3,
 "usd": 0.05
 },
 {
@@ -2307,8 +2311,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2328,8 +2332,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-mix_tmp",
-"L-cine_ep01_en"
+"L-cine_ep01_en",
+"L-mix_tmp"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -4118,10 +4122,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep03v",
 "L-ep01_intro",
 "L-ep02v",
 "L-ep01v",
+"L-ep03v",
 "L-ep01",
 "L-ep02",
 "L-ep03"
@@ -4144,9 +4148,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep03v",
 "L-ep01_intro",
 "L-ep01v",
+"L-ep03v",
 "L-ep01",
 "L-ep03"
 ],
@@ -4770,9 +4774,10 @@
 "used": [
 "L-ep01_intro",
 "L-ep01v",
+"L-lf12",
 "L-ep01"
 ],
-"n_used": 3,
+"n_used": 4,
 "usd": 0.05
 },
 {
@@ -5046,8 +5051,8 @@
 "made": "2026-11-02",
 "job": "ED261102-ep01",
 "used": [
-"ep06x",
 "ep29",
+"ep06x",
 "ep05b",
 "ep09",
 "ep11",
@@ -5222,8 +5227,8 @@
 "made": "2026-11-02",
 "job": "ED261102-ep03b",
 "used": [
-"enc41a",
 "enc20a",
+"enc41a",
 "enc04a",
 "ep05b",
 "ep10",
@@ -5259,9 +5264,9 @@
 "made": "2026-11-02",
 "job": "ED261102-ep03b",
 "used": [
+"enc16a",
 "ep06x",
 "en30",
-"enc16a",
 "ep05b",
 "ep09",
 "ep33",
@@ -5318,12 +5323,12 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc24a",
-"en34",
-"en28",
-"L-ep02v",
-"enc20a",
 "enc16a",
+"enc20a",
+"en34",
+"L-ep02v",
+"enc24a",
+"en28",
 "L-ep02",
 "ep27",
 "ep30",
@@ -5351,9 +5356,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
+"enc16a",
 "enc43a",
 "L-ep02v",
-"enc16a",
 "L-ep02",
 "ep26",
 "ep30",
@@ -5383,9 +5388,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"L-ep02v",
-"enc22a",
 "enc16a",
+"enc22a",
+"L-ep02v",
 "L-ep02",
 "ep13",
 "ep16",
@@ -5397,9 +5402,10 @@
 "ep35",
 "en13",
 "enc16",
-"enc22"
+"enc22",
+"ep71"
 ],
-"n_used": 15,
+"n_used": 16,
 "usd": 0.1
 },
 {
@@ -5417,8 +5423,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02v",
 "used": [
-"enc30a",
 "L-ep02v",
+"enc30a",
 "L-ep02",
 "ep12",
 "ep17",
@@ -5450,8 +5456,8 @@
 "job": "EDL261104-ep02",
 "used": [
 "enc39a",
-"L-ep02v",
 "enc05a",
+"L-ep02v",
 "L-ep02",
 "ep13",
 "ep19",
@@ -5480,9 +5486,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02v",
 "used": [
-"L-ep02v",
 "enc16a",
 "enc23a",
+"L-ep02v",
 "L-ep02",
 "ep12",
 "ep19",
@@ -5515,8 +5521,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v",
 "used": [
-"L-ep03v",
 "enc30a",
+"L-ep03v",
 "L-ep03",
 "ep35",
 "en21",
@@ -5541,8 +5547,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc42a",
+"L-ep03v",
 "L-ep03",
 "ep36",
 "ep44",
@@ -5568,9 +5574,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v",
 "used": [
-"enc25a",
 "en34",
 "L-ep03p",
+"enc25a",
 "L-ep03v",
 "L-ep03",
 "ep14",
@@ -5602,8 +5608,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc03a",
+"L-ep03v",
 "L-ep03",
 "ep37",
 "enc03",
@@ -5627,10 +5633,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc24a",
-"L-ep03v",
 "enc06a",
 "enc38a",
+"enc24a",
+"L-ep03v",
 "L-ep03",
 "ep27",
 "ep44",
@@ -5657,8 +5663,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "ep29",
+"L-ep03v",
 "L-ep03"
 ],
 "n_used": 3,
@@ -5679,8 +5685,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "ep29",
+"L-ep03v",
 "L-ep03",
 "ep35",
 "enc17",
@@ -5750,10 +5756,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"en30",
+"enc02a",
 "enc28a",
 "L-ep03v",
-"enc02a",
-"en30",
 "L-ep03",
 "ep26",
 "ep33",
@@ -5779,9 +5785,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
-"ep29",
 "enc29a",
+"ep29",
+"L-ep03v",
 "ep13",
 "L-ep03",
 "ep18",
@@ -5812,8 +5818,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc23a",
+"L-ep03v",
 "ep11",
 "L-ep03",
 "ep19",
@@ -5844,9 +5850,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"enc40a",
 "L-ep03v",
 "enc09a",
-"enc40a",
 "ep12",
 "L-ep03",
 "ep16",
@@ -5879,11 +5885,11 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"enc19a",
-"enc25a",
-"L-ep03p",
-"L-ep03v",
 "enc33a",
+"enc19a",
+"L-ep03p",
+"enc25a",
+"L-ep03v",
 "ep13",
 "L-ep03",
 "ep19",
@@ -5920,8 +5926,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc31a",
+"L-ep03v",
 "ep12",
 "L-ep03",
 "ep19",
@@ -5985,8 +5991,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "en30",
+"L-ep03v",
 "L-ep03",
 "ep35",
 "ep44",
@@ -6011,9 +6017,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"enc04a",
 "enc19a",
 "L-ep03v",
-"enc04a",
 "L-ep03",
 "ep27",
 "en24",
@@ -6062,10 +6068,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03p",
-"L-ep03v",
 "enc01a",
 "enc23a",
+"L-ep03p",
+"L-ep03v",
 "L-ep03",
 "ep26",
 "en24",
@@ -6095,8 +6101,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc06a",
+"L-ep03v",
 "L-ep03",
 "ep36",
 "en29",
@@ -6122,9 +6128,9 @@
 "made": "2026-11-07",
 "job": "EDL261107-ep04v",
 "used": [
+"L-ep04p",
 "enc14a",
 "en28",
-"L-ep04p",
 "L-ep04",
 "ep26",
 "en25",
@@ -6178,8 +6184,8 @@
 "made": "2026-11-07",
 "job": "EDL261107-ep04v",
 "used": [
-"en28",
 "enc27a",
+"en28",
 "L-ep04",
 "ep27",
 "en09",
@@ -6331,8 +6337,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "enc01a",
+"L-ep01_intro",
 "L-ep01v",
 "L-ep01",
 "ep37",
@@ -6356,10 +6362,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
+"enc22a",
 "enc19a",
 "L-ep01_intro",
 "L-ep01v",
-"enc22a",
 "L-ep01",
 "ep11",
 "ep17",
@@ -6393,9 +6399,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc28a",
 "L-ep01_intro",
 "L-ep01v",
+"enc28a",
 "L-ep01",
 "ep12",
 "ep16",
@@ -6426,10 +6432,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
-"enc26a",
-"L-ep01v",
 "ep29",
+"L-ep01_intro",
+"L-ep01v",
+"enc26a",
 "L-ep01",
 "en12",
 "ep36",
@@ -6456,11 +6462,11 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"en28",
 "enc21a",
+"enc15a",
 "L-ep01_intro",
 "L-ep01v",
-"enc15a",
+"en28",
 "L-ep01",
 "ep26",
 "ep32",
@@ -6487,9 +6493,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"enc28a",
 "L-ep01_intro",
 "L-ep01v",
+"enc28a",
 "L-ep01",
 "ep31",
 "en21",
@@ -6546,9 +6552,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc08a",
 "enc38a",
 "enc22a",
+"enc08a",
 "ep43",
 "enc08",
 "ep56",
@@ -6574,9 +6580,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc14a",
 "enc37a",
 "enc07a",
+"enc14a",
 "ep43",
 "enc07",
 "ep56",
@@ -6602,9 +6608,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc25a",
-"enc07a",
 "enc36a",
+"enc07a",
+"enc25a",
 "ep43",
 "enc07",
 "ep56",
@@ -6798,9 +6804,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc07a",
-"L-lf02",
 "enc42a",
+"L-lf02",
+"enc07a",
 "ep42",
 "enc07",
 "ep59",
@@ -6825,8 +6831,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc30a",
 "L-lf02",
+"enc30a",
 "ep40",
 "ep42",
 "enc08",
@@ -6874,8 +6880,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc35a",
 "enc06a",
+"enc35a",
 "ep39",
 "enc06",
 "ep56",
@@ -6900,8 +6906,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc33a",
 "L-lf02",
+"enc33a",
 "ep38",
 "en35",
 "ep56",
@@ -6926,9 +6932,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"enc41a",
 "enc20a",
 "L-lf02",
+"enc41a",
 "en29",
 "ep41",
 "ep57",
@@ -7004,9 +7010,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc13a",
 "enc35a",
 "enc31a",
+"enc13a",
 "ep39",
 "en35",
 "ep54",
@@ -7033,9 +7039,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc33a",
-"L-lf02",
 "enc15a",
+"L-lf02",
+"enc33a",
 "ep39",
 "en31",
 "ep54",
@@ -7061,9 +7067,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
+"enc29a",
 "enc12a",
 "L-lf02",
-"enc29a",
 "ep39",
 "en31",
 "ep57",
@@ -7088,9 +7094,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"enc09a",
-"enc32a",
 "enc15a",
+"enc32a",
+"enc09a",
 "en29",
 "ep40",
 "enc09",
@@ -7117,8 +7123,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"enc41a",
 "enc12a",
+"enc41a",
 "ep40",
 "en13",
 "ep55",
@@ -7253,9 +7259,10 @@
 "ep38",
 "en13",
 "ep54",
-"enc25"
+"enc25",
+"ep71"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.001
 },
 {
@@ -7325,8 +7332,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc10a",
 "L-lf02",
+"enc10a",
 "L-lf01",
 "ep40",
 "ep54",
@@ -7353,8 +7360,8 @@
 "job": "EDH261120-trial1",
 "used": [
 "enc37a",
-"enc25a",
 "L-lf02",
+"enc25a",
 "ep41",
 "ep54",
 "en33",
@@ -7504,8 +7511,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc42a",
+"L-lf02",
 "enc17a",
 "ep41",
 "en22",
@@ -7584,9 +7591,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"enc09a",
 "L-lf02",
 "L-lf01",
+"enc09a",
 "ep38",
 "enc09",
 "ep57",
@@ -7634,8 +7641,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc08a",
 "enc17a",
+"enc08a",
 "ep43",
 "enc08",
 "enc17",
@@ -7686,9 +7693,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc08a",
-"enc41a",
 "L-lf02",
+"enc41a",
+"enc08a",
 "ep40",
 "enc08",
 "ep55",
@@ -7713,9 +7720,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc13a",
-"L-lf02",
 "enc42a",
+"L-lf02",
+"enc13a",
 "ep40",
 "ep55",
 "en33",
@@ -7978,9 +7985,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc10a",
 "enc11a",
 "L-lf02",
+"enc10a",
 "L-lf01",
 "ep42",
 "enc10",
@@ -8060,9 +8067,10 @@
 "ep42",
 "ep52",
 "enc08",
-"ep62"
+"ep62",
+"ep71"
 ],
-"n_used": 4,
+"n_used": 5,
 "usd": 0.001
 },
 {
@@ -8080,8 +8088,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc08a",
 "enc40a",
+"enc08a",
 "ep42",
 "enc08",
 "ep58",
@@ -8131,8 +8139,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"enc19a",
 "enc40a",
+"enc19a",
 "ep41",
 "en31",
 "ep47",
@@ -8160,8 +8168,8 @@
 "job": "EDH261118-trial1",
 "used": [
 "enc11a",
-"enc31a",
 "L-lf02",
+"enc31a",
 "ep38",
 "en31",
 "ep56",
@@ -8187,8 +8195,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc07a",
 "enc40a",
+"enc07a",
 "ep43",
 "enc07",
 "ep60",
@@ -8238,16 +8246,17 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc07a",
 "L-lf02",
+"enc07a",
 "enc23a",
 "ep43",
 "ep48",
 "enc07",
 "ep60",
-"enc23"
+"enc23",
+"ep71"
 ],
-"n_used": 8,
+"n_used": 9,
 "usd": 0.001
 },
 {
@@ -8293,9 +8302,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
+"enc29a",
 "enc11a",
 "L-lf02",
-"enc29a",
 "L-lf01",
 "ep38",
 "en31",
@@ -8321,8 +8330,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc14a",
 "enc43a",
+"enc14a",
 "ep41",
 "en33",
 "enc14",
@@ -8373,8 +8382,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc09a",
 "enc30a",
+"enc09a",
 "ep41",
 "enc09",
 "ep61",
@@ -8627,8 +8636,8 @@
 "job": "EDH261121-trial1",
 "used": [
 "enc11a",
-"enc41a",
 "L-lf02",
+"enc41a",
 "L-lf01",
 "ep43",
 "enc11",
@@ -11570,8 +11579,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11588,8 +11599,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11606,8 +11619,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11624,8 +11639,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11642,8 +11659,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11660,8 +11679,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11678,8 +11699,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11696,8 +11719,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11714,8 +11739,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -11732,8 +11759,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11750,8 +11779,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11768,8 +11799,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11786,8 +11819,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11804,8 +11839,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11822,8 +11859,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11840,8 +11879,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11858,8 +11899,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11876,8 +11919,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11894,8 +11939,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11912,8 +11959,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11930,8 +11979,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11948,8 +11999,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11966,8 +12019,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -11984,8 +12039,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12002,8 +12059,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12020,8 +12079,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12038,8 +12099,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12056,8 +12119,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12074,8 +12139,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12092,8 +12159,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12110,8 +12179,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12128,8 +12199,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -12146,8 +12219,10 @@
 "ok": true,
 "made": "2026-12-12",
 "job": "EDL261212-lf12s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf12"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -17761,9 +17836,10 @@
 "made": "2026-11-30",
 "job": "EDL261130-lf03r",
 "used": [
+"L-lf12",
 "L-lf03"
 ],
-"n_used": 1,
+"n_used": 2,
 "usd": 0.015
 },
 {
@@ -18547,9 +18623,10 @@
 "made": "2026-11-30",
 "job": "EDL261130-lf03r",
 "used": [
+"L-lf12",
 "L-lf03"
 ],
-"n_used": 1,
+"n_used": 2,
 "usd": 0.015
 },
 {
@@ -22197,9 +22274,10 @@
 "made": "2026-12-04",
 "job": "EDL261204-lf05w",
 "used": [
-"L-lf05"
+"L-lf05",
+"L-lf12"
 ],
-"n_used": 1,
+"n_used": 2,
 "usd": 0.015
 },
 {
@@ -25047,9 +25125,10 @@
 "made": "2026-12-07",
 "job": "EDL261207-lf07s",
 "used": [
-"L-lf07"
+"L-lf07",
+"L-lf12"
 ],
-"n_used": 1,
+"n_used": 2,
 "usd": 0.015
 },
 {
@@ -27269,9 +27348,10 @@
 "made": "2026-12-08",
 "job": "EDL261208-lf08s",
 "used": [
-"L-lf08"
+"L-lf08",
+"L-lf12"
 ],
-"n_used": 1,
+"n_used": 2,
 "usd": 0.015
 },
 {
@@ -27681,9 +27761,10 @@
 "made": "2026-12-08",
 "job": "EDL261208-lf08s",
 "used": [
-"L-lf08"
+"L-lf08",
+"L-lf12"
 ],
-"n_used": 1,
+"n_used": 2,
 "usd": 0.015
 },
 {
@@ -30790,10 +30871,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc14a",
 "enc43a",
-"L-lf02",
 "en30",
+"L-lf02",
+"enc14a",
 "ep15",
 "ep23",
 "en01",
@@ -30845,8 +30926,8 @@
 "made": "",
 "job": "",
 "used": [
-"L-ep03v",
 "L-lf02",
+"L-ep03v",
 "L-ep03",
 "L-ep04"
 ],
@@ -30909,10 +30990,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib1",
 "used": [
-"L-ep03v",
-"L-ep04p",
 "L-lf02",
+"L-ep04p",
 "L-lf01",
+"L-ep03v",
 "ep11",
 "L-ep03",
 "ep14",
@@ -30951,10 +31032,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
-"L-ep03v",
-"enc33a",
 "L-lf02",
+"enc33a",
 "L-lf01",
+"L-ep03v",
 "ep12",
 "L-ep03",
 "ep17",
@@ -30991,9 +31072,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
+"L-lf02",
 "enc28a",
 "L-ep03v",
-"L-lf02",
 "ep13",
 "L-ep03",
 "L-ep04",
@@ -31025,8 +31106,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc33a",
 "L-lf02",
+"enc33a",
 "L-lf01",
 "ep13",
 "ep18",
@@ -31059,9 +31140,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"en34",
 "enc21a",
 "L-lf02",
+"en34",
 "ep12",
 "ep17",
 "ep20",
@@ -31093,9 +31174,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc25a",
-"L-lf02",
 "en30",
+"L-lf02",
+"enc25a",
 "ep13",
 "L-ep04",
 "ep19",
@@ -31105,9 +31186,10 @@
 "ep33",
 "en16",
 "ep56",
-"enc25"
+"enc25",
+"ep71"
 ],
-"n_used": 13,
+"n_used": 14,
 "usd": 0.1
 },
 {
@@ -31125,10 +31207,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc26a",
 "ep29",
 "L-lf02",
 "enc23a",
+"enc26a",
 "ep13",
 "ep18",
 "ep21",
@@ -31159,10 +31241,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc10a",
-"enc39a",
 "ep29",
 "L-lf02",
+"enc39a",
+"enc10a",
 "ep13",
 "ep18",
 "ep22",
@@ -31195,11 +31277,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc19a",
-"enc34a",
 "ep29",
 "L-lf02",
 "enc02a",
+"enc19a",
+"enc34a",
 "ep14",
 "ep21",
 "ep24",
@@ -31232,9 +31314,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc24a",
-"en34",
 "L-lf02",
+"en34",
+"enc24a",
 "L-lf01",
 "ep15",
 "ep18",
@@ -31298,8 +31380,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc13a",
 "ep29",
+"enc13a",
 "ep13",
 "ep17",
 "L-ep04",
@@ -31332,8 +31414,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"L-lf02",
 "enc36a",
+"L-lf02",
 "ep14",
 "ep19",
 "en05b",
@@ -31365,8 +31447,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc35a",
 "ep29",
+"enc35a",
 "ep14",
 "ep18",
 "ep22",
@@ -31396,8 +31478,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc31a",
 "L-lf02",
+"enc31a",
 "ep14",
 "ep18",
 "ep21",
@@ -31431,9 +31513,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
+"enc36a",
 "ep29",
 "L-lf02",
-"enc36a",
 "ep12",
 "ep17",
 "ep20",
@@ -31514,10 +31596,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
+"L-lf02",
+"enc33a",
 "en34",
 "L-ep03v",
-"enc33a",
-"L-lf02",
 "L-ep03",
 "L-ep04",
 "ep26",
@@ -31549,8 +31631,8 @@
 "job": "EDL261105-lib3",
 "used": [
 "en34",
-"L-ep03v",
 "en28",
+"L-ep03v",
 "L-ep03",
 "L-ep04",
 "ep27",
@@ -31559,9 +31641,10 @@
 "ep32",
 "enc05",
 "ep50",
-"ep61"
+"ep61",
+"ep71"
 ],
-"n_used": 12,
+"n_used": 13,
 "usd": 0.75
 },
 {
@@ -31579,8 +31662,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc34a",
 "L-lf02",
+"enc34a",
 "L-lf01",
 "ep13",
 "ep19",
@@ -31649,11 +31732,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
-"L-ep03v",
-"en28",
 "enc21a",
-"L-lf02",
 "enc15a",
+"L-lf02",
+"en28",
+"L-ep03v",
 "L-ep03",
 "ep27",
 "en09",
@@ -31680,9 +31763,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"enc33a",
-"L-lf02",
 "enc03a",
+"L-lf02",
+"enc33a",
 "ep15",
 "ep20",
 "en06",
@@ -31717,9 +31800,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"en34",
 "enc20a",
 "L-lf02",
+"en34",
 "ep15",
 "ep20",
 "en06",
@@ -31779,8 +31862,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc29a",
+"L-lf02",
 "ep12",
 "ep19",
 "ep23",
@@ -31847,12 +31930,12 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib1",
 "used": [
-"enc19a",
-"L-ep03v",
-"enc27a",
 "ep29",
+"enc27a",
 "L-lf02",
+"enc19a",
 "enc23a",
+"L-ep03v",
 "L-ep03",
 "ep14",
 "L-ep04",
@@ -31888,9 +31971,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc13a",
 "ep29",
 "L-lf02",
+"enc13a",
 "enc32a",
 "ep13",
 "ep18",
@@ -31926,11 +32009,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
-"en34",
-"L-ep03v",
 "L-lf02",
 "enc22a",
+"en34",
 "L-lf01",
+"L-ep03v",
 "ep11",
 "L-ep03",
 "ep17",
