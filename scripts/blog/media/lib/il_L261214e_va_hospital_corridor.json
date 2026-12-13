@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A veterans hospital corridor, an elderly veteran in a wheelchair seen from behind being pushed by a nurse, soft daylight.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9f-40a4-7bf6-9232-d90054e2f7ca",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9f-40a4-7bf6-9232-d90054e2f7ca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9f-40a4-7bf6-9232-d90054e2f7ca/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9f-40a4-7bf6-9232-d90054e2f7ca",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9f-40a4-7bf6-9232-d90054e2f7ca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9f-40a4-7bf6-9232-d90054e2f7ca/cancel",
+  "expires_at": "2026-12-20T13:37:24.819593+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9f-40a4-7bf6-9232-d90054e2f7ca/3d8a55d3-6370-4f81-8b32-a3d30a3e2608.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "scripts/blog/media/lib/il_L261214e_va_hospital_corridor.png"
 }

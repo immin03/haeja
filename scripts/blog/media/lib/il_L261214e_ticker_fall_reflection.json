@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A man in a dark suit seen from behind reflected in a glass wall where an abstract red falling line glows.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9e-ab8b-70fc-8872-fcfdf170e1df",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9e-ab8b-70fc-8872-fcfdf170e1df/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9e-ab8b-70fc-8872-fcfdf170e1df/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9e-ab8b-70fc-8872-fcfdf170e1df",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9e-ab8b-70fc-8872-fcfdf170e1df/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9e-ab8b-70fc-8872-fcfdf170e1df/cancel",
+  "expires_at": "2026-12-20T13:36:57.198125+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9e-ab8b-70fc-8872-fcfdf170e1df/2b8b4878-ff91-4126-a180-8194760a0155.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261214e_ticker_fall_reflection.png"
 }

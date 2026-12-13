@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Rows of empty office cubicles in nineteen ninety with switched off beige computers, a few moving boxes on the floor, dim light.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f99-516a-741f-844f-04f1b802a3ed",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f99-516a-741f-844f-04f1b802a3ed/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f99-516a-741f-844f-04f1b802a3ed/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f99-516a-741f-844f-04f1b802a3ed",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f99-516a-741f-844f-04f1b802a3ed/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f99-516a-741f-844f-04f1b802a3ed/cancel",
+  "expires_at": "2026-12-20T13:30:58.622962+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f99-516a-741f-844f-04f1b802a3ed/5405d8c4-16f5-4a06-ab52-7d8db95f1e6f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_empty_cubicles_1990.png"
 }

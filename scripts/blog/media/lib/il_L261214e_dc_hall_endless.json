@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A vast data center hall with endless rows of illuminated server racks disappearing into the distance, one person walking away for scale.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f98-f928-73d7-b027-38c050db732d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f98-f928-73d7-b027-38c050db732d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f98-f928-73d7-b027-38c050db732d/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f98-f928-73d7-b027-38c050db732d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f98-f928-73d7-b027-38c050db732d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f98-f928-73d7-b027-38c050db732d/cancel",
+  "expires_at": "2026-12-20T13:30:35.944538+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f98-f928-73d7-b027-38c050db732d/fd198e90-071b-4da1-9bff-209ddbfc3176.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_dc_hall_endless.png"
 }

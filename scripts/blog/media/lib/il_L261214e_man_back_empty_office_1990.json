@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A man in his forties in a dark suit seen from behind standing alone in a corner office in nineteen ninety, looking out at an empty parking lot at dusk.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9b-5778-7e67-b2b9-1c9ccdc4b767",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9b-5778-7e67-b2b9-1c9ccdc4b767/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9b-5778-7e67-b2b9-1c9ccdc4b767/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9b-5778-7e67-b2b9-1c9ccdc4b767",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9b-5778-7e67-b2b9-1c9ccdc4b767/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9b-5778-7e67-b2b9-1c9ccdc4b767/cancel",
+  "expires_at": "2026-12-20T13:33:13.403278+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9b-5778-7e67-b2b9-1c9ccdc4b767/a6f642bc-3223-45c0-80e9-768eea6478ed.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_man_back_empty_office_1990.png"
 }

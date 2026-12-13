@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An older lean man and a man in his forties, both in dark jackets, seen from behind walking together down a Hollywood studio backlot street between sound stages.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f99-86d9-785c-b3df-f324beed5147",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f99-86d9-785c-b3df-f324beed5147/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f99-86d9-785c-b3df-f324beed5147/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f99-86d9-785c-b3df-f324beed5147",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f99-86d9-785c-b3df-f324beed5147/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f99-86d9-785c-b3df-f324beed5147/cancel",
+  "expires_at": "2026-12-20T13:31:15.480728+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f99-86d9-785c-b3df-f324beed5147/d8eaf140-ae4b-4f27-b567-320cfd6d79a0.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261214e_father_son_back_studio.png"
 }

@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: The wooden gate of a large Japanese style estate in California with maple trees and a stone lantern, morning mist.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9b-6a55-7823-859b-415215fb0397",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9b-6a55-7823-859b-415215fb0397/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9b-6a55-7823-859b-415215fb0397/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9b-6a55-7823-859b-415215fb0397",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9b-6a55-7823-859b-415215fb0397/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9b-6a55-7823-859b-415215fb0397/cancel",
+  "expires_at": "2026-12-20T13:33:23.747716+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9b-6a55-7823-859b-415215fb0397/d41d19df-846a-477b-bce2-1906f4901833.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261214e_mansion_gate_garden.png"
 }

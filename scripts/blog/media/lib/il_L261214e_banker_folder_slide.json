@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A banker's hands sliding a thick leather folder across a polished dark wood desk toward another person's hands, private bank office, soft window light.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f97-3bd6-72a0-9f02-c9b21c8f73d7",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f97-3bd6-72a0-9f02-c9b21c8f73d7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f97-3bd6-72a0-9f02-c9b21c8f73d7/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f97-3bd6-72a0-9f02-c9b21c8f73d7",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f97-3bd6-72a0-9f02-c9b21c8f73d7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f97-3bd6-72a0-9f02-c9b21c8f73d7/cancel",
+  "expires_at": "2026-12-20T13:28:42.386386+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f97-3bd6-72a0-9f02-c9b21c8f73d7/7f40ce10-62a8-4d3a-b6fb-ec35a5c100be.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_banker_folder_slide.png"
 }

@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A tablet on a marble table showing an abstract steady line chart without any numbers, a hand holding a coffee cup nearby.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9d-8640-742d-b10e-aec69304e50c",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9d-8640-742d-b10e-aec69304e50c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9d-8640-742d-b10e-aec69304e50c/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9d-8640-742d-b10e-aec69304e50c",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9d-8640-742d-b10e-aec69304e50c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9d-8640-742d-b10e-aec69304e50c/cancel",
+  "expires_at": "2026-12-20T13:36:37.056134+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9d-8640-742d-b10e-aec69304e50c/59d07a16-4bcf-492f-b620-6303f13d5518.png"
+   }
+  ]
+ },
+ "seconds": 74,
+ "file": "scripts/blog/media/lib/il_L261214e_stock_chart_tablet.png"
 }

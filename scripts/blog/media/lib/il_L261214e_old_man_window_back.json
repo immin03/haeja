@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An elderly lean man in a black turtleneck seen from behind, standing at a floor to ceiling window of a minimalist house looking at the Pacific Ocean, early morning.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9c-2237-7259-8408-70497ba22cbc",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9c-2237-7259-8408-70497ba22cbc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9c-2237-7259-8408-70497ba22cbc/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9c-2237-7259-8408-70497ba22cbc",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9c-2237-7259-8408-70497ba22cbc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9c-2237-7259-8408-70497ba22cbc/cancel",
+  "expires_at": "2026-12-20T13:34:02.329964+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9c-2237-7259-8408-70497ba22cbc/dc425b09-f4be-4c38-94a5-5e5e0c637db7.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_old_man_window_back.png"
 }

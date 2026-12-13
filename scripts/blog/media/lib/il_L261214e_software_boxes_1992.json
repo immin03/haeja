@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A warehouse in nineteen ninety two with pallets of shrink wrapped software boxes being loaded by workers seen from behind, plain boxes without any printing.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f9d-3f53-7b9c-9b53-9f8c7232b39d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9d-3f53-7b9c-9b53-9f8c7232b39d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9d-3f53-7b9c-9b53-9f8c7232b39d/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f9d-3f53-7b9c-9b53-9f8c7232b39d",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f9d-3f53-7b9c-9b53-9f8c7232b39d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f9d-3f53-7b9c-9b53-9f8c7232b39d/cancel",
+  "expires_at": "2026-12-20T13:35:40.005788+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f9d-3f53-7b9c-9b53-9f8c7232b39d/77188f41-0690-419c-98ef-0e2e3d436d2d.png"
+   }
+  ]
+ },
+ "seconds": 37,
+ "file": "scripts/blog/media/lib/il_L261214e_software_boxes_1992.png"
 }

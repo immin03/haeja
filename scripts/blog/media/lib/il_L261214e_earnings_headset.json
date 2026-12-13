@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A headset and microphone lying on a desk beside a speakerphone in a corporate finance office at dusk, ready for a conference call.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f99-1c05-784c-a58d-efd051c53f9a",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f99-1c05-784c-a58d-efd051c53f9a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f99-1c05-784c-a58d-efd051c53f9a/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f99-1c05-784c-a58d-efd051c53f9a",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f99-1c05-784c-a58d-efd051c53f9a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f99-1c05-784c-a58d-efd051c53f9a/cancel",
+  "expires_at": "2026-12-20T13:30:43.428011+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f99-1c05-784c-a58d-efd051c53f9a/eea22ee3-d142-4cef-ba4d-6bf201aeb6a3.png"
+   }
+  ]
+ },
+ "seconds": 12,
+ "file": "scripts/blog/media/lib/il_L261214e_earnings_headset.png"
 }

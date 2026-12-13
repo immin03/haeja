@@ -5,11 +5,29 @@
   "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A twelve year old boy in nineteen fifties clothes sitting on apartment front steps seen from behind, looking down an empty Chicago street at dusk.",
   "aspect_ratio": "16:9"
  },
- "submit_http": 403,
+ "submit_http": 200,
  "submit": {
-  "detail": "not_enough_credits"
+  "status": "queued",
+  "request_id": "01a26f97-db72-7421-833b-a29c9691cea1",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f97-db72-7421-833b-a29c9691cea1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f97-db72-7421-833b-a29c9691cea1/cancel",
+  "expires_after": 604800
  },
  "est_usd": 0.015,
  "usd_hf": 0.015,
- "status": "submit_failed"
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26f97-db72-7421-833b-a29c9691cea1",
+  "status_url": "https://api.higgsfield.ai/requests/01a26f97-db72-7421-833b-a29c9691cea1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26f97-db72-7421-833b-a29c9691cea1/cancel",
+  "expires_at": "2026-12-20T13:29:24.245174+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26f97-db72-7421-833b-a29c9691cea1/bd3fc86c-3262-425e-a308-afe81916dba7.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_boy_back_stoop.png"
 }
