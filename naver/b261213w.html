@@ -1,0 +1,206 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 다이소는 물가가 이렇게 올랐는데 왜 아직 5,000원 넘는 물건이 없을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">다이소는 물가가 이렇게 올랐는데 왜 아직 5,000원 넘는 물건이 없을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261213w/01.jpg" alt="물건이 가득한 진열대 사이로 장바구니 카트를 밀며 물건을 고르는 사람" width="720"></p>
+<p><br></p>
+<p><b><span style="color:#000000">요약</span></b></p><p><span style="color:#000000">· 다이소 가격표는 귀찮음에서 태어났습니다. 그리고 지금도 다이소에서는 가격표가 먼저 정해지고, 물건이 그 값에 맞춰집니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">1972년 일본 히로시마에서 트럭 한 대가 동네를 돌며 물건을 팔았습니다. 짐칸에서 물건을 꺼내던 사람은 스물아홉 살 야노 히로타케였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">야노는 장인의 수산물 사업을 물려받았다가 망했고, 백과사전 외판원까지 거친 뒤였습니다. 트럭 장사는 그렇게 여러 번 넘어진 뒤에 시작한 일이었죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">사람이 몰리면 야노는 정신이 없었습니다. 물건마다 값을 따로 매기고 가격표를 붙일 시간이 모자랐거든요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 모든 물건을 같은 값에 팔기로 했습니다. 일본 다이소의 출발점인 100엔이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">세계에서 가장 유명한 균일가 매장은 이렇게 가격표 붙이기가 귀찮아서 시작됐습니다. 지금 다이소 간판은 스무 개가 넘는 나라에 걸려 있어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국 다이소도 비슷한 원칙을 지킵니다. 매장의 물건은 500원부터 5,000원까지 여섯 가지 값 가운데 하나예요. 물가가 이만큼 올랐는데도 그 위로 올라간 가격표는 없습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 아성다이소가 지난해 판 물건값을 모두 더하면 4조 원이 넘습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">가장 비싼 가격표를 묶어 둔 채 이렇게 팔 수 있는 이유는 일본 트럭보다 한 세기 앞선 미국 이야기에서 먼저 보입니다. 가격 천장이라는 생각이 처음 매장이 된 곳이에요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">가격 천장을 처음 만든 사람은 첫 상점을 두 달 만에 닫았다</span></b></span></p>
+
+<p><span style="color:#000000">1879년 2월 미국 뉴욕주 유티카의 뒷골목에 작은 상점이 문을 열었습니다. 주인은 프랭크 울워스였어요. 모든 물건을 5센트에 파는 상점이었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">울워스는 일하던 상점에서 싼 물건만 모아 둔 진열대가 잘 팔리는 걸 보고 이 상점을 냈습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">하지만 몇 주가 지나자 발길이 줄었어요. 울워스는 뒷골목에 상점을 낸 게 실수였다고 보고 두 달쯤 만에 문을 닫았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그해 6월 펜실베이니아주 랭커스터의 큰길에서 다시 문을 열었는데, 이번에는 10센트짜리 물건도 함께 놓았어요. 광고는 한 줄도 하지 않았는데 첫날 들여온 물건의 30% 넘게 팔렸습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">물건값을 10센트 아래로 묶은 울워스 상점은 미국 전역으로 퍼졌습니다. 울워스 회사는 대공황이 한창이던 1932년에야 상한을 20센트로 올렸고, 몇 년 뒤에는 아예 없앴어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">미국에 남아 있던 마지막 울워스 상점들이 문을 닫은 해가 1997년입니다. 같은 해 5월 서울 천호동에서 열세 평 남짓한 매장 하나가 문을 열었어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">1997년 천호동 작은 매장, 그해 가을 외환위기가 왔다</span></b></span></p>
+
+<p><span style="color:#000000">매장 이름은 아스코이븐프라자였습니다. 지금 다이소의 첫 매장이에요. 박정부 회장이 세운 유통 회사 아성산업이 연, 한국 첫 균일가 매장이었죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">문을 연 그해 가을 외환위기가 닥쳤습니다. 월급봉투가 얇아지던 시절, 사람들은 1,000원짜리 물건을 파는 매장을 다시 보기 시작했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">유통업계는 이런 매장을 불황형 업태라고 불렀습니다. 경기가 나쁠수록 오히려 주목받는 장사를 가리키는 말이었죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">일본도 비슷한 길을 걸었습니다. 야노 히로타케가 다이소 이름을 단 첫 매장을 연 건 1991년, 일본의 거품이 꺼지고 몇 해 지나서였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">월급이 오르지 않자 일본 사람들은 100엔 매장을 찾았습니다. 다이소는 물가가 오히려 내려가던 일본 경제를 상징하는 이름이 됐어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이름이 같다 보니 한국 다이소는 오래 일본계라는 말을 들었습니다. 박정부 회장이 일본 다이소에 물건을 대던 인연으로 일본 쪽이 한국 다이소의 주주가 됐거든요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그 지분을 2023년 12월 아성 쪽이 모두 사들였습니다. 회사는 값을 밝히지 않았지만, 아시아경제는 일본 쪽이 처음 넣은 돈의 130배가 넘는 값이었다고 보도했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">일본 주주에게는 다이소에서 산 물건 가운데 가장 남는 장사였을 겁니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">다이소는 가격을 먼저 정하고 물건을 바꾼다</span></b></span></p>
+
+<p><span style="color:#000000">그럼 그 천장 아래에서 어떻게 그렇게 많이 팔까요. 답은 순서에 있습니다. 보통은 물건을 만든 뒤 값을 붙이는데, 다이소는 물건을 어떻게 만들지 정하기 전에 값부터 정해요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">만드는 회사가 그 값을 받아들이지 않으면 크기나 재료 같은 사양을 바꿔서 값을 맞춰요. 대신 값은 현금으로 치르고 한 번에 많이 삽니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이런 장면도 전해집니다. 다이소 상품팀이 길 가던 사람들에게 새 물건과 1,000원짜리 지폐 중 하나를 고르게 했는데, 지폐를 고르면 다시 돌아가 물건을 고쳤다고 해요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">매장 물건의 절반 넘게가 1,000원짜리입니다. 2,000원짜리까지 합치면 열에 여덟이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">광고도 거의 하지 않습니다. 지난해 광고비는 매출의 0.12%였어요. TV에서 다이소 광고를 본 기억이 잘 안 나는 데는 이유가 있었던 거죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">랭커스터의 울워스도 광고 한 줄 없이 첫날 장사를 했습니다. 균일가 매장은 예나 지금이나 가격표가 곧 광고인 장사예요.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261213w/02.png" alt="다이소가 1만 원어치 팔 때 남는 돈" width="720"></p><p><span style="color:#555555;font-size:14px">다이소가 1만 원어치 팔 때 남는 돈</span></p>
+<p><br></p>
+<p><span style="color:#000000">지난해 아성다이소는 4조 5천억 원어치를 팔았습니다. 물건값과 월급, 임대료를 다 치르고 남긴 돈은 그중 10%가 조금 안 돼요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그림처럼 같은 1만 원어치를 팔아도 남는 돈이 150원쯤 늘었습니다. 가격표는 그대로 두고 남는 돈을 조금씩 늘려 온 거죠.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">약사들은 다이소 영양제에 성명을 냈다</span></b></span></p>
+
+<p><span style="color:#000000">물론 이 방식에는 대가가 따릅니다. 값을 먼저 정하면 누군가는 그 값에 맞춰야 해요. 대개는 물건을 만드는 회사입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">지난해 2월 다이소는 제약회사 세 곳의 영양제를 들여와 5,000원 아래 값에 팔기 시작했습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">약국에서는 같은 이름의 제품이 2만~3만 원대였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">대신 다이소 제품은 한 달 치로 양을 줄이고 성분 일부를 덜어 낸 것이었습니다. 한 제약회사는 알약 하나 값으로 따지면 약국보다 싸지 않다고 해명하기도 했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">대한약사회는 곧바로 규탄 성명을 냈고, 제약회사 한 곳은 출시 5일 만에 공급을 멈췄습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그러자 이번에는 소비자단체들이 약사회를 규탄하는 성명을 냈어요. 공정거래위원회도 약사회 조사에 나섰습니다. 영양제 한 통 값을 두고 성명이 두 번 오간 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">걱정하는 쪽의 이야기도 들어 볼 만합니다. 값을 못 올리는 회사는 결국 물건의 양과 재료를 덜어 내며 버틸 수밖에 없다는 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">울워스도 끝내 10센트 천장을 내려놓았습니다. 천장을 지키는 일이 늘 이기는 길은 아니었어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">값을 못 올리는 회사가 이익을 늘리는 법</span></b></span></p>
+
+<p><span style="color:#000000">다이소 매장의 월세는 찾는 사람이 두 배로 늘어도 그대로입니다. 물류센터 비용도 물건을 더 실어 나른다고 그만큼 늘지 않아요. 그래서 많이 팔수록 1만 원어치마다 남는 돈이 커집니다. 이걸 영업 레버리지라고 불러요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다이소의 2022년과 지난해를 나란히 놓으면 판 돈은 1.5배 남짓이 됐는데 남긴 돈은 두 배 가까이 됐습니다. 값을 못 올리는 회사를 볼 때 저는 이 두 속도부터 비교합니다. 남긴 돈이 판 돈보다 빨리 늘면 많이 팔아서 버는 구조가 돌아가고 있는 겁니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">다이소의 가격 천장이 버티는지 보려면</span></b></span></p>
+
+<p><span style="color:#000000">앞으로 볼 숫자는 두 개입니다. 첫째는 1만 원어치를 팔아 남기는 돈이에요. 지금은 1,000원에 조금 못 미치는데, 이 숫자가 뒷걸음질하면 천장 아래에서 버티기가 힘들어졌다는 신호로 읽을 수 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">둘째는 가장 비싼 가격표 위에 새 가격표가 붙는지입니다. 다이소는 물류센터와 매장에 돈을 더 쓰겠다고 했어요. 값을 올리는 대신 더 많이 팔아서 버티겠다는 계획이죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">일곱 번째 가격표가 생기는 날이 오면, 울워스가 1932년에 내린 결정을 다이소도 내린 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">1972년 야노 히로타케는 가격표를 붙일 시간이 없어서 모든 물건에 같은 값을 매겼습니다. 반세기가 지난 지금, 그 귀찮음에서 나온 원칙이 한국에서만 한 해 4조 원어치 물건을 고르는 기준이 됐어요. 다이소에서 가장 비싼 가격표가 얼마나 오래 5,000원으로 남을지, 저는 그게 이 회사의 진짜 성적표라고 봅니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">값을 스스로 지키는 회사들의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/?utm_source=naver&amp;utm_campaign=b261213w">기업 숫자 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#다이소 #아성다이소 #박정부 #균일가 #울워스 #야노히로타케 #일본다이소 #다이소영양제 #영업레버리지 #외환위기</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 야노 히로타케와 일본 다이소 이야기는 걸프뉴스(AP·블룸버그, 2024년 2월 20일)·블룸버그(2017년 7월 3일)·도쿄위켄더(2001년 9월 21일), 울워스 이야기는 울워스 박물관과 미국 의회도서관 블로그(2022년 5월 9일)·비즈니스 히스토리 리뷰(2017년), 다이소 첫 매장과 상품 이야기는 헤럴드경제(2025년 1월 19일)·코리아중앙데일리(2019년 6월 2일), 일본 지분 인수는 아시아경제(2023년 12월 12일), 실적은 한국경제(2025년 4월 14일)·SBS Biz(2026년 4월 14일)·비즈워치(2026년 4월 27일), 영양제 논란은 데일리팜(2025년 2월 28일·3월 7일·12월 19일)·브릿지경제(2025년 3월 4일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261213w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261213w/01.jpg" download="valuenote-b261213w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261213w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261213w/02.png" download="valuenote-b261213w-2.png"><img src="https://www.valuenote.co.kr/naver/b261213w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-13 10:11</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-13 10:11</b> · 수정: 독립 검토 2차 반영</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 물건이 가득한 진열대 사이로 장바구니 카트를 밀며 물건을 고르는 사람]\n\n요약\n· 다이소 가격표는 귀찮음에서 태어났습니다. 그리고 지금도 다이소에서는 가격표가 먼저 정해지고, 물건이 그 값에 맞춰집니다.\n\n1972년 일본 히로시마에서 트럭 한 대가 동네를 돌며 물건을 팔았습니다. 짐칸에서 물건을 꺼내던 사람은 스물아홉 살 야노 히로타케였어요.\n\n야노는 장인의 수산물 사업을 물려받았다가 망했고, 백과사전 외판원까지 거친 뒤였습니다. 트럭 장사는 그렇게 여러 번 넘어진 뒤에 시작한 일이었죠.\n\n사람이 몰리면 야노는 정신이 없었습니다. 물건마다 값을 따로 매기고 가격표를 붙일 시간이 모자랐거든요.\n\n그래서 모든 물건을 같은 값에 팔기로 했습니다. 일본 다이소의 출발점인 100엔이에요.\n\n세계에서 가장 유명한 균일가 매장은 이렇게 가격표 붙이기가 귀찮아서 시작됐습니다. 지금 다이소 간판은 스무 개가 넘는 나라에 걸려 있어요.\n\n한국 다이소도 비슷한 원칙을 지킵니다. 매장의 물건은 500원부터 5,000원까지 여섯 가지 값 가운데 하나예요. 물가가 이만큼 올랐는데도 그 위로 올라간 가격표는 없습니다.\n\n그런데 아성다이소가 지난해 판 물건값을 모두 더하면 4조 원이 넘습니다.\n\n가장 비싼 가격표를 묶어 둔 채 이렇게 팔 수 있는 이유는 일본 트럭보다 한 세기 앞선 미국 이야기에서 먼저 보입니다. 가격 천장이라는 생각이 처음 매장이 된 곳이에요.\n\n■ 가격 천장을 처음 만든 사람은 첫 상점을 두 달 만에 닫았다\n\n1879년 2월 미국 뉴욕주 유티카의 뒷골목에 작은 상점이 문을 열었습니다. 주인은 프랭크 울워스였어요. 모든 물건을 5센트에 파는 상점이었습니다.\n\n울워스는 일하던 상점에서 싼 물건만 모아 둔 진열대가 잘 팔리는 걸 보고 이 상점을 냈습니다.\n\n하지만 몇 주가 지나자 발길이 줄었어요. 울워스는 뒷골목에 상점을 낸 게 실수였다고 보고 두 달쯤 만에 문을 닫았습니다.\n\n그해 6월 펜실베이니아주 랭커스터의 큰길에서 다시 문을 열었는데, 이번에는 10센트짜리 물건도 함께 놓았어요. 광고는 한 줄도 하지 않았는데 첫날 들여온 물건의 30% 넘게 팔렸습니다.\n\n물건값을 10센트 아래로 묶은 울워스 상점은 미국 전역으로 퍼졌습니다. 울워스 회사는 대공황이 한창이던 1932년에야 상한을 20센트로 올렸고, 몇 년 뒤에는 아예 없앴어요.\n\n미국에 남아 있던 마지막 울워스 상점들이 문을 닫은 해가 1997년입니다. 같은 해 5월 서울 천호동에서 열세 평 남짓한 매장 하나가 문을 열었어요.\n\n■ 1997년 천호동 작은 매장, 그해 가을 외환위기가 왔다\n\n매장 이름은 아스코이븐프라자였습니다. 지금 다이소의 첫 매장이에요. 박정부 회장이 세운 유통 회사 아성산업이 연, 한국 첫 균일가 매장이었죠.\n\n문을 연 그해 가을 외환위기가 닥쳤습니다. 월급봉투가 얇아지던 시절, 사람들은 1,000원짜리 물건을 파는 매장을 다시 보기 시작했어요.\n\n유통업계는 이런 매장을 불황형 업태라고 불렀습니다. 경기가 나쁠수록 오히려 주목받는 장사를 가리키는 말이었죠.\n\n일본도 비슷한 길을 걸었습니다. 야노 히로타케가 다이소 이름을 단 첫 매장을 연 건 1991년, 일본의 거품이 꺼지고 몇 해 지나서였어요.\n\n월급이 오르지 않자 일본 사람들은 100엔 매장을 찾았습니다. 다이소는 물가가 오히려 내려가던 일본 경제를 상징하는 이름이 됐어요.\n\n이름이 같다 보니 한국 다이소는 오래 일본계라는 말을 들었습니다. 박정부 회장이 일본 다이소에 물건을 대던 인연으로 일본 쪽이 한국 다이소의 주주가 됐거든요.\n\n그 지분을 2023년 12월 아성 쪽이 모두 사들였습니다. 회사는 값을 밝히지 않았지만, 아시아경제는 일본 쪽이 처음 넣은 돈의 130배가 넘는 값이었다고 보도했어요.\n\n일본 주주에게는 다이소에서 산 물건 가운데 가장 남는 장사였을 겁니다.\n\n■ 다이소는 가격을 먼저 정하고 물건을 바꾼다\n\n그럼 그 천장 아래에서 어떻게 그렇게 많이 팔까요. 답은 순서에 있습니다. 보통은 물건을 만든 뒤 값을 붙이는데, 다이소는 물건을 어떻게 만들지 정하기 전에 값부터 정해요.\n\n만드는 회사가 그 값을 받아들이지 않으면 크기나 재료 같은 사양을 바꿔서 값을 맞춰요. 대신 값은 현금으로 치르고 한 번에 많이 삽니다.\n\n이런 장면도 전해집니다. 다이소 상품팀이 길 가던 사람들에게 새 물건과 1,000원짜리 지폐 중 하나를 고르게 했는데, 지폐를 고르면 다시 돌아가 물건을 고쳤다고 해요.\n\n매장 물건의 절반 넘게가 1,000원짜리입니다. 2,000원짜리까지 합치면 열에 여덟이에요.\n\n광고도 거의 하지 않습니다. 지난해 광고비는 매출의 0.12%였어요. TV에서 다이소 광고를 본 기억이 잘 안 나는 데는 이유가 있었던 거죠.\n\n랭커스터의 울워스도 광고 한 줄 없이 첫날 장사를 했습니다. 균일가 매장은 예나 지금이나 가격표가 곧 광고인 장사예요.\n\n[사진: 다이소가 1만 원어치 팔 때 남는 돈]\n\n지난해 아성다이소는 4조 5천억 원어치를 팔았습니다. 물건값과 월급, 임대료를 다 치르고 남긴 돈은 그중 10%가 조금 안 돼요.\n\n그림처럼 같은 1만 원어치를 팔아도 남는 돈이 150원쯤 늘었습니다. 가격표는 그대로 두고 남는 돈을 조금씩 늘려 온 거죠.\n\n■ 약사들은 다이소 영양제에 성명을 냈다\n\n물론 이 방식에는 대가가 따릅니다. 값을 먼저 정하면 누군가는 그 값에 맞춰야 해요. 대개는 물건을 만드는 회사입니다.\n\n지난해 2월 다이소는 제약회사 세 곳의 영양제를 들여와 5,000원 아래 값에 팔기 시작했습니다.\n\n약국에서는 같은 이름의 제품이 2만~3만 원대였어요.\n\n대신 다이소 제품은 한 달 치로 양을 줄이고 성분 일부를 덜어 낸 것이었습니다. 한 제약회사는 알약 하나 값으로 따지면 약국보다 싸지 않다고 해명하기도 했어요.\n\n대한약사회는 곧바로 규탄 성명을 냈고, 제약회사 한 곳은 출시 5일 만에 공급을 멈췄습니다.\n\n그러자 이번에는 소비자단체들이 약사회를 규탄하는 성명을 냈어요. 공정거래위원회도 약사회 조사에 나섰습니다. 영양제 한 통 값을 두고 성명이 두 번 오간 거예요.\n\n걱정하는 쪽의 이야기도 들어 볼 만합니다. 값을 못 올리는 회사는 결국 물건의 양과 재료를 덜어 내며 버틸 수밖에 없다는 거예요.\n\n울워스도 끝내 10센트 천장을 내려놓았습니다. 천장을 지키는 일이 늘 이기는 길은 아니었어요.\n\n■ 값을 못 올리는 회사가 이익을 늘리는 법\n\n다이소 매장의 월세는 찾는 사람이 두 배로 늘어도 그대로입니다. 물류센터 비용도 물건을 더 실어 나른다고 그만큼 늘지 않아요. 그래서 많이 팔수록 1만 원어치마다 남는 돈이 커집니다. 이걸 영업 레버리지라고 불러요.\n\n다이소의 2022년과 지난해를 나란히 놓으면 판 돈은 1.5배 남짓이 됐는데 남긴 돈은 두 배 가까이 됐습니다. 값을 못 올리는 회사를 볼 때 저는 이 두 속도부터 비교합니다. 남긴 돈이 판 돈보다 빨리 늘면 많이 팔아서 버는 구조가 돌아가고 있는 겁니다.\n\n■ 다이소의 가격 천장이 버티는지 보려면\n\n앞으로 볼 숫자는 두 개입니다. 첫째는 1만 원어치를 팔아 남기는 돈이에요. 지금은 1,000원에 조금 못 미치는데, 이 숫자가 뒷걸음질하면 천장 아래에서 버티기가 힘들어졌다는 신호로 읽을 수 있습니다.\n\n둘째는 가장 비싼 가격표 위에 새 가격표가 붙는지입니다. 다이소는 물류센터와 매장에 돈을 더 쓰겠다고 했어요. 값을 올리는 대신 더 많이 팔아서 버티겠다는 계획이죠.\n\n일곱 번째 가격표가 생기는 날이 오면, 울워스가 1932년에 내린 결정을 다이소도 내린 겁니다.\n\n1972년 야노 히로타케는 가격표를 붙일 시간이 없어서 모든 물건에 같은 값을 매겼습니다. 반세기가 지난 지금, 그 귀찮음에서 나온 원칙이 한국에서만 한 해 4조 원어치 물건을 고르는 기준이 됐어요. 다이소에서 가장 비싼 가격표가 얼마나 오래 5,000원으로 남을지, 저는 그게 이 회사의 진짜 성적표라고 봅니다.\n\n값을 스스로 지키는 회사들의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n기업 숫자 더 보기 https://www.valuenote.co.kr/?utm_source=naver&utm_campaign=b261213w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 야노 히로타케와 일본 다이소 이야기는 걸프뉴스(AP·블룸버그, 2024년 2월 20일)·블룸버그(2017년 7월 3일)·도쿄위켄더(2001년 9월 21일), 울워스 이야기는 울워스 박물관과 미국 의회도서관 블로그(2022년 5월 9일)·비즈니스 히스토리 리뷰(2017년), 다이소 첫 매장과 상품 이야기는 헤럴드경제(2025년 1월 19일)·코리아중앙데일리(2019년 6월 2일), 일본 지분 인수는 아시아경제(2023년 12월 12일), 실적은 한국경제(2025년 4월 14일)·SBS Biz(2026년 4월 14일)·비즈워치(2026년 4월 27일), 영양제 논란은 데일리팜(2025년 2월 28일·3월 7일·12월 19일)·브릿지경제(2025년 3월 4일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#다이소 #아성다이소 #박정부 #균일가 #울워스 #야노히로타케 #일본다이소 #다이소영양제 #영업레버리지 #외환위기";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261213w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
