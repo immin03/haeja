@@ -1,0 +1,33 @@
+{
+ "id": "il_L261214e_studio_gate_arch_v3",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, teal and amber color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Every surface is blank: no signage, no banners, no writing on paper, no characters on any screen. Scene: Exterior of huge beige windowless film studio soundstage buildings with a giant sliding door half open, a golf cart parked outside, tall palm trees, sunny Los Angeles morning, no signs anywhere.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26fa4-80e0-7429-905e-2a21160a9ce8",
+  "status_url": "https://api.higgsfield.ai/requests/01a26fa4-80e0-7429-905e-2a21160a9ce8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26fa4-80e0-7429-905e-2a21160a9ce8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a26fa4-80e0-7429-905e-2a21160a9ce8",
+  "status_url": "https://api.higgsfield.ai/requests/01a26fa4-80e0-7429-905e-2a21160a9ce8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26fa4-80e0-7429-905e-2a21160a9ce8/cancel",
+  "expires_at": "2026-12-20T13:43:09.491356+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a26fa4-80e0-7429-905e-2a21160a9ce8/77e3bc3d-3227-42b7-ada0-c94b56195536.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261214e_studio_gate_arch_v3.png"
+}
