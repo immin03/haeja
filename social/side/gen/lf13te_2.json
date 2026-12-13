@@ -1,0 +1,31 @@
+{
+ "id": "lf13te_2",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. Close-up of his face, head turned toward the camera with a cold, stern, disappointed glare, jaw set hard, eyebrows lowered, bright dramatic golden side light, background a blurred deep teal Roman stone wall. Ancient Roman setting only, photorealistic cinematic. Extreme close-up portrait: the face fills the right 40 percent of a horizontal 16:9 frame, eyes level with the upper third, the left 60 percent of the frame a soft out-of-focus plain background with no objects. Bright vivid saturated colours, crisp sharp detail on the skin and eyes, strong emotional expression. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26cb8-409f-7672-8774-a43f859d79b5",
+  "status_url": "https://api.higgsfield.ai/requests/01a26cb8-409f-7672-8774-a43f859d79b5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26cb8-409f-7672-8774-a43f859d79b5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "failed",
+ "result": {
+  "status": "failed",
+  "error": "Your credit balance is too low to complete this request. Please top up your balance and try again.",
+  "request_id": "01a26cb8-409f-7672-8774-a43f859d79b5",
+  "status_url": "https://api.higgsfield.ai/requests/01a26cb8-409f-7672-8774-a43f859d79b5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26cb8-409f-7672-8774-a43f859d79b5/cancel",
+  "expires_at": "2026-12-20T00:05:44.441332+00:00"
+ },
+ "seconds": 6
+}

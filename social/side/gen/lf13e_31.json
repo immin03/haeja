@@ -1,0 +1,31 @@
+{
+ "id": "lf13e_31",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing alone on a quiet hill above a Roman town at golden evening, wind moving his red cloak, a peaceful, self-possessed face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a26cb8-25a3-7989-a08e-6c3d169d7de8",
+  "status_url": "https://api.higgsfield.ai/requests/01a26cb8-25a3-7989-a08e-6c3d169d7de8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26cb8-25a3-7989-a08e-6c3d169d7de8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "failed",
+ "result": {
+  "status": "failed",
+  "error": "Your credit balance is too low to complete this request. Please top up your balance and try again.",
+  "request_id": "01a26cb8-25a3-7989-a08e-6c3d169d7de8",
+  "status_url": "https://api.higgsfield.ai/requests/01a26cb8-25a3-7989-a08e-6c3d169d7de8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a26cb8-25a3-7989-a08e-6c3d169d7de8/cancel",
+  "expires_at": "2026-12-20T00:05:37.444335+00:00"
+ },
+ "seconds": 6
+}
