@@ -422,7 +422,7 @@ for _s in sc:
 b = lambda n, t: (n, t)
 I = lambda k: G(f"il_L261214e_{k}")
 CUTS = {
- "[훅] 세계 1위": [["commons_ellison_2.jpg", I("sushi_three_seats")],
+ "[훅] 세계 1위": [["commons_ellison_2.jpg", I("dinner_three_backs")],
                [I("traders_applaud_v2"), I("campus_towers_lagoon"), I("yacht_sunset")]],
  "[훅] 사라진 336조": [[I("ticker_red_wall"), I("empty_vault_light")],
                  [I("share_certs_safe"), I("banker_folder_slide")]],
@@ -494,7 +494,7 @@ else:
                              [b("son2_abilene_drone", 20), I("abilene_buildings_row")]]
 if HAVE("hear"):
     CUTS["[5장] 청문회"] = [[I("capitol_morning"), I("hearing_room_back"), I("va_hospital_corridor")]]
-    CUTS["[5장] 의원과 증인의 답"] = [[b("le_hear_super_a", 55), I("hospital_computer_cart"), I("witness_microphone")]]
+    CUTS["[5장] 의원과 증인의 답"] = [[b("le_hear_super_a_crop", 0), I("hospital_computer_cart"), I("witness_microphone")]]
 else:
     CUTS["[5장] 청문회(해설)"] = [[I("capitol_morning"), I("hearing_room_back"), I("va_hospital_corridor")],
                              [I("hospital_computer_cart"), I("witness_microphone")]]
