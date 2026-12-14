@@ -15,8 +15,9 @@ PH = dict(a=("commons_ellison_2.jpg", 900, 420, -40), b=("commons_ellison_1.jpg"
 def sets():
     return [
         dict(kind="full", file="thumb_a.jpg", photo=land(*PH["a"], tag="a"), cy=.7, top=TOP, ts=72, bz=104, l1=[("세계 1위 부자", "w")], l2=[("15개월 만에 -336조", "pink")]),
-        dict(kind="full", file="thumb_b.jpg", photo=land(*PH["b"], tag="b"), cy=.7, top=TOP, ts=72, bz=104, l1=[("주식 4억 주가", "w")], l2=[("담보로 잡혔다", "pink")]),
-        dict(kind="full", file="thumb_c.jpg", photo=land(*PH["c"], tag="c"), cy=.7, top=TOP, ts=72, bz=104, l1=[("336조가 사라져도", "w")], l2=[("못 파는 이유", "pink")]),
+        dict(kind="full", file="thumb_b.jpg", photo=land(*PH["b"], tag="b"), cy=.7, top=TOP, ts=72, bz=104, l1=[("AI 버블에 물린 돈", "w")], l2=[("빚만 166조 원", "pink")]),
+        dict(kind="full", file="thumb_c.jpg", photo=land(*PH["c"], tag="c"), cy=.7, top=TOP, ts=72, bz=104, l1=[("AI 버블의", "w")], l2=[("또 다른 주범", "pink")]),
+        dict(kind="full", file="thumb_d.jpg", photo=land(*PH["a"], tag="d"), cy=.7, top=TOP, ts=72, bz=104, l1=[("오픈AI에 398조", "w")], l2=[("빚내서 걸었다", "pink")]),
     ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
