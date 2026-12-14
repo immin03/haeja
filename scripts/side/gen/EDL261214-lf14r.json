@@ -1,0 +1,36 @@
+[
+ {
+  "id": "lf14r_19b",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a cluttered ancient Roman storeroom crammed with stacked bronze vessels, clay amphorae, carved wooden chests and rolled wool rugs, dust floating in a shaft of light from a high window, no couches, no sofas Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "lf14te_2b",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands outdoors in a sunlit Roman forum in strong late-afternoon sunset light, behind him a blurred auction table of golden cups and silk robes under a vivid orange and gold sky, looking straight at the camera with a firm, unshaken, dignified calm, jaw set. Bright, high-key, vivid warm orange and gold colours, sun on his face. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus bright sunlit background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos."
+  }
+ },
+ {
+  "id": "lf14te_3b",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He sits outdoors on a white stone step in bright early-morning sunshine, a clear pale blue sky and sunlit white stone walls behind him, holding a piece of plain bread over a simple clay bowl, a gentle, peaceful, relieved smile with softened eyes. Bright, high-key, airy daylight, soft blue, white and cream colours. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus bright sunlit background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos."
+  }
+ }
+]

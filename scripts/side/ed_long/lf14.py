@@ -239,7 +239,13 @@ THUMBS = {
  f"{PFX}te_3": "He sits on a stone step at dawn holding a piece of plain bread over a simple clay bowl, a gentle, peaceful, relieved half-smile with softened eyes, "
                "pale golden morning light on his face and soft blue shadow." + THV_TAIL,
 }
-REDO = {}
+THV_TAIL_BRIGHT = THV_TAIL.replace("soft out-of-focus darker background", "soft out-of-focus bright sunlit background")
+# 12/14 thumbs 검사: 세 장 모두 어두워 구도·색감이 같다고 실패 → 2·3번을 노을·밝은 아침 빛으로 다시
+THUMBS[f"{PFX}te_2b"] = ("He stands outdoors in a sunlit Roman forum in strong late-afternoon sunset light, behind him a blurred auction table of golden cups and silk robes under a vivid orange and gold sky, "
+                        "looking straight at the camera with a firm, unshaken, dignified calm, jaw set. Bright, high-key, vivid warm orange and gold colours, sun on his face." + THV_TAIL_BRIGHT)
+THUMBS[f"{PFX}te_3b"] = ("He sits outdoors on a white stone step in bright early-morning sunshine, a clear pale blue sky and sunlit white stone walls behind him, holding a piece of plain bread over a simple clay bowl, "
+                        "a gentle, peaceful, relieved smile with softened eyes. Bright, high-key, airy daylight, soft blue, white and cream colours." + THV_TAIL_BRIGHT)
+REDO = {"lf14s_19b": "a cluttered ancient Roman storeroom crammed with stacked bronze vessels, clay amphorae, carved wooden chests and rolled wool rugs, dust floating in a shaft of light from a high window, no couches, no sofas" + NOP}   # 12/14 격자: 현대식 가죽 소파가 보여 다시
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
