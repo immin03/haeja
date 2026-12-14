@@ -11,7 +11,7 @@ def land(n, h=900, x=680, y=-60, tag=""):
     m = Image.new("L", src.size, 255); g = Image.linear_gradient("L").rotate(90).resize((300, src.height)); m.paste(g, (0, 0))   # 사진 왼쪽 끝을 배경으로 풀어 경계선이 안 보이게
     bg.paste(src, (x, y), m); out = "/tmp/_land_" + tag + n; bg.save(out, quality=95); return out
 TOP = "오라클 창업자 래리 엘리슨"
-PH = dict(a=("commons_ellison_2.jpg", 900, 420, -40), b=("commons_ellison_1.jpg", 900, 560, -30), c=("commons_ellison_4.jpg", 1900, 460, -514))
+PH = dict(q3=("commons_ellison_3.jpg", 900, 180, -30), a=("commons_ellison_2.jpg", 900, 420, -40), b=("commons_ellison_1.jpg", 900, 560, -30), c=("commons_ellison_4.jpg", 1900, 460, -514))
 def sets():
     return [
         dict(kind="full", file="thumb_a.jpg", photo=land(*PH["a"], tag="a"), cy=.7, top=TOP, ts=72, bz=104, l1=[("세계 1위 부자", "w")], l2=[("15개월 만에 -336조", "pink")]),
@@ -19,6 +19,13 @@ def sets():
         dict(kind="full", file="thumb_c.jpg", photo=land(*PH["c"], tag="c"), cy=.7, top=TOP, ts=72, bz=104, l1=[("AI 버블의", "w")], l2=[("또 다른 주범", "pink")]),
         dict(kind="full", file="thumb_d.jpg", photo=land(*PH["a"], tag="d"), cy=.7, top=TOP, ts=72, bz=104, l1=[("오픈AI에 398조", "w")], l2=[("빚내서 걸었다", "pink")]),
     ]
+TOPQ = "오라클 창업자 래리 엘리슨은"
+def sets_q():   # 2026-12-14 대표: Just In Time식 질문형 3안 (A안과 함께 씀)
+    return [
+        dict(kind="full", file="thumb_q1.jpg", photo=land(*PH["b"], tag="q1"), cy=.7, top=TOPQ, ts=72, bz=104, l1=[("AI에 왜", "w")], l2=[("398조를 걸었나?", "pink")]),
+        dict(kind="full", file="thumb_q2.jpg", photo=land(*PH["c"], tag="q2"), cy=.7, top=TOPQ, ts=72, bz=104, l1=[("빚 166조를 지고도", "w")], l2=[("왜 멈추지 않나?", "pink")]),
+        dict(kind="full", file="thumb_q3.jpg", photo=land(*PH["q3"], tag="q3"), cy=.7, top=TOPQ, ts=72, bz=104, l1=[("82세에 왜 또", "w")], l2=[("전부를 걸었나?", "pink")]),
+    ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
-    for t in sets(): T.render(t, os.path.join(o, t["file"]))
+    for t in sets() + sets_q(): T.render(t, os.path.join(o, t["file"]))
