@@ -29,9 +29,9 @@ def sets_q():   # 2026-12-14 대표: Just In Time식 질문형 3안 (A안과 함
 def sets_j():   # 2026-12-14 17:47 대표: Just In Time 썸네일 결(위험·숨은 의도·심판의 날)로 다시. 위 줄은 인물 소개, 큰 두 줄은 한마디
     TOPJ = "오라클 창업자 래리 엘리슨"
     return [
-        dict(kind="full", file="thumb_j1.jpg", photo=land(*PH["b"], tag="j1"), cy=.7, top=TOPJ, ts=72, bz=104, l1=[("오라클 무너지면", "w")], l2=[("삼성·하이닉스는?", "pink")]),
-        dict(kind="full", file="thumb_j2.jpg", photo=land(*PH["q3"], tag="j2"), cy=.7, top=TOPJ, ts=72, bz=104, l1=[("AI 버블", "w")], l2=[("진짜 주범은 이 남자", "pink")]),
-        dict(kind="full", file="thumb_j3.jpg", photo=land("commons_ellison_4.jpg", 3040, 72, -1000, tag="j3"), cy=.7, top=TOPJ, ts=72, bz=104, l1=[("12월 15일 아침", "w")], l2=[("AI 버블 심판의 날", "pink")]),
+        dict(kind="full", file="thumb_j1.jpg", photo=land(*PH["b"], tag="j1"), cy=.7, top=TOPJ, ts=72, bz=104, l1=[("398조 베팅 무너지면", "w")], l2=[("삼성·하이닉스는?", "pink")]),
+        dict(kind="full", file="thumb_j2.jpg", photo=land(*PH["q3"], tag="j2"), cy=.7, top=TOPJ, ts=72, bz=104, l1=[("398조 AI 버블", "w")], l2=[("진짜 주범은 이 남자", "pink")]),
+        dict(kind="full", file="thumb_j3.jpg", photo=land("commons_ellison_4.jpg", 3040, 72, -1000, tag="j3"), cy=.7, top=TOPJ + "은", ts=72, bz=104, l1=[("AI에 왜", "w")], l2=[("398조를 걸었나?", "pink")]),
     ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
