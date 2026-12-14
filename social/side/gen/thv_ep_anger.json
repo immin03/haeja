@@ -1,0 +1,36 @@
+{
+ "id": "thv_ep_anger",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. His jaw is clenched and his fist is pressed against his own chest as if in pain, eyes burning with anger mixed with hurt, red-orange firelight inside a tent at night. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus darker background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27270-4436-7049-8aa4-ed8e9b1c354e",
+  "status_url": "https://api.higgsfield.ai/requests/01a27270-4436-7049-8aa4-ed8e9b1c354e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27270-4436-7049-8aa4-ed8e9b1c354e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27270-4436-7049-8aa4-ed8e9b1c354e",
+  "status_url": "https://api.higgsfield.ai/requests/01a27270-4436-7049-8aa4-ed8e9b1c354e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27270-4436-7049-8aa4-ed8e9b1c354e/cancel",
+  "expires_at": "2026-12-21T02:45:32.727561+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27270-4436-7049-8aa4-ed8e9b1c354e/d911ded2-42cf-4659-9f21-07cba99da982.jpeg"
+   }
+  ]
+ },
+ "seconds": 44,
+ "file": "social/side/gen/thv_ep_anger.jpeg"
+}

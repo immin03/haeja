@@ -1,0 +1,36 @@
+{
+ "id": "thv_lfc",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. At dawn he reads a small handwritten papyrus letter held in both hands, eyes glistening with held-back tears and a gentle, tender expression, soft pale gold morning light. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus bright sunlit background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2726e-e025-74c9-9df4-f7d0f07636e4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2726e-e025-74c9-9df4-f7d0f07636e4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2726e-e025-74c9-9df4-f7d0f07636e4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2726e-e025-74c9-9df4-f7d0f07636e4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2726e-e025-74c9-9df4-f7d0f07636e4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2726e-e025-74c9-9df4-f7d0f07636e4/cancel",
+  "expires_at": "2026-12-21T02:44:03.014319+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2726e-e025-74c9-9df4-f7d0f07636e4/91f17975-11d8-42ef-8e05-67af3f55f566.jpeg"
+   }
+  ]
+ },
+ "seconds": 50,
+ "file": "social/side/gen/thv_lfc.jpeg"
+}

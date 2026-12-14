@@ -1,0 +1,36 @@
+{
+ "id": "thv_ep03",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He sits alone at a long empty wooden table in a vast empty hall at night with scrolls in front of him, looking up toward the camera with a lonely, unacknowledged, steady expression, a single small flat open terracotta oil lamp shaped like a shallow saucer beside him. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus darker background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27270-12eb-7e93-bf61-d32ac9b4134b",
+  "status_url": "https://api.higgsfield.ai/requests/01a27270-12eb-7e93-bf61-d32ac9b4134b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27270-12eb-7e93-bf61-d32ac9b4134b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27270-12eb-7e93-bf61-d32ac9b4134b",
+  "status_url": "https://api.higgsfield.ai/requests/01a27270-12eb-7e93-bf61-d32ac9b4134b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27270-12eb-7e93-bf61-d32ac9b4134b/cancel",
+  "expires_at": "2026-12-21T02:45:12.050846+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27270-12eb-7e93-bf61-d32ac9b4134b/cca37e3d-443b-4cad-acc5-914d8216b6ca.jpeg"
+   }
+  ]
+ },
+ "seconds": 38,
+ "file": "social/side/gen/thv_ep03.jpeg"
+}
