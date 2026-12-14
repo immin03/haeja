@@ -1,0 +1,33 @@
+{
+ "id": "lf14s_16",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an older Korean couple about 62 sitting together at their kitchen table in the morning, writing a short list on one sheet of paper, the wife pointing at a line with a small smile, bright window light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a271db-bd9d-7cff-8cff-22b0b19f5e59",
+  "status_url": "https://api.higgsfield.ai/requests/01a271db-bd9d-7cff-8cff-22b0b19f5e59/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271db-bd9d-7cff-8cff-22b0b19f5e59/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a271db-bd9d-7cff-8cff-22b0b19f5e59",
+  "status_url": "https://api.higgsfield.ai/requests/01a271db-bd9d-7cff-8cff-22b0b19f5e59/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271db-bd9d-7cff-8cff-22b0b19f5e59/cancel",
+  "expires_at": "2026-12-21T00:02:44.249429+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a271db-bd9d-7cff-8cff-22b0b19f5e59/756a820f-856a-404d-a516-0db5e9b69db9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf14s_16.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf14s_18",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an older Korean couple about 65 standing in a large half-empty apartment living room among stacked moving boxes, looking around with a mix of relief and nostalgia, bright daylight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1",
+  "status_url": "https://api.higgsfield.ai/requests/01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1",
+  "status_url": "https://api.higgsfield.ai/requests/01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1/cancel",
+  "expires_at": "2026-12-21T00:02:49.581644+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a271db-d5cf-75a5-89ca-0d1cc6b8a7d1/165e0ec9-4827-40d4-95c5-287c199d56a3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf14s_18.png"
+}

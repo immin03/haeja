@@ -1,0 +1,33 @@
+{
+ "id": "lf14s_08b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 60 with short permed dark hair and a beige knit top standing alone by a window in the late afternoon with her arms folded, looking out with a bitter, resentful face, warm light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a271db-33b5-7562-a083-899338f988c1",
+  "status_url": "https://api.higgsfield.ai/requests/01a271db-33b5-7562-a083-899338f988c1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271db-33b5-7562-a083-899338f988c1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a271db-33b5-7562-a083-899338f988c1",
+  "status_url": "https://api.higgsfield.ai/requests/01a271db-33b5-7562-a083-899338f988c1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271db-33b5-7562-a083-899338f988c1/cancel",
+  "expires_at": "2026-12-21T00:02:12.330258+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a271db-33b5-7562-a083-899338f988c1/67b602b4-ffdc-4cdd-950b-6f54453d92fb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf14s_08b.png"
+}

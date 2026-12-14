@@ -1,0 +1,33 @@
+{
+ "id": "lf14s_33b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an older Korean couple about 63 walking slowly along a riverside path at sunset, arm in arm, a peaceful, relaxed face, golden light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a271dc-a282-7b38-a28e-458b94cc7b44",
+  "status_url": "https://api.higgsfield.ai/requests/01a271dc-a282-7b38-a28e-458b94cc7b44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271dc-a282-7b38-a28e-458b94cc7b44/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a271dc-a282-7b38-a28e-458b94cc7b44",
+  "status_url": "https://api.higgsfield.ai/requests/01a271dc-a282-7b38-a28e-458b94cc7b44/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271dc-a282-7b38-a28e-458b94cc7b44/cancel",
+  "expires_at": "2026-12-21T00:03:41.290761+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a271dc-a282-7b38-a28e-458b94cc7b44/b9f0449a-943e-41af-be9c-490cc6f8100f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf14s_33b.png"
+}

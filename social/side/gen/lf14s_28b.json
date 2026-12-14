@@ -1,0 +1,33 @@
+{
+ "id": "lf14s_28b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of an old Roman craftsman's weathered hands guiding a wooden plane along a board, curls of wood shavings, warm sunlight Only hands visible, no faces.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a271dc-53ed-7a43-a4f2-7883ccfbbb9d",
+  "status_url": "https://api.higgsfield.ai/requests/01a271dc-53ed-7a43-a4f2-7883ccfbbb9d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271dc-53ed-7a43-a4f2-7883ccfbbb9d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a271dc-53ed-7a43-a4f2-7883ccfbbb9d",
+  "status_url": "https://api.higgsfield.ai/requests/01a271dc-53ed-7a43-a4f2-7883ccfbbb9d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a271dc-53ed-7a43-a4f2-7883ccfbbb9d/cancel",
+  "expires_at": "2026-12-21T00:03:22.175107+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a271dc-53ed-7a43-a4f2-7883ccfbbb9d/d2c5f334-a958-40c1-a251-9c8c49c525c4.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf14s_28b.png"
+}
