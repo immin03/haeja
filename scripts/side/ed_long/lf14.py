@@ -246,7 +246,7 @@ THUMBS[f"{PFX}te_2b"] = ("He stands outdoors in a sunlit Roman forum in strong l
 THUMBS[f"{PFX}te_3b"] = ("He sits outdoors on a white stone step in bright early-morning sunshine, a clear pale blue sky and sunlit white stone walls behind him, holding a piece of plain bread over a simple clay bowl, "
                         "a gentle, peaceful, relieved smile with softened eyes. Bright, high-key, airy daylight, soft blue, white and cream colours." + THV_TAIL_BRIGHT)
 REDO = {"lf14s_19b": "a cluttered ancient Roman storeroom crammed with stacked bronze vessels, clay amphorae, carved wooden chests and rolled wool rugs, dust floating in a shaft of light from a high window, no couches, no sofas" + NOP}   # 12/14 격자: 현대식 가죽 소파가 보여 다시
-CROP = {}
+CROP = {"lf14r_19b": "lf14r_19c"}   # 12/14 다시 만든 창고 그림 왼쪽 위 창(유리처럼 보임)을 잘라 냄
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
