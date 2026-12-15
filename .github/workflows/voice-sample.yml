@@ -12,9 +12,15 @@ concurrency: voice-sample
 jobs:
   sample:
     runs-on: ubuntu-24.04  # 2026-10-29 고정: 26 전환 후 브라우저 설치 실패
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
+      # 12/16: 저장소 전체(12GB)를 받느라 11분 넘게 걸려 20분 제한에 잘림 → 필요한 두 폴더만 받는다
       - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            scripts/voice
+            scripts/reels
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: 도구 설치
@@ -35,9 +41,9 @@ jobs:
           openssl pkeyutl -encrypt -pubin -inkey $GITHUB_WORKSPACE/scripts/voice/sample_pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt -out s.key.enc
           rm -f k.txt s.tgz; rm -rf out
           git config --global user.name "valuenote-bot"; git config --global user.email "bot@valuenote.co.kr"
-          git clone -q --no-checkout "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" x
-          cd x
-          if git ls-remote --exit-code origin voice-xchg >/dev/null; then git fetch -q origin voice-xchg && git checkout -q voice-xchg; else git checkout -q --orphan voice-xchg && git rm -rq --cached . 2>/dev/null || true; fi
+          # 12/16: 결과 가지(voice-xchg)만 얕게 받는다 (전체 저장소 clone 7분 → 수 초)
+          U="https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
+          if git ls-remote --exit-code "$U" voice-xchg >/dev/null; then git clone -q --depth 1 --single-branch -b voice-xchg "$U" x && cd x; else git init -q x && cd x && git remote add origin "$U" && git checkout -q --orphan voice-xchg; fi
           mkdir -p sample/${{ github.run_id }}
           cp /tmp/s.enc /tmp/s.key.enc sample/${{ github.run_id }}/
           git add -A && git commit -qm "voice-sample: 결과 (암호화, run ${{ github.run_id }})" && git push -q origin voice-xchg
