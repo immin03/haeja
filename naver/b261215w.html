@@ -1,0 +1,206 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 하이트진로는 왜 참이슬 도수를 딱 0.1도 내렸을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">하이트진로는 왜 참이슬 도수를 딱 0.1도 내렸을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261215w/01.jpg" alt="저녁 식당에서 철판에 구운 안주를 접시에 덜어 주는 모습" width="720"></p>
+<p><br></p>
+<p><b><span style="color:#000000">요약</span></b></p><p><span style="color:#000000">· 소주 도수는 100년 동안 절반 아래로 내려왔습니다. 소주 회사들은 왜 지금도 숫자를 조금씩 깎을까요? 사람들 입맛 말고도 텔레비전 광고 규칙과 한 병에 붙은 원가가 숨어 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2020년 5월, 하이트진로는 참이슬 후레쉬의 도수를 살짝 내렸습니다. 딱 0.1도였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">17도이던 술이 16.9도가 됐습니다. 마셔 보고 이 차이를 알아챌 사람은 거의 없을 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 이 작은 차이로 확실히 바뀐 게 하나 있었습니다. 우리 법은 알코올 17도 이상인 술을 방송에 광고하지 못하게 하거든요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그 기준을 아슬아슬하게 비켜 간 참이슬은 텔레비전 광고를 할 수 있는 술이 됐습니다. 혀로는 모르는 차이를 법은 정확히 알아본 거죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">저는 소주 도수가 한 세기 동안 내려온 이유가 이 장면에 거의 다 들어 있다고 봅니다. 법과 돈, 그리고 사람들의 입맛이에요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">평안도 양조장에서 시작된 독한 술</span></b></span></p>
+
+<p><span style="color:#000000">진로의 시작은 1924년 10월 평안남도 용강군의 진천양조상회입니다. 장학엽 회장이 세운 양조장이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그때 진로 소주는 35도였습니다. 지금 마시는 소주의 두 배가 넘는 독한 술이었죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">진로 하면 떠오르는 두꺼비도 처음부터 있던 게 아닙니다. 진로는 1954년까지 원숭이를 상표로 썼어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">원숭이가 교활하고 음흉해 보인다는 이유로 두꺼비로 바꿨다고 합니다. 원숭이 입장에서는 꽤 억울한 결정이었을 거예요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">쌀로 소주를 빚지 못하게 된 1965년</span></b></span></p>
+
+<p><span style="color:#000000">도수가 크게 꺾인 건 1965년입니다. 정부가 양곡관리법을 시행하면서 곡식을 그대로 증류해 소주를 만드는 일을 막았어요. 먹을 쌀도 모자라던 시절이었습니다. 진로 소주도 그해 30도로 내려왔습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">국가기록원 자료를 보면 이때부터 곡식으로 내린 증류식 소주는 거의 자취를 감췄습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">대신 나온 게 희석식 소주예요. 미리 만들어 둔 독한 알코올에 물을 타서 도수를 맞추는 방식입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">물을 타는 술이 되자 도수는 회사가 정하는 숫자가 됐습니다. 진로는 1973년에 25도가 됐고, 그 뒤 오랫동안 한국 사람에게 소주는 곧 &#39;이십오 도&#39;였어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">부도 난 진로가 내놓은 순한 술</span></b></span></p>
+
+<p><span style="color:#000000">진로는 무너지던 와중에 이 공식을 처음 깼습니다. 회사는 1997년 어음을 막지 못해 부도를 맞았어요. 외환위기가 덮친 바로 그해였죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이듬해인 1998년 10월 19일, 진로는 23도짜리 참이슬을 내놨습니다. 대나무 숯으로 걸러 잡맛을 뺐다는 술이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">반응은 컸습니다. 참이슬은 나온 지 두 해 만에 전국 소주 시장의 절반 넘게를 가져갔어요. 회사 장부는 무너지고 있었는데 술병은 어느 때보다 빨리 비워지고 있었던 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그 뒤로는 내리기 경쟁이었습니다. 2006년 두산이 20도짜리 처음처럼을 내놓자 참이슬도 곧 20도 아래로 내려왔어요. 소주 회사들은 그때부터 해마다 조금씩 숫자를 깎았습니다.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261215w/02.png" alt="소주 도수의 변화" width="720"></p><p><span style="color:#555555;font-size:14px">소주 도수의 변화</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">술을 덜 마시는 건 한국만이 아니다</span></b></span></p>
+
+<p><span style="color:#000000">도수 경쟁 뒤에는 더 큰 흐름이 있습니다. 세계적으로 사람들이 술 자체를 덜 마시기 시작했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">미국 갤럽 조사에서는 술을 마신다는 미국 성인 비율이 1939년 조사를 시작한 뒤 가장 낮게 나왔습니다. 하루 한두 잔도 건강에 나쁘다고 답한 사람이 절반을 넘었고요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국도 비슷하게 움직이고 있습니다. 질병관리청 통계로 2024년 20대의 절반 넘게가 술을 거의 안 마시거나 한 달에 한 번 이하로 마신다고 답했어요. 역대 가장 높은 비율입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">소주가 그 변화를 고스란히 받았습니다. 국세청 집계로 지난해 소주 출고량은 2019년보다 13% 넘게 줄었습니다. 젊은 층이 집에서 하이볼이나 와인을 고르는 쪽으로 옮겨 갔다는 분석이 많습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">소주 회사들이 내놓은 답은 더 순한 술이었습니다. 하이트진로는 올여름 11.7도짜리 진로 라이트까지 내놨어요. 덜 마시는 사람에게도 한 잔은 권해 보겠다는 계산입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">하이트진로를 받치는 건 여전히 두꺼비다</span></b></span></p>
+
+<p><span style="color:#000000">법정관리를 거친 진로는 2005년 하이트맥주에 팔렸고, 2011년 두 회사는 하이트진로 하나로 합쳐졌습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2022년 기준으로 국내에서 팔린 소주 열 병 가운데 여섯 병 넘게가 이 회사 술이었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 도수를 내려도 판매는 늘지 않았습니다. 참이슬 후레쉬는 2024년 16도가 됐고 올해 6월에는 15.7도까지 내려왔어요. 그사이 소주 출고량은 해마다 줄었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">올해 3분기 실적도 그랬습니다. 소주 매출은 지난해 같은 때보다 3.5% 줄었습니다. 맥주 매출은 그보다 훨씬 크게 빠지면서 회사 안에서 소주의 비중은 오히려 커졌어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">3분기 회사 매출의 절반 넘게가 소주에서 나왔습니다. 맥주 회사로 출발한 하이트진로가 지금은 두꺼비 덕에 버티고 있는 겁니다. 회사 전체 영업이익은 그 와중에도 지난해보다 조금 늘었습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">0.1도를 빼면 한 병에서 아끼는 돈</span></b></span></p>
+
+<p><span style="color:#000000">희석식 소주의 원가를 보려면 주정이라는 말을 알면 됩니다. 발효와 증류를 거쳐 순도를 아주 높게 뽑아 놓은 알코올이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">소주 회사는 주정을 사다가 물과 섞어 도수를 맞춥니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">업계 계산으로는 소주 한 병에서 도수를 0.1도 내리면 주정 값이 약 0.6원 줄어듭니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">올해 참이슬처럼 0.3도를 내리면 한 병에 2원 정도예요. 푼돈 같지만 병 수를 곱하면 얘기가 달라집니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">큰 소주 회사들이 한 해 20억 병 안팎을 판다는 보도대로라면 업계 전체로 40억 원 정도입니다. 출고 가격을 마음대로 올리기 어려운 회사가 숫자를 조금씩 깎는 이유가 여기 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">17도 아래로 내려와 광고 문제가 풀린 뒤부터 소주 도수를 끌어내린 건 법이 아니라 돈과 입맛이었습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">회사들은 꼼수가 아니라고 말한다</span></b></span></p>
+
+<p><span style="color:#000000">도수 인하를 두고 원가를 아끼려는 꼼수라는 말이 2020년에도 나왔습니다. 알코올을 덜 넣으니 재료비가 준다는 지적이었죠. 도수는 내려가는데 소주 값은 오히려 올라왔다는 불만도 꾸준히 나옵니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">회사들의 설명은 다릅니다. 도수를 낮추면 맛을 맞추려고 다른 원료를 더 써야 해서 원가 차이가 크지 않다는 거예요. 게다가 소주의 바탕이 되는 알코올 값은 몇 년 사이 꽤 올랐습니다. 아낀 돈보다 오른 돈이 더 클 수 있어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더 큰 걱정은 도수가 아니라 술을 마시는 횟수입니다. 모임 자체가 줄면 아무리 순한 소주도 덜 팔립니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">15도대 소주가 통했는지 확인하는 법</span></b></span></p>
+
+<p><span style="color:#000000">저는 식품이나 술 회사를 볼 때 이 질문을 자주 던집니다. 값을 올리지 못할 때 이 회사는 무엇을 덜어 내고 있나.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그리고 덜어 낸 것이 마시는 사람이 모르는 것인지, 떠나는 이유가 되는 것인지요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">하이트진로라면 어렵게 볼 것 없습니다. 실적 기사에서 소주 매출이 다시 늘었다는 말이 나오는지, 해마다 나오는 소주 출고량 기사에서 감소 폭이 줄어드는지만 보면 됩니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">15도대 소주가 나온 뒤에도 내년 이맘때 소주가 또 덜 팔렸다는 기사가 나온다면, 0.1도씩 깎는 방식은 한계에 온 겁니다. 그때 아낀 몇 원은 시간을 버는 데 그친 돈이 됩니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2020년 봄 하이트진로가 뺀 그 작은 숫자는 참이슬을 텔레비전 광고에 내보내 줬습니다. 그사이 정부는 쌀을 막았고, 회사는 부도를 맞았고, 사람들은 술잔을 내려놨어요. 100년 전 35도로 시작한 소주는 이제 그 절반도 안 됩니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">저는 다음 0.1도가 지난 0.1도보다 훨씬 어려울 거라고 봅니다. 도수는 회사가 정해도, 사람들이 술잔을 드는 횟수까지 정할 수는 없으니까요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">하이트진로 같은 회사들 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/?utm_source=naver&amp;utm_campaign=b261215w">기업 숫자 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#하이트진로 #참이슬 #소주 #진로 #두꺼비 #처음처럼 #양곡관리법 #주정 #외환위기 #갤럽 #도수</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 소주 도수의 변화는 더팩트(2022년 12월 31일)·SBS Biz(2023년 2월 23일·2026년 9월 1일)·헤럴드경제(2026년 6월 2일)·뉴데일리(2020년 5월 11일), 양곡관리법은 국가기록원, 진로 역사는 비즈한국(2020년 6월 26일)·한국민족문화대백과사전, 참이슬 출시는 아이뉴스24·데일리안, 점유율은 세계일보(2023년 3월 7일), 주정 값과 원가 계산은 시대(2026년 9월 2일), 광고 규정은 찾기쉬운 생활법령정보, 음주 통계는 갤럽(2026년 8월 20일)·질병관리청, 실적은 비즈워치(2026년 11월 17일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261215w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261215w/01.jpg" download="valuenote-b261215w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261215w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261215w/02.png" download="valuenote-b261215w-2.png"><img src="https://www.valuenote.co.kr/naver/b261215w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-15 10:03</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-15 10:03</b> · 새 글 (v9)</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 저녁 식당에서 철판에 구운 안주를 접시에 덜어 주는 모습]\n\n요약\n· 소주 도수는 100년 동안 절반 아래로 내려왔습니다. 소주 회사들은 왜 지금도 숫자를 조금씩 깎을까요? 사람들 입맛 말고도 텔레비전 광고 규칙과 한 병에 붙은 원가가 숨어 있습니다.\n\n2020년 5월, 하이트진로는 참이슬 후레쉬의 도수를 살짝 내렸습니다. 딱 0.1도였어요.\n\n17도이던 술이 16.9도가 됐습니다. 마셔 보고 이 차이를 알아챌 사람은 거의 없을 거예요.\n\n그런데 이 작은 차이로 확실히 바뀐 게 하나 있었습니다. 우리 법은 알코올 17도 이상인 술을 방송에 광고하지 못하게 하거든요.\n\n그 기준을 아슬아슬하게 비켜 간 참이슬은 텔레비전 광고를 할 수 있는 술이 됐습니다. 혀로는 모르는 차이를 법은 정확히 알아본 거죠.\n\n저는 소주 도수가 한 세기 동안 내려온 이유가 이 장면에 거의 다 들어 있다고 봅니다. 법과 돈, 그리고 사람들의 입맛이에요.\n\n■ 평안도 양조장에서 시작된 독한 술\n\n진로의 시작은 1924년 10월 평안남도 용강군의 진천양조상회입니다. 장학엽 회장이 세운 양조장이었어요.\n\n그때 진로 소주는 35도였습니다. 지금 마시는 소주의 두 배가 넘는 독한 술이었죠.\n\n진로 하면 떠오르는 두꺼비도 처음부터 있던 게 아닙니다. 진로는 1954년까지 원숭이를 상표로 썼어요.\n\n원숭이가 교활하고 음흉해 보인다는 이유로 두꺼비로 바꿨다고 합니다. 원숭이 입장에서는 꽤 억울한 결정이었을 거예요.\n\n■ 쌀로 소주를 빚지 못하게 된 1965년\n\n도수가 크게 꺾인 건 1965년입니다. 정부가 양곡관리법을 시행하면서 곡식을 그대로 증류해 소주를 만드는 일을 막았어요. 먹을 쌀도 모자라던 시절이었습니다. 진로 소주도 그해 30도로 내려왔습니다.\n\n국가기록원 자료를 보면 이때부터 곡식으로 내린 증류식 소주는 거의 자취를 감췄습니다.\n\n대신 나온 게 희석식 소주예요. 미리 만들어 둔 독한 알코올에 물을 타서 도수를 맞추는 방식입니다.\n\n물을 타는 술이 되자 도수는 회사가 정하는 숫자가 됐습니다. 진로는 1973년에 25도가 됐고, 그 뒤 오랫동안 한국 사람에게 소주는 곧 '이십오 도'였어요.\n\n■ 부도 난 진로가 내놓은 순한 술\n\n진로는 무너지던 와중에 이 공식을 처음 깼습니다. 회사는 1997년 어음을 막지 못해 부도를 맞았어요. 외환위기가 덮친 바로 그해였죠.\n\n이듬해인 1998년 10월 19일, 진로는 23도짜리 참이슬을 내놨습니다. 대나무 숯으로 걸러 잡맛을 뺐다는 술이었어요.\n\n반응은 컸습니다. 참이슬은 나온 지 두 해 만에 전국 소주 시장의 절반 넘게를 가져갔어요. 회사 장부는 무너지고 있었는데 술병은 어느 때보다 빨리 비워지고 있었던 겁니다.\n\n그 뒤로는 내리기 경쟁이었습니다. 2006년 두산이 20도짜리 처음처럼을 내놓자 참이슬도 곧 20도 아래로 내려왔어요. 소주 회사들은 그때부터 해마다 조금씩 숫자를 깎았습니다.\n\n[사진: 소주 도수의 변화]\n\n■ 술을 덜 마시는 건 한국만이 아니다\n\n도수 경쟁 뒤에는 더 큰 흐름이 있습니다. 세계적으로 사람들이 술 자체를 덜 마시기 시작했어요.\n\n미국 갤럽 조사에서는 술을 마신다는 미국 성인 비율이 1939년 조사를 시작한 뒤 가장 낮게 나왔습니다. 하루 한두 잔도 건강에 나쁘다고 답한 사람이 절반을 넘었고요.\n\n한국도 비슷하게 움직이고 있습니다. 질병관리청 통계로 2024년 20대의 절반 넘게가 술을 거의 안 마시거나 한 달에 한 번 이하로 마신다고 답했어요. 역대 가장 높은 비율입니다.\n\n소주가 그 변화를 고스란히 받았습니다. 국세청 집계로 지난해 소주 출고량은 2019년보다 13% 넘게 줄었습니다. 젊은 층이 집에서 하이볼이나 와인을 고르는 쪽으로 옮겨 갔다는 분석이 많습니다.\n\n소주 회사들이 내놓은 답은 더 순한 술이었습니다. 하이트진로는 올여름 11.7도짜리 진로 라이트까지 내놨어요. 덜 마시는 사람에게도 한 잔은 권해 보겠다는 계산입니다.\n\n■ 하이트진로를 받치는 건 여전히 두꺼비다\n\n법정관리를 거친 진로는 2005년 하이트맥주에 팔렸고, 2011년 두 회사는 하이트진로 하나로 합쳐졌습니다.\n\n2022년 기준으로 국내에서 팔린 소주 열 병 가운데 여섯 병 넘게가 이 회사 술이었습니다.\n\n그런데 도수를 내려도 판매는 늘지 않았습니다. 참이슬 후레쉬는 2024년 16도가 됐고 올해 6월에는 15.7도까지 내려왔어요. 그사이 소주 출고량은 해마다 줄었습니다.\n\n올해 3분기 실적도 그랬습니다. 소주 매출은 지난해 같은 때보다 3.5% 줄었습니다. 맥주 매출은 그보다 훨씬 크게 빠지면서 회사 안에서 소주의 비중은 오히려 커졌어요.\n\n3분기 회사 매출의 절반 넘게가 소주에서 나왔습니다. 맥주 회사로 출발한 하이트진로가 지금은 두꺼비 덕에 버티고 있는 겁니다. 회사 전체 영업이익은 그 와중에도 지난해보다 조금 늘었습니다.\n\n■ 0.1도를 빼면 한 병에서 아끼는 돈\n\n희석식 소주의 원가를 보려면 주정이라는 말을 알면 됩니다. 발효와 증류를 거쳐 순도를 아주 높게 뽑아 놓은 알코올이에요.\n\n소주 회사는 주정을 사다가 물과 섞어 도수를 맞춥니다.\n\n업계 계산으로는 소주 한 병에서 도수를 0.1도 내리면 주정 값이 약 0.6원 줄어듭니다.\n\n올해 참이슬처럼 0.3도를 내리면 한 병에 2원 정도예요. 푼돈 같지만 병 수를 곱하면 얘기가 달라집니다.\n\n큰 소주 회사들이 한 해 20억 병 안팎을 판다는 보도대로라면 업계 전체로 40억 원 정도입니다. 출고 가격을 마음대로 올리기 어려운 회사가 숫자를 조금씩 깎는 이유가 여기 있습니다.\n\n17도 아래로 내려와 광고 문제가 풀린 뒤부터 소주 도수를 끌어내린 건 법이 아니라 돈과 입맛이었습니다.\n\n■ 회사들은 꼼수가 아니라고 말한다\n\n도수 인하를 두고 원가를 아끼려는 꼼수라는 말이 2020년에도 나왔습니다. 알코올을 덜 넣으니 재료비가 준다는 지적이었죠. 도수는 내려가는데 소주 값은 오히려 올라왔다는 불만도 꾸준히 나옵니다.\n\n회사들의 설명은 다릅니다. 도수를 낮추면 맛을 맞추려고 다른 원료를 더 써야 해서 원가 차이가 크지 않다는 거예요. 게다가 소주의 바탕이 되는 알코올 값은 몇 년 사이 꽤 올랐습니다. 아낀 돈보다 오른 돈이 더 클 수 있어요.\n\n더 큰 걱정은 도수가 아니라 술을 마시는 횟수입니다. 모임 자체가 줄면 아무리 순한 소주도 덜 팔립니다.\n\n■ 15도대 소주가 통했는지 확인하는 법\n\n저는 식품이나 술 회사를 볼 때 이 질문을 자주 던집니다. 값을 올리지 못할 때 이 회사는 무엇을 덜어 내고 있나.\n\n그리고 덜어 낸 것이 마시는 사람이 모르는 것인지, 떠나는 이유가 되는 것인지요.\n\n하이트진로라면 어렵게 볼 것 없습니다. 실적 기사에서 소주 매출이 다시 늘었다는 말이 나오는지, 해마다 나오는 소주 출고량 기사에서 감소 폭이 줄어드는지만 보면 됩니다.\n\n15도대 소주가 나온 뒤에도 내년 이맘때 소주가 또 덜 팔렸다는 기사가 나온다면, 0.1도씩 깎는 방식은 한계에 온 겁니다. 그때 아낀 몇 원은 시간을 버는 데 그친 돈이 됩니다.\n\n2020년 봄 하이트진로가 뺀 그 작은 숫자는 참이슬을 텔레비전 광고에 내보내 줬습니다. 그사이 정부는 쌀을 막았고, 회사는 부도를 맞았고, 사람들은 술잔을 내려놨어요. 100년 전 35도로 시작한 소주는 이제 그 절반도 안 됩니다.\n\n저는 다음 0.1도가 지난 0.1도보다 훨씬 어려울 거라고 봅니다. 도수는 회사가 정해도, 사람들이 술잔을 드는 횟수까지 정할 수는 없으니까요.\n\n하이트진로 같은 회사들 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n기업 숫자 더 보기 https://www.valuenote.co.kr/?utm_source=naver&utm_campaign=b261215w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 소주 도수의 변화는 더팩트(2022년 12월 31일)·SBS Biz(2023년 2월 23일·2026년 9월 1일)·헤럴드경제(2026년 6월 2일)·뉴데일리(2020년 5월 11일), 양곡관리법은 국가기록원, 진로 역사는 비즈한국(2020년 6월 26일)·한국민족문화대백과사전, 참이슬 출시는 아이뉴스24·데일리안, 점유율은 세계일보(2023년 3월 7일), 주정 값과 원가 계산은 시대(2026년 9월 2일), 광고 규정은 찾기쉬운 생활법령정보, 음주 통계는 갤럽(2026년 8월 20일)·질병관리청, 실적은 비즈워치(2026년 11월 17일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#하이트진로 #참이슬 #소주 #진로 #두꺼비 #처음처럼 #양곡관리법 #주정 #외환위기 #갤럽 #도수";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261215w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
