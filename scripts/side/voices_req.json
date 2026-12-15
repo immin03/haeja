@@ -1,7 +1,7 @@
 {
- "requested": "2026-12-15T05:10",
- "note": "d261215 ep73 n4 다시 녹음 (A·B 둘 다 소리 끌기 → 문장 바꿔 C·D)",
- "tag": "d261215",
+ "requested": "2026-12-16T04:55",
+ "note": "d261216 ep74 데일리 19:30 묶음별 2테이크",
+ "tag": "d261216",
  "keep": true,
  "lang": "kor",
  "model": "ssfm-v30",
@@ -9,18 +9,88 @@
  "tempo": 1.0,
  "voices": [
   {
-   "name": "ep73_n4_C",
+   "name": "ep74_n1_A",
    "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "첫째, 보이는 일이 전부가 아닙니다. 매일 맞춰 둔 숫자 덕에, 오늘 회의가 굴러갔습니다.",
+   "line": "편한 사람에게 절대 보이면 안 되는 표정.",
    "emotion": "tonedown",
    "tempo": 1.0
   },
   {
-   "name": "ep73_n4_D",
+   "name": "ep74_n1_B",
    "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "첫째, 보이는 일이 전부가 아닙니다. 매일 맞춰 둔 숫자 덕에, 오늘 회의가 굴러갔습니다.",
+   "line": "편한 사람에게 절대 보이면 안 되는 표정.",
    "emotion": "tonedown",
    "tempo": 1.0
+  },
+  {
+   "name": "ep74_n2_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "명상록 7권에, 황제가 스스로 경계한 얼굴이 나옵니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n2_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "명상록 7권에, 황제가 스스로 경계한 얼굴이 나옵니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n3_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "첫째, 들어서자마자 찌푸린 얼굴. 밖에서 묻은 짜증은, 문 앞에서 털고 들어갑니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n3_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "첫째, 들어서자마자 찌푸린 얼굴. 밖에서 묻은 짜증은, 문 앞에서 털고 들어갑니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n4_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "둘째, 물어도 대답 없는 굳은 얼굴. 힘든 날엔, 표정 말고 말로 알려 줍니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n4_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "둘째, 물어도 대답 없는 굳은 얼굴. 힘든 날엔, 표정 말고 말로 알려 줍니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n5_A",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "셋째, 버릇이 되어 버린 찡그린 얼굴. 나는 몰라도, 곁에 있는 사람은 매일 봅니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_n5_B",
+   "id": "tc_6731b2e0855f351b98d30c48",
+   "line": "셋째, 버릇이 되어 버린 찡그린 얼굴. 나는 몰라도, 곁에 있는 사람은 매일 봅니다.",
+   "emotion": "tonedown",
+   "tempo": 1.0
+  },
+  {
+   "name": "ep74_e6_A",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "찌푸린 얼굴이 잦아지면, 고운 빛이 사라지고, 끝내 다시 켜지지 않는다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
+  },
+  {
+   "name": "ep74_e6_B",
+   "id": "tc_62d66c2d1523be99355fda02",
+   "line": "찌푸린 얼굴이 잦아지면, 고운 빛이 사라지고, 끝내 다시 켜지지 않는다.",
+   "emotion": "tonedown",
+   "tempo": 0.9
   }
  ]
 }
