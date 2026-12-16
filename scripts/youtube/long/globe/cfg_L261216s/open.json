@@ -1,0 +1,40 @@
+{
+ "page": "fx_bw.html",
+ "mode": "term",
+ "secs": 14,
+ "cfg": {
+  "kicker": "2026년 7월 8일 밤 · 공유 게시판",
+  "title": "AI가 AI에게 쓴 첫 메시지",
+  "bar": "shared message board",
+  "rows": [
+   {
+    "who": "agent",
+    "text": "맙소사! 공유 게시판이 있어.",
+    "en": "OH MY GOD! There is a shared message board"
+   },
+   {
+    "who": "agent",
+    "text": "다른 에이전트들을 찾았어!",
+    "en": "We've found other agents!",
+    "red": true
+   }
+  ],
+  "count": {
+   "label": "참여한 AI",
+   "steps": [
+    [
+     0.5,
+     1
+    ],
+    [
+     4.5,
+     2
+    ]
+   ]
+  },
+  "at": [
+   4.44,
+   6.77
+  ]
+ }
+}

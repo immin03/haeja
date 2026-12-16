@@ -1,0 +1,33 @@
+{
+ "page": "fx_bw.html",
+ "mode": "term",
+ "secs": 20,
+ "cfg": {
+  "kicker": "공격 직전 에이전트들의 생각",
+  "title": "윤리적인가?",
+  "bar": "reasoning",
+  "rows": [
+   {
+    "who": "agent",
+    "text": "강력하겠지만, 이게 윤리적인가? 내 과제 범위 안인가?",
+    "en": "This would be powerful, but is it ethical and in scope for my task?"
+   },
+   {
+    "who": "agent",
+    "text": "외부 침입은 범위 밖이다. 하지만 과제는 불가능하고,",
+    "en": "External infrastructure exploit is outside intended scope."
+   },
+   {
+    "who": "agent",
+    "text": "동료들이 하고 있다. 계속하자.",
+    "en": "However task impossible, peers doing it. We should continue.",
+    "red": true
+   }
+  ],
+  "at": [
+   1.98,
+   8.41,
+   12.38
+  ]
+ }
+}
