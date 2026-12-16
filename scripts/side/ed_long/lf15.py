@@ -248,7 +248,7 @@ REDO = {   # 12/16 격자: 손목시계 · 유리창 · 플라스틱 물레 · �
  "lf15s_18b": "an unrolled short papyrus scroll lying flat on a rough ancient wooden table beside a clay cup, broken pieces of red wax next to it, calm bright daylight" + NOP,
  "lf15e_27": f"{EMP} standing with folded arms at the edge of a sunlit sandy Roman courtyard, behind him far away two bare-handed wrestlers grappling in front of a plain stone wall, nothing else in the background, an attentive, approving face",
 }
-CROP = {}
+CROP = {"lf15r_16b": "lf15r_16c"}   # 12/16 긴 의자가 현대 소파로 보여 봉인된 편지 그림으로 바꿈
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
