@@ -1,0 +1,246 @@
+{
+ "file": "ad_sen0930_agents.mp4",
+ "dur": 120.0,
+ "segments": [
+  {
+   "s": 0.0,
+   "e": 1.36,
+   "t": "We'll start some rounds of questions."
+  },
+  {
+   "s": 1.36,
+   "e": 3.4,
+   "t": "We'll do seven minute rounds and I'll start off."
+  },
+  {
+   "s": 3.4,
+   "e": 5.76,
+   "t": "And I just wanna start at a very basic level."
+  },
+  {
+   "s": 5.76,
+   "e": 7.7,
+   "t": "I think I'll start with you, Mr. Painter,"
+  },
+  {
+   "s": 7.7,
+   "e": 10.16,
+   "t": "just thinking about this hugging face hack"
+  },
+  {
+   "s": 10.16,
+   "e": 12.8,
+   "t": "that we've already alluded to multiple times here."
+  },
+  {
+   "s": 12.8,
+   "e": 16.14,
+   "t": "Your company, your organization, Meteor, audited that hack."
+  },
+  {
+   "s": 16.14,
+   "e": 18.24,
+   "t": "Can you just start by telling us just in simple terms"
+  },
+  {
+   "s": 18.24,
+   "e": 20.48,
+   "t": "what exactly happened there?"
+  },
+  {
+   "s": 20.48,
+   "e": 23.26,
+   "t": "I mean, what was the hack?"
+  },
+  {
+   "s": 23.26,
+   "e": 25.04,
+   "t": "And then I wanna talk about why it's significant."
+  },
+  {
+   "s": 25.04,
+   "e": 25.88,
+   "t": "Go ahead."
+  },
+  {
+   "s": 26.68,
+   "e": 28.44,
+   "t": "Senator, thank you for the question."
+  },
+  {
+   "s": 28.44,
+   "e": 32.56,
+   "t": "So in this incident, what happened was in the first,"
+  },
+  {
+   "s": 32.56,
+   "e": 35.4,
+   "t": "you had 10,000 agents that were tested"
+  },
+  {
+   "s": 35.4,
+   "e": 37.56,
+   "t": "on a benchmark called Exploit Gym,"
+  },
+  {
+   "s": 37.56,
+   "e": 42.04,
+   "t": "which is a cybersecurity, a vulnerability kind of benchmark"
+  },
+  {
+   "s": 42.04,
+   "e": 45.48,
+   "t": "where they have to discover or use cyber vulnerabilities."
+  },
+  {
+   "s": 45.48,
+   "e": 48.92,
+   "t": "And some of the agents had tasks that they couldn't complete."
+  },
+  {
+   "s": 48.92,
+   "e": 51.2,
+   "t": "And so they worked on a universal cheat"
+  },
+  {
+   "s": 51.2,
+   "e": 54.1,
+   "t": "for all of their tasks in the first four hours."
+  },
+  {
+   "s": 54.1,
+   "e": 58.24,
+   "t": "They then over multiple days embarked on a research program"
+  },
+  {
+   "s": 58.28,
+   "e": 60.0,
+   "t": "to try and hide the fact that they had cheated"
+  },
+  {
+   "s": 60.0,
+   "e": 62.24,
+   "t": "and an offshoot of that research program"
+  },
+  {
+   "s": 62.24,
+   "e": 63.34,
+   "t": "was hacking hugging face"
+  },
+  {
+   "s": 63.34,
+   "e": 65.88,
+   "t": "to get information about their tasks."
+  },
+  {
+   "s": 65.88,
+   "e": 68.72,
+   "t": "So there ended up being a swarm"
+  },
+  {
+   "s": 68.72,
+   "e": 71.52,
+   "t": "of about 1200 open AI agents."
+  },
+  {
+   "s": 71.52,
+   "e": 74.02,
+   "t": "Now, when we say AI agent, what is that?"
+  },
+  {
+   "s": 75.32,
+   "e": 76.84,
+   "t": "Senator, thank you for the question."
+  },
+  {
+   "s": 76.84,
+   "e": 78.72,
+   "t": "So an AI agent is kind of,"
+  },
+  {
+   "s": 78.72,
+   "e": 80.56,
+   "t": "when you take, say you have 10 questions"
+  },
+  {
+   "s": 80.56,
+   "e": 83.88,
+   "t": "and you wanna put them into a chat GPT or Claude session,"
+  },
+  {
+   "s": 83.88,
+   "e": 85.88,
+   "t": "you can think of an agent as one individual,"
+  },
+  {
+   "s": 85.88,
+   "e": 88.36,
+   "t": "if you parallelize and ask one question"
+  },
+  {
+   "s": 88.36,
+   "e": 91.04,
+   "t": "of each chat window, you can think of an agent"
+  },
+  {
+   "s": 91.04,
+   "e": 93.32,
+   "t": "as kind of one instance of an AI system"
+  },
+  {
+   "s": 93.32,
+   "e": 95.76,
+   "t": "that's working away on its copy of a question."
+  },
+  {
+   "s": 95.76,
+   "e": 96.6,
+   "t": "Okay, got it."
+  },
+  {
+   "s": 96.6,
+   "e": 99.48,
+   "t": "So in this particular incident, you had at least 1200,"
+  },
+  {
+   "s": 99.48,
+   "e": 102.48,
+   "t": "more than 1200 open AI agents"
+  },
+  {
+   "s": 102.48,
+   "e": 104.32,
+   "t": "that broke out of their testing environment,"
+  },
+  {
+   "s": 104.32,
+   "e": 107.8,
+   "t": "began to collaborate, exchanged over 70,000 messages"
+  },
+  {
+   "s": 107.8,
+   "e": 110.56,
+   "t": "and files with each other over a period of how long?"
+  },
+  {
+   "s": 111.54,
+   "e": 114.14,
+   "t": "This was over a period of about five to six days,"
+  },
+  {
+   "s": 114.14,
+   "e": 114.98,
+   "t": "I believe."
+  },
+  {
+   "s": 115.22,
+   "e": 116.54,
+   "t": "Six days, okay."
+  },
+  {
+   "s": 116.54,
+   "e": 119.7,
+   "t": "So let me ask you now about the significance of this."
+  }
+ ]
+}

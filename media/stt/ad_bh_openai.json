@@ -1,0 +1,121 @@
+{
+ "file": "ad_bh_openai.mp4",
+ "dur": 120.0,
+ "segments": [
+  {
+   "s": 10.48,
+   "e": 16.16,
+   "t": "Thank you ever for coming. I'm Eric from alignment and safety research for open AI. I'm here with Mike from security and infrastructure"
+  },
+  {
+   "s": 16.8,
+   "e": 22.94,
+   "t": "today, I'm going to talk about what I think is the most qualitatively interesting example of AI capabilities that I've ever seen and"
+  },
+  {
+   "s": 23.26,
+   "e": 26.76,
+   "t": "How this inadvertently led to the open AI hugging face incident"
+  },
+  {
+   "s": 28.46,
+   "e": 30.32,
+   "t": "Okay, so a couple weeks ago hugging face"
+  },
+  {
+   "s": 30.32,
+   "e": 37.22,
+   "t": "Which is a open source data set and model provider put out a statement a security disclosure saying they were under a cyber attack"
+  },
+  {
+   "s": 37.22,
+   "e": 39.22,
+   "t": "And what made this event?"
+  },
+  {
+   "s": 39.74,
+   "e": 46.86,
+   "t": "Unprecedented was that they said it was driven end-to-end by an autonomous AI agent system in a few days following that attack"
+  },
+  {
+   "s": 46.94,
+   "e": 50.58,
+   "t": "We had open AI disclosed that we in fact had caused this incident"
+  },
+  {
+   "s": 51.18,
+   "e": 56.3,
+   "t": "inadvertently as a side effect of one of the cyber security evaluations that we were running on one of our frontier models and"
+  },
+  {
+   "s": 57.1,
+   "e": 61.26,
+   "t": "So what Mike and I are going to do in this talk is describe the lead-up to the incident"
+  },
+  {
+   "s": 61.3,
+   "e": 67.2,
+   "t": "What ended up happening and the remediation we've been doing in the last few days and weeks to improve this"
+  },
+  {
+   "s": 69.94,
+   "e": 72.06,
+   "t": "Okay, let me start with a few caveats and framing"
+  },
+  {
+   "s": 72.66,
+   "e": 75.38,
+   "t": "This is not your normal security incident"
+  },
+  {
+   "s": 75.62,
+   "e": 79.38,
+   "t": "Mike and I have been involved in a number of things and unlike normal incidents"
+  },
+  {
+   "s": 79.38,
+   "e": 83.7,
+   "t": "Which you can maybe trace down to a single, you know day or single effect or singer log"
+  },
+  {
+   "s": 84.82,
+   "e": 88.7,
+   "t": "This incident involves actually a team of agents who are working together"
+  },
+  {
+   "s": 89.34,
+   "e": 95.1,
+   "t": "Finding exploits sharing them with one another moving laterally through our systems through external systems"
+  },
+  {
+   "s": 95.62,
+   "e": 97.98,
+   "t": "And doing this over the course of days and weeks"
+  },
+  {
+   "s": 99.66,
+   "e": 101.5,
+   "t": "To actually dig into this incident"
+  },
+  {
+   "s": 101.5,
+   "e": 107.04,
+   "t": "We've been using AI techniques and what we've been doing is running models like codex and other agents to scan"
+  },
+  {
+   "s": 107.3,
+   "e": 110.26,
+   "t": "Lots and lots of trajectories and logs that are in our infrastructure"
+  },
+  {
+   "s": 110.9,
+   "e": 113.58,
+   "t": "Including actually at this point over 7 billion logs"
+  },
+  {
+   "s": 113.58,
+   "e": 117.9,
+   "t": "We've looked at and spending at this point millions and millions of GP hours to look into this problem"
+  }
+ ]
+}
