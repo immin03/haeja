@@ -24,7 +24,7 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {}
+RETAKE = {"d095": 2}   # 12/16 조각 검사: 받아쓰기 0.45 → 문장 다듬고 take 2 · 0.9
 TITLE = "'나중에' 하다 세월만 갈 때 시작하는 7가지 | 명상록"
 THESIS = "나중에라는 날은 달력에 없으니, 미뤄 둔 일 하나에 오늘 날짜를 적고 가장 작은 조각부터 손을 대라"
 
@@ -208,7 +208,7 @@ G = [
   "첫째, 나중에는 달력에 없는 날이니, 날짜를 적으십시오. 둘째, 내 몸 돌보는 일을 맨 뒤에 두지 마십시오.",
   "셋째, 딱 좋은 때를 기다리지 마십시오. 넷째, 열기 싫은 봉투부터 여십시오.",
   "다섯째, 한 번에 다 하려 하지 말고, 상자 하나만 꺼내십시오. 여섯째, 의지를 믿지 말고, 못 빠지게 만들어 두십시오.",
-  "일곱째, 오늘을 덤으로 받은 날로 사십시오."],
+  "그리고 일곱째, 오늘 하루를 덤으로 받은 날처럼 사십시오."],
   (3, "a wide view of a peaceful Roman villa garden at golden hour, gravel path, laurel hedges and a round stone basin of water" + NOP, "r")),
  # ── 맺음
  (f"{EMP} standing at an open window of a stone room at dusk beside a {LAMP}, looking out at a violet and gold evening sky with a calm, warm face", "e", [
@@ -240,7 +240,14 @@ THUMBS = {
  f"{PFX}te_4": ("He stands in a bright white marble courtyard at noon pointing down at a stone sundial beside him, looking straight at the camera with an urgent, serious, insistent expression, "
                 "brilliant white sunlight, clear blue sky, high-key." + THV_TAIL_BRIGHT),
 }
-REDO = {}
+REDO = {   # 12/16 격자: 손목시계 · 유리창 · 플라스틱 물레 · 현대 소파와 펼친 편지 · 도장 손잡이 · 조명 받침대처럼 보이는 배경
+ "lf15s_04": "an elderly Roman philosopher with a bald head and a short white beard, in a cream wool toga, in conversation with one middle-aged Roman man in a brown wool tunic on a sunlit stone portico, seen from the chest up, bare forearms, a knowing, slightly sad smile",
+ "lf15s_09b": "close-up of a plain bronze basin of still clear water on a rough stone table in front of a bare stone wall, a folded undyed wool cloth beside it, soft morning sun" + NOP,
+ "lf15s_13b": "close-up of an ancient Roman potter's weathered hands shaping a simple clay bowl on a rough wooden kick-wheel, rough stone wall behind, wet clay, warm sunlight" + HANDS,
+ "lf15s_16b": "close-up of a small tightly folded papyrus letter tied with string and closed with a lump of red clay, half tucked under a coarse wool cushion on an ancient Greek wooden couch, a clay wine cup beside it, warm firelight" + NOP,
+ "lf15s_18b": "an unrolled short papyrus scroll lying flat on a rough ancient wooden table beside a clay cup, broken pieces of red wax next to it, calm bright daylight" + NOP,
+ "lf15e_27": f"{EMP} standing with folded arms at the edge of a sunlit sandy Roman courtyard, behind him far away two bare-handed wrestlers grappling in front of a plain stone wall, nothing else in the background, an attentive, approving face",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
@@ -306,7 +313,7 @@ def gen():
             V.append({"name": r["k"], "id": EMPV, "line": r["text"], "emotion": "tonedown",
                       "tempo": 0.9 if rt else (OPEN_TEMPO if r["n"] <= OPEN_N else TEMPO), **({"take": RETAKE[r["k"]]} if rt else {})})
         json.dump({"requested": "2026-12-16T09:10", "note": "lf15 나중에 하다 세월만 갈 때 7가지 · 황제 명일 첫 8줄 0.95 뒤 0.86", "tag": TAG, "keep": True,
-                   "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": V},
+                   "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in V if not RETAKE or v["name"] in RETAKE]},
                   open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(E_)}장 · 배경 {len(S_)}장 · 썸네일 {len(T_)}장 · 녹음 {len(R_)}줄 · 글자 {sum(len(r['text']) for r in R_)}")
 
