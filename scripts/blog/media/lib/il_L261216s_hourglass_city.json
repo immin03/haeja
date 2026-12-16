@@ -1,0 +1,33 @@
+{
+ "id": "il_L261216s_hourglass_city",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cold teal and deep red color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An hourglass on a windowsill at night with sand running, a city skyline with lights behind it.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27d07-f552-7f11-9562-9fdd314eed66",
+  "status_url": "https://api.higgsfield.ai/requests/01a27d07-f552-7f11-9562-9fdd314eed66/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27d07-f552-7f11-9562-9fdd314eed66/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27d07-f552-7f11-9562-9fdd314eed66",
+  "status_url": "https://api.higgsfield.ai/requests/01a27d07-f552-7f11-9562-9fdd314eed66/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27d07-f552-7f11-9562-9fdd314eed66/cancel",
+  "expires_at": "2026-12-23T04:06:53.869634+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27d07-f552-7f11-9562-9fdd314eed66/e3ec6115-599e-4a7d-a474-4db2d16f5620.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261216s_hourglass_city.png"
+}

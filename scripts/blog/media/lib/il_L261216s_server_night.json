@@ -1,0 +1,33 @@
+{
+ "id": "il_L261216s_server_night",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cold teal and deep red color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An endless server aisle at night, blue LED lights stretching into darkness, cold mist on the floor, no people.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27d06-0356-714f-a73a-a3c0720aa701",
+  "status_url": "https://api.higgsfield.ai/requests/01a27d06-0356-714f-a73a-a3c0720aa701/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27d06-0356-714f-a73a-a3c0720aa701/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27d06-0356-714f-a73a-a3c0720aa701",
+  "status_url": "https://api.higgsfield.ai/requests/01a27d06-0356-714f-a73a-a3c0720aa701/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27d06-0356-714f-a73a-a3c0720aa701/cancel",
+  "expires_at": "2026-12-23T04:04:46.827208+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27d06-0356-714f-a73a-a3c0720aa701/003e12c8-88d7-4d3c-a73e-1cd74426a3cb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261216s_server_night.png"
+}

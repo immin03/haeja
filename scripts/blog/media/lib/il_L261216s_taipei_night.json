@@ -1,0 +1,33 @@
+{
+ "id": "il_L261216s_taipei_night",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cold teal and deep red color grade, well exposed and not too dark, shallow depth of field, film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A dense Asian city skyline at night seen from a hill, rain haze, glowing towers, no landmarks readable.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27d07-1be7-7a69-a2ae-92248e73a942",
+  "status_url": "https://api.higgsfield.ai/requests/01a27d07-1be7-7a69-a2ae-92248e73a942/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27d07-1be7-7a69-a2ae-92248e73a942/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27d07-1be7-7a69-a2ae-92248e73a942",
+  "status_url": "https://api.higgsfield.ai/requests/01a27d07-1be7-7a69-a2ae-92248e73a942/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27d07-1be7-7a69-a2ae-92248e73a942/cancel",
+  "expires_at": "2026-12-23T04:05:56.770516+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27d07-1be7-7a69-a2ae-92248e73a942/db612b36-5707-47ac-8535-66ebb19e5cae.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261216s_taipei_night.png"
+}
