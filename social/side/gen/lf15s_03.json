@@ -1,0 +1,33 @@
+{
+ "id": "lf15s_03",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an older Korean couple about 63 sitting at a kitchen table with an unused pair of new hiking boots still in an open shoebox and a folded paper map, looking at each other with rueful half-smiles, soft morning window light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c2b-92f3-7124-9138-5d66e8dfd8d6",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2b-92f3-7124-9138-5d66e8dfd8d6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2b-92f3-7124-9138-5d66e8dfd8d6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c2b-92f3-7124-9138-5d66e8dfd8d6",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2b-92f3-7124-9138-5d66e8dfd8d6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2b-92f3-7124-9138-5d66e8dfd8d6/cancel",
+  "expires_at": "2026-12-23T00:06:09.745019+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c2b-92f3-7124-9138-5d66e8dfd8d6/a0083cac-ad94-4997-bb3c-884bf21e1f3a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15s_03.png"
+}

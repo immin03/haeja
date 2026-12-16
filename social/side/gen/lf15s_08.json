@@ -1,0 +1,33 @@
+{
+ "id": "lf15s_08",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with short wavy grey-black hair and a soft green cardigan in a busy home kitchen in the morning, packing side dishes into containers for her grown children, pressing one hand against her sore lower back, a tired but uncomplaining face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c2b-d89f-730c-adc1-05e5558765f5",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2b-d89f-730c-adc1-05e5558765f5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2b-d89f-730c-adc1-05e5558765f5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c2b-d89f-730c-adc1-05e5558765f5",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2b-d89f-730c-adc1-05e5558765f5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2b-d89f-730c-adc1-05e5558765f5/cancel",
+  "expires_at": "2026-12-23T00:06:27.104396+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c2b-d89f-730c-adc1-05e5558765f5/616472d5-3b34-4c45-965b-c55cba32c48d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15s_08.png"
+}

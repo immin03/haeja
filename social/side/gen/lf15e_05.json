@@ -1,0 +1,36 @@
+{
+ "id": "lf15e_05",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing beside a wooden shelf full of rolled scrolls in a stone room, holding one closed scroll in his hand and looking at the shelf with a sober, awakened face, clear morning light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c29-74e3-7b98-8178-50e63d5f04e7",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c29-74e3-7b98-8178-50e63d5f04e7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c29-74e3-7b98-8178-50e63d5f04e7/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c29-74e3-7b98-8178-50e63d5f04e7",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c29-74e3-7b98-8178-50e63d5f04e7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c29-74e3-7b98-8178-50e63d5f04e7/cancel",
+  "expires_at": "2026-12-23T00:04:11.738650+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c29-74e3-7b98-8178-50e63d5f04e7/6a12cd0d-a7b0-438f-9de2-ded93b0aa734.jpeg"
+   }
+  ]
+ },
+ "seconds": 31,
+ "file": "social/side/gen/lf15e_05.jpeg"
+}

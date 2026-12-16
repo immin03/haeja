@@ -1,0 +1,33 @@
+{
+ "id": "lf15s_08b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with short wavy grey-black hair and a soft green cardigan sitting alone on the edge of a bed in the evening, rubbing her aching shoulder with a weary face, warm bedside light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c2b-e186-70b8-9db7-64ec7e2a50b3",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2b-e186-70b8-9db7-64ec7e2a50b3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2b-e186-70b8-9db7-64ec7e2a50b3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c2b-e186-70b8-9db7-64ec7e2a50b3",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2b-e186-70b8-9db7-64ec7e2a50b3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2b-e186-70b8-9db7-64ec7e2a50b3/cancel",
+  "expires_at": "2026-12-23T00:06:28.173741+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c2b-e186-70b8-9db7-64ec7e2a50b3/2d839a22-5d54-457b-85fe-04e3bfa22bbc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15s_08b.png"
+}

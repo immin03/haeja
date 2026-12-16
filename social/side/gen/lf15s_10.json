@@ -1,0 +1,33 @@
+{
+ "id": "lf15s_10",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with short wavy grey-black hair and a soft green cardigan walking out of a neighbourhood clinic entrance on a sunny morning, breathing in the fresh air with a light, relieved smile, trees along the street. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c2c-0614-75c1-941d-af1eccb552cf",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2c-0614-75c1-941d-af1eccb552cf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2c-0614-75c1-941d-af1eccb552cf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c2c-0614-75c1-941d-af1eccb552cf",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2c-0614-75c1-941d-af1eccb552cf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2c-0614-75c1-941d-af1eccb552cf/cancel",
+  "expires_at": "2026-12-23T00:06:39.447791+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c2c-0614-75c1-941d-af1eccb552cf/e5a09b0e-80b0-4dcf-9ea7-229c79c44577.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15s_10.png"
+}

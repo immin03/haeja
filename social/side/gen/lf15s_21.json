@@ -1,0 +1,33 @@
+{
+ "id": "lf15s_21",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with short wavy grey-black hair and a soft green cardigan standing at the doorway of a small storage room piled high with old boxes, bags and stacked photo albums, one hand on her hip, sighing with an overwhelmed face, daylight from behind her. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c2c-8adf-7276-bf62-839b0e8c02db",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2c-8adf-7276-bf62-839b0e8c02db/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2c-8adf-7276-bf62-839b0e8c02db/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c2c-8adf-7276-bf62-839b0e8c02db",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2c-8adf-7276-bf62-839b0e8c02db/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2c-8adf-7276-bf62-839b0e8c02db/cancel",
+  "expires_at": "2026-12-23T00:07:14.225625+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c2c-8adf-7276-bf62-839b0e8c02db/4e34f4ee-d44d-4a19-a6d1-8d9ffca85df8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15s_21.png"
+}

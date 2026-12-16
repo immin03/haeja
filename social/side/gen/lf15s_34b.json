@@ -1,0 +1,33 @@
+{
+ "id": "lf15s_34b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a calm seaside at sunset with gentle waves on an empty sandy beach, gold and soft blue sky Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c2d-5775-7f62-b383-6c9633768434",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2d-5775-7f62-b383-6c9633768434/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2d-5775-7f62-b383-6c9633768434/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c2d-5775-7f62-b383-6c9633768434",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c2d-5775-7f62-b383-6c9633768434/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c2d-5775-7f62-b383-6c9633768434/cancel",
+  "expires_at": "2026-12-23T00:08:05.765609+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c2d-5775-7f62-b383-6c9633768434/369eaf26-d7db-44d2-908b-972e726622ec.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15s_34b.png"
+}
