@@ -1,0 +1,33 @@
+{
+ "id": "lf15r_16c",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "extreme close-up of one small square folded papyrus note sealed with a blob of red wax, half hidden under the edge of a thick fringed woven wool blanket, on a bed of rough wooden planks and straw, a clay oil lamp flame glowing softly behind, ancient Greece Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a27c42-82a7-7503-a91d-f80cd150faca",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c42-82a7-7503-a91d-f80cd150faca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c42-82a7-7503-a91d-f80cd150faca/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a27c42-82a7-7503-a91d-f80cd150faca",
+  "status_url": "https://api.higgsfield.ai/requests/01a27c42-82a7-7503-a91d-f80cd150faca/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a27c42-82a7-7503-a91d-f80cd150faca/cancel",
+  "expires_at": "2026-12-23T00:31:11.141620+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a27c42-82a7-7503-a91d-f80cd150faca/bf4692a7-cc84-493c-9585-f9fdb92c9533.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf15r_16c.png"
+}
