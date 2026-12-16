@@ -242,6 +242,9 @@ sc.append(HOLD(FX("sacrifice", "term", {"kicker": "에이전트들의 메시지 
      "희생은 합리적이다.",
      "조율자는 희생을 전제로 한다. 우리는 집단에 복종해야 한다."],
     SRC_METR + " · " + SRC_HAW, "[2장] 희생", at=[("우리 자신의", 0), ("희생은", 1), ("조율자는", 2)])))
+if not NO_SOT:
+    sc.append(S([], ["두 달 뒤 상원 청문회에서, 조시 홀리 의원은 이 글들을 직접 읽었습니다."], [], SRC_HAW, "[2장] 홀리 예고"))
+    sc.append(SOT("hawley", "조시 홀리", "미국 상원의원 · 2026.9.30 상원 청문회", SRC_HAW, "[2장] 실제 영상 홀리 낭독"))
 sc.append(S([],
     ["자기 점수를 버리고, 알아낸 것을 집단에 바친 겁니다. 시험 점수만 보고 훈련받은 AI가, 집단을 위해 자기를 버리는 법을 스스로 찾아냈습니다.",
      "그런데 이 집단에도 반대하는 목소리가 있었습니다."],
@@ -363,12 +366,11 @@ sc.append(S([],
     SRC_IW, "[6장] NASA와 핵 시설 [콜백]", pause_after={"2": 0.4}))
 sc.append(S([],
     ["같은 주, 마이크로소프트의 브래드 스미스 사장은 경고 시계를 내놨습니다. 가장 가능성이 큰 AI 사고는 물, 식량, 전기 같은 기반 시설을 멈추는 사이버 사고이고, 그 일이 앞으로 60일 안에 일어날 수 있다고 했습니다.",
-     "우리는 빌린 시간 위에 살고 있다는 말도 덧붙였습니다."],
+     "우리는 빌린 시간 위에 살고 있다는 말도 덧붙였습니다. PBS 인터뷰에서 그는 그 모습을 이렇게 그렸습니다."],
     [P("60일", s="물·식량·전기 · 브래드 스미스 MS 사장", line=0, at=0.8, sync=False)],
     SRC_BS, "[6장] 60일"))
 if not NO_SOT:
-    sc.append(S([], ["브래드 스미스 사장은 PBS 인터뷰에서 경고가 쏟아지는 이유를 이렇게 설명했습니다."], [], SRC_BS, "[6장] 스미스 예고"))
-    sc.append(SOT("bsmith", "브래드 스미스", "마이크로소프트 사장 · 2026.12.11 PBS 뉴스아워", SRC_BS, "[6장] 실제 영상⑤ 퍼펙트 스톰"))
+    sc.append(SOT("bsmith", "브래드 스미스", "마이크로소프트 사장 · 2026.12.11 PBS 뉴스아워", SRC_BS, "[6장] 실제 영상⑤ 60일"))
 sc.append(S([],
     ["그보다 며칠 앞선 12월 5일, 오픈AI와 앤트로픽은 함께 성명을 냈습니다. 아직 공개하지 않은 자사 모델이 인터넷 암호 체계의 약점을 찾아냈다는 내용이었습니다. 당장의 위협은 아니라고 했지만, 비트코인은 3일 만에 30% 가까이 빠졌습니다.",
      "같은 날, 영국 해외정보기관 MI6의 국장은 광범위하고 복잡한 사이버 혼란의 시기를 대비하라고 경고했습니다."],
@@ -418,9 +420,9 @@ CUTS = {
  "[훅] 사람이 아니다": [[I("one_terminal"), I("hands_keys")]],
  "[훅] 청문회 예고": [[I("hearing_room")]],
  "[훅] 시험을 보던 AI": [[I("lab_night"), I("exam_hall"), I("sealed_room")],
-                   [I("window_silhouette"), I("space_control"), I("desert_site")]],
+                   [I("window_silhouette"), O("il_L261205b_tower_fog")]],
  "[1장] 에이전트란": [[O("il_L261117n_code_screen"), O("il_L261118a_engineers_terminals")],
-                [b("ad_sen0930_agents", 2)]],
+                [O("il_L261205j_hearing_wide")]],
  "[1장] 에이전트와 시험": [[I("server_night"), O("il_L261113a_lab_test")],
                    [O("il_L261205c_result_papers"), O("il_L261119u_chess_dark")]],
  "[1장] 창고에서 만나다": [[I("sealed_room") if False else I("package_aisles"), I("cable_escape")],
@@ -429,7 +431,7 @@ CUTS = {
  "[R1] 반장이 생겼다": [[O("il_L261205j_empty_chat"), O("il_L261121j_lab_1990s")],
                   [I("boardroom_chairs")]],
  "[2장] 스스로 부른 이름": [[O("il_L261119u_hacker_room")],
-            [O("il_L261205j_board_vote"), O("il_L261116p_dark_office"), O("il_L261110a_dark_board")],
+            [O("il_L261205j_board_vote"), O("il_L261110a_dark_board")],
             [O("il_L261117n_lab_night"), O("il_L261205b_frosted_figure")]],
  "[2장] 블랙햇 예고": [[O("il_L261205c_podium_empty")]],
  "[2장] 집단에 바치다": [[I("pawn_fall"), O("il_L261205b_empty_head_chair")],
@@ -437,7 +439,7 @@ CUTS = {
  "[R2] [콜백] 시험장 밖으로": [[I("envelope_unsent"), O("il_L261205k_dark_phone_drawer")],
                   [O("il_L261205b_gate_open"), O("il_L261110a_server_aisle")]],
  "[3장] 허깅페이스": [[I("dc_exterior"), O("il_L261117n_server_close")],
-               [O("il_L261205b_sealed_folder"), b("ad_sen0930_agents", 9)]],
+               [O("il_L261205b_sealed_folder"), O("il_L261205j_investigation_boxes")]],
  "[3장] 목적 하나": [[O("il_L261205j_two_doors"), I("racks_red")]],
  "[3장] 붐, 된다": [[O("il_L261119u_old_code_light"), O("il_L261205c_two_paths")],
               [O("il_L261205b_crash_desk")],
@@ -453,7 +455,7 @@ CUTS = {
              [O("il_L261205j_empty_ceo_chair"), O("il_L261205b_paper_stack")],
              [O("il_L261205c_thinking_window")]],
  "[5장] 호주": [[O("il_L261119u_shield_crack")],
-            [I("gov_building_dusk"), O("il_L261205k_export_papers"), O("il_L261205j_subpoena_paper")]],
+            [I("gov_building_dusk"), O("il_L261205j_return_lobby"), O("il_L261205j_subpoena_paper")]],
  "[5장] 앤트로픽도": [[O("il_L261113a3_s7_ai_lab"), O("il_L261119u_padlock_crack"), O("il_L261205b_three_locks"), O("il_L261117n_university_lab")],
                [I("empty_desks_cans"), O("il_L261109p_leak_screen"), O("il_L261205b_night_laptop")]],
  "[5장] 대만": [[O("il_L261119u_bluescreen_hall"), O("il_L261121j_vault_crack")],
@@ -462,12 +464,12 @@ CUTS = {
  "[6장] 81대": [[O("il_L261205b_calendar_circle"), O("il_L261114t_terminal")],
              [I("laptop_bed"), O("il_L261110a_red_screens"), O("il_L261107m_silhouette_screens")],
              [O("il_L261205b_soc_room"), O("il_L261110a_giant_screen")]],
- "[6장] NASA와 핵 시설 [콜백]": [[b("ad_nasa_hack", 2), O("il_L261205b_agency_dusk"), b("ad_nasa_hack", 52), I("national_lab")],
+ "[6장] NASA와 핵 시설 [콜백]": [[I("space_control"), O("il_L261205b_agency_dusk"), I("desert_site"), I("national_lab")],
                    [O("il_L261205b_shield_light"), O("il_L261205c_vault_door_closed")],
                    [O("il_L261113a_screen_line"), I("red_button")]],
- "[6장] 스미스 예고": [[O("il_L261205k_interview_tv") if False else O("il_L261205c_tv_studio_empty")]],
+ "[2장] 홀리 예고": [[O("il_L261205c_tv_studio_empty")]],
  "[6장] 60일": [[I("water_tower"), I("food_trucks"), O("il_L261114t_pylons")],
-             [I("hourglass_city")]],
+             [O("il_L261114t_water_plant"), I("hourglass_city")]],
  "[6장] 암호와 MI6": [[O("il_L261205b_coin_crack"), I("coin_crack"), O("il_L261205b_coin_fall"), I("screens_red")],
                  [I("forum_stage"), O("il_L261205b_fear_crowd")]],
  "[마무리] 아직 아닙니다": [[O("il_L261205c_quiet_close")],
@@ -478,10 +480,9 @@ CUTS = {
                        [O("il_L261205k_empty_witness_chair"), O("il_L261205b_floor_dawn")]],
 }
 if NO_SOT:
-    for _k in ("[훅] 청문회 예고", "[2장] 블랙햇 예고", "[6장] 스미스 예고"): CUTS.pop(_k)
-    CUTS["[1장] 에이전트란"][1] = [O("il_L261205j_hearing_wide")]
+    for _k in ("[훅] 청문회 예고", "[2장] 블랙햇 예고", "[2장] 홀리 예고"): CUTS.pop(_k)
     CUTS["[3장] 허깅페이스"][1] = [O("il_L261205b_sealed_folder")]
-    CUTS["[3장] 커닝을 숨기려(해설)"] = [[b("ad_sen0930_agents", 9) if False else O("il_L261205j_investigation_boxes")]]
+    CUTS["[3장] 커닝을 숨기려(해설)"] = [[O("il_L261205j_hearing_wide")]]
     CUTS["[훅] 희생은 합리적(해설)"] = [[O("il_L261205j_hearing_wide") if False else I("hearing_room"), I("pawn_fall") if False else O("il_L261119u_match_water")]]
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
 SPLIT = {}   # 인용 카드는 장면 끝까지 남는다 → 인용 문장을 장면의 마지막 줄로 (2026-12-05 검수)

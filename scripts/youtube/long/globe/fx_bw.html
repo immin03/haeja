@@ -541,7 +541,7 @@ function swarm(C,t){
   P.forEach(q=>{ if(q.d>pa*1.6) return; const a=M?1:ease(cl((pa*1.6-q.d)/0.3)); const [x,y]=pos(q); const pul=(Math.sin(t*3+q.ph)+1)/2; const col=ps>0?'rgba(150,150,155,'+(0.9)+')':(q.go&&pg>0?PINK:IVORY);
     g.save(); g.globalAlpha=a*(1-0.5*ps); g.fillStyle=col; if(!ps){ g.shadowColor=col; g.shadowBlur=6+6*pul; } g.beginPath(); g.arc(x,y,4.2,0,7); g.fill(); g.restore(); });
   if(C.target){ const at=M?1:ease(cl((t-A[2]+0.4)/0.6)); g.save(); g.globalAlpha=at; g.fillStyle='rgba(20,20,24,0.92)'; g.strokeStyle=ps>0?'rgba(225,225,228,0.5)':PINK; g.lineWidth=4; if(!ps){ g.shadowColor=PINK; g.shadowBlur=18; } g.beginPath(); g.roundRect(TX-100,TY-80,260,160,22); g.fill(); g.stroke(); g.restore(); txt(C.target,TX+30,TY,46,IVORY,800,'center',at); }
-  const L=C.labels||[]; let li=-1; A.forEach((a,i)=>{ if(M||t>=a) li=i; }); if(li>=0&&L[li]){ const la=M?1:ease(cl((t-A[li])/0.5)); txt(L[li],X0,Y1+70,52,li===3?GRAY:PINK,800,'left',la); }
+  const L=C.labels||[]; let li=-1; A.forEach((a,i)=>{ if(t>=a) li=i; }); if(M) li=L.reduce((b,x,i)=>(x&&(b<0||x.length>L[b].length))?i:b,-1); if(li>=0&&L[li]){ const la=M?1:ease(cl((t-A[li])/0.5)); txt(L[li],X0,Y1+70,52,li===3?GRAY:PINK,800,'left',la); }
 }
 window.draw=function(mode,t){ const C0=window.CFG||{}; const C=(mode==='scale')?Object.assign({fs:1.4,ky:190,shrink:0.9,top:40,vy:870},C0):C0; /* 2026-11-18 대표: 두 번째 저울만 옛 크기(글자 작고 답답) → 저울은 새 크기를 기본값으로 */ window.FS=C.fs||1; window.FS2=C.fs2||(1+(window.FS-1)*0.4); const fn=({term,swarm,ratio,floor,ripple,chain,corners,histchart,flow,scale,timeline,stake,race,docs,intraday,board,gauge,gauge5,btest,lchart,vs2})[mode];
   if(C0.safe===false){   // 예전 배치 (r180 이전 영상 다시 뽑을 때만)
