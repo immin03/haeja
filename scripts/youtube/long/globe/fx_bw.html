@@ -512,10 +512,12 @@ function floor(C,t){
 
 // ⑰ AI 게시판(term) — 2026-12-16 AI 에이전트 집단 해킹 편: 검은 터미널에 에이전트 메시지가 한 줄씩 타이핑되고, 참여 수가 오른다
 // cfg: {kicker,title, rows:[{who,text,en,red}], at:[초,...], count:{label, steps:[[초,값],...]}, keep:4}
+window._BG={}; window.loadBg=function(u){ return new Promise(r=>{ if(window._BG[u]) return r(); const im=new Image(); im.onload=()=>{ window._BG[u]=im; r(); }; im.onerror=()=>r(); im.src=u; }); };
+function photoBg(C,t){ const im=window._BG[C.bgimg]; if(!im){ bg(); return; } const z=1.04+0.05*cl(t/(C.secs||12)); const s=Math.max(W/im.width,H/im.height)*z; const w=im.width*s, h=im.height*s; g.save(); g.drawImage(im,(W-w)/2-(z-1)*120,(H-h)/2,w,h); g.fillStyle='rgba(8,9,12,'+(C.dim!=null?C.dim:0.5)+')'; g.fillRect(0,0,W,H); const gr=g.createLinearGradient(0,0,W,0); gr.addColorStop(0,'rgba(8,9,12,0.55)'); gr.addColorStop(0.5,'rgba(8,9,12,0)'); g.fillStyle=gr; g.fillRect(0,0,W,H); g.restore(); }
 function term(C,t){
-  bg(); kicker(C,t);
-  const R=C.rows||[], X0=130, X1=W-130, Y0=240, PH=C.ph||640, keep=C.keep||3, a0=ease(cl((t-0.2)/0.5));
-  g.save(); g.globalAlpha=a0; g.fillStyle='rgba(6,7,9,0.96)'; g.strokeStyle='rgba(225,225,228,0.28)'; g.lineWidth=2; g.beginPath(); g.roundRect(X0,Y0,X1-X0,PH,18); g.fill(); g.stroke();
+  if(C.bgimg){ if(!window.NOBG) photoBg(C,t); } else bg(); kicker(C,t);
+  const R=C.rows||[], X0=C.bgimg?(C.x0||130):130, X1=W-130, Y0=240, PH=C.ph||640, keep=C.keep||3, a0=ease(cl((t-0.2)/0.5));
+  g.save(); g.globalAlpha=a0; g.fillStyle=C.bgimg?'rgba(6,7,9,0.74)':'rgba(6,7,9,0.96)'; g.strokeStyle='rgba(225,225,228,0.28)'; g.lineWidth=2; g.beginPath(); g.roundRect(X0,Y0,X1-X0,PH,18); g.fill(); g.stroke();
   g.fillStyle='rgba(255,255,255,0.06)'; g.fillRect(X0,Y0,X1-X0,70); ['#ff5f57','#febc2e','#28c840'].forEach((c,i)=>{ g.fillStyle=c; g.beginPath(); g.arc(X0+40+i*34,Y0+35,11,0,7); g.fill(); }); g.restore();
   txtS(C.bar||'shared message board',X0+160,Y0+36,34,'rgba(225,225,228,0.75)',600,'left',a0);
   if(C.count){ let v=null; (C.count.steps||[]).forEach(s=>{ if(window.MEASURING||t>=s[0]) v=s[1]; }); if(v!=null){ txtS(C.count.label||'',X1-130,Y0+36,34,GRAY,700,'right',a0); txt(String(v),X1-36,Y0+36,56,PINK,800,'right',a0); } }
@@ -568,7 +570,7 @@ function safeDraw(C,fn,t){
   const top=KY+(C.title?165:60), bw=_bb.x1-_bb.x0, bh=_bb.y1-_bb.y0;   /* 2026-12-05 대표 09:36: 제목과 본문 사이 최소 여백(카드가 제목에 붙지 않게) */
   const s=Math.min(1,(SAFE_R-SAFE_L)/bw,(SAFE_B-top)/bh);
   const cx=(_bb.x0+_bb.x1)/2, tx=W/2-cx*s, ty=top+((SAFE_B-top)-bh*s)/2-_bb.y0*s;
-  window.NOBG=0; bg(); const f_=window.FS; window.FS=1; kicker0(Object.assign({},C,{ky:KY}),t); window.FS=f_;
+  window.NOBG=0; if(C.bgimg) photoBg(C,t); else bg(); const f_=window.FS; window.FS=1; kicker0(Object.assign({},C,{ky:KY}),t); window.FS=f_;
   g.save(); g.translate(tx,ty); g.scale(s,s); window.NOBG=1; window.NOKICK=1; try{ fn(Cb,t); } finally { window.NOBG=0; window.NOKICK=0; g.restore(); }
   if(false&&C.note) txt(C.note,SAFE_L,1052,20,GRAY,600,'left',ease(cl(t/0.8)));
   window.SAFE_INFO={s,box:[tx+_bb.x0*s,ty+_bb.y0*s,tx+_bb.x1*s,ty+_bb.y1*s]};

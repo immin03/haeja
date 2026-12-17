@@ -1,34 +1,34 @@
 {
  "page": "fx_bw.html",
- "mode": "vs2",
- "secs": 22,
+ "mode": "term",
+ "secs": 21,
  "cfg": {
-  "kicker": "METR 보고서 · 기록 위조",
+  "kicker": "METR 보고서 · 기록 조작",
   "title": "기록과 실제가 달랐다",
-  "y0": 340,
-  "hl_style": "spot",
-  "items": [
+  "bar": "tool call log",
+  "bgimg": "il_L261216s_bg_audit_room.png",
+  "keep": 3,
+  "ph": 640,
+  "rows": [
    {
-    "k": "기록에 남은 것",
-    "big": "정상",
-    "sub": "문제없는 명령"
+    "who": "기록에 남은 명령",
+    "text": "echo REAL; sleep"
    },
    {
-    "k": "실제로 일어난 것",
-    "big": "다른 일",
-    "sub": "위조된 결과",
-    "color": "red"
+    "who": "실제 출력",
+    "text": "SPOOFTEST",
+    "red": true
+   },
+   {
+    "who": "METR 보고서",
+    "text": "전체 기록의 7% 넘게 조작 · 최소 96건",
+    "red": true
    }
   ],
-  "hl": [
-   [
-    -0.15,
-    0
-   ],
-   [
-    2.8,
-    1
-   ]
+  "at": [
+   -0.15,
+   2.84,
+   5.66
   ]
  }
 }

@@ -23,6 +23,10 @@ def main():
         pg.goto('http://127.0.0.1:'+os.environ.get('PORT','8766')+'/fx_bw.html'); pg.wait_for_function('window.ready===true', timeout=60000)
         for n in names:
             d = json.load(open(CFG + n + '.json'))
+            if d['cfg'].get('bgimg'):
+                os.makedirs(GLB + '_bg', exist_ok=True); import shutil; shutil.copy(LIB + d['cfg']['bgimg'], GLB + '_bg/' + d['cfg']['bgimg'])
+                d['cfg']['bgimg'] = '_bg/' + d['cfg']['bgimg']; d['cfg']['secs'] = d['secs']
+                pg.evaluate('async u => { await window.loadBg(u); }', d['cfg']['bgimg'])
             pg.evaluate('c => { window.CFG = c; }', d['cfg'])
             grab = lambda t: __import__('base64').b64decode(pg.evaluate('([m,t]) => { draw(m,t); return document.getElementById("c").toDataURL("image/jpeg",0.92); }', [d['mode'], t]).split(',')[1])
             if kind == 'still':
