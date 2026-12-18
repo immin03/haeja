@@ -24,7 +24,7 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {}
+RETAKE = {"d014": 2, "d034": 2}   # 12/18 조각 검사: d014 소리 끌림 0.68초 · d034 중간 끌기 1.80초 → take 2 · 0.9
 TITLE = "지난 일로 자꾸 자책할 때 내려놓는 7가지 | 명상록"
 THESIS = "되감아도 끝은 바뀌지 않으니, 고칠 수 있는 일은 오늘 고치고 고칠 수 없는 일은 그때 아는 만큼 한 나를 용서해 내려놓아라"
 
@@ -111,7 +111,7 @@ G = [
  (f"{M} sitting alone in the back row of an empty school gymnasium among folding chairs, looking at a small stage hung with children's paper decorations, a quiet, remorseful face, afternoon light", "m", [
   "예를 들어 아이들 어릴 때, 일하느라 운동회 한 번, 학예회 한 번을 못 가 본 아버지가 있습니다.",
   "다 큰 자식이 지나가듯 말합니다. 아버지는 그때 늘 없었지. 그 한마디가, 몇 년째 가슴에 박혀 있습니다.",
-  "미안하다는 말을 하려고 해도, 그 시절은 이미 지나갔습니다. 그래서 더 아픕니다."]),
+  "미안하다고 말하려 해도, 그 시절은 이미 지나갔습니다. 그래서 더 아픕니다."]),
  (f"{EMP} walking slowly through a Roman military camp in the morning between rows of leather tents, looking ahead with a thoughtful, determined face", "e", [
   "황제는 후회가 무엇인지, 이렇게 적었습니다.",
   "후회란, 쓸모 있는 무언가를 소홀히 한 데 대해, 스스로를 꾸짖는 것이다. [8.10]",
@@ -235,7 +235,12 @@ THUMBS = {
  f"{PFX}te_4": (f"He sits alone inside a leather army tent at night beside a {LAMP}, his eyes shut tight and jaw clenched, his face tight with remorse, "
                 "the tiny warm flame lighting one side of his face." + THV_TAIL),
 }
-REDO = {}
+REDO = {   # 12/18 격자: 등잔에 유리병·뚜껑 · 딸이 엄마와 같은 나이로 보임 · 부부 장면에 다른 사람 하나 더
+ "lf16s_21b": f"a {LAMP}, alone on a rough stone windowsill at dusk, the open terracotta saucer clearly visible with a single tiny flame at its spout, a violet and gold sky beyond" + NOP,
+ "lf16s_20": f"{W} sitting at a dining table in the evening across from her daughter, a young Korean woman of about 32 with long straight black hair and a youthful face in a white blouse, the daughter looking away tiredly, the mother looking at her with a pained, unspoken face, warm pendant light, exactly two people",
+ "lf16s_22": f"{W} sitting on a sofa beside her daughter, a young Korean woman of about 32 with long straight black hair and a youthful face, looking at a small sketchbook of watercolour drawings together, the daughter smiling, the mother laughing with moist eyes, warm afternoon light, exactly two people",
+ "lf16s_24": f"{M} and his wife, a Korean woman about 62 with short permed grey hair, only the two of them, sitting side by side at a dining table at night turning the pages of an old family photo album, the husband touching a photo with a quiet, moved face, warm lamp light, exactly two people",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
