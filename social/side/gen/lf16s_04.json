@@ -1,0 +1,33 @@
+{
+ "id": "lf16s_04",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an aging ancient Roman ruler about 70 with thin short grey hair, several weeks of untrimmed grey stubble and a plain dark wool toga, in a stone palace corridor, pressing his forehead and one fist against a heavy wooden door, eyes shut in anguish, warm lamplight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a28682-e904-7333-b906-c6c35666dd34",
+  "status_url": "https://api.higgsfield.ai/requests/01a28682-e904-7333-b906-c6c35666dd34/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28682-e904-7333-b906-c6c35666dd34/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a28682-e904-7333-b906-c6c35666dd34",
+  "status_url": "https://api.higgsfield.ai/requests/01a28682-e904-7333-b906-c6c35666dd34/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28682-e904-7333-b906-c6c35666dd34/cancel",
+  "expires_at": "2026-12-25T00:17:45.606157+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a28682-e904-7333-b906-c6c35666dd34/12117788-3e64-4c86-b6d9-43601efcd292.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf16s_04.png"
+}

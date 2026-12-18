@@ -1,0 +1,33 @@
+{
+ "id": "lf16s_12",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short thinning grey hair and a navy knit sweater over a collared shirt sitting alone in the back row of an empty school gymnasium among folding chairs, looking at a small stage hung with children's paper decorations, a quiet, remorseful face, afternoon light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a28683-7ef6-758a-9957-16a4cc153af3",
+  "status_url": "https://api.higgsfield.ai/requests/01a28683-7ef6-758a-9957-16a4cc153af3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28683-7ef6-758a-9957-16a4cc153af3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a28683-7ef6-758a-9957-16a4cc153af3",
+  "status_url": "https://api.higgsfield.ai/requests/01a28683-7ef6-758a-9957-16a4cc153af3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28683-7ef6-758a-9957-16a4cc153af3/cancel",
+  "expires_at": "2026-12-25T00:18:22.605546+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a28683-7ef6-758a-9957-16a4cc153af3/427d078c-6bea-4863-93fc-1a356a336258.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf16s_12.png"
+}

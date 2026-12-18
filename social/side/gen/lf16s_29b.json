@@ -1,0 +1,33 @@
+{
+ "id": "lf16s_29b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a clear spring bubbling up between mossy stones in a sunlit forest glade, sparkling clean water flowing away Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a28684-3878-79cc-b95a-4916b95e0d2e",
+  "status_url": "https://api.higgsfield.ai/requests/01a28684-3878-79cc-b95a-4916b95e0d2e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28684-3878-79cc-b95a-4916b95e0d2e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a28684-3878-79cc-b95a-4916b95e0d2e",
+  "status_url": "https://api.higgsfield.ai/requests/01a28684-3878-79cc-b95a-4916b95e0d2e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28684-3878-79cc-b95a-4916b95e0d2e/cancel",
+  "expires_at": "2026-12-25T00:19:12.538754+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a28684-3878-79cc-b95a-4916b95e0d2e/c10d476e-d629-4af7-8d6d-9bf6bdb56bd9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf16s_29b.png"
+}

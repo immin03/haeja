@@ -1,0 +1,33 @@
+{
+ "id": "lf16s_20",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 62 with a short grey bob and a beige cardigan and her grown daughter about 34 sitting at a dining table in the evening, the daughter looking away tiredly, the mother looking at her with a pained, unspoken face, warm pendant light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a28683-c878-7760-b6b4-7455f2a315ed",
+  "status_url": "https://api.higgsfield.ai/requests/01a28683-c878-7760-b6b4-7455f2a315ed/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28683-c878-7760-b6b4-7455f2a315ed/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a28683-c878-7760-b6b4-7455f2a315ed",
+  "status_url": "https://api.higgsfield.ai/requests/01a28683-c878-7760-b6b4-7455f2a315ed/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28683-c878-7760-b6b4-7455f2a315ed/cancel",
+  "expires_at": "2026-12-25T00:18:42.331824+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a28683-c878-7760-b6b4-7455f2a315ed/6c5cc474-7acc-45dd-a997-f2472ad9f81f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf16s_20.png"
+}

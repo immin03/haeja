@@ -1,0 +1,33 @@
+{
+ "id": "lf16s_06",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short thinning grey hair and a navy knit sweater over a collared shirt standing at an open apartment window at dawn holding a cup of water, breathing in the cool morning air with a calmer, lighter face, soft first sunlight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a28683-2166-70f5-9820-d3651e689506",
+  "status_url": "https://api.higgsfield.ai/requests/01a28683-2166-70f5-9820-d3651e689506/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28683-2166-70f5-9820-d3651e689506/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a28683-2166-70f5-9820-d3651e689506",
+  "status_url": "https://api.higgsfield.ai/requests/01a28683-2166-70f5-9820-d3651e689506/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28683-2166-70f5-9820-d3651e689506/cancel",
+  "expires_at": "2026-12-25T00:17:57.636056+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a28683-2166-70f5-9820-d3651e689506/2a8005fa-c5ea-455d-81a0-8ce7dd0467cb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf16s_06.png"
+}

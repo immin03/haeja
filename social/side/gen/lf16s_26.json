@@ -1,0 +1,33 @@
+{
+ "id": "lf16s_26",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short thinning grey hair and a navy knit sweater over a collared shirt sitting at a small desk by a morning window writing in a plain notebook with a pencil, a calm, slightly proud half-smile, a cup of tea beside him, bright soft light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a28684-2ef2-751c-85e4-2051f7ef90c5",
+  "status_url": "https://api.higgsfield.ai/requests/01a28684-2ef2-751c-85e4-2051f7ef90c5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28684-2ef2-751c-85e4-2051f7ef90c5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a28684-2ef2-751c-85e4-2051f7ef90c5",
+  "status_url": "https://api.higgsfield.ai/requests/01a28684-2ef2-751c-85e4-2051f7ef90c5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a28684-2ef2-751c-85e4-2051f7ef90c5/cancel",
+  "expires_at": "2026-12-25T00:19:09.192858+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a28684-2ef2-751c-85e4-2051f7ef90c5/5e3f4711-2906-4c6e-b974-83629d53dce5.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf16s_26.png"
+}
