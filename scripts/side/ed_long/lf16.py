@@ -234,6 +234,11 @@ THUMBS = {
                 "clear blue sky, high-key sunlight." + THV_TAIL_BRIGHT),
  f"{PFX}te_4": (f"He sits alone inside a leather army tent at night beside a {LAMP}, his eyes shut tight and jaw clenched, his face tight with remorse, "
                 "the tiny warm flame lighting one side of his face." + THV_TAIL),
+ # 12/18 thumbs 검사: te_1·te_4(어두운 주황)가 lf14_t1·lf15_t1 과 색감이 같아 초록·은청 두 장을 더 만든다
+ f"{PFX}te_5": ("He kneels beside a clear spring in a lush green sunlit forest, water dripping from his cupped hand, and looks up toward the camera with glistening remorseful eyes that are just beginning to soften, "
+                "vivid fresh green leaves and dappled golden sunlight, emerald and gold colours." + THV_TAIL_BRIGHT),
+ f"{PFX}te_6": ("He stands in a moonlit stone courtyard at night holding a bundle of sealed papyrus letters against his chest, looking at the camera with a heavy, regretful, searching face, "
+                "cold silver-blue moonlight on his face, deep blue night sky." + THV_TAIL),
 }
 REDO = {   # 12/18 격자: 등잔에 유리병·뚜껑 · 딸이 엄마와 같은 나이로 보임 · 부부 장면에 다른 사람 하나 더
  "lf16s_21b": f"a {LAMP}, alone on a rough stone windowsill at dusk, the open terracotta saucer clearly visible with a single tiny flame at its spout, a violet and gold sky beyond" + NOP,
