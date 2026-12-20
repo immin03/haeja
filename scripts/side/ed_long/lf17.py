@@ -668,7 +668,7 @@ REDO = {   # 12/20 격자: 유리 갓 등잔 · 유리창 · 현대식 부엌 ·
  "lf17s_076": f"an ancient Roman bedroom at night with a low bed and thick wool blankets, two wooden shutters swung wide open on a bare stone wall opening showing a starry sky, no window pane, a {LAMP}, no lanterns, no wall lamps" + NOP,
  "lf17s_105": f"an ancient Roman villa bedroom at night seen from the foot of the bed, thick wool blankets, two wooden shutters open on a bare opening to a starry sky, no window pane, a {LAMP} on a stool, no lanterns, no wall lamps" + NOP,
 }
-CROP = {}
+CROP = {"lf17r_009": "lf17c_009", "lf17r_020": "lf17c_020", "lf17r_033": "lf17c_033", "lf17r_105": "lf17c_105"}   # 12/20 다시 만든 장면에도 작은 랜턴이 남아 그 부분을 잘라 낸 사본(16:9 유지)
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 NIGHT_S = ("Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, "
            "details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9.")
