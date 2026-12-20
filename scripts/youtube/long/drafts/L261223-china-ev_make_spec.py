@@ -242,7 +242,7 @@ sc.append(CH(S([],
     ["지리그룹의 지커는 2021년 10월 첫 차를 고객에게 넘겼습니다. 그리고 이번 달, 누적 인도 100만 대를 넘었습니다.",
      "올해 1월부터 11월까지만 35만 3,766대를 팔아 작년보다 82.5% 늘었고, 그중 11만 대 넘게 중국 밖에서 팔았습니다."],
     [P("100만 대", s="지커 누적 인도 · 5년 2개월", line=0, at=0.75, sync=False),
-     P("+82.5%", s="2026년 1~11월 35만 3,766대", line=1, at=0.35, sync=False)],
+     P("82.5% 증가", s="2026년 1~11월 35만 3,766대", line=1, at=0.35, sync=False)],
     SRC_ZK, "[3장] 지커 100만 대"), "보통 사람의 차까지"))
 sc.append(S([],
     ["대형 SUV 지커 9X는 스웨덴 예테보리에서 디자인해 유럽에 내놓았고, 중형 SUV 7X는 호주에서 고급 중형 SUV 1위를 10개월 연속 지켰습니다."],
@@ -353,6 +353,8 @@ for _s in sc:
 b = lambda n, t: (n, t)
 O = lambda s: s
 CROP["cev_byd_flash_live"] = "crop=360:300:0:150,"
+CROP["cev_byd_ship"] = "crop=iw*0.62:ih*0.62:iw*0.38:0,"   # CGTN 영어 자막(왼쪽 아래) 잘라냄
+CROP["cev_u8_float2"] = "crop=iw*0.8:ih*0.8:0:ih*0.2,"   # 오른쪽 위 채널 로고 잘라냄
 HAS = lambda n: os.path.exists(LIB + n + ".mp4")
 U8F = "cev_u8_float2" if HAS("cev_u8_float2") else ("cev_u8_float3" if HAS("cev_u8_float3") else None)
 FAR = "cev_farley2" if HAS("cev_farley2") else None
@@ -360,7 +362,7 @@ CUTS = {
  "[훅] 마에스트로 시연": [[b("cev_mx_film", 42), b("cev_mx_film_b", 24)],
                   [b("cev_mx_film", 84), b("cev_mx_launch", 42)]],
  "[훅] 마이바흐보다": [[b("cev_mx_film_b", 42), O("commons_maybachs_3.jpg")]],
- "[훅] 물·충전·주문": [[b(U8F, 40) if U8F else O("commons_yangwangu8_2.jpg")],
+ "[훅] 물·충전·주문": [[b(U8F, 46) if U8F else O("commons_yangwangu8_2.jpg")],
                   [b("cev_byd_flash3", 66), b("cev_byd_flash2", 96)],
                   [b("cev_xm_yu7", 0), b("cev_xm_yu7", 84)]],
  "[훅] 머스크 예언": [[O("commons_musk_8_wide.jpg")]],
@@ -375,7 +377,7 @@ CUTS = {
                     [b("cev_mx_pres", 102), b("cev_mx_pres_b", 15)],
                     [b("cev_mx_pres_b", 30)]],
  "[1장] 차의 두뇌": [[b("cev_mx_pres", 0), b("cev_mx_pres_b", 52)],
-               [b("cev_hw_ads", 24), b("cev_mx_launch", 114), b("cev_mx_pres_b", 70)]],
+               [b("cev_mx_pres", 6), b("cev_mx_launch", 114), b("cev_mx_pres_b", 70)]],
  "[R1] 국영 회사도": [[b("cev_hq_guoya", 0), b("cev_hq_guoya_b", 24)]],
  "[2장] 훙치와 궈야": [[b("cev_hq_guoya", 30), b("cev_hq_guoya_b", 0)],
                 [b("cev_hq_guoya", 42), b("cev_hq_guoya_b", 12)]],
@@ -388,17 +390,17 @@ CUTS = {
  "[3장] BYD 5분 충전": [[b("cev_byd_flash2", 12), b("cev_byd_flash3", 36)],
                    [b("cev_byd_flash3", 90), b("cev_byd_flash2", 60)]],
  "[3장] 양왕 U8": [[O("commons_yangwangu8_1.jpg"), O("commons_yangwangu8_4.jpg")],
-              [b("cev_u8_tank", 0), b(U8F, 52) if U8F else O("commons_yangwangu8_5.jpg")]],
+              [b("cev_u8_tank", 0), b(U8F, 53) if U8F else O("commons_yangwangu8_5.jpg")]],
  "[3장] 샤오미·짐 팔리": [[b("cev_xm_yu7", 48), O("commons_xiaomiyu7_2.jpg")],
                    [O("commons_xiaomiyu7_3.jpg"), b(FAR, 5) if FAR else O("commons_xiaomiyu7_4.jpg")]],
- "[3장] 화웨이 운전 보조": [[b("cev_hw_ads", 0), b("cev_hw_ads", 84)]],
+ "[3장] 화웨이 운전 보조": [[b("cev_hw_ads", 0), b("cev_hw_ads", 36)]],
  "[3장] 왜 빨리 좋아졌나": [[b("cev_mx_pres_b", 55), b("cev_byd_flash2", 30)],
                      [O("commons_xpengg6_4.jpg"), O("commons_leapc10_3.jpg")]],
- "[R3] 테슬라는": [[b("cev_ts_giga", 5)]],
- "[4장] 상하이 공장": [[O("commons_teslash_3.jpg"), b("cev_ts_giga", 30)],
-                [b("cev_ts_giga", 60), b("vshanghai_30977", 0), O("commons_model3hl_5.jpg")]],
- "[가짜 결말] 해외로": [[b("cev_byd_ship", 36), b("cev_ts_giga", 54)],
-                  [b("cev_byd_ship", 42), O("commons_bydhan_5.jpg")]],
+ "[R3] 테슬라는": [[b("vshanghai_31043", 0)]],
+ "[4장] 상하이 공장": [[O("commons_teslash_3.jpg"), b("vshanghai_31061", 0)],
+                [b("vshanghai_30983", 0), b("vshanghai_30977", 0), O("commons_model3hl_5.jpg")]],
+ "[가짜 결말] 해외로": [[b("cev_byd_ship", 42), O("commons_model3hl_3.jpg")],
+                  [b("cev_byd_ship_de", 24), O("commons_bydhan_5.jpg")]],
  "[5장] 운반선과 관세": [[b("cev_byd_ship", 6), b("cev_byd_ship_de", 12), b("cev_byd_ship", 54)],
                   [b("cev_byd_ship_de", 6), O("commons_bydhan_3.jpg")]],
  "[5장] 우회로": [[b("cev_byd_ship_de", 18), O("commons_bydhan_1.jpg")],
@@ -410,12 +412,12 @@ CUTS = {
                        [O("commons_seoulnight_1.jpg"), O("commons_seoulnight_2.jpg")]],
  "[6장] 테슬라 1위": [[O("commons_modelyjun_2.jpg"), O("commons_seouldept_1.jpg")],
                 [O("commons_modelyjun_5.jpg")]],
- "[6장] [콜백] 상하이산": [[b("cev_ts_giga", 45), O("commons_busanport_1.jpg"), O("commons_modelyjun_3.jpg")],
+ "[6장] [콜백] 상하이산": [[b("vshanghai_31063", 0), O("commons_busanport_1.jpg"), O("commons_modelyjun_3.jpg")],
                      [O("commons_bydseal_5.jpg"), O("commons_model3hl_2.jpg")],
                      [O("commons_hyundaihq_1.jpg"), O("commons_busanport_2.jpg")]],
- "[마무리] [북엔드] [콜백] 좋아서 팔린다": [[O("commons_musk_6.jpg"), b("cev_byd_ship_de", 0)],
+ "[마무리] [북엔드] [콜백] 좋아서 팔린다": [[O("commons_musk_6.jpg"), O("commons_musk_7_wide.jpg")],
                               [b("cev_mx_film", 96), b("cev_xm_yu7", 90), b("cev_mx_film", 114)]],
- "[마무리] 지켜볼 숫자": [[b("cev_ts_giga", 10), b("cev_byd_ship", 66), O("commons_lil9_4.jpg")],
+ "[마무리] 지켜볼 숫자": [[b("vshanghai_31089", 0), O("commons_lil9_4.jpg")],
                   [O("commons_bydhan_4.jpg"), O("commons_xiaomiyu7_5.jpg"), O("commons_hyundaihq_2.jpg")],
                   [b("cev_mx_film", 54)]],
 }
