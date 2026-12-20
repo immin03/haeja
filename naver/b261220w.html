@@ -1,0 +1,176 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 맥쿼리가 투자한 지하철 9호선은 왜 세금 700억 원을 받고도 요금을 올리려 했을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">맥쿼리가 투자한 지하철 9호선은 왜 세금 700억 원을 받고도 요금을 올리려 했을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261220w/01.jpg" alt="불 켜진 지하철 승강장으로 들어오는 전동차" width="720"></p>
+<p><br></p>
+<p><span style="color:#000000">2012년 4월 14일, 서울 지하철 9호선 역마다 공고문이 하나씩 붙었습니다. 두 달 뒤부터 요금을 올리겠다는 내용이었어요. 교통카드 요금이 한 번에 500원, 절반 가까이 오르는 인상이었죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">서울시는 바로 맞섰습니다. 운영사에 과태료를 물리겠다고 했고 공개 사과를 요구했어요. 기사에는 주주 이름도 함께 실렸습니다. 이 노선의 두 번째로 큰 주주, 맥쿼리였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">요즘 이 이름을 다시 들은 분이 많을 거예요. 이달 초 &#39;내년 코스피 1만&#39;을 내건 증권사가 바로 맥쿼리증권이었거든요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 이 호주 금융회사의 이름은 원래 한 사람의 이름입니다. 회사 로고는 가운데에 구멍이 뚫린 동전이고요. 9호선 요금 사건을 푸는 실마리가 이 동전에 있어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">1813년, 호주 총독은 은화 4만 개에 구멍을 뚫었다</span></b></span></p>
+
+<p><span style="color:#000000">1812년 11월, 인도 마드라스를 떠난 배 한 척이 시드니에 닿았습니다. 배에는 스페인 은화 4만 개가 실려 있었어요. 영국 식민지 뉴사우스웨일스의 총독 래클런 맥쿼리가 사들인 돈이었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">문제는 돈이 자꾸 섬 밖으로 나간다는 것이었어요. 식민지에는 늘 동전이 모자랐고 들어온 은화도 물건을 팔러 온 외국 상선을 따라 빠져나갔습니다. 맥쿼리 총독은 엉뚱한 방법을 골랐어요. 은화 가운데를 둥글게 뚫어 버린 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">구멍을 뚫은 사람은 위조범으로 유배 온 죄수 윌리엄 헨셜이었습니다. 위조 솜씨가 이 땅의 첫 조폐 기술이 된 거죠. 가장자리 고리와 뚫려 나온 가운데 조각에는 각각 따로 값을 매겼어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">은화 한 개를 두 조각으로 나눴더니 합친 값이 원래 은화보다 더 나갔습니다. 박물관 설명대로라면 목적은 하나였어요. 동전이 이 땅을 떠나지 못하게 하는 것. 호주 사람들은 지금도 이 동전을 &#39;홀리 달러&#39;라고 부릅니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한 세기 반이 지난 1969년 12월, 시드니의 한 사무실에서 직원 세 명짜리 금융회사가 문을 열었습니다. 이 회사는 1985년 은행이 되면서 그 총독의 이름을 가져다 썼어요. 맥쿼리 은행입니다. 새 로고는 홀리 달러를 본떠 만들었고요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">맥쿼리는 남의 나라 도로를 사서 주식으로 팔았다</span></b></span></p>
+
+<p><span style="color:#000000">맥쿼리를 세계에 알린 건 도로와 공항이었습니다. 정부에서 통행료 받는 도로를 운영할 권리를 사 오고 그 도로를 펀드에 담아 주식시장에 올리는 방식이었어요. 펀드가 커질수록 맥쿼리가 받는 운용 수수료도 커졌습니다. 미국 경제지 포천은 이것을 &#39;맥쿼리 모델&#39;이라고 불렀어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2000년대 초에는 시드니 공항을 샀고, 몇 년 뒤에는 미국 시카고의 통행료 도로 스카이웨이를 아주 오랫동안 빌리는 계약을 맺었어요. 미국에서 통행료 받는 도로를 민간에 넘긴 첫 사례였습니다. 통행료는 맥쿼리 쪽이 운영을 넘겨받은 바로 그날 올랐어요. 인사치고는 빨랐습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">호주에서는 맥쿼리를 &#39;백만장자 공장&#39;이라고 불렀습니다. 간부들이 받아 가는 보수가 그만큼 컸거든요. 맥쿼리 모델은 영국의 상수도 회사와 통행료 고속도로로 번졌고 그 길은 한국에도 닿았습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">한국에서는 차가 덜 다녀도 돈이 들어왔다</span></b></span></p>
+
+<p><span style="color:#000000">맥쿼리는 2000년대 초 한국에 들어와 도로와 철도에 투자하는 펀드를 세웠습니다. 지금 코스피에 상장된 맥쿼리인프라예요. 이 회사는 지금도 도로를 중심으로 스무 개 가까운 사업에 돈을 넣어 두고 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국 민자 도로에는 맥쿼리 모델에 없던 장치가 하나 더 붙어 있었습니다. 최소운영수입보장이라는 약속이에요. 차가 예상보다 덜 다니면 모자란 통행료를 정부가 채워 주는 겁니다. 인천공항고속도로는 예상 수입의 80%를 20년 동안 보장받았어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">9호선도 같은 약속 위에서 출발했습니다. 2005년 서울시와 맺은 협약에 따라, 운영 수입이 예상에 못 미치면 서울시가 그 차이를 메워 주기로 했어요. 2009년 7월 개통한 뒤 2011년까지 서울시가 채워 준 돈만 700억 원이 넘었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데도 운영사는 적자라고 했습니다. 이유는 빚에 있었어요. 이 노선은 큰돈을 빌려 지었는데, 그 가운데 가장 늦게 돌려받는 대신 이자를 많이 받는 대출이 있었습니다. 그 이자가 한 해 15%였어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">1억 원을 빌렸다면 한 해 이자만 1,500만 원인 대출입니다. 표를 아무리 팔아도 이자부터 빠져나가는 구조였어요. 이 돈을 누가 빌려줬는지는 당시 기사에도 나오지 않았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2010년 한 해만 떼어 보면 그림이 선명해요. 서울시가 채워 준 돈은 326억 원, 운영사가 낸 이자는 461억 원이었습니다. 시민 세금을 받고도 이자를 다 내지 못한 거예요. 요금 인상 공고는 그 계산 끝에 나왔습니다.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261220w/02.png" alt="2010년 지하철 9호선, 서울시 보전금과 이자 비용" width="720"></p><p><span style="color:#555555;font-size:14px">2010년 지하철 9호선, 서울시 보전금과 이자 비용</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">맥쿼리가 떠나고 요금 결정권은 서울시로 갔다</span></b></span></p>
+
+<p><span style="color:#000000">운영사는 5월 9일 인상 계획을 거두고 사과했습니다. 그리고 같은 날 서울시를 상대로 행정소송을 냈어요. 사과와 소송이 한날 도착한 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">싸움은 해를 넘겼습니다. 2013년 10월 서울시는 이 노선의 민간 주주를 통째로 바꿨어요. 맥쿼리는 지분을 팔고 완전히 빠졌고 그 자리는 교보생명·한화생명·흥국생명 같은 보험사들이 채웠습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">최소운영수입보장은 사라졌습니다. 대신 서울시는 실제로 든 비용만 보전해 주기로 했어요. 요금을 바꾸려면 서울시 승인을 받아야 한다는 조항도 들어갔습니다. 서울시는 이번 손질로 남은 26년 동안 3조 원 넘는 재정을 아낀다고 밝혔어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">보장이 없었다면 길도 없었다</span></b></span></p>
+
+<p><span style="color:#000000">그렇다고 그 약속이 모두 잘못이었다고 보기는 어렵습니다. 이 노선을 짓는 데 든 돈 가운데 서울시가 낸 건 절반이 안 됐어요. 나머지는 민간이 댔습니다. 차가 몇 대 다닐지 모르는 길에 바닥 약속도 없이 돈을 넣을 투자자는 드물어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">인천공항고속도로도 민간투자법으로 지어 운영을 시작한 한국 첫 사업이었습니다. 제가 보기에 이런 길이 일찍 깔린 데는 바닥 약속의 몫이 컸어요. 그리고 그 길에서 꼬박꼬박 나오는 통행료가 맥쿼리인프라가 해마다 주주에게 나눠 주는 돈이 됩니다. 사람들은 그 꾸준함을 보고 이 주식을 삽니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">통행료의 바닥은 누구 돈으로 받치나</span></b></span></p>
+
+<p><span style="color:#000000">최소운영수입보장을 한 문장으로 풀면 &#39;수입의 바닥을 정부가 받쳐 주는 약속&#39;입니다. 바닥이 있으면 투자자는 돈을 빌리기 쉬워져요. 그래서 이런 사업은 빚을 많이 지기 쉬워요. 이자가 비쌀수록 정부가 채워 준 돈은 결국 이자로 흘러갑니다. 이 노선의 2010년이 그 모습이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 저는 꼬박꼬박 돈이 들어오는 투자를 볼 때 질문 하나를 먼저 던집니다. 이 돈은 사람들이 실제로 쓴 만큼 들어오는 돈인가, 아니면 누군가 바닥을 받쳐 주는 돈인가. 받쳐 주는 쪽이라면 그 약속이 언제 끝나는지가 수익률보다 먼저예요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">약속이 끝난 길은 하나씩 돌아간다</span></b></span></p>
+
+<p><span style="color:#000000">맥쿼리인프라가 가진 도로는 운영 기간이 끝나면 정부나 지자체로 돌아갑니다. 부산 백양터널은 지난해 1월 운영 기간이 끝나 부산시로 넘어갔어요. 길이 하나 돌아갈 때마다 그 길에서 들어오던 돈도 함께 사라집니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 제가 볼 숫자는 두 가지예요. 한 주에 나눠 주는 돈이 지난해 수준을 지키는지, 그리고 남은 도로에 실제로 다니는 차가 느는지. 보장이 아니라 차가 받쳐 주는 돈이 늘어야 오래 갑니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">맥쿼리증권의 코스피 1만 전망도 같은 질문 위에 서 있습니다. 보고서가 내년 3월 주주총회를 첫 시험대로 꼽은 것도 그래서예요. 회사들이 번 돈을 실제로 주주에게 돌려주는지가 그 기대의 바닥입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">1813년 맥쿼리 총독은 돈이 섬 밖으로 나가지 못하게 은화에 구멍을 뚫었습니다. 두 세기 뒤 서울시가 9호선에서 한 일은 반대였어요. 시민 세금이 이자로 빠져나가던 구멍을 막은 겁니다. 그 구멍 뚫린 은화는 지금도 맥쿼리의 로고로 남아 있습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">도로처럼 꼬박꼬박 현금이 들어오는 회사들의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/?utm_source=naver&amp;utm_campaign=b261220w">기업 숫자 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#맥쿼리 #지하철9호선 #맥쿼리인프라 #맥쿼리증권 #최소운영수입보장 #인천공항고속도로 #코스피 #홀리달러 #서울시 #통행료</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 홀리 달러는 호주국립박물관·뉴사우스웨일스 주립도서관·파워하우스 박물관, 맥쿼리의 역사는 맥쿼리그룹 홈페이지, 맥쿼리 모델은 포천(2007년 9월)·뉴질랜드헤럴드, 9호선은 서울신문(2012년 4월 16일·5월 12일·2013년 10월 24일)·서울시·이투데이(2012년 5월 3일)·주간경향(2012년 5월 2일), 맥쿼리인프라는 회사 홈페이지와 2026년 상반기 IR 자료, 코스피 전망은 위키트리·아시아경제(2026년 12월 16일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261220w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261220w/01.jpg" download="valuenote-b261220w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261220w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261220w/02.png" download="valuenote-b261220w-2.png"><img src="https://www.valuenote.co.kr/naver/b261220w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-20 10:05</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-20 10:05</b> · 수정: 독립 검토 반영(review 기록)</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 불 켜진 지하철 승강장으로 들어오는 전동차]\n\n2012년 4월 14일, 서울 지하철 9호선 역마다 공고문이 하나씩 붙었습니다. 두 달 뒤부터 요금을 올리겠다는 내용이었어요. 교통카드 요금이 한 번에 500원, 절반 가까이 오르는 인상이었죠.\n\n서울시는 바로 맞섰습니다. 운영사에 과태료를 물리겠다고 했고 공개 사과를 요구했어요. 기사에는 주주 이름도 함께 실렸습니다. 이 노선의 두 번째로 큰 주주, 맥쿼리였어요.\n\n요즘 이 이름을 다시 들은 분이 많을 거예요. 이달 초 '내년 코스피 1만'을 내건 증권사가 바로 맥쿼리증권이었거든요.\n\n그런데 이 호주 금융회사의 이름은 원래 한 사람의 이름입니다. 회사 로고는 가운데에 구멍이 뚫린 동전이고요. 9호선 요금 사건을 푸는 실마리가 이 동전에 있어요.\n\n■ 1813년, 호주 총독은 은화 4만 개에 구멍을 뚫었다\n\n1812년 11월, 인도 마드라스를 떠난 배 한 척이 시드니에 닿았습니다. 배에는 스페인 은화 4만 개가 실려 있었어요. 영국 식민지 뉴사우스웨일스의 총독 래클런 맥쿼리가 사들인 돈이었습니다.\n\n문제는 돈이 자꾸 섬 밖으로 나간다는 것이었어요. 식민지에는 늘 동전이 모자랐고 들어온 은화도 물건을 팔러 온 외국 상선을 따라 빠져나갔습니다. 맥쿼리 총독은 엉뚱한 방법을 골랐어요. 은화 가운데를 둥글게 뚫어 버린 겁니다.\n\n구멍을 뚫은 사람은 위조범으로 유배 온 죄수 윌리엄 헨셜이었습니다. 위조 솜씨가 이 땅의 첫 조폐 기술이 된 거죠. 가장자리 고리와 뚫려 나온 가운데 조각에는 각각 따로 값을 매겼어요.\n\n은화 한 개를 두 조각으로 나눴더니 합친 값이 원래 은화보다 더 나갔습니다. 박물관 설명대로라면 목적은 하나였어요. 동전이 이 땅을 떠나지 못하게 하는 것. 호주 사람들은 지금도 이 동전을 '홀리 달러'라고 부릅니다.\n\n한 세기 반이 지난 1969년 12월, 시드니의 한 사무실에서 직원 세 명짜리 금융회사가 문을 열었습니다. 이 회사는 1985년 은행이 되면서 그 총독의 이름을 가져다 썼어요. 맥쿼리 은행입니다. 새 로고는 홀리 달러를 본떠 만들었고요.\n\n■ 맥쿼리는 남의 나라 도로를 사서 주식으로 팔았다\n\n맥쿼리를 세계에 알린 건 도로와 공항이었습니다. 정부에서 통행료 받는 도로를 운영할 권리를 사 오고 그 도로를 펀드에 담아 주식시장에 올리는 방식이었어요. 펀드가 커질수록 맥쿼리가 받는 운용 수수료도 커졌습니다. 미국 경제지 포천은 이것을 '맥쿼리 모델'이라고 불렀어요.\n\n2000년대 초에는 시드니 공항을 샀고, 몇 년 뒤에는 미국 시카고의 통행료 도로 스카이웨이를 아주 오랫동안 빌리는 계약을 맺었어요. 미국에서 통행료 받는 도로를 민간에 넘긴 첫 사례였습니다. 통행료는 맥쿼리 쪽이 운영을 넘겨받은 바로 그날 올랐어요. 인사치고는 빨랐습니다.\n\n호주에서는 맥쿼리를 '백만장자 공장'이라고 불렀습니다. 간부들이 받아 가는 보수가 그만큼 컸거든요. 맥쿼리 모델은 영국의 상수도 회사와 통행료 고속도로로 번졌고 그 길은 한국에도 닿았습니다.\n\n■ 한국에서는 차가 덜 다녀도 돈이 들어왔다\n\n맥쿼리는 2000년대 초 한국에 들어와 도로와 철도에 투자하는 펀드를 세웠습니다. 지금 코스피에 상장된 맥쿼리인프라예요. 이 회사는 지금도 도로를 중심으로 스무 개 가까운 사업에 돈을 넣어 두고 있습니다.\n\n한국 민자 도로에는 맥쿼리 모델에 없던 장치가 하나 더 붙어 있었습니다. 최소운영수입보장이라는 약속이에요. 차가 예상보다 덜 다니면 모자란 통행료를 정부가 채워 주는 겁니다. 인천공항고속도로는 예상 수입의 80%를 20년 동안 보장받았어요.\n\n9호선도 같은 약속 위에서 출발했습니다. 2005년 서울시와 맺은 협약에 따라, 운영 수입이 예상에 못 미치면 서울시가 그 차이를 메워 주기로 했어요. 2009년 7월 개통한 뒤 2011년까지 서울시가 채워 준 돈만 700억 원이 넘었습니다.\n\n그런데도 운영사는 적자라고 했습니다. 이유는 빚에 있었어요. 이 노선은 큰돈을 빌려 지었는데, 그 가운데 가장 늦게 돌려받는 대신 이자를 많이 받는 대출이 있었습니다. 그 이자가 한 해 15%였어요.\n\n1억 원을 빌렸다면 한 해 이자만 1,500만 원인 대출입니다. 표를 아무리 팔아도 이자부터 빠져나가는 구조였어요. 이 돈을 누가 빌려줬는지는 당시 기사에도 나오지 않았습니다.\n\n2010년 한 해만 떼어 보면 그림이 선명해요. 서울시가 채워 준 돈은 326억 원, 운영사가 낸 이자는 461억 원이었습니다. 시민 세금을 받고도 이자를 다 내지 못한 거예요. 요금 인상 공고는 그 계산 끝에 나왔습니다.\n\n[사진: 2010년 지하철 9호선, 서울시 보전금과 이자 비용]\n\n■ 맥쿼리가 떠나고 요금 결정권은 서울시로 갔다\n\n운영사는 5월 9일 인상 계획을 거두고 사과했습니다. 그리고 같은 날 서울시를 상대로 행정소송을 냈어요. 사과와 소송이 한날 도착한 겁니다.\n\n싸움은 해를 넘겼습니다. 2013년 10월 서울시는 이 노선의 민간 주주를 통째로 바꿨어요. 맥쿼리는 지분을 팔고 완전히 빠졌고 그 자리는 교보생명·한화생명·흥국생명 같은 보험사들이 채웠습니다.\n\n최소운영수입보장은 사라졌습니다. 대신 서울시는 실제로 든 비용만 보전해 주기로 했어요. 요금을 바꾸려면 서울시 승인을 받아야 한다는 조항도 들어갔습니다. 서울시는 이번 손질로 남은 26년 동안 3조 원 넘는 재정을 아낀다고 밝혔어요.\n\n■ 보장이 없었다면 길도 없었다\n\n그렇다고 그 약속이 모두 잘못이었다고 보기는 어렵습니다. 이 노선을 짓는 데 든 돈 가운데 서울시가 낸 건 절반이 안 됐어요. 나머지는 민간이 댔습니다. 차가 몇 대 다닐지 모르는 길에 바닥 약속도 없이 돈을 넣을 투자자는 드물어요.\n\n인천공항고속도로도 민간투자법으로 지어 운영을 시작한 한국 첫 사업이었습니다. 제가 보기에 이런 길이 일찍 깔린 데는 바닥 약속의 몫이 컸어요. 그리고 그 길에서 꼬박꼬박 나오는 통행료가 맥쿼리인프라가 해마다 주주에게 나눠 주는 돈이 됩니다. 사람들은 그 꾸준함을 보고 이 주식을 삽니다.\n\n■ 통행료의 바닥은 누구 돈으로 받치나\n\n최소운영수입보장을 한 문장으로 풀면 '수입의 바닥을 정부가 받쳐 주는 약속'입니다. 바닥이 있으면 투자자는 돈을 빌리기 쉬워져요. 그래서 이런 사업은 빚을 많이 지기 쉬워요. 이자가 비쌀수록 정부가 채워 준 돈은 결국 이자로 흘러갑니다. 이 노선의 2010년이 그 모습이었어요.\n\n그래서 저는 꼬박꼬박 돈이 들어오는 투자를 볼 때 질문 하나를 먼저 던집니다. 이 돈은 사람들이 실제로 쓴 만큼 들어오는 돈인가, 아니면 누군가 바닥을 받쳐 주는 돈인가. 받쳐 주는 쪽이라면 그 약속이 언제 끝나는지가 수익률보다 먼저예요.\n\n■ 약속이 끝난 길은 하나씩 돌아간다\n\n맥쿼리인프라가 가진 도로는 운영 기간이 끝나면 정부나 지자체로 돌아갑니다. 부산 백양터널은 지난해 1월 운영 기간이 끝나 부산시로 넘어갔어요. 길이 하나 돌아갈 때마다 그 길에서 들어오던 돈도 함께 사라집니다.\n\n그래서 제가 볼 숫자는 두 가지예요. 한 주에 나눠 주는 돈이 지난해 수준을 지키는지, 그리고 남은 도로에 실제로 다니는 차가 느는지. 보장이 아니라 차가 받쳐 주는 돈이 늘어야 오래 갑니다.\n\n맥쿼리증권의 코스피 1만 전망도 같은 질문 위에 서 있습니다. 보고서가 내년 3월 주주총회를 첫 시험대로 꼽은 것도 그래서예요. 회사들이 번 돈을 실제로 주주에게 돌려주는지가 그 기대의 바닥입니다.\n\n1813년 맥쿼리 총독은 돈이 섬 밖으로 나가지 못하게 은화에 구멍을 뚫었습니다. 두 세기 뒤 서울시가 9호선에서 한 일은 반대였어요. 시민 세금이 이자로 빠져나가던 구멍을 막은 겁니다. 그 구멍 뚫린 은화는 지금도 맥쿼리의 로고로 남아 있습니다.\n\n도로처럼 꼬박꼬박 현금이 들어오는 회사들의 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n기업 숫자 더 보기 https://www.valuenote.co.kr/?utm_source=naver&utm_campaign=b261220w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 홀리 달러는 호주국립박물관·뉴사우스웨일스 주립도서관·파워하우스 박물관, 맥쿼리의 역사는 맥쿼리그룹 홈페이지, 맥쿼리 모델은 포천(2007년 9월)·뉴질랜드헤럴드, 9호선은 서울신문(2012년 4월 16일·5월 12일·2013년 10월 24일)·서울시·이투데이(2012년 5월 3일)·주간경향(2012년 5월 2일), 맥쿼리인프라는 회사 홈페이지와 2026년 상반기 IR 자료, 코스피 전망은 위키트리·아시아경제(2026년 12월 16일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#맥쿼리 #지하철9호선 #맥쿼리인프라 #맥쿼리증권 #최소운영수입보장 #인천공항고속도로 #코스피 #홀리달러 #서울시 #통행료";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261220w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
