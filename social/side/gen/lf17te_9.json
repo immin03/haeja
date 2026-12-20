@@ -1,0 +1,36 @@
+{
+ "id": "lf17te_9",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands in a field of tall grass under a huge golden full moon at night, looking up with a softened, tear-bright, relieved face, deep indigo sky with stars, strong golden moonlight rim on his face and hair. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus darker background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290e4-389b-7a1d-a213-335d172b454e",
+  "status_url": "https://api.higgsfield.ai/requests/01a290e4-389b-7a1d-a213-335d172b454e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290e4-389b-7a1d-a213-335d172b454e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290e4-389b-7a1d-a213-335d172b454e",
+  "status_url": "https://api.higgsfield.ai/requests/01a290e4-389b-7a1d-a213-335d172b454e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290e4-389b-7a1d-a213-335d172b454e/cancel",
+  "expires_at": "2026-12-27T00:40:22.355880+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290e4-389b-7a1d-a213-335d172b454e/c989c6cc-8ca5-4922-a7a4-b26814594ff0.jpeg"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf17te_9.jpeg"
+}

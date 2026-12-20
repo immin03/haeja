@@ -1,0 +1,33 @@
+{
+ "id": "lf17r_105",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Roman villa bedroom at night seen from the foot of the bed, thick wool blankets, two wooden shutters open on a bare opening to a starry sky, no window pane, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on a stool, no lanterns, no wall lamps Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290e3-fecc-7faa-bd19-36c728c94e5e",
+  "status_url": "https://api.higgsfield.ai/requests/01a290e3-fecc-7faa-bd19-36c728c94e5e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290e3-fecc-7faa-bd19-36c728c94e5e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290e3-fecc-7faa-bd19-36c728c94e5e",
+  "status_url": "https://api.higgsfield.ai/requests/01a290e3-fecc-7faa-bd19-36c728c94e5e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290e3-fecc-7faa-bd19-36c728c94e5e/cancel",
+  "expires_at": "2026-12-27T00:39:59.602003+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290e3-fecc-7faa-bd19-36c728c94e5e/ebc7ef35-7e62-4a9d-9c97-85857ec61bed.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17r_105.png"
+}
