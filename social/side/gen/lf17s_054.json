@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_054",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a warm bowl of simple Korean soup with rice and a few side dishes on a wooden table at noon, soft sunlight, steam rising, empty chair Empty scene with no people at all.. Photorealistic cinematic film still, warm soft daylight, amber and cream tones, bright and calm, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290ca-ccb7-7010-8e04-c310b58e1d94",
+  "status_url": "https://api.higgsfield.ai/requests/01a290ca-ccb7-7010-8e04-c310b58e1d94/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290ca-ccb7-7010-8e04-c310b58e1d94/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290ca-ccb7-7010-8e04-c310b58e1d94",
+  "status_url": "https://api.higgsfield.ai/requests/01a290ca-ccb7-7010-8e04-c310b58e1d94/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290ca-ccb7-7010-8e04-c310b58e1d94/cancel",
+  "expires_at": "2026-12-27T00:12:29.175337+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290ca-ccb7-7010-8e04-c310b58e1d94/a04de05d-5a73-42a0-8902-9f127ff82f1a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_054.png"
+}

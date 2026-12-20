@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_019",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 62 with a short grey bob and a Korean man about 64 with short grey hair sitting at a small dining table in a modern Korean kitchen in the evening, she is looking down at her rice bowl with a hurt, quiet face while he looks away, warm pendant light. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c9-2d3c-74a6-bd37-d5ec1630542f",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-2d3c-74a6-bd37-d5ec1630542f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-2d3c-74a6-bd37-d5ec1630542f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c9-2d3c-74a6-bd37-d5ec1630542f",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-2d3c-74a6-bd37-d5ec1630542f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-2d3c-74a6-bd37-d5ec1630542f/cancel",
+  "expires_at": "2026-12-27T00:10:42.410367+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c9-2d3c-74a6-bd37-d5ec1630542f/250ce097-03af-47aa-a504-aebc07045710.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_019.png"
+}

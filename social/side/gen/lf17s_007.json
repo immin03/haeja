@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_007",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a narrow moonlit path through a quiet olive grove, leading away into soft darkness, warm silver light on the stones Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c8-a3a8-788f-ae50-968f583e205c",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c8-a3a8-788f-ae50-968f583e205c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c8-a3a8-788f-ae50-968f583e205c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c8-a3a8-788f-ae50-968f583e205c",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c8-a3a8-788f-ae50-968f583e205c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c8-a3a8-788f-ae50-968f583e205c/cancel",
+  "expires_at": "2026-12-27T00:10:07.600008+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c8-a3a8-788f-ae50-968f583e205c/75690475-fe59-47e2-ad87-e985b187728d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_007.png"
+}

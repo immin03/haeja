@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_027",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an empty modern Korean living room in the evening, a sofa with a folded blanket, a television switched off, two teacups on a low table, warm floor lamp Empty scene with no people at all.. Photorealistic cinematic film still, warm soft daylight, amber and cream tones, bright and calm, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c9-9449-7e8b-a759-ec1b5cdc5464",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-9449-7e8b-a759-ec1b5cdc5464/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-9449-7e8b-a759-ec1b5cdc5464/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c9-9449-7e8b-a759-ec1b5cdc5464",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-9449-7e8b-a759-ec1b5cdc5464/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-9449-7e8b-a759-ec1b5cdc5464/cancel",
+  "expires_at": "2026-12-27T00:11:10.861404+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c9-9449-7e8b-a759-ec1b5cdc5464/588af61a-794f-4a9d-a1a0-2fd0a25c1acc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_027.png"
+}

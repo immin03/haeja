@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_082",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a still mountain lake at night reflecting the moon and stars, a soft glow behind the ridge Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290cc-01b1-7d6c-b0c8-610a95234754",
+  "status_url": "https://api.higgsfield.ai/requests/01a290cc-01b1-7d6c-b0c8-610a95234754/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290cc-01b1-7d6c-b0c8-610a95234754/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290cc-01b1-7d6c-b0c8-610a95234754",
+  "status_url": "https://api.higgsfield.ai/requests/01a290cc-01b1-7d6c-b0c8-610a95234754/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290cc-01b1-7d6c-b0c8-610a95234754/cancel",
+  "expires_at": "2026-12-27T00:13:48.870253+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290cc-01b1-7d6c-b0c8-610a95234754/181e6a50-ad40-4086-9d3b-2fb39ff2461e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_082.png"
+}

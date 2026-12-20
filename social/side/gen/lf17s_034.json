@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_034",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a pair of worn house slippers neatly placed on the wooden floor of a modern Korean apartment entrance at night, a soft hallway light, a coat on a hook Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c9-d56a-7c8d-8016-4a1f8a08cddd",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-d56a-7c8d-8016-4a1f8a08cddd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-d56a-7c8d-8016-4a1f8a08cddd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c9-d56a-7c8d-8016-4a1f8a08cddd",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-d56a-7c8d-8016-4a1f8a08cddd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-d56a-7c8d-8016-4a1f8a08cddd/cancel",
+  "expires_at": "2026-12-27T00:11:29.101749+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c9-d56a-7c8d-8016-4a1f8a08cddd/eee1e506-53ee-499b-bc93-b2209aa64e97.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf17s_034.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_038",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an empty ancient Roman marketplace in the late afternoon, wooden stalls with cloth awnings, scattered straw, long golden shadows on the paving stones Empty scene with no people at all.. Photorealistic cinematic film still, warm soft daylight, amber and cream tones, bright and calm, shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290ca-0d2a-74f6-9fc0-df1ce1c79711",
+  "status_url": "https://api.higgsfield.ai/requests/01a290ca-0d2a-74f6-9fc0-df1ce1c79711/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290ca-0d2a-74f6-9fc0-df1ce1c79711/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290ca-0d2a-74f6-9fc0-df1ce1c79711",
+  "status_url": "https://api.higgsfield.ai/requests/01a290ca-0d2a-74f6-9fc0-df1ce1c79711/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290ca-0d2a-74f6-9fc0-df1ce1c79711/cancel",
+  "expires_at": "2026-12-27T00:11:39.663119+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290ca-0d2a-74f6-9fc0-df1ce1c79711/572432a6-f59d-4a5e-a12f-11ef21ce5046.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_038.png"
+}

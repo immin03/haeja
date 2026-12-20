@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_086",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a smooth round white stone resting on soft moss in a quiet forest clearing at night, moonlight on its surface, tiny dew drops Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290cc-1918-7350-8835-127eb3dbab6a",
+  "status_url": "https://api.higgsfield.ai/requests/01a290cc-1918-7350-8835-127eb3dbab6a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290cc-1918-7350-8835-127eb3dbab6a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290cc-1918-7350-8835-127eb3dbab6a",
+  "status_url": "https://api.higgsfield.ai/requests/01a290cc-1918-7350-8835-127eb3dbab6a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290cc-1918-7350-8835-127eb3dbab6a/cancel",
+  "expires_at": "2026-12-27T00:13:53.917532+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290cc-1918-7350-8835-127eb3dbab6a/34d1eaa4-ed55-474c-ad22-efa2d6635f26.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_086.png"
+}

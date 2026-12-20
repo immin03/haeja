@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_080",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a calm sea under a soft moon, a long gentle swell, faint warm light on the horizon Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290cb-e107-7474-a9c6-66d3528bd22f",
+  "status_url": "https://api.higgsfield.ai/requests/01a290cb-e107-7474-a9c6-66d3528bd22f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290cb-e107-7474-a9c6-66d3528bd22f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290cb-e107-7474-a9c6-66d3528bd22f",
+  "status_url": "https://api.higgsfield.ai/requests/01a290cb-e107-7474-a9c6-66d3528bd22f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290cb-e107-7474-a9c6-66d3528bd22f/cancel",
+  "expires_at": "2026-12-27T00:13:37.719344+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290cb-e107-7474-a9c6-66d3528bd22f/a4ef3b85-47fb-45c3-8e0f-6f60ebf36e87.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_080.png"
+}

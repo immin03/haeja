@@ -1,0 +1,36 @@
+{
+ "id": "lf17e_013",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on the edge of a bed in a quiet stone bedroom at night, elbows on his knees, looking down at his open hands with a calm, searching face, a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass on the floor. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle silver-blue moonlight, details clearly visible, honey, cream and soft blue tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c5-b343-7535-8d5a-007e1f7b32dd",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c5-b343-7535-8d5a-007e1f7b32dd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c5-b343-7535-8d5a-007e1f7b32dd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c5-b343-7535-8d5a-007e1f7b32dd",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c5-b343-7535-8d5a-007e1f7b32dd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c5-b343-7535-8d5a-007e1f7b32dd/cancel",
+  "expires_at": "2026-12-27T00:07:12.458782+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c5-b343-7535-8d5a-007e1f7b32dd/5f84fc20-dfb3-47cf-82ac-32244c3c2e50.jpeg"
+   }
+  ]
+ },
+ "seconds": 31,
+ "file": "social/side/gen/lf17e_013.jpeg"
+}

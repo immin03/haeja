@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_035",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a quiet country road at night lined with old trees, warm moonlight on the path, a faint glow of a village far away Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c9-eb52-718d-aec9-2190b345d862",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-eb52-718d-aec9-2190b345d862/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-eb52-718d-aec9-2190b345d862/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c9-eb52-718d-aec9-2190b345d862",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-eb52-718d-aec9-2190b345d862/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-eb52-718d-aec9-2190b345d862/cancel",
+  "expires_at": "2026-12-27T00:11:28.978908+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c9-eb52-718d-aec9-2190b345d862/13041545-1f6e-47d1-8a9d-7e77abb22076.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf17s_035.png"
+}

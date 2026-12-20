@@ -1,0 +1,33 @@
+{
+ "id": "lf17s_026",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a quiet pine forest under a full moon, soft silver light between the trunks, a carpet of needles Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a290c9-8390-7fab-be3c-4c5e79c2a773",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-8390-7fab-be3c-4c5e79c2a773/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-8390-7fab-be3c-4c5e79c2a773/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a290c9-8390-7fab-be3c-4c5e79c2a773",
+  "status_url": "https://api.higgsfield.ai/requests/01a290c9-8390-7fab-be3c-4c5e79c2a773/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a290c9-8390-7fab-be3c-4c5e79c2a773/cancel",
+  "expires_at": "2026-12-27T00:11:14.634016+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a290c9-8390-7fab-be3c-4c5e79c2a773/bb0ad6ee-a1d7-4539-bfc9-6090ebeeda00.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "social/side/gen/lf17s_026.png"
+}
