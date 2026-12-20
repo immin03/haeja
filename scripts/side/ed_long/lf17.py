@@ -648,10 +648,26 @@ THUMBS = {
                 "soft pale moonlight and silver-white light on his face, calm and airy." + THV_TAIL),
  f"{PFX}te_4": ("He leans his head back against a stone wall beside a dark doorway at night, eyes closed, letting out a long breath, a weary but releasing face, "
                 "soft teal-blue moonlight and gentle mist." + THV_TAIL),
+ # 12/20 thumbs 검사: 푸른·은청 밤(te_1·te_3·te_4)은 지난 썸네일(lf14~16)과 색감이 겹쳐 실패, 보라 황혼(te_2)만 통과 → 장밋빛·민트 새벽·흰빛 더 만든다
+ f"{PFX}te_6": ("He stands on a terrace at dusk under a vast rose-pink and coral sky, his eyes closed and a long slow exhale, the weight of the day leaving his face, "
+                "soft pink and peach light on his face, airy and luminous." + THV_TAIL_BRIGHT),
+ f"{PFX}te_7": ("He sits on a bed at pale dawn-like moonrise in a room of white plaster, holding a closed scroll on his lap, eyes gently lowered with a calm, relieved face, "
+                "soft mint-green and pale turquoise light on his face, very bright and airy." + THV_TAIL_BRIGHT),
+ f"{PFX}te_8": ("He lies on a pillow with white linen, half turned toward the camera, eyes open but drowsy and peaceful, a faint smile, "
+                "bright creamy white and soft gold morning-like light flooding the frame, high-key, almost no shadows." + THV_TAIL_BRIGHT),
+ f"{PFX}te_9": ("He stands in a field of tall grass under a huge golden full moon at night, looking up with a softened, tear-bright, relieved face, "
+                "deep indigo sky with stars, strong golden moonlight rim on his face and hair." + THV_TAIL),
  f"{PFX}te_5": ("He lies on his back in a bed under a white linen sheet in a pale moonlit room, eyes gently closed, a deeply peaceful, unburdened face, "
                 "soft white and silver moonlight washing over his face, high-key, bright and airy." + THV_TAIL_BRIGHT),
 }
-REDO = {}
+REDO = {   # 12/20 격자: 유리 갓 등잔 · 유리창 · 현대식 부엌 · 벽등
+ "lf17e_066": f"{EMP} pushing aside a wool blanket and sitting up on a camp bed in a leather tent at grey dawn, rubbing his face, a reluctant sleepy face. No lanterns, no lamps",
+ "lf17s_009": f"a quiet ancient Roman bedroom at night, a low wooden bed with a rumpled wool blanket, an empty wooden stool, a plain plastered wall with a small square opening showing the moon, no window pane, a {LAMP} on the stool, no lanterns, no wall lamps" + NOP,
+ "lf17s_020": f"a single cracked clay bowl on a rough wooden table in a simple ancient Roman stone kitchen at night, a few olives beside it, clay jars and a stone hearth, a {LAMP}, no lanterns, no wall lamps" + NOP,
+ "lf17s_033": f"a peaceful ancient Roman villa atrium at dusk with a shallow square rain pool reflecting a violet sky, plain plastered walls and stone columns, a wooden bench, potted laurel, a {LAMP} on the pool's edge, no lanterns, no wall lamps" + NOP,
+ "lf17s_076": f"an ancient Roman bedroom at night with a low bed and thick wool blankets, two wooden shutters swung wide open on a bare stone wall opening showing a starry sky, no window pane, a {LAMP}, no lanterns, no wall lamps" + NOP,
+ "lf17s_105": f"an ancient Roman villa bedroom at night seen from the foot of the bed, thick wool blankets, two wooden shutters open on a bare opening to a starry sky, no window pane, a {LAMP} on a stool, no lanterns, no wall lamps" + NOP,
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 NIGHT_S = ("Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, "
