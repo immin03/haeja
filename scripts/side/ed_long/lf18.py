@@ -246,7 +246,15 @@ THUMBS = {
  f"{PFX}te_6": ("He sits on a stone bench in a lavender-filled courtyard, rubbing one aching knee with his hand, looking toward the camera with a pained yet calm, dignified face, "
                 "soft lavender and lilac light, bright and airy." + THV_TAIL_BRIGHT),
 }
-REDO = {}
+REDO = {   # 12/21 격자: 등잔에 유리 갓·랜턴 · 현대식 손거울 · 사진 대신 사람이 누운 장면 · 현대식 붉은 트랙 · 모임 나이대(젊은 사람·아이 섞임)
+ "lf18s_13b": f"a {LAMP}, alone on a rough stone table beside a rolled papyrus scroll in a quiet Roman room at evening, the open terracotta saucer clearly visible" + NOP,
+ "lf18s_17b": "a round polished ancient bronze hand mirror with a short bronze handle, dull golden metal surface with no glass, lying on a marble table in a sunlit Roman hall" + NOP,
+ "lf18s_20b": "close-up of a single small faded square colour photograph lying on a wooden table, the photo shows a young Korean hiker smiling on a rocky mountain summit, warm afternoon light" + NOP,
+ "lf18s_21": "an old ancient Greek former wrestler about 70 with a white beard and a plain wool cloak, standing at the edge of a sandy dirt stadium track with grassy earth banks, looking down at his thin aged forearms with tears in his eyes, young runners in short tunics blurred far behind him, no painted lanes",
+ "lf18s_21b": "a wide sunny ancient Greek stadium: a long plain sandy dirt running track between grassy earth embankments with a few stone seats, young runners in short tunics in the distance, no painted lanes, no modern track",
+ "lf18s_25": "four grey-haired Korean friends all about 65 years old, two men and two women, around a cafe table covered with small pill organisers and pill packets, comparing medicines with tired, gloomy faces, warm indoor light, exactly four people, no young people",
+ "lf18s_28": "four grey-haired Korean friends all about 65 years old, two men and two women, laughing together on a park bench in autumn sunshine, one of them showing a funny crayon drawing on paper, bright warm light, exactly four people, no children, no young people",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
