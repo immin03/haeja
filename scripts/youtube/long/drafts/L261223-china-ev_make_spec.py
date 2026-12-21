@@ -160,13 +160,15 @@ SRC_BRK = "로이터·포춘 2025-09-22(버크셔 해서웨이 에너지 분기 
 SRC_MUN = "데일리저널 주주총회 2023-02-15(CNBC 중계·보도)"
 SRC_EV25 = "BYD·테슬라 2025년 판매 발표(Electrek 2026-01-02 · 신화통신 2026-01-03)"
 SRC_EV26 = "클린테크니카 집계(2026년 1~5월, Voronoi 인용)"
+SRC_M11 = "블룸버그 TV 2011-10(Betty Liu 인터뷰)"
+SRC_B09 = "버크셔 해서웨이 주주총회 2009-05-02(CNBC 워렌 버핏 아카이브)"
 SRC_FX = "환율 2026-12-18 기준(1달러 약 1,340원 · 1위안 약 200원 · 1유로 약 1,570원)"
 
 sc = []
 
 # ───────── 콜드 오픈 — 워렌 버핏의 선택 → 중국차 시연 (2026-12-21 대표: 투자 채널이니 '왜 워렌 버핏은 테슬라가 아닌 BYD를 택했나'로) ─────────
 sc.append(S([],
-    ["2008년, 워렌 버핏의 버크셔 해서웨이는 중국 전기차 회사 BYD의 주식 2억 2,500만 주를 사들였습니다. 투자금은 2억 3,200만 달러, 지금 환율로 약 3,100억 원이었습니다.",
+    ["이달 초 세상을 떠난 워렌 버핏. 그의 버크셔 해서웨이는 2008년, 중국 전기차 회사 BYD의 주식 2억 2,500만 주를 사들였습니다. 투자금은 2억 3,200만 달러, 지금 환율로 약 3,100억 원이었습니다.",
      "그리고 17년 동안 이 주식을 보유하며 투자금의 약 30배를 벌어들인 것으로 추정됩니다. 같은 기간, 버크셔는 테슬라에는 투자하지 않았습니다.",
      "워렌 버핏은 왜 테슬라가 아닌 BYD를 택했을까요?"],
     [P("약 30배", s="버크셔 해서웨이 BYD 투자 · 비즈니스 인사이더 추정", line=1, at=0.45, sync=False)],
@@ -190,17 +192,27 @@ sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib":
 
 # ───────── 0장 워렌 버핏이 고른 BYD ─────────
 sc.append(CH(S([],
-    ["BYD를 버크셔에 소개한 사람은 찰리 멍거였습니다. 멍거는 투자자 리루의 소개로 창업자 왕촨푸를 만났고, 그를 천재이자 일 중독자라고 평가했습니다.",
+    ["BYD를 버크셔에 소개한 사람은 찰리 멍거였습니다. 멍거는 투자자 리루의 소개로 창업자 왕촨푸를 만났고, 그를 천재이자 일 중독자라고 평가했습니다."],
+    [], SRC_BRK + " · " + SRC_MUN, "[0장] 멍거와 왕촨푸"), "워렌 버핏이 고른 BYD"))
+if "buffett09" in SOTS:
+    sc.append(S([], ["BYD 주식을 산 이듬해인 2009년 버크셔 주주총회에서 BYD 질문이 나오자, 버핏은 마이크를 멍거에게 넘기며 이렇게 말했습니다."], [], SRC_B09, "[0장] 버핏 예고"))
+    sc.append(SOT("buffett09", "워렌 버핏", "2009 버크셔 해서웨이 주주총회 · 음성 (화면은 BYD 행사의 멍거)", SRC_B09, "[0장] 실제 음성 버핏 2009"))
+sc.append(S([],
+    ["멍거는 그 자리에서 BYD는 검증되지 않은 투기가 아니라, 그야말로 기적이라고 말했습니다.",
      "버크셔가 산 주식은 한 주에 1달러 남짓, 우리 돈 약 1,300원이었습니다. 2022년 6월, 이 지분의 가치는 90억 달러, 약 12조 원까지 불어났습니다."],
     [P("90억 달러", s="버크셔 BYD 지분 가치 · 2022년 6월 · 약 12조 원", line=1, at=0.6, sync=False)],
-    SRC_BRK + " · " + SRC_MUN + " · " + SRC_FX, "[0장] 멍거와 왕촨푸"), "워렌 버핏이 고른 BYD"))
+    SRC_B09 + " · " + SRC_BRK + " · " + SRC_FX, "[0장] 그야말로 기적"))
 sc.append(S([],
     ["버크셔는 2022년 8월부터 나눠서 팔기 시작해, 2025년 3월 말까지 지분을 모두 정리했습니다.",
      "비즈니스 인사이더는 버크셔가 이 투자로 약 70억 달러, 우리 돈 약 9조 4천억 원을 번 것으로 추정했습니다. 투자금의 약 30배입니다."],
     [P("약 70억 달러", s="버크셔 BYD 투자 수익 추정 · 약 9조 4천억 원", line=1, at=0.35, sync=False)],
     SRC_BRK + " · " + SRC_FX, "[0장] 30배"))
+if "musk11" in SOTS:
+    sc.append(S([], ["그 사이 2011년, 블룸버그 앵커가 BYD를 테슬라의 경쟁자로 꼽자 일론 머스크는 웃음부터 터뜨렸습니다."], [], SRC_M11, "[0장] 머스크의 웃음 예고"))
+    sc.append(SOT("musk11", "일론 머스크", "테슬라 CEO · 2011년 블룸버그 TV 인터뷰", SRC_M11, "[0장] 실제 음성 머스크 2011"))
+    sc.append(S([], ["머스크는 이어 BYD의 차가 그리 매력적이지 않고, 기술도 강하지 않다고 덧붙였습니다."], [], SRC_M11, "[0장] 기술도 약하다"))
 if "munger" in SOTS:
-    sc.append(S([], ["멍거는 2023년 2월 데일리저널 주주총회에서, 버크셔에서 BYD만큼 좋은 투자를 도운 적은 없었다고 말했습니다.",
+    sc.append(S([], ["12년 뒤인 2023년 2월, 멍거는 데일리저널 주주총회에서 버크셔에서 BYD만큼 좋은 투자를 도운 적은 없었다고 말했습니다.",
                      "왜 테슬라가 아니라 BYD냐는 질문에는, 지난해 테슬라는 중국에서 가격을 두 번 내렸고 BYD는 오히려 올렸다며 이렇게 답했습니다."], [], SRC_MUN, "[0장] 멍거 예고"))
     sc.append(SOT("munger", "찰리 멍거", "버크셔 해서웨이 부회장 · 2023.2.15 데일리저널 주주총회", SRC_MUN, "[0장] 실제 음성 멍거"))
 else:
@@ -213,8 +225,8 @@ sc.append(S([],
     ["일론 머스크에 대해서는 재능이 매우 뛰어나지만 특이한 사람이라, 테슬라 주식은 사지도 공매도하지도 않는다고 했습니다."],
     [], SRC_MUN, "[0장] 머스크는 사지 않는다"))
 sc.append(HOLD(FX("byd", "vs2", {"kicker": "순수 전기차 연간 판매 · 2025년", "title": "BYD, 처음으로 테슬라를 앞서다", "y0": 330, "hl_style": "fill", "items": [
-        {"k": "BYD", "big": "226만", "unit": "대 · 28% 증가", "color": "red", "bs": 110},
-        {"k": "테슬라", "big": "163만 6천", "unit": "대 · 9% 감소", "bs": 100}]},
+        {"k": "BYD", "big": "226만 대", "unit": "28% 증가", "color": "red", "bs": 96},
+        {"k": "테슬라", "big": "163만 6천 대", "unit": "9% 감소", "bs": 80}]},
     ["멍거의 평가는 숫자로 확인됐습니다. 2025년 BYD는 순수 전기차 226만 대를 판매해,",
      "163만 6천 대에 그친 테슬라를 처음으로 연간 판매에서 앞질렀습니다. 해외 판매도 처음으로 100만 대를 넘었습니다."],
     SRC_EV25, "[0장] 2025년 역전", hl=[("226만", 0), ("163만", 1), ("앞질렀", 0)])))
@@ -375,16 +387,16 @@ sc.append(S([],
     [P("3대 중 1대", s="한국 신규 전기차 중 중국산", line=0, at=0.75, sync=False, color="red")],
     SRC_KR, "[6장] [콜백] 상하이산"))
 
-# ───────── 마무리 ─────────
+# ───────── 마무리 (2026-12-21 14:51 대표: '중국차 절대 무시할 수 없다 → 버핏·멍거처럼 중국의 기회를 탐색하고 알아야 → 더 알고 싶은 콘텐츠 알려 달라'로 끝) ─────────
 sc.append(CH(S([],
-    ["워렌 버핏과 찰리 멍거는 17년 전 BYD에서 이 흐름을 먼저 읽었고, 일론 머스크도 2년 전 같은 경고를 했습니다.",
-     "유럽은 무역 장벽을 세웠지만, 중국차는 그 장벽을 넘고 있습니다. 중국 전기차는 이제 싸기만 해서가 아니라, 싸면서도 좋아서 팔립니다."],
-    [], SRC_BRK + " · " + SRC_MUSK + " · " + SRC_EU2, "[마무리] [북엔드] [콜백] 좋아서 팔린다", pause_after={"1": 0.6}), "그래서 지금"))
-sc.append(S([],
     ["투자자라면 앞으로 지켜볼 숫자가 있습니다. 매달 초 나오는 테슬라의 중국 내수와 수출, 유럽에서 중국 브랜드의 점유율, 그리고 BYD 헝가리 공장이 언제 가동을 시작하는지입니다.",
-     "BYD, 지리, 샤오미는 홍콩 증시에 상장돼 있습니다. 테슬라 주주라면 중국 내수를, 현대차와 기아 주주라면 국내 수입 전기차 점유율을 함께 보면 흐름이 보입니다.",
-     "여러분은 중국차, 타 보실 의향이 있으십니까? 댓글로 남겨 주세요."],
-    [], SRC_TSC + " · " + SRC_HU, "[마무리] 지켜볼 숫자", pause_after={"0": 0.4, "1": 0.4, "2": 0.8}))
+     "BYD, 지리, 샤오미는 홍콩 증시에 상장돼 있습니다. 테슬라 주주라면 중국 내수를, 현대차와 기아 주주라면 국내 수입 전기차 점유율을 함께 보면 흐름이 보입니다."],
+    [], SRC_TSC + " · " + SRC_HU, "[마무리] 지켜볼 숫자", pause_after={"0": 0.4, "1": 0.6}), "그래서 지금"))
+sc.append(S([],
+    ["중국차, 이제 절대 무시할 수 없습니다. 유럽의 관세도, 테슬라의 안방도 넘어서고 있습니다.",
+     "수년 전 BYD에 투자해 천문학적인 수익을 올린 워렌 버핏과 찰리 멍거처럼, 중국에 대해서도 기회를 끊임없이 탐색하고 알아야 합니다.",
+     "중국에 대해 더 알고 싶은 콘텐츠가 있으면 댓글로 알려 주세요."],
+    [], SRC_BRK + " · " + SRC_EU2, "[마무리] [북엔드] [콜백] 무시할 수 없다", pause_after={"0": 0.5, "1": 0.6, "2": 0.8}))
 sc.append({"v": {"type": "end", "sub": "", "btn_at": ["0:거시적", "0:거시적", "0:거시적"], "note": {"text": ""}, "dark_end": True, "end_v2": True,
                  "slogan": ["시장의 흐름 뒤", "숨은 이야기를 읽는 채널", "거시적 관점으로 시장을 이해하면, 투자가 달라집니다"]},
            "lines": ["거시적 관점으로 시장을 이해하면, 투자가 달라집니다. 감사합니다. 밸류노트였습니다."],
@@ -397,32 +409,38 @@ O = lambda s: s
 CROP["cev_byd_flash_live"] = "crop=360:300:0:150,"
 CROP["cev_byd_ship"] = "crop=iw*0.62:ih*0.62:iw*0.38:0,"   # CGTN 영어 자막(왼쪽 아래) 잘라냄
 CROP["cev_munger_byd"] = "crop=iw*0.76:ih*0.76:iw*0.12:0,"   # CNBC 아래 자막띠 잘라냄
+CROP["cev2_buffett_ev_cnbc"] = "crop=iw*0.62:ih*0.62:iw*0.2:0,"   # 혼자 나오는 버핏 화면에서 CNBC 아래 자막띠 잘라냄
+CROP["cev2_musk_laugh_byd"] = "crop=iw*0.84:ih*0.84:iw*0.08:0,"   # 블룸버그 아래 주가 띠 잘라냄
 CROP["cev_u8_float2"] = "crop=iw*0.8:ih*0.8:0:ih*0.2,"   # 오른쪽 위 채널 로고 잘라냄
 HAS = lambda n: os.path.exists(LIB + n + ".mp4")
 HASP = lambda n: os.path.exists(LIB + n)
 U8F = "cev_u8_float2" if HAS("cev_u8_float2") else ("cev_u8_float3" if HAS("cev_u8_float3") else None)
 FAR = "cev_farley2" if HAS("cev_farley2") else None
 CUTS = {
- "[훅] 버핏의 선택": [[O("commons_buffett_2.jpg"), O("commons_bydship_3.jpg")],
-                [O("commons_buffett_gates_1.jpg"), O("commons_teslastore_1.jpg")],
-                [O("commons_teslash_2.jpg"), b("cev_byd_flash2", 54)]],
+ "[훅] 버핏의 선택": [[b("cev2_buffett_ev_cnbc", 80), O("commons_bydship_3.jpg"), O("commons_iaa25byd_2.jpg")],
+                [O("commons_buffett_gates_1.jpg"), b("cev2_musk_laugh_byd", 100)],
+                [O("commons_gigashanghai_1.jpg"), b("cev_byd_flash2", 54)]],
  "[훅] 마에스트로 시연": [[b("cev_mx_film", 42), b("cev_mx_film_b", 24)],
                   [b("cev_mx_film", 84), O("commons_maybachs_3.jpg")]],
  "[훅] 물·충전": [[b(U8F, 46) if U8F else O("commons_yangwangu8_2.jpg")],
               [b("cev_byd_flash3", 66), b("cev_byd_flash2", 0)]],
- "[훅] [약속] 좋아서 팔린다": [[b("vshanghai_26816", 0), b("cev_mx_pres", 72)],
+ "[훅] [약속] 좋아서 팔린다": [[O("commons_autoshanghai25_1.jpg"), b("cev_mx_pres", 72)],
                        [b("cev_zk_9x", 2), b("cev_byd_ship", 0), O("commons_bydseal_2.jpg")]],
- "[0장] 멍거와 왕촨푸": [[O("commons_munger_1.jpg"), O("commons_wangchuanfu_1.jpg")],
-                  [O("commons_buffett_1.jpg"), O("commons_bydship_1.jpg")]],
+ "[0장] 멍거와 왕촨푸": [[b("cev_munger_byd", 60), O("commons_wangchuanfu_1.jpg")]],
+ "[0장] 버핏 예고": [[b("cev2_buffett_ev_cnbc", 86), O("commons_berkshirehq_1.jpg")]],
+ "[0장] 그야말로 기적": [[O("commons_wangchuanfu_5.jpg"), b("cev2_musk_laugh_byd", 30)],
+                  [O("commons_bydship_1.jpg"), b("cev2_buffett_ev_cnbc", 94)]],
+ "[0장] 머스크의 웃음 예고": [[b("cev2_musk_laugh_byd", 0)]],
+ "[0장] 기술도 약하다": [[b("cev2_musk_laugh_byd", 50), O("commons_byddolphin_1.jpg")]],
  "[0장] 30배": [[O("commons_bydship_4.jpg"), O("commons_byddealer_3.jpg")],
              [O("commons_wangchuanfu_2.jpg"), O("commons_wangchuanfu_3.jpg")]],
- "[0장] 멍거 예고": [[O("commons_munger_3.jpg"), b("cev_munger_byd", 13)],
+ "[0장] 멍거 예고": [[b("cev_munger_byd", 13), O("commons_iaa25byd_3.jpg")],
                 [O("commons_model3hl_4.jpg"), O("commons_wangchuanfu_4.jpg")]],
- "[0장] 머스크는 사지 않는다": [[O("commons_musk_8_wide.jpg"), O("commons_munger_2.jpg")]],
+ "[0장] 머스크는 사지 않는다": [[O("commons_musk_2.jpg"), b("cev_munger_byd", 45)]],
  "[R0] 두 배 · 최고급부터": [[O("commons_bydship_2.jpg"), b("cev_byd_flash2", 42)],
                       [b("cev_byd_ship", 30)],
                       [b("cev_mx_launch", 42), O("commons_maybachs_2.jpg")]],
- "[4장] 머스크 예언": [[O("commons_musk_5.jpg"), O("commons_musk_3_wide.jpg")]],
+ "[4장] 머스크 예언": [[O("commons_gigashanghai_2.jpg"), b("cev2_musk_laugh_byd", 84)]],
  "[4장] 테슬라 8,817대": [[O("commons_teslash_1.jpg") if HASP("commons_teslash_1.jpg") else O("commons_teslastore_3.jpg"), b("vshanghai_31043", 0)]],
  "[1장] 마에스트로 소개": [[b("cev_mx_launch", 0), b("cev_mx_film", 6)],
                    [b("cev_mx_pres_b", 10), b("cev_mx_film", 18)]],
@@ -453,7 +471,7 @@ CUTS = {
                      [O("commons_xpengg6_4.jpg"), O("commons_leapc10_3.jpg")]],
  "[R3] 테슬라는": [[b("vshanghai_31061", 8) if False else O("commons_model3hl_1.jpg")]],
  "[4장] 상하이 공장": [[O("commons_teslash_3.jpg"), b("vshanghai_31061", 0)],
-                [b("vshanghai_30983", 0), b("vshanghai_30977", 0), O("commons_model3hl_5.jpg")]],
+                [b("vshanghai_30983", 0), O("commons_gigashanghai_3.jpg"), O("commons_model3hl_5.jpg")]],
  "[가짜 결말] 해외로": [[b("cev_byd_ship", 42), O("commons_model3hl_3.jpg")],
                   [b("cev_byd_ship", 18), O("commons_bydhan_5.jpg")]],
  "[5장] 운반선과 관세": [[b("cev_byd_ship", 6), b("cev_byd_ship_de", 12), b("cev_byd_ship", 54)],
@@ -464,17 +482,17 @@ CUTS = {
                   [O("commons_leapc10_1.jpg"), O("commons_bydhan_2.jpg"), O("commons_zeekr009_2.jpg")],
                   [O("commons_xiaomiyu7_1.jpg"), O("commons_bydseal_4.jpg")]],
  "[R5] 헝가리 공장 · 한국은": [[b("cev_byd_ship", 60), O("commons_byddealer_4.jpg"), O("commons_byddealer_1.jpg")],
-                       [O("commons_seoulnight_1.jpg"), O("commons_seoulnight_2.jpg")]],
- "[6장] 테슬라 1위": [[O("commons_modelyjun_2.jpg"), O("commons_seouldept_1.jpg")],
+                       [O("commons_teheranro_1.jpg"), O("commons_teheranro_3.jpg")]],
+ "[6장] 테슬라 1위": [[O("commons_modelyjun_2.jpg"), O("commons_modelyjun_4.jpg")],
                 [O("commons_modelyjun_5.jpg")]],
- "[6장] [콜백] 상하이산": [[b("vshanghai_31063", 0), O("commons_busanport_1.jpg"), O("commons_modelyjun_3.jpg")],
+ "[6장] [콜백] 상하이산": [[O("commons_gigashanghai_4.jpg"), O("commons_modelyjun_1.jpg"), O("commons_modelyjun_3.jpg")],
                      [O("commons_bydseal_5.jpg"), O("commons_model3hl_2.jpg")],
-                     [O("commons_hyundaihq_1.jpg"), O("commons_busanport_2.jpg")]],
- "[마무리] [북엔드] [콜백] 좋아서 팔린다": [[O("commons_musk_6.jpg"), O("commons_musk_7_wide.jpg")],
-                              [b("cev_mx_film", 96), b("cev_xm_yu7", 90), b("cev_mx_film", 114)]],
- "[마무리] 지켜볼 숫자": [[b("vshanghai_31089", 0), O("commons_musk_4.jpg")],
-                  [O("commons_bydhan_4.jpg"), O("commons_xiaomiyu7_5.jpg"), O("commons_hyundaihq_2.jpg")],
-                  [b("cev_mx_film", 54)]],
+                     [O("commons_hyundaihq_1.jpg"), O("commons_hyundaitucson_2.jpg")]],
+ "[마무리] [북엔드] [콜백] 무시할 수 없다": [[b("cev_mx_film", 96), O("commons_iaa25byd_4.jpg"), O("commons_gigashanghai_5.jpg")],
+                              [b("cev2_buffett_ev_cnbc", 100), b("cev_munger_byd", 80), O("commons_iaa25byd_1.jpg")],
+                              [b("cev_xm_yu7", 90), b("cev_mx_film", 114)]],
+ "[마무리] 지켜볼 숫자": [[b("vshanghai_31089", 0), O("commons_iaa25byd_5.jpg")],
+                  [O("commons_bydhan_4.jpg"), O("commons_xiaomiyu7_5.jpg"), O("commons_teheranro_4.jpg")]],
 }
 _hit = set(); _LS = lambda l: len(re.sub(r'[^가-힣0-9A-Za-z]', '', l)) / 6.1 + 0.6
 SPLIT = {}   # 인용 카드는 장면 끝까지 남는다 → 인용 문장을 장면의 마지막 줄로 (2026-12-05 검수)
@@ -545,17 +563,17 @@ spec["music"] = dict(base["music"], bed=['social/music/own/bed_business_a.mp3@0'
 TITLE = "워렌 버핏은 왜 테슬라가 아닌 BYD를 택했나 | 30배 수익 낸 중국차, 세상을 집어삼키고 있다"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261223-china-ev",
- "scheduled_at": "2026-12-23T11:30:00+09:00", "manual": True, "qa_rev": 2,
- "voice_rebuy_ok": "2026-12-21 11:00 대표 피드백: 숫자 읽기(3대·모델 3) 교정, 문어체로 다듬기, BYD 화면, 버핏·BYD 각도로 재구성, 위안·달러 원화 병기 — 원고 대폭 수정",
+ "scheduled_at": "2026-12-23T11:30:00+09:00", "manual": True, "qa_rev": 3,
+ "voice_rebuy_ok": "2026-12-21 14:51 대표: 사진·영상 새로, 원음, 226만 대 한 줄, 마무리 문구 교체 / 11:00 대표 피드백: 숫자 읽기(3대·모델 3) 교정, 문어체로 다듬기, BYD 화면, 버핏·BYD 각도로 재구성, 위안·달러 원화 병기 — 원고 대폭 수정",
  "opening": "장면형: 마에스트로 S800 공식 시험 영상(시속 120킬로미터 펑크·영하 37도 눈길) → '화웨이가 만든 차' → 마이바흐보다 많이 팔림 → 양왕 U8 물 위·BYD 5분 충전·샤오미 24만 대 → 머스크 2024년 예언 인용 → 테슬라 10월 중국 8,817대 → 대표 현지 체험 1인칭 + 약속(직접 보여 주기·관세·한국 1위)",
  "hook_type": "투자 질문(워렌 버핏 30배 · 왜 테슬라 아닌 BYD) → 실제 시연 영상 연타 + 1인칭 현지 체험",
  "endscreen_target": "L261216-ai-swarm", "endscreen_also": "L261211-ai-debt-chain",
  "title": TITLE,
  "doc_title": "워렌 버핏이 고른 BYD, 좋아서 팔리는 중국차",
  "title_en": "Why Warren Buffett chose BYD over Tesla: a 30x return, and Chinese EVs that sell because they are better",
- "description_head": "2008년 워렌 버핏의 버크셔 해서웨이는 BYD 주식 2억 2,500만 주를 2억 3,200만 달러(약 3,100억 원)에 샀고, 2025년 3월 말까지 모두 팔아 약 70억 달러(약 9조 4천억 원), 투자금의 약 30배를 번 것으로 추정됩니다(비즈니스 인사이더). 찰리 멍거는 2023년 '중국에서 BYD는 테슬라보다 한참 앞서 있다'고 말했고, 2025년 BYD는 순수 전기차 226만 대로 테슬라(163만 6천 대)를 처음 앞질렀습니다.\n화웨이가 만든 마에스트로 S800은 올해 1~4월 중국 70만 위안(약 1억 4천만 원) 이상 세단 판매 1위로 마이바흐 S클래스를 앞섰고, 지커는 누적 100만 대, BYD는 5분 충전 400킬로미터를 내놓았습니다. 그 사이 테슬라의 중국 내수는 6개월 연속 줄었고, 유럽의 중국 브랜드 점유율은 관세에도 1년 만에 5.7%에서 10.7%로 올랐습니다.\n\n※ 환율은 2026년 12월 18일 기준(1달러 약 1,340원 · 1위안 약 200원 · 1유로 약 1,570원)입니다. 판매 숫자는 CPCA·KAIDA·T&E·SCMP 등 집계, 차량 기능은 제조사 공식 영상·발표 기준입니다. 매수·매도 권유가 아닙니다.",
+ "description_head": "이달 1일 세상을 떠난 워렌 버핏. 2008년 그의 버크셔 해서웨이는 BYD 주식 2억 2,500만 주를 2억 3,200만 달러(약 3,100억 원)에 샀고, 2025년 3월 말까지 모두 팔아 약 70억 달러(약 9조 4천억 원), 투자금의 약 30배를 번 것으로 추정됩니다(비즈니스 인사이더). 2011년 일론 머스크는 BYD를 두고 '그 회사 차 보셨어요?'라며 웃었지만, 찰리 멍거는 2023년 '중국에서 BYD는 테슬라보다 한참 앞서 있다'고 말했고, 2025년 BYD는 순수 전기차 226만 대로 테슬라(163만 6천 대)를 처음 앞질렀습니다.\n화웨이가 만든 마에스트로 S800은 올해 1~4월 중국 70만 위안(약 1억 4천만 원) 이상 세단 판매 1위로 마이바흐 S클래스를 앞섰고, 지커는 누적 100만 대, BYD는 5분 충전 400킬로미터를 내놓았습니다. 그 사이 테슬라의 중국 내수는 6개월 연속 줄었고, 유럽의 중국 브랜드 점유율은 관세에도 1년 만에 5.7%에서 10.7%로 올랐습니다.\n\n※ 환율은 2026년 12월 18일 기준(1달러 약 1,340원 · 1위안 약 200원 · 1유로 약 1,570원)입니다. 판매 숫자는 CPCA·KAIDA·T&E·SCMP 등 집계, 차량 기능은 제조사 공식 영상·발표 기준입니다. 매수·매도 권유가 아닙니다.",
  "description_en": "In 2008 Berkshire Hathaway bought 225 million BYD shares for $232 million and, by the time it fully exited in March 2025, made an estimated $7 billion, about 30 times its money. Charlie Munger said BYD was 'so much ahead of Tesla in China, it's almost ridiculous', and in 2025 BYD outsold Tesla in pure EVs for the first time. We show why with official footage: Huawei's Maextro outselling the Maybach, Zeekr, BYD's five-minute charging, Tesla's shrinking China sales and Chinese brands doubling their European share despite tariffs. Not investment advice.",
- "pinned_comment": "여러분이라면 테슬라와 BYD 중 어느 쪽에 투자하시겠습니까? 이유와 함께 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 화면: 마에스트로·지커·샤오미·훙치·BYD 공식 영상, CNBC·CGTN 보도 화면. 판매 숫자는 CPCA·KAIDA 등 집계 기준, 환율은 2026-12-18 기준. 매수·매도 권유가 아닙니다.",
+ "pinned_comment": "중국에 대해 더 알고 싶은 콘텐츠가 있으면 댓글로 알려 주세요. 다음 영상으로 만들겠습니다.\n더 보기 👉 www.valuenote.co.kr\n\n※ 원음: 워렌 버핏 2009 버크셔 주총(CNBC 아카이브), 일론 머스크 2011 블룸버그 TV, 찰리 멍거 2023 데일리저널 주총(CNBC), 머스크 2024 테슬라 실적 발표. 화면: 마에스트로·지커·샤오미·훙치·BYD 공식 영상. 판매 숫자는 CPCA·KAIDA 등 집계 기준, 환율은 2026-12-18 기준. 매수·매도 권유가 아닙니다.",
  "hook_promises": ["워렌 버핏이 BYD를 고른 이유", "중국차가 어디까지 왔는지 영상으로 직접", "한국 수입차 1위의 정체"],
  "hook_hide": ["훙치", "지커", "헝가리"],
  "visual_review": {"photos_viewed": "2026-12-20: 실제 영상(cev_*) 프레임 시트와 위키미디어 공용 사진 모음 시트 직접 확인 — 불타는 차 사진(hyundaihq_3)·차대번호 사진(hyundaiulsan_2)은 뺌", "line_map": "2026-12-20: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음", "ai_person_ok": []},

@@ -5,9 +5,9 @@ import os, sys, importlib.util
 HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("op", os.path.join(HERE, "L261208-optimus-hand_thumbs.py")); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
 T.SETS = [   # 2026-12-21 대표: 투자 채널이니 '왜 워렌 버핏은 테슬라가 아닌 BYD를 택했나' 각도로
-    dict(kind="full", file="thumb_a.jpg", photo="commons_buffett_2_wide.jpg", cy=.35, top="BYD 투자로 약 30배 수익", ts=92, bz=120, l1=[("워렌 버핏은 왜", "w")], l2=[("테슬라 대신 BYD였나", "pink")]),
+    dict(kind="full", file="thumb_a.jpg", photo="cev2_thumb_buffett.png", cy=.3, top="BYD 투자로 약 30배 수익", ts=92, bz=120, l1=[("워렌 버핏은 왜", "w")], l2=[("테슬라 대신 BYD였나", "pink")]),
     dict(kind="full", file="thumb_b.jpg", photo="commons_bydship_3.jpg", cy=.5, top="관세를 내고도 21% 싸다", ts=92, bz=120, l1=[("무서운 중국차,", "w")], l2=[("세상을 지배하고 있다", "pink")]),
-    dict(kind="full", file="thumb_c.jpg", photo="commons_munger_1.jpg", cy=.3, top="찰리 멍거 · 2023년 2월", ts=92, bz=120, l1=[("“BYD가 테슬라보다", "w")], l2=[("한참 앞서 있다”", "pink")]),
+    dict(kind="full", file="thumb_c.jpg", photo="cev2_thumb_munger.png", cy=.3, top="찰리 멍거 · 2023년 2월", ts=92, bz=120, l1=[("“BYD가 테슬라보다", "w")], l2=[("한참 앞서 있다”", "pink")]),
 ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
