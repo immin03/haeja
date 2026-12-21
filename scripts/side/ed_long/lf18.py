@@ -264,7 +264,7 @@ REDO = {   # 12/21 격자: 등잔에 유리 갓·랜턴 · 현대식 손거울 �
  "lf18s_25": "four grey-haired Korean friends all about 65 years old, two men and two women, around a cafe table covered with small pill organisers and pill packets, comparing medicines with tired, gloomy faces, warm indoor light, exactly four people, no young people",
  "lf18s_28": "four grey-haired Korean friends all about 65 years old, two men and two women, laughing together on a park bench in autumn sunshine, one of them showing a funny crayon drawing on paper, bright warm light, exactly four people, no children, no young people",
 }
-CROP = {}
+CROP = {"lf18r_13b": "lf18c_13b"}   # 12/21: 다시 만든 등잔 장면에도 왼쪽 위 랜턴 → 잘라 낸 사본
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
