@@ -245,6 +245,15 @@ THUMBS = {
                 "warm yellow wheat and clear sky, bright golden-yellow sunlight, no orange fire." + THV_TAIL_BRIGHT),
  f"{PFX}te_6": ("He sits on a stone bench in a lavender-filled courtyard, rubbing one aching knee with his hand, looking toward the camera with a pained yet calm, dignified face, "
                 "soft lavender and lilac light, bright and airy." + THV_TAIL_BRIGHT),
+ # 12/21 thumbs 검사: 템플릿 구도가 같아 6장 대부분이 지난 썸네일(lf04·lf15·lf16)과 차 22 미만 → 흰 눈·하늘색·흰 모래처럼 아주 밝고 다른 색으로 4장 더
+ f"{PFX}te_7": ("He stands in a snowy winter army camp wrapped tightly in his red cloak, snow falling, his breath visible, looking toward the camera with a tired, cold, aching but unbroken face, "
+                "brilliant white snow and pale icy-white daylight everywhere, high-key, very bright." + THV_TAIL_BRIGHT),
+ f"{PFX}te_8": ("He stands on a hilltop under a vast clear sky-blue sky, leaning on a plain wooden staff after a climb, catching his breath with a strained but quietly proud face, "
+                "bright cool sky-blue and white clouds, crisp midday light." + THV_TAIL_BRIGHT),
+ f"{PFX}te_9": ("He sits on white sand by a pale shallow sea, his hand resting on his aching knee, looking toward the camera with a calm, accepting, gentle face, "
+                "bleached white sand and pale aqua water, extremely bright, high-key, almost white." + THV_TAIL_BRIGHT),
+ f"{PFX}te_10": ("He sits under a blossoming almond tree in spring, holding a plain wooden staff across his knees, looking toward the camera with a softly wistful, warm face, "
+                 "pale pink and white blossoms all around, very bright soft daylight." + THV_TAIL_BRIGHT),
 }
 REDO = {   # 12/21 격자: 등잔에 유리 갓·랜턴 · 현대식 손거울 · 사진 대신 사람이 누운 장면 · 현대식 붉은 트랙 · 모임 나이대(젊은 사람·아이 섞임)
  "lf18s_13b": f"a {LAMP}, alone on a rough stone table beside a rolled papyrus scroll in a quiet Roman room at evening, the open terracotta saucer clearly visible" + NOP,
