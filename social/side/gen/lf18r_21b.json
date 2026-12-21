@@ -1,0 +1,33 @@
+{
+ "id": "lf18r_21b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wide sunny ancient Greek stadium: a long plain sandy dirt running track between grassy earth embankments with a few stone seats, young runners in short tunics in the distance, no painted lanes, no modern track. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a29603-b65c-79e1-9767-d0fa590aed0b",
+  "status_url": "https://api.higgsfield.ai/requests/01a29603-b65c-79e1-9767-d0fa590aed0b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a29603-b65c-79e1-9767-d0fa590aed0b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a29603-b65c-79e1-9767-d0fa590aed0b",
+  "status_url": "https://api.higgsfield.ai/requests/01a29603-b65c-79e1-9767-d0fa590aed0b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a29603-b65c-79e1-9767-d0fa590aed0b/cancel",
+  "expires_at": "2026-12-28T00:32:45.444046+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a29603-b65c-79e1-9767-d0fa590aed0b/b5764a52-bedc-44b4-af02-86d0845fd1b6.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf18r_21b.png"
+}
