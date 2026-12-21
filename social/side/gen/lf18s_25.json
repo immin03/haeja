@@ -1,0 +1,33 @@
+{
+ "id": "lf18s_25",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "four Korean friends in their sixties around a cafe table covered with small pill organisers and pill packets, comparing medicines with tired, gloomy faces, warm indoor light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a295f2-bc1f-7cc5-8dd6-355f02c3ad84",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-bc1f-7cc5-8dd6-355f02c3ad84/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-bc1f-7cc5-8dd6-355f02c3ad84/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a295f2-bc1f-7cc5-8dd6-355f02c3ad84",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-bc1f-7cc5-8dd6-355f02c3ad84/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-bc1f-7cc5-8dd6-355f02c3ad84/cancel",
+  "expires_at": "2026-12-28T00:14:12.326531+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a295f2-bc1f-7cc5-8dd6-355f02c3ad84/1766b22a-9148-4ab4-a2da-b22c799e44bb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf18s_25.png"
+}

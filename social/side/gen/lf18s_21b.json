@@ -1,0 +1,33 @@
+{
+ "id": "lf18s_21b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wide sunny ancient Greek stadium with a long dirt running track and stone seats on the hillside, young runners in short tunics in the distance. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a295f2-884f-7ff4-9e7d-f385f841fd43",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-884f-7ff4-9e7d-f385f841fd43/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-884f-7ff4-9e7d-f385f841fd43/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a295f2-884f-7ff4-9e7d-f385f841fd43",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-884f-7ff4-9e7d-f385f841fd43/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-884f-7ff4-9e7d-f385f841fd43/cancel",
+  "expires_at": "2026-12-28T00:14:01.427907+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a295f2-884f-7ff4-9e7d-f385f841fd43/3bd034c3-0be1-4f49-8100-49c481427bc4.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf18s_21b.png"
+}

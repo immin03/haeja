@@ -1,0 +1,36 @@
+{
+ "id": "lf18e_09",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on the edge of a simple wooden camp bed in a tent, one hand resting on his side where it aches, his other hand open on his knee, a composed, patient face despite the pain, soft warm morning light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a295ef-573b-748d-923d-87e8874cf109",
+  "status_url": "https://api.higgsfield.ai/requests/01a295ef-573b-748d-923d-87e8874cf109/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295ef-573b-748d-923d-87e8874cf109/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a295ef-573b-748d-923d-87e8874cf109",
+  "status_url": "https://api.higgsfield.ai/requests/01a295ef-573b-748d-923d-87e8874cf109/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295ef-573b-748d-923d-87e8874cf109/cancel",
+  "expires_at": "2026-12-28T00:10:46.413892+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a295ef-573b-748d-923d-87e8874cf109/2fe70fac-34cb-4d2e-a366-d6515600276c.jpeg"
+   }
+  ]
+ },
+ "seconds": 32,
+ "file": "social/side/gen/lf18e_09.jpeg"
+}

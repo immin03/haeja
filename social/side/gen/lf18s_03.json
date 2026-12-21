@@ -1,0 +1,33 @@
+{
+ "id": "lf18s_03",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 66 with short grey hair and a dark green zip-up fleece over a checked shirt sitting alone on a sofa in a quiet living room in the afternoon, a pair of hiking boots by the door behind him, looking at his phone with a resigned, withdrawn face, soft window light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a295f1-88bd-7dd1-a382-bdeeb6b82d08",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f1-88bd-7dd1-a382-bdeeb6b82d08/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f1-88bd-7dd1-a382-bdeeb6b82d08/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a295f1-88bd-7dd1-a382-bdeeb6b82d08",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f1-88bd-7dd1-a382-bdeeb6b82d08/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f1-88bd-7dd1-a382-bdeeb6b82d08/cancel",
+  "expires_at": "2026-12-28T00:12:53.894193+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a295f1-88bd-7dd1-a382-bdeeb6b82d08/afff5ed5-dd80-477c-85e4-ce4dbccdfa15.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf18s_03.png"
+}

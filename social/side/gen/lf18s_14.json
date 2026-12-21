@@ -1,0 +1,33 @@
+{
+ "id": "lf18s_14",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 66 with short grey hair and a dark green zip-up fleece over a checked shirt sitting at a kitchen table in the morning writing three short lines on a small notepad with a pen, a calm, organised face, a cup of tea beside him, bright soft light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a295f2-15c5-7c89-9cc1-75cec1507382",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-15c5-7c89-9cc1-75cec1507382/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-15c5-7c89-9cc1-75cec1507382/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a295f2-15c5-7c89-9cc1-75cec1507382",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-15c5-7c89-9cc1-75cec1507382/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-15c5-7c89-9cc1-75cec1507382/cancel",
+  "expires_at": "2026-12-28T00:13:30.617544+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a295f2-15c5-7c89-9cc1-75cec1507382/d5f1dc2f-88fc-4ef0-ae20-32133d1cec94.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf18s_14.png"
+}

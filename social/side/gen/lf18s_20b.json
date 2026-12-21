@@ -1,0 +1,33 @@
+{
+ "id": "lf18s_20b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an old faded colour photograph of a young Korean hiker in the 1990s smiling on a rocky mountain summit, lying on a wooden table Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a295f2-713f-7d1b-a88a-dab5adb4f4be",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-713f-7d1b-a88a-dab5adb4f4be/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-713f-7d1b-a88a-dab5adb4f4be/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a295f2-713f-7d1b-a88a-dab5adb4f4be",
+  "status_url": "https://api.higgsfield.ai/requests/01a295f2-713f-7d1b-a88a-dab5adb4f4be/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a295f2-713f-7d1b-a88a-dab5adb4f4be/cancel",
+  "expires_at": "2026-12-28T00:13:53.305394+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a295f2-713f-7d1b-a88a-dab5adb4f4be/5ac5c1bc-1067-41dc-a01a-1ed11ab533e2.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf18s_20b.png"
+}
