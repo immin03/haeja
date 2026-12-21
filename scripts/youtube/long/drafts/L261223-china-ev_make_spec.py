@@ -422,7 +422,7 @@ CUTS = {
  "[R0] 두 배 · 최고급부터": [[O("commons_bydship_2.jpg"), b("cev_byd_flash2", 42)],
                       [b("cev_byd_ship", 30)],
                       [b("cev_mx_launch", 42), O("commons_maybachs_2.jpg")]],
- "[4장] 머스크 예언": [[O("commons_musk_5.jpg") if HASP("commons_musk_5.jpg") else O("commons_teslash_4.jpg")]],
+ "[4장] 머스크 예언": [[O("commons_musk_5.jpg"), O("commons_musk_3_wide.jpg")]],
  "[4장] 테슬라 8,817대": [[O("commons_teslash_1.jpg") if HASP("commons_teslash_1.jpg") else O("commons_teslastore_3.jpg"), b("vshanghai_31043", 0)]],
  "[1장] 마에스트로 소개": [[b("cev_mx_launch", 0), b("cev_mx_film", 6)],
                    [b("cev_mx_pres_b", 10), b("cev_mx_film", 18)]],
@@ -545,7 +545,8 @@ spec["music"] = dict(base["music"], bed=['social/music/own/bed_business_a.mp3@0'
 TITLE = "워렌 버핏은 왜 테슬라가 아닌 BYD를 택했나 | 30배 수익 낸 중국차, 세상을 집어삼키고 있다"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261223-china-ev",
- "scheduled_at": "2026-12-23T11:30:00+09:00", "manual": True, "qa_rev": 1,
+ "scheduled_at": "2026-12-23T11:30:00+09:00", "manual": True, "qa_rev": 2,
+ "voice_rebuy_ok": "2026-12-21 11:00 대표 피드백: 숫자 읽기(3대·모델 3) 교정, 문어체로 다듬기, BYD 화면, 버핏·BYD 각도로 재구성, 위안·달러 원화 병기 — 원고 대폭 수정",
  "opening": "장면형: 마에스트로 S800 공식 시험 영상(시속 120킬로미터 펑크·영하 37도 눈길) → '화웨이가 만든 차' → 마이바흐보다 많이 팔림 → 양왕 U8 물 위·BYD 5분 충전·샤오미 24만 대 → 머스크 2024년 예언 인용 → 테슬라 10월 중국 8,817대 → 대표 현지 체험 1인칭 + 약속(직접 보여 주기·관세·한국 1위)",
  "hook_type": "투자 질문(워렌 버핏 30배 · 왜 테슬라 아닌 BYD) → 실제 시연 영상 연타 + 1인칭 현지 체험",
  "endscreen_target": "L261216-ai-swarm", "endscreen_also": "L261211-ai-debt-chain",
