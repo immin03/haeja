@@ -1,0 +1,36 @@
+{
+ "id": "lf18te_9",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He sits on white sand by a pale shallow sea, his hand resting on his aching knee, looking toward the camera with a calm, accepting, gentle face, bleached white sand and pale aqua water, extremely bright, high-key, almost white. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus bright sunlit background with no objects and no people. Rich warm colours, crisp sharp detail on the skin and eyes, strong readable emotion on his face. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a29615-7d2e-7521-9261-1e45dfc46bdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a29615-7d2e-7521-9261-1e45dfc46bdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a29615-7d2e-7521-9261-1e45dfc46bdb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a29615-7d2e-7521-9261-1e45dfc46bdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a29615-7d2e-7521-9261-1e45dfc46bdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a29615-7d2e-7521-9261-1e45dfc46bdb/cancel",
+  "expires_at": "2026-12-28T00:52:22.215957+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a29615-7d2e-7521-9261-1e45dfc46bdb/5207ce04-0403-48d6-9a9c-0aa6f3e2c58d.jpeg"
+   }
+  ]
+ },
+ "seconds": 26,
+ "file": "social/side/gen/lf18te_9.jpeg"
+}
