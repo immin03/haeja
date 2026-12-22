@@ -147,7 +147,11 @@ def main(only):
             # 원고에 "thumb_fixed"가 있으면 렌더 전에 지금 썸네일을 떼어 두었다가 렌더 뒤 그대로 되돌린다. 썸네일을 바꾸라는 지시가 오면
             # 제작 작업이 thumb_fixed 를 지우고 thumb_v8 을 고쳐 다시 렌더한다(제1 원칙 r184).
             _keep = {}
-            if spec.get("thumb_fixed"):
+            # 2026-12-22 대표 "언제까지 이렇게 할 거야": 손으로 만든 썸네일 3안(drafts/<id>_thumbs.py)이 있는 편도 thumb_fixed 없이 렌더가
+            # 원고의 "thumb"(옛 사진)으로 thumb.jpg 를 덮어써 유튜브에 옛 썸네일이 올라갔다(L261223-china-ev). 이제 thumbs.py 가 있으면 자동으로 보존하고,
+            # thumb.jpg 는 확정 A안(thumb_a.jpg)과 같게 맞춘다.
+            _hand = os.path.exists(os.path.join(HERE, "drafts", f"{sid}_thumbs.py"))
+            if spec.get("thumb_fixed") or _hand:
                 for _n in ("thumb.jpg", "thumb_a.jpg", "thumb_b.jpg", "thumb_c.jpg", "thumb_en.jpg"):
                     _p = os.path.join(OUT, sid, _n)
                     if os.path.exists(_p): _keep[_n] = open(_p, "rb").read()
@@ -167,6 +171,7 @@ def main(only):
                 _tv = "thumb_v9.py" if os.path.exists(os.path.join(HERE, "thumb_v9.py")) else "thumb_v8.py"
                 try: sh([sys.executable, os.path.join(HERE, _tv), f, os.path.join(OUT, sid)])
                 except Exception as e: print("썸네일 v8 실패(옛 썸네일 유지):", e)
+            if _hand and "thumb_a.jpg" in _keep: _keep["thumb.jpg"] = _keep["thumb_a.jpg"]   # 대표 썸네일 = 확정 A안
             for _n, _b in _keep.items():   # 확정 썸네일 되돌리기
                 open(os.path.join(OUT, sid, _n), "wb").write(_b)
             meta = json.load(open(meta_p, encoding="utf-8"))
