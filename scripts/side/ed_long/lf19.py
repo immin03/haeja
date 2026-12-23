@@ -132,8 +132,7 @@ G = [
   "황제는 이렇게 적었습니다.",
   "누가 너를 탓하거나 미워하거나, 너에 대해 해로운 말을 하거든, 그들의 가엾은 영혼에게 다가가 속을 들여다보고, 그들이 어떤 사람인지 보라. 그러면 그들이 너를 어떻게 생각하든, 애태울 까닭이 없음을 알게 될 것이다. [9.27]",
   "그리고 또 적었습니다. 누가 너에게 잘못하거든, 곧바로 그가 무엇을 좋고 나쁘다고 여겨 그랬는지 생각하라. 그것이 보이면 너는 그를 가엾게 여길 것이고, 놀라지도 화내지도 않을 것이다. [7.26]",
-  "남을 깔봐야 자기가 서는 사람은, 대개 자기 자리가 불안한 사람입니다. 그 불안이 보이면, 화보다 측은함이 먼저 듭니다."],
-  (2, "a busy sunlit ancient Roman forum with temples, columns and crowds of citizens in tunics and togas in the distance, bright afternoon light", "r")),
+  "남을 깔봐야 자기가 서는 사람은, 대개 자기 자리가 불안한 사람입니다. 그 불안이 보이면, 화보다 측은함이 먼저 듭니다."]),   # 12/23: 포룸 배경은 두 번 다 폐허·현대 건물로 나와 뺌
  (f"{M} walking out of the community hall into the bright daylight with an easy, lighter expression and a small, knowing smile, warm sunlight", "m", [
   "오늘 깔보는 말을 들으면, 이렇게 물어보십시오. 저 사람은 무엇이 대단하다고 믿기에, 이런 말을 할까.",
   "답이 보이면, 그 말은 나에 대한 평가가 아니라, 그 사람에 대한 설명이 됩니다."]),
@@ -254,7 +253,6 @@ THUMBS = {
 }
 REDO = {   # 12/23 격자: 명절 식탁 볼에 붉은 칠 · 포룸이 폐허(지금의 유적)로 나옴
  "lf19s_07": f"{W} sitting at a crowded Korean family holiday dinner table with many dishes, forcing a stiff, awkward smile with an embarrassed, hurt look in her eyes, gripping her chopsticks tightly, her son-in-law in his thirties laughing beside her, natural skin with no makeup marks, warm indoor light",
- "lf19s_16b": "a busy ancient Roman forum in its prime, newly built intact temples with complete roofs, painted columns and bright marble, crowds of citizens in tunics and togas, bright afternoon light, no ruins, no broken columns",
 }
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
