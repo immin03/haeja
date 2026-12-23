@@ -1,0 +1,31 @@
+{
+ "page": "fx_bw.html",
+ "mode": "term",
+ "secs": 18,
+ "cfg": {
+  "kicker": "Y2K · 밀레니엄 버그",
+  "title": "컴퓨터가 읽는 연도",
+  "bar": "date field",
+  "keep": 3,
+  "rows": [
+   {
+    "who": "1999년",
+    "text": "99"
+   },
+   {
+    "who": "2000년",
+    "text": "00"
+   },
+   {
+    "who": "컴퓨터",
+    "text": "00 → 1900년?",
+    "red": true
+   }
+  ],
+  "at": [
+   -0.15,
+   4.97,
+   7.14
+  ]
+ }
+}
