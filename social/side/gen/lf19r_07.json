@@ -1,0 +1,33 @@
+{
+ "id": "lf19r_07",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 62 with a short grey bob and a beige knit cardigan sitting at a crowded Korean family holiday dinner table with many dishes, forcing a stiff, awkward smile with an embarrassed, hurt look in her eyes, gripping her chopsticks tightly, her son-in-law in his thirties laughing beside her, natural skin with no makeup marks, warm indoor light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a061-48ab-7303-81df-61c18c86e7e9",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a061-48ab-7303-81df-61c18c86e7e9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a061-48ab-7303-81df-61c18c86e7e9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a061-48ab-7303-81df-61c18c86e7e9",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a061-48ab-7303-81df-61c18c86e7e9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a061-48ab-7303-81df-61c18c86e7e9/cancel",
+  "expires_at": "2026-12-30T00:51:07.819840+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a061-48ab-7303-81df-61c18c86e7e9/14012d20-4d9a-41f4-89bd-1f4baa66be15.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf19r_07.png"
+}
