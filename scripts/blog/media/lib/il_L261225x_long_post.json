@@ -1,0 +1,33 @@
+{
+ "id": "il_L261225x_long_post",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces, no people facing the camera. Scene: Hands holding a phone at night scrolling a very long post of blurred lines, a dark studio with game concept art blurred behind.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a549-80ef-792c-9367-2a1ce7858b37",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a549-80ef-792c-9367-2a1ce7858b37/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a549-80ef-792c-9367-2a1ce7858b37/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a549-80ef-792c-9367-2a1ce7858b37",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a549-80ef-792c-9367-2a1ce7858b37/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a549-80ef-792c-9367-2a1ce7858b37/cancel",
+  "expires_at": "2026-12-30T23:43:17.729950+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a549-80ef-792c-9367-2a1ce7858b37/9cc16ef1-eb72-40fd-a7f4-6738b35735dc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261225x_long_post.png"
+}
