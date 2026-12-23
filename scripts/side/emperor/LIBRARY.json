@@ -1,10 +1,6 @@
 {
 "_about": "황제의 일기 공용 그림·영상 라이브러리. library.py build 로 다시 만든다(손으로 고치지 않는다).",
 "_recent_eps": [
-"ep72",
-"enc37",
-"ep73",
-"enc38",
 "ep74",
 "enc39",
 "ep75",
@@ -17,11 +13,15 @@
 "enc43",
 "ep79",
 "enc44",
+"ep80",
 "enc45",
+"ep81",
 "enc46",
-"enc47"
+"enc47",
+"enc48",
+"enc49"
 ],
-"_built": "2026-12-21 00:54:05 UTC",
+"_built": "2026-12-23 00:35:23 UTC",
 "items": [
 {
 "file": "c1_burn.jpeg",
@@ -274,8 +274,8 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "L-cine01",
 "ep30",
 "en12",
@@ -302,18 +302,19 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc27a",
+"L-cine_ep01_en",
 "L-cine01",
 "ep27",
 "ep31",
 "en12",
 "ep46",
 "ep59",
-"enc27"
+"enc27",
+"ep81"
 ],
-"n_used": 10,
+"n_used": 11,
 "usd": 0.1
 },
 {
@@ -331,9 +332,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
-"L-cine_ep01_en",
-"enc25a",
 "L-mix_tmp",
+"enc25a",
+"L-cine_ep01_en",
 "L-cine01",
 "ep26",
 "ep33",
@@ -361,9 +362,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v2",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc13a",
+"L-cine_ep01_en",
 "L-cine01",
 "ep27",
 "en31",
@@ -390,11 +391,11 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
-"enc14a",
-"enc20a",
 "en34",
+"L-cine_ep01_en",
+"enc20a",
+"enc14a",
 "L-cine01",
 "ep30",
 "ep32",
@@ -448,10 +449,10 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v3",
 "used": [
-"L-cine_ep01_en",
+"L-mix_tmp",
 "enc26a",
 "enc47a",
-"L-mix_tmp",
+"L-cine_ep01_en",
 "L-cine01",
 "ep31",
 "en23",
@@ -478,8 +479,8 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v1",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "enc04a",
 "L-cine01",
 "ep27",
@@ -506,9 +507,9 @@
 "made": "2026-11-09",
 "job": "EDL261109-cine01v2",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc30a",
+"L-cine_ep01_en",
 "L-cine01",
 "ep27",
 "en23",
@@ -535,18 +536,19 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v6",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
-"L-lf02",
 "enc30a",
+"L-cine_ep01_en",
+"L-lf02",
 "ep26",
 "ep31",
 "en21",
 "ep49",
 "en20",
-"enc30"
+"enc30",
+"ep81"
 ],
-"n_used": 10,
+"n_used": 11,
 "usd": 0.5
 },
 {
@@ -564,12 +566,12 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v2",
 "used": [
+"L-mix_tmp",
 "ep29",
+"en34",
 "enc21a",
 "L-cine_ep01_en",
-"L-mix_tmp",
 "enc14a",
-"en34",
 "ep31",
 "enc14",
 "enc21",
@@ -641,9 +643,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v1",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc35a",
+"L-cine_ep01_en",
 "ep37",
 "en31",
 "en20",
@@ -670,10 +672,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
-"enc02a",
 "enc28a",
+"enc02a",
+"L-cine_ep01_en",
 "ep37",
 "enc02",
 "ep47",
@@ -699,10 +701,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v6",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
-"enc02a",
 "enc35a",
+"enc02a",
+"L-cine_ep01_en",
 "ep31",
 "enc02",
 "ep47",
@@ -727,15 +729,15 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v4",
 "used": [
-"L-cine_ep01_en",
-"enc16a",
 "L-mix_tmp",
-"L-lf02",
-"enc22a",
-"en30",
 "enc19a",
 "en34",
+"en30",
+"enc22a",
+"L-cine_ep01_en",
 "L-lf01",
+"L-lf02",
+"enc16a",
 "ep26",
 "en24",
 "ep28",
@@ -744,9 +746,10 @@
 "enc16",
 "enc19",
 "enc22",
-"ep65"
+"ep65",
+"ep81"
 ],
-"n_used": 18,
+"n_used": 19,
 "usd": 0.75
 },
 {
@@ -764,8 +767,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v4",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "L-lf01",
 "ep27",
 "ep30",
@@ -818,10 +821,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
-"enc15a",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "enc20a",
+"enc15a",
 "ep34",
 "ep37",
 "enc15",
@@ -846,17 +849,18 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
-"enc17a",
 "enc24a",
+"enc17a",
+"L-cine_ep01_en",
 "ep35",
 "en29",
 "enc17",
 "enc24",
-"ep74"
+"ep74",
+"ep81"
 ],
-"n_used": 9,
+"n_used": 10,
 "usd": 0.5
 },
 {
@@ -874,9 +878,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc13a",
+"L-cine_ep01_en",
 "ep31",
 "en35",
 "enc13",
@@ -924,9 +928,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc27a",
+"L-cine_ep01_en",
 "enc45a",
 "ep35",
 "en12",
@@ -953,8 +957,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "L-lf02",
 "ep33",
 "en31",
@@ -982,10 +986,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"ep29",
-"L-cine_ep01_en",
-"enc42a",
 "L-mix_tmp",
+"ep29",
+"enc42a",
+"L-cine_ep01_en",
 "ep36",
 "en13",
 "ep47",
@@ -1012,8 +1016,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "ep31",
 "en32",
 "ep46",
@@ -1065,10 +1069,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc34a",
 "enc03a",
+"L-cine_ep01_en",
 "ep36",
 "enc03",
 "ep53",
@@ -1093,8 +1097,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v2",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "ep31",
 "en32",
 "ep47",
@@ -1119,9 +1123,9 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
 "enc29a",
+"L-cine_ep01_en",
 "L-lf01",
 "ep27",
 "ep31",
@@ -1150,18 +1154,20 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
-"enc32a",
 "L-mix_tmp",
+"enc32a",
+"enc48a",
+"L-cine_ep01_en",
 "ep33",
 "en35",
 "en20",
 "ep51",
 "ep61",
 "enc32",
-"ep78"
+"ep78",
+"enc48"
 ],
-"n_used": 10,
+"n_used": 12,
 "usd": 0.1
 },
 {
@@ -1179,10 +1185,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
-"L-lf02",
 "enc17a",
+"L-cine_ep01_en",
+"L-lf02",
 "ep35",
 "enc17",
 "ep61"
@@ -1230,15 +1236,16 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
+"L-mix_tmp",
 "L-cine_ep01_en",
 "enc16a",
-"L-mix_tmp",
 "ep27",
 "ep30",
 "ep45",
-"enc16"
+"enc16",
+"ep81"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.1
 },
 {
@@ -1256,8 +1263,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v5",
 "used": [
-"L-cine_ep01_en",
 "L-mix_tmp",
+"L-cine_ep01_en",
 "ep31",
 "en32",
 "ep46",
@@ -1281,16 +1288,18 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v3",
 "used": [
-"enc32a",
 "enc01a",
+"enc32a",
+"enc49a",
 "ep28",
 "ep31",
 "enc01",
 "ep47",
 "ep63",
-"enc32"
+"enc32",
+"enc49"
 ],
-"n_used": 8,
+"n_used": 10,
 "usd": 0.75
 },
 {
@@ -1308,11 +1317,11 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01v9",
 "used": [
-"L-cine_ep01_en",
-"enc01a",
 "L-mix_tmp",
-"L-lf02",
+"enc01a",
+"L-cine_ep01_en",
 "L-lf01",
+"L-lf02",
 "ep36",
 "enc01",
 "ep62"
@@ -1335,8 +1344,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1356,8 +1365,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1377,8 +1386,8 @@
 "made": "2026-11-11",
 "job": "EDL261111-cep01en",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1398,8 +1407,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1437,8 +1446,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1494,8 +1503,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1569,8 +1578,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1628,8 +1637,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1739,8 +1748,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1760,8 +1769,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1817,8 +1826,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1964,8 +1973,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -1985,8 +1994,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2078,8 +2087,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2135,8 +2144,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2156,8 +2165,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2177,10 +2186,10 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-lf13",
-"L-cine_ep01_en",
 "L-mix_tmp",
-"L-lf12"
+"L-lf12",
+"L-lf13",
+"L-cine_ep01_en"
 ],
 "n_used": 4,
 "usd": 0.05
@@ -2326,8 +2335,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2347,8 +2356,8 @@
 "made": "2026-11-10",
 "job": "EDL261110-cep01i",
 "used": [
-"L-cine_ep01_en",
-"L-mix_tmp"
+"L-mix_tmp",
+"L-cine_ep01_en"
 ],
 "n_used": 2,
 "usd": 0.05
@@ -2779,9 +2788,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
+"L-ep01v",
 "L-ep01_intro",
 "L-ep02v",
-"L-ep01v",
 "L-ep01",
 "L-ep02"
 ],
@@ -2803,8 +2812,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -2825,8 +2834,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -3177,8 +3186,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03",
 "used": [
-"L-ep03v",
 "L-ep03p",
+"L-ep03v",
 "L-ep03"
 ],
 "n_used": 3,
@@ -3217,8 +3226,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03",
 "used": [
-"L-ep03v",
 "L-ep03p",
+"L-ep03v",
 "L-ep03"
 ],
 "n_used": 3,
@@ -3509,8 +3518,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03",
 "used": [
-"L-ep03v",
 "L-ep03p",
+"L-ep03v",
 "L-ep03"
 ],
 "n_used": 3,
@@ -3552,8 +3561,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -3574,8 +3583,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -3596,8 +3605,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4138,10 +4147,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
-"L-ep03v",
-"L-ep02v",
 "L-ep01v",
+"L-ep03v",
+"L-ep01_intro",
+"L-ep02v",
 "L-ep01",
 "L-ep02",
 "L-ep03"
@@ -4164,9 +4173,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
-"L-ep03v",
 "L-ep01v",
+"L-ep03v",
+"L-ep01_intro",
 "L-ep01",
 "L-ep03"
 ],
@@ -4188,8 +4197,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4210,8 +4219,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4612,8 +4621,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4634,8 +4643,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4656,8 +4665,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4678,8 +4687,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4700,8 +4709,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4722,8 +4731,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4744,8 +4753,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4766,8 +4775,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -4788,9 +4797,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
 "L-lf12",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 4,
@@ -4811,8 +4820,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01"
 ],
 "n_used": 3,
@@ -5246,8 +5255,8 @@
 "job": "ED261102-ep03b",
 "used": [
 "enc41a",
-"enc04a",
 "enc20a",
+"enc04a",
 "ep05b",
 "ep10",
 "ep19",
@@ -5282,9 +5291,9 @@
 "made": "2026-11-02",
 "job": "ED261102-ep03b",
 "used": [
-"enc16a",
-"ep06x",
 "en30",
+"ep06x",
+"enc16a",
 "ep05b",
 "ep09",
 "ep33",
@@ -5322,9 +5331,10 @@
 "en31",
 "enc05",
 "ep50",
-"enc38"
+"enc38",
+"ep80"
 ],
-"n_used": 13,
+"n_used": 14,
 "usd": 0.1
 },
 {
@@ -5342,12 +5352,12 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc16a",
-"L-ep02v",
-"enc20a",
-"en28",
-"en34",
 "enc24a",
+"en34",
+"en28",
+"enc20a",
+"L-ep02v",
+"enc16a",
 "L-ep02",
 "ep27",
 "ep30",
@@ -5376,9 +5386,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc16a",
-"L-ep02v",
 "enc43a",
+"L-ep02v",
+"enc16a",
 "L-ep02",
 "ep26",
 "ep30",
@@ -5409,10 +5419,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02",
 "used": [
-"enc16a",
-"L-ep02v",
-"enc45a",
 "enc22a",
+"enc45a",
+"L-ep02v",
+"enc16a",
 "L-ep02",
 "ep13",
 "ep16",
@@ -5446,8 +5456,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02v",
 "used": [
-"L-ep02v",
 "enc30a",
+"L-ep02v",
 "L-ep02",
 "ep12",
 "ep17",
@@ -5480,8 +5490,8 @@
 "job": "EDL261104-ep02",
 "used": [
 "enc05a",
-"L-ep02v",
 "enc39a",
+"L-ep02v",
 "L-ep02",
 "ep13",
 "ep19",
@@ -5510,9 +5520,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep02v",
 "used": [
-"enc16a",
-"L-ep02v",
 "enc23a",
+"L-ep02v",
+"enc16a",
 "L-ep02",
 "ep12",
 "ep19",
@@ -5546,8 +5556,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v",
 "used": [
-"L-ep03v",
 "enc30a",
+"L-ep03v",
 "L-ep03",
 "ep35",
 "en21",
@@ -5573,8 +5583,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc42a",
+"L-ep03v",
 "L-ep03",
 "ep36",
 "ep44",
@@ -5601,10 +5611,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v",
 "used": [
-"L-ep03v",
-"enc25a",
 "L-ep03p",
+"enc25a",
 "en34",
+"L-ep03v",
 "L-ep03",
 "ep14",
 "ep19",
@@ -5661,10 +5671,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"enc24a",
+"enc38a",
 "L-ep03v",
 "enc06a",
-"enc38a",
-"enc24a",
 "L-ep03",
 "ep27",
 "ep44",
@@ -5784,10 +5794,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
+"enc28a",
 "enc02a",
 "en30",
-"enc28a",
+"L-ep03v",
 "L-ep03",
 "ep26",
 "ep33",
@@ -5815,8 +5825,8 @@
 "job": "EDL261104-ep03v2",
 "used": [
 "ep29",
-"L-ep03v",
 "enc29a",
+"L-ep03v",
 "ep13",
 "L-ep03",
 "ep18",
@@ -5827,9 +5837,10 @@
 "en16",
 "ep52",
 "ep65",
-"enc29"
+"enc29",
+"ep80"
 ],
-"n_used": 14,
+"n_used": 15,
 "usd": 0.1
 },
 {
@@ -5847,9 +5858,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
-"enc44a",
 "enc23a",
+"enc44a",
+"L-ep03v",
 "ep11",
 "L-ep03",
 "ep19",
@@ -5861,9 +5872,10 @@
 "en35",
 "ep57",
 "enc23",
-"enc44"
+"enc44",
+"ep80"
 ],
-"n_used": 15,
+"n_used": 16,
 "usd": 0.1
 },
 {
@@ -5881,9 +5893,9 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
-"enc40a",
 "enc09a",
+"enc40a",
+"L-ep03v",
 "ep12",
 "L-ep03",
 "ep16",
@@ -5916,10 +5928,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
-"enc25a",
-"L-ep03p",
 "enc19a",
+"L-ep03p",
+"enc25a",
+"L-ep03v",
 "enc33a",
 "ep13",
 "L-ep03",
@@ -5958,8 +5970,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc31a",
+"L-ep03v",
 "ep12",
 "L-ep03",
 "ep19",
@@ -5989,6 +6001,7 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"enc49a",
 "L-ep03v",
 "ep11",
 "L-ep03",
@@ -6004,9 +6017,10 @@
 "ep61",
 "enc21",
 "ep69",
-"ep77"
+"ep77",
+"enc49"
 ],
-"n_used": 16,
+"n_used": 18,
 "usd": 0.1
 },
 {
@@ -6024,8 +6038,8 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "en30",
+"L-ep03v",
 "L-ep03",
 "ep35",
 "ep44",
@@ -6051,9 +6065,10 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
+"enc19a",
+"enc48a",
 "L-ep03v",
 "enc04a",
-"enc19a",
 "L-ep03",
 "ep27",
 "en24",
@@ -6061,9 +6076,10 @@
 "enc04",
 "ep50",
 "enc19",
-"ep69"
+"ep69",
+"enc48"
 ],
-"n_used": 11,
+"n_used": 13,
 "usd": 0.1
 },
 {
@@ -6102,11 +6118,11 @@
 "made": "2026-11-04",
 "job": "EDL261104-ep03v2",
 "used": [
-"L-ep03v",
 "enc01a",
-"L-ep03p",
-"enc45a",
 "enc23a",
+"L-ep03p",
+"L-ep03v",
+"enc45a",
 "L-ep03",
 "ep26",
 "en24",
@@ -6166,8 +6182,8 @@
 "made": "2026-11-07",
 "job": "EDL261107-ep04v",
 "used": [
-"enc14a",
 "en28",
+"enc14a",
 "L-ep04p",
 "L-ep04",
 "ep26",
@@ -6177,9 +6193,10 @@
 "en35",
 "ep58",
 "enc14",
-"enc19"
+"enc19",
+"ep80"
 ],
-"n_used": 12,
+"n_used": 13,
 "usd": 0.1
 },
 {
@@ -6197,15 +6214,17 @@
 "made": "2026-11-07",
 "job": "EDL261107-ep04v",
 "used": [
+"enc48a",
 "enc03a",
 "L-ep04",
 "ep35",
 "enc03",
 "ep50",
 "ep62",
-"ep78"
+"ep78",
+"enc48"
 ],
-"n_used": 7,
+"n_used": 9,
 "usd": 0.1
 },
 {
@@ -6259,9 +6278,10 @@
 "en35",
 "ep65",
 "enc39",
-"ep76"
+"ep76",
+"ep81"
 ],
-"n_used": 8,
+"n_used": 9,
 "usd": 0.1
 },
 {
@@ -6283,9 +6303,10 @@
 "L-ep04",
 "ep37",
 "en18",
-"ep61"
+"ep61",
+"ep81"
 ],
-"n_used": 5,
+"n_used": 6,
 "usd": 0.1
 },
 {
@@ -6359,9 +6380,10 @@
 "ep48",
 "ep60",
 "enc28",
-"ep77"
+"ep77",
+"ep81"
 ],
-"n_used": 9,
+"n_used": 10,
 "usd": 0.1
 },
 {
@@ -6379,9 +6401,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "enc01a",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01",
 "ep37",
 "enc01"
@@ -6404,10 +6426,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
+"enc19a",
 "L-ep01v",
 "enc22a",
-"enc19a",
+"L-ep01_intro",
 "L-ep01",
 "ep11",
 "ep17",
@@ -6442,9 +6464,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
 "enc28a",
+"L-ep01_intro",
 "L-ep01",
 "ep12",
 "ep16",
@@ -6476,9 +6498,9 @@
 "job": "EDL261103-ep01",
 "used": [
 "ep29",
-"L-ep01_intro",
-"enc26a",
 "L-ep01v",
+"enc26a",
+"L-ep01_intro",
 "L-ep01",
 "en12",
 "ep36",
@@ -6486,9 +6508,10 @@
 "ep52",
 "ep61",
 "enc26",
-"ep72"
+"ep72",
+"ep81"
 ],
-"n_used": 12,
+"n_used": 13,
 "usd": 0.1
 },
 {
@@ -6506,11 +6529,11 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
+"L-ep01v",
+"en28",
 "enc21a",
 "L-ep01_intro",
 "enc15a",
-"L-ep01v",
-"en28",
 "L-ep01",
 "ep26",
 "ep32",
@@ -6538,9 +6561,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
 "enc28a",
+"L-ep01_intro",
 "L-ep01",
 "ep31",
 "en21",
@@ -6568,8 +6591,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-ep01",
 "used": [
-"L-ep01_intro",
 "L-ep01v",
+"L-ep01_intro",
 "L-ep01",
 "ep27",
 "en09",
@@ -6599,17 +6622,20 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc08a",
-"enc22a",
+"enc49a",
 "enc38a",
+"enc22a",
+"enc08a",
 "ep43",
 "enc08",
 "ep56",
 "enc22",
 "ep67",
-"enc38"
+"enc38",
+"ep80",
+"enc49"
 ],
-"n_used": 9,
+"n_used": 12,
 "usd": 0.001
 },
 {
@@ -6627,8 +6653,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc07a",
 "enc37a",
+"enc07a",
 "enc14a",
 "ep43",
 "enc07",
@@ -6656,8 +6682,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc25a",
 "enc07a",
+"enc25a",
 "enc36a",
 "ep43",
 "enc07",
@@ -6755,8 +6781,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep38",
 "ep43",
 "en35",
@@ -6783,8 +6809,8 @@
 "job": "EDH261119-trial1",
 "used": [
 "enc05a",
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep38",
 "enc05",
 "ep55",
@@ -6831,8 +6857,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc38a",
+"L-lf02",
 "ep44",
 "en20",
 "ep58",
@@ -6857,9 +6883,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc07a",
 "enc42a",
 "L-lf02",
-"enc07a",
 "ep42",
 "enc07",
 "ep59",
@@ -6885,9 +6911,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc46a",
 "enc30a",
+"L-lf02",
 "ep40",
 "ep42",
 "enc08",
@@ -6936,8 +6962,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc06a",
 "enc35a",
+"enc06a",
 "ep39",
 "enc06",
 "ep56",
@@ -6990,9 +7016,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"L-lf02",
 "enc41a",
 "enc20a",
+"L-lf02",
 "en29",
 "ep41",
 "ep57",
@@ -7018,8 +7044,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"enc26a",
 "enc46a",
+"enc26a",
 "ep40",
 "en13",
 "ep46",
@@ -7072,9 +7098,10 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc31a",
 "enc13a",
+"enc49a",
 "enc35a",
+"enc31a",
 "ep39",
 "en35",
 "ep54",
@@ -7082,9 +7109,10 @@
 "ep63",
 "enc31",
 "enc35",
-"ep79"
+"ep79",
+"enc49"
 ],
-"n_used": 11,
+"n_used": 13,
 "usd": 0.001
 },
 {
@@ -7102,8 +7130,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"enc15a",
 "L-lf02",
+"enc15a",
 "enc33a",
 "ep39",
 "en31",
@@ -7131,17 +7159,18 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
+"enc29a",
 "enc12a",
 "L-lf02",
-"enc29a",
 "ep39",
 "en31",
 "ep57",
 "enc12",
 "enc29",
-"ep77"
+"ep77",
+"ep81"
 ],
-"n_used": 9,
+"n_used": 10,
 "usd": 0.001
 },
 {
@@ -7159,9 +7188,10 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"enc32a",
-"enc15a",
 "enc09a",
+"enc32a",
+"enc48a",
+"enc15a",
 "en29",
 "ep40",
 "enc09",
@@ -7169,9 +7199,10 @@
 "ep59",
 "ep67",
 "enc32",
-"ep79"
+"ep79",
+"enc48"
 ],
-"n_used": 11,
+"n_used": 13,
 "usd": 0.001
 },
 {
@@ -7189,8 +7220,8 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
-"enc12a",
 "enc41a",
+"enc12a",
 "ep40",
 "en13",
 "ep55",
@@ -7242,9 +7273,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial2",
 "used": [
+"enc22a",
 "L-lf02",
 "enc45a",
-"enc22a",
 "en29",
 "ep43",
 "ep57",
@@ -7272,6 +7303,7 @@
 "job": "EDH261119-trial2",
 "used": [
 "enc37a",
+"enc49a",
 "L-lf01",
 "ep41",
 "en35",
@@ -7280,9 +7312,10 @@
 "ep63",
 "ep66",
 "enc37",
-"ep76"
+"ep76",
+"enc49"
 ],
-"n_used": 10,
+"n_used": 12,
 "usd": 0.001
 },
 {
@@ -7301,9 +7334,9 @@
 "job": "EDH261119-trial2",
 "used": [
 "enc47a",
-"L-lf02",
 "enc22a",
 "L-lf01",
+"L-lf02",
 "en29",
 "ep41",
 "ep54",
@@ -7331,13 +7364,15 @@
 "job": "EDH261118-trial1",
 "used": [
 "enc25a",
+"enc49a",
 "ep38",
 "en13",
 "ep54",
 "enc25",
-"ep71"
+"ep71",
+"enc49"
 ],
-"n_used": 6,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -7355,9 +7390,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "enc46a",
 "enc20a",
+"L-lf02",
 "ep38",
 "en13",
 "ep54",
@@ -7409,10 +7444,10 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
-"enc45a",
-"enc10a",
 "L-lf01",
+"L-lf02",
+"enc10a",
+"enc45a",
 "ep40",
 "ep54",
 "enc10",
@@ -7438,9 +7473,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc37a",
 "enc25a",
 "L-lf02",
-"enc37a",
 "ep41",
 "ep54",
 "en33",
@@ -7547,9 +7582,11 @@
 "enc05",
 "ep62",
 "ep66",
-"enc41"
+"enc41",
+"ep80",
+"ep81"
 ],
-"n_used": 7,
+"n_used": 9,
 "usd": 0.001
 },
 {
@@ -7567,8 +7604,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "enc35a",
+"L-lf02",
 "ep39",
 "en31",
 "ep59",
@@ -7593,9 +7630,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc17a",
 "enc42a",
 "L-lf02",
-"enc17a",
 "ep41",
 "en22",
 "ep59",
@@ -7621,15 +7658,16 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc37a",
+"L-lf02",
 "ep40",
 "en22",
 "ep57",
 "ep67",
-"enc37"
+"enc37",
+"ep81"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -7647,9 +7685,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
+"enc27a",
 "enc44a",
 "L-lf02",
-"enc27a",
 "ep40",
 "ep46",
 "en33",
@@ -7676,9 +7714,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "enc09a",
 "L-lf01",
+"L-lf02",
 "ep38",
 "enc09",
 "ep57",
@@ -7703,8 +7741,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep40",
 "en13",
 "ep55",
@@ -7728,8 +7766,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc08a",
 "enc17a",
+"enc08a",
 "ep43",
 "enc08",
 "enc17",
@@ -7754,8 +7792,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc27a",
+"L-lf02",
 "ep41",
 "ep45",
 "en22",
@@ -7782,9 +7820,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc41a",
 "enc08a",
+"L-lf02",
 "ep40",
 "enc08",
 "ep55",
@@ -7810,8 +7848,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc42a",
 "enc13a",
+"enc42a",
 "L-lf02",
 "ep40",
 "ep55",
@@ -7868,8 +7906,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"L-lf02",
 "enc43a",
+"L-lf02",
 "ep41",
 "en33",
 "ep57",
@@ -7896,8 +7934,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc36a",
 "enc23a",
+"enc36a",
 "ep40",
 "enc08",
 "ep57",
@@ -7924,8 +7962,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc44a",
 "enc27a",
+"enc44a",
 "ep41",
 "ep45",
 "en33",
@@ -7952,9 +7990,9 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial1",
 "used": [
-"enc45a",
-"enc08a",
 "enc24a",
+"enc08a",
+"enc45a",
 "ep41",
 "enc08",
 "ep57",
@@ -8031,9 +8069,9 @@
 "made": "2026-11-19",
 "job": "EDH261119-trial1",
 "used": [
-"L-lf02",
 "enc37a",
 "L-lf01",
+"L-lf02",
 "ep41",
 "ep43",
 "en35",
@@ -8087,18 +8125,20 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"L-lf02",
+"enc48a",
 "enc11a",
-"enc10a",
 "L-lf01",
+"L-lf02",
+"enc10a",
 "ep42",
 "enc10",
 "enc11",
 "ep57",
 "ep68",
-"ep77"
+"ep77",
+"enc48"
 ],
-"n_used": 10,
+"n_used": 12,
 "usd": 0.001
 },
 {
@@ -8116,15 +8156,17 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc49a",
 "enc08a",
 "ep43",
 "enc08",
 "ep62",
 "ep66",
 "ep68",
-"ep77"
+"ep77",
+"enc49"
 ],
-"n_used": 7,
+"n_used": 9,
 "usd": 0.001
 },
 {
@@ -8148,9 +8190,10 @@
 "enc07",
 "ep59",
 "ep66",
-"enc43"
+"enc43",
+"ep80"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -8168,14 +8211,16 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc48a",
 "ep42",
 "ep52",
 "enc08",
 "ep62",
 "ep71",
-"ep79"
+"ep79",
+"enc48"
 ],
-"n_used": 6,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -8199,9 +8244,10 @@
 "enc08",
 "ep58",
 "ep66",
-"enc40"
+"enc40",
+"ep80"
 ],
-"n_used": 7,
+"n_used": 8,
 "usd": 0.001
 },
 {
@@ -8219,8 +8265,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"L-lf02",
 "enc38a",
+"L-lf02",
 "ep42",
 "en18",
 "ep61",
@@ -8246,8 +8292,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"enc40a",
 "enc19a",
+"enc40a",
 "ep41",
 "en31",
 "ep47",
@@ -8274,10 +8320,10 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"enc31a",
-"L-lf02",
 "enc46a",
+"enc31a",
 "enc11a",
+"L-lf02",
 "ep38",
 "en31",
 "ep56",
@@ -8304,8 +8350,8 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
-"enc07a",
 "enc40a",
+"enc07a",
 "ep43",
 "enc07",
 "ep60",
@@ -8355,19 +8401,20 @@
 "made": "2026-11-20",
 "job": "EDH261120-trial2",
 "used": [
+"enc23a",
+"enc07a",
 "enc44a",
 "L-lf02",
-"enc07a",
-"enc23a",
 "ep43",
 "ep48",
 "enc07",
 "ep60",
 "enc23",
 "ep71",
-"enc44"
+"enc44",
+"ep81"
 ],
-"n_used": 11,
+"n_used": 12,
 "usd": 0.001
 },
 {
@@ -8413,10 +8460,10 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "enc29a",
 "enc11a",
 "L-lf01",
+"L-lf02",
 "ep38",
 "en31",
 "ep56",
@@ -8494,15 +8541,17 @@
 "job": "EDH261120-trial1",
 "used": [
 "enc09a",
+"enc48a",
 "enc30a",
 "ep41",
 "enc09",
 "ep61",
 "enc30",
 "ep73",
-"ep78"
+"ep78",
+"enc48"
 ],
-"n_used": 8,
+"n_used": 10,
 "usd": 0.001
 },
 {
@@ -8601,9 +8650,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "enc43a",
 "L-lf01",
+"L-lf02",
 "ep39",
 "ep42",
 "enc09",
@@ -8628,9 +8677,9 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
+"L-lf01",
 "L-lf02",
 "enc06a",
-"L-lf01",
 "ep38",
 "enc06",
 "ep54",
@@ -8655,8 +8704,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep38",
 "en13",
 "ep54",
@@ -8681,8 +8730,8 @@
 "made": "2026-11-18",
 "job": "EDH261118-trial1",
 "used": [
-"L-lf02",
 "L-lf01",
+"L-lf02",
 "ep39",
 "ep42",
 "enc05",
@@ -8708,8 +8757,8 @@
 "made": "2026-11-21",
 "job": "EDH261121-trial1",
 "used": [
-"enc12a",
 "enc30a",
+"enc12a",
 "ep43",
 "enc11",
 "enc12",
@@ -8757,10 +8806,10 @@
 "made": "2026-11-21",
 "job": "EDH261121-trial1",
 "used": [
-"L-lf02",
-"enc41a",
 "enc11a",
 "L-lf01",
+"enc41a",
+"L-lf02",
 "ep43",
 "enc11",
 "ep60",
@@ -9132,8 +9181,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10e",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -9273,8 +9322,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10r",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -9492,8 +9541,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -9613,8 +9662,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -9674,8 +9723,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -9715,8 +9764,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -9756,8 +9805,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -9817,8 +9866,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -10334,8 +10383,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -10355,8 +10404,8 @@
 "made": "2026-12-10",
 "job": "EDL261210-lf10s",
 "used": [
-"L-lf13",
-"L-lf10"
+"L-lf10",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -10570,8 +10619,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11e",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -10651,8 +10700,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11r",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -10732,8 +10781,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -10889,8 +10938,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -11090,8 +11139,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -11229,8 +11278,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -11250,8 +11299,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -11271,8 +11320,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -11372,8 +11421,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -11433,8 +11482,8 @@
 "made": "2026-12-11",
 "job": "EDL261211-lf11s",
 "used": [
-"L-lf13",
-"L-lf11"
+"L-lf11",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -18034,6 +18083,26 @@
 "usd": 0.07
 },
 {
+"file": "lf18c_13b.png",
+"id": "lf18c_13b",
+"kind": "image",
+"ar": "?",
+"era": "roman",
+"src": null,
+"scene": "",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": false,
+"made": "",
+"job": "",
+"used": [
+"L-lf18"
+],
+"n_used": 1,
+"usd": null
+},
+{
 "file": "lf18e_04.jpeg",
 "id": "lf18e_04",
 "kind": "image",
@@ -18047,8 +18116,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18065,8 +18136,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18083,8 +18156,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18101,8 +18176,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18119,8 +18196,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18137,8 +18216,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18155,8 +18236,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18173,8 +18256,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18191,8 +18276,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18209,8 +18296,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18e",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.07
 },
 {
@@ -18245,8 +18334,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18r",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18263,8 +18354,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18r",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18281,8 +18374,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18r",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18299,8 +18394,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18r",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18317,8 +18414,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18r",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18335,8 +18434,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18r",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18353,8 +18454,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18371,8 +18474,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18389,8 +18494,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18407,8 +18514,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18425,8 +18534,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18443,8 +18554,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18461,8 +18574,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18479,8 +18594,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18497,8 +18614,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18515,8 +18634,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18551,8 +18672,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18569,8 +18692,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18587,8 +18712,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18623,8 +18750,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18641,8 +18770,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18713,8 +18844,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18731,8 +18864,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18767,8 +18902,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18785,8 +18922,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18s",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18821,8 +18960,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18839,8 +18980,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18857,8 +19000,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18875,8 +19020,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18893,8 +19040,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18911,8 +19060,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -18929,8 +19080,10 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18q",
-"used": [],
-"n_used": 0,
+"used": [
+"L-lf18"
+],
+"n_used": 1,
 "usd": 0.015
 },
 {
@@ -19109,6 +19262,1014 @@
 "ok": true,
 "made": "2026-12-21",
 "job": "EDL261221-lf18t",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_04.jpeg",
+"id": "lf19e_04",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing under a stone archway while a light rain falls on the courtyard beyond, the drops striking the stones but not him, watching calmly ",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_08.jpeg",
+"id": "lf19e_08",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting very upright on a stone bench in a quiet colonnade, his hands resting still on his knees, eyes half closed, breathing slowly with a ",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_12.jpeg",
+"id": "lf19e_12",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting in a leather army tent reading a small unrolled letter by a small flat open terracotta oil lamp shaped like a shallow saucer with on",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_16.jpeg",
+"id": "lf19e_16",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing at the edge of a busy Roman forum, quietly observing a loud, boastful man in a rich toga gesturing at the crowd in the distance, th",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_21.jpeg",
+"id": "lf19e_21",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) walking alone along a sunlit stone road outside Rome in a plain cloak, his head held level, a calm, unbowed, quietly proud face, bright gold",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_26.jpeg",
+"id": "lf19e_26",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) stepping calmly aside on a sandy palaestra exercise ground as two young wrestlers grapple roughly nearby, his face serene and free of grudge",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_30.jpeg",
+"id": "lf19e_30",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) walking steadily up a gentle hillside path at sunrise in his red cloak, looking ahead with a calm, free, resolute face, golden morning light",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_32.jpeg",
+"id": "lf19e_32",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing in a sunlit villa courtyard in late afternoon beside a marble column, looking toward the viewer with a composed, kindly, dignified ",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19e_33.jpeg",
+"id": "lf19e_33",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing on a stone terrace at sunset with his red cloak around his shoulders, looking out over a wide valley with a calm, warm, steady, dig",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19s_01.png",
+"id": "lf19s_01",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater standing at the counter of a bright mobile phone shop holding out his phone, while a young male clerk in his twenties has already turned away toward another customer, the older man's face embarrassed, hurt and flushed, soft indoor light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_03.png",
+"id": "lf19s_03",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater sitting alone at his kitchen table in the evening with his phone lying face down in front of him, staring at nothing with a hurt, brooding face, warm lamp light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_03b.png",
+"id": "lf19s_03b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "close-up of a mobile phone lying face down on a wooden kitchen table at night beside a cup of barley tea gone cold, warm lamp light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_04b.png",
+"id": "lf19s_04b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "rain falling on the worn stones of an empty Roman courtyard seen from under a stone archway, small puddles catching soft silver light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_05.png",
+"id": "lf19s_05",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater back at the phone shop counter speaking calmly and clearly to an attentive young clerk who is now listening, the older man upright and composed, soft bright light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_07.png",
+"id": "lf19s_07",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan sitting at a crowded family holiday dinner table with dishes of Korean food, forcing a stiff smile while her face is flushed red, gripping her chopsticks tightly, her son-in-law in his thirties laughing beside her, warm indoor light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_07b.png",
+"id": "lf19s_07b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan alone at the kitchen sink late at night washing dishes, her hands paused in the water, staring at the dark window with a hurt, brooding face, warm dim light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_08b.png",
+"id": "lf19s_08b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a quiet sunlit Roman colonnade in the morning with a plain stone bench and long soft shadows between the columns Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_09.png",
+"id": "lf19s_09",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan at the same holiday table sitting up straight with her shoulders relaxed, setting down her chopsticks gently and speaking with a calm, kind, composed face, warm light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_09b.png",
+"id": "lf19s_09b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan and her son-in-law in his thirties standing together in a quiet kitchen, she speaks to him gently and he listens with a respectful, slightly sheepish face, soft warm light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_11.png",
+"id": "lf19s_11",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater standing beside his parked silver sedan in an apartment underground parking lot, his fists clenched and jaw tight, glaring angrily toward a car window off-frame, harsh fluorescent light softened, warm tones. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_11b.png",
+"id": "lf19s_11b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a dark car with its driver window rolled down in a quiet apartment underground parking lot, rows of parked cars and painted pillars, soft warm light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_12b.png",
+"id": "lf19s_12b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a Roman general's leather army tent at dusk on a dry eastern plain, a bronze standard planted outside, warm last light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_13.png",
+"id": "lf19s_13",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater in the parking lot standing with his hands relaxed at his sides, eyes closed for a moment, taking a slow breath with a cooling, composed face, warm soft light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_15.png",
+"id": "lf19s_15",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater sitting in a row of folding chairs at an apartment residents' meeting in a community hall, lowering his raised hand with a humiliated face while a well-dressed man in his fifties smirks dismissively from the front, soft indoor light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_15b.png",
+"id": "lf19s_15b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater lying awake in bed at night with his hands folded on his chest, staring at the ceiling with a troubled, self-blaming face, faint bluish light from the curtain. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_16b.png",
+"id": "lf19s_16b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a busy sunlit ancient Roman forum with temples, columns and crowds of citizens in tunics and togas in the distance, bright afternoon light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_17.png",
+"id": "lf19s_17",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater walking out of the community hall into the bright daylight with an easy, lighter expression and a small, knowing smile, warm sunlight. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_19.png",
+"id": "lf19s_19",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater wearing a grey apartment security guard uniform and cap, bowing politely in greeting at the entrance of an apartment building while a young resident in a padded coat walks past without looking at him, early morning light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_19b.png",
+"id": "lf19s_19b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater in a grey apartment security guard uniform sweeping fallen yellow ginkgo leaves alone in front of an apartment building at dawn, a quiet, patient face, soft early light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_20.png",
+"id": "lf19s_20",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Athenian statesman about 55 with a short grey beard and a plain white himation, walking steadily and silently through a busy sunlit agora with a calm face, while a scruffy man follows close behind him shouting and jabbing a finger, bright afternoon light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_20b.png",
+"id": "lf19s_20b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "an ancient Greek servant in a simple tunic holding up a burning wooden torch, leading the way down a dark stone-paved street of ancient Athens at night, warm torchlight on the walls. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_21b.png",
+"id": "lf19s_21b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a long straight ancient Roman road paved with stones and lined with tall cypress trees in bright sunshine, stretching into the distance Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_22.png",
+"id": "lf19s_22",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater in his grey security guard uniform handing a parcel to a young woman resident with a polite, upright, dignified face, she bows back slightly, soft morning light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_24.png",
+"id": "lf19s_24",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan standing alone in her kitchen holding a bundle of holiday groceries, staring into space with a bitter, wounded expression, as if replaying an old memory, warm afternoon light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19s",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_24b.png",
+"id": "lf19s_24b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan kneeling at a low table preparing holiday food among several middle-aged Korean women relatives, her head lowered and her face tense and hurt, warm indoor light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_25.png",
+"id": "lf19s_25",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a stern Roman senator about 45 with short dark hair, no beard, wrapped in a plain white linen towel, standing in the warm steamy hall of an ancient Roman public bath with marble basins, raising one calm open hand to stop a flustered, apologising man in front of him, his face composed and unbothered, soft warm light through the steam. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_25b.png",
+"id": "lf19s_25b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "the warm steamy interior of an ancient Roman public bath with marble basins, bronze fittings and soft light falling through the steam from a high window Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_27.png",
+"id": "lf19s_27",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean woman about 62 with a short grey bob and a beige knit cardigan sitting at a sunny window table writing a short line on a small notepad, then folding the paper with a released, peaceful face, a cup of tea beside her, bright soft light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_27b.png",
+"id": "lf19s_27b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a small folded paper note resting on a sunny windowsill beside a potted green plant, soft bright morning light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_29.png",
+"id": "lf19s_29",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater in a dark suit standing in the busy lobby of a Korean wedding hall, his hand half raised for a greeting, as a younger man in his forties in a suit gives a brief careless nod and hurries past him, the older man's face quietly hurt, warm indoor light. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_29b.png",
+"id": "lf19s_29b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a small stack of old business cards held with a rubber band lying in an open wooden desk drawer, soft afternoon light Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_30b.png",
+"id": "lf19s_30b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a gentle hillside path winding up through green fields at sunrise, soft golden mist in the valley below Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_31.png",
+"id": "lf19s_31",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater walking briskly along a riverside path in the early morning in a light jacket, a calm, self-possessed smile on his face, bright soft sunlight. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_32b.png",
+"id": "lf19s_32b",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "a wide view of a peaceful Roman villa courtyard at golden hour with marble columns, gravel paths and potted laurel trees Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_33b.png",
+"id": "lf19s_33b",
+"kind": "image",
+"ar": "16:9",
+"era": "modern",
+"src": null,
+"scene": "a wide calm valley at sunset seen from a stone terrace, a winding river and soft golden haze Empty scene with no people at all.. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19s_34.png",
+"id": "lf19s_34",
+"kind": "image",
+"ar": "16:9",
+"era": "modern_kr",
+"src": null,
+"scene": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater and his wife about 62 walking arm in arm along a quiet tree-lined park path in the early morning, both standing tall and smiling softly, soft sunlight through the trees. Photorealistic",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19q",
+"used": [],
+"n_used": 0,
+"usd": 0.015
+},
+{
+"file": "lf19te_1.jpeg",
+"id": "lf19te_1",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands upright in a vast bright white marble hall with sunlight streaming in, chin slightly raised, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_10.jpeg",
+"id": "lf19te_10",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands by a still silver-grey lake on a bright misty morning, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_2.jpeg",
+"id": "lf19te_2",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands in a field of vivid red poppies, jaw set and eyes steady, holding back anger with quiet dignity, looking toward the camera, vivid scarlet poppies, fresh green stems and bright clear daylight. Ancien",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_3.jpeg",
+"id": "lf19te_3",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands among tall bright yellow sunflowers in summer, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_4.jpeg",
+"id": "lf19te_4",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands in a silver-green olive grove at bright midday, listening with a patient, calm, slightly raised chin and steady eyes, unmoved by a slight, silvery olive leaves and pale bright sunlight. Ancient Roma",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_5.jpeg",
+"id": "lf19te_5",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands before a bright limestone colonnade under a deep cobalt-blue sky, turning his head toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_6.jpeg",
+"id": "lf19te_6",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands beside a sunlit wall covered in bright magenta-pink bougainvillea flowers, chin up, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_7.jpeg",
+"id": "lf19te_7",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands in a bright mint-green spring meadow dotted with small white flowers, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_8.jpeg",
+"id": "lf19te_8",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands in a pale yellow sandstone canyon lit by bright reflected sunlight, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
+"used": [],
+"n_used": 0,
+"usd": 0.07
+},
+{
+"file": "lf19te_9.jpeg",
+"id": "lf19te_9",
+"kind": "image",
+"ar": "16:9",
+"era": "roman",
+"src": null,
+"scene": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He stands under a canopy of crimson-red autumn leaves, looking toward the",
+"scene_ko": "",
+"use_ko": "",
+"cx": null,
+"ok": true,
+"made": "2026-12-23",
+"job": "EDL261223-lf19e",
 "used": [],
 "n_used": 0,
 "usd": 0.07
@@ -28683,8 +29844,8 @@
 "made": "2026-12-04",
 "job": "EDL261204-lf05e",
 "used": [
-"L-lf13",
-"L-lf05"
+"L-lf05",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -28802,8 +29963,8 @@
 "made": "2026-12-04",
 "job": "EDL261204-lf05e",
 "used": [
-"L-lf13",
-"L-lf05"
+"L-lf05",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -28923,8 +30084,8 @@
 "made": "2026-12-04",
 "job": "EDL261204-lf05e",
 "used": [
-"L-lf13",
-"L-lf05"
+"L-lf05",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -28964,8 +30125,8 @@
 "made": "2026-12-04",
 "job": "EDL261204-lf05e",
 "used": [
-"L-lf13",
-"L-lf05"
+"L-lf05",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -29163,8 +30324,8 @@
 "made": "2026-12-04",
 "job": "EDL261204-lf05w",
 "used": [
-"L-lf12",
-"L-lf05"
+"L-lf05",
+"L-lf12"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -29564,8 +30725,8 @@
 "made": "2026-12-05",
 "job": "EDL261205-lf06e",
 "used": [
-"L-lf13",
-"L-lf06"
+"L-lf06",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -29645,8 +30806,8 @@
 "made": "2026-12-05",
 "job": "EDL261205-lf06e",
 "used": [
-"L-lf13",
-"L-lf06"
+"L-lf06",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -29726,8 +30887,8 @@
 "made": "2026-12-05",
 "job": "EDL261205-lf06e",
 "used": [
-"L-lf13",
-"L-lf06"
+"L-lf06",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -33551,8 +34712,8 @@
 "made": "2026-12-08",
 "job": "EDL261208-lf08e",
 "used": [
-"L-lf13",
-"L-lf08"
+"L-lf08",
+"L-lf13"
 ],
 "n_used": 2,
 "usd": 0.07
@@ -34244,8 +35405,8 @@
 "made": "2026-12-08",
 "job": "EDL261208-lf08s",
 "used": [
-"L-lf12",
-"L-lf08"
+"L-lf08",
+"L-lf12"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -34657,8 +35818,8 @@
 "made": "2026-12-08",
 "job": "EDL261208-lf08s",
 "used": [
-"L-lf12",
-"L-lf08"
+"L-lf08",
+"L-lf12"
 ],
 "n_used": 2,
 "usd": 0.015
@@ -37737,9 +38898,9 @@
 "job": "EDL261105-lib5",
 "used": [
 "ep29",
+"enc40a",
 "enc05a",
 "L-lf02",
-"enc40a",
 "ep14",
 "L-ep04",
 "ep18",
@@ -37772,10 +38933,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"L-lf02",
-"enc43a",
-"enc14a",
 "en30",
+"enc43a",
+"L-lf02",
+"enc14a",
 "ep15",
 "ep23",
 "en01",
@@ -37894,9 +39055,9 @@
 "job": "EDL261105-lib1",
 "used": [
 "L-ep03v",
+"L-lf01",
 "L-lf02",
 "L-ep04p",
-"L-lf01",
 "ep11",
 "L-ep03",
 "ep14",
@@ -37936,9 +39097,9 @@
 "job": "EDL261105-lib2",
 "used": [
 "L-ep03v",
+"L-lf01",
 "L-lf02",
 "enc33a",
-"L-lf01",
 "ep12",
 "L-ep03",
 "ep17",
@@ -37976,9 +39137,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
+"enc28a",
 "L-ep03v",
 "L-lf02",
-"enc28a",
 "ep13",
 "L-ep03",
 "L-ep04",
@@ -38011,9 +39172,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
+"L-lf01",
 "L-lf02",
 "enc33a",
-"L-lf01",
 "ep13",
 "ep18",
 "ep21",
@@ -38046,10 +39207,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"enc21a",
-"enc44a",
-"L-lf02",
 "en34",
+"enc44a",
+"enc21a",
+"L-lf02",
 "ep12",
 "ep17",
 "ep20",
@@ -38062,9 +39223,10 @@
 "ep60",
 "enc21",
 "ep69",
-"enc44"
+"enc44",
+"ep80"
 ],
-"n_used": 17,
+"n_used": 18,
 "usd": 0.1
 },
 {
@@ -38083,8 +39245,8 @@
 "job": "EDL261105-lib6",
 "used": [
 "enc25a",
-"L-lf02",
 "en30",
+"L-lf02",
 "ep13",
 "L-ep04",
 "ep19",
@@ -38116,9 +39278,9 @@
 "job": "EDL261105-lib6",
 "used": [
 "ep29",
+"enc23a",
 "enc26a",
 "L-lf02",
-"enc23a",
 "ep13",
 "ep18",
 "ep21",
@@ -38151,8 +39313,8 @@
 "job": "EDL261105-lib6",
 "used": [
 "ep29",
-"L-lf02",
 "enc39a",
+"L-lf02",
 "enc10a",
 "ep13",
 "ep18",
@@ -38187,11 +39349,12 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"ep29",
-"L-lf02",
-"enc34a",
-"enc02a",
 "enc19a",
+"ep29",
+"enc48a",
+"enc02a",
+"enc34a",
+"L-lf02",
 "ep14",
 "ep21",
 "ep24",
@@ -38205,9 +39368,10 @@
 "enc19",
 "ep61",
 "enc34",
-"ep73"
+"ep73",
+"enc48"
 ],
-"n_used": 19,
+"n_used": 21,
 "usd": 0.1
 },
 {
@@ -38225,10 +39389,10 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
+"enc24a",
 "en34",
 "L-lf01",
-"enc24a",
+"L-lf02",
 "ep15",
 "ep18",
 "en05b",
@@ -38328,8 +39492,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
-"L-lf02",
 "enc36a",
+"L-lf02",
 "ep14",
 "ep19",
 "en05b",
@@ -38394,9 +39558,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib6",
 "used": [
+"enc46a",
 "enc31a",
 "L-lf02",
-"enc46a",
 "ep14",
 "ep18",
 "ep21",
@@ -38433,8 +39597,8 @@
 "job": "EDL261105-lib5",
 "used": [
 "ep29",
-"L-lf02",
 "enc36a",
+"L-lf02",
 "ep12",
 "ep17",
 "ep20",
@@ -38516,9 +39680,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
+"en34",
 "L-ep03v",
 "L-lf02",
-"en34",
 "enc33a",
 "L-ep03",
 "L-ep04",
@@ -38551,9 +39715,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
-"L-ep03v",
-"en28",
 "en34",
+"en28",
+"L-ep03v",
 "L-ep03",
 "L-ep04",
 "ep27",
@@ -38584,9 +39748,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc34a",
 "L-lf01",
+"L-lf02",
 "ep13",
 "ep19",
 "ep22",
@@ -38620,8 +39784,8 @@
 "job": "EDL261105-lib5",
 "used": [
 "ep29",
-"L-lf02",
 "enc40a",
+"L-lf02",
 "enc06a",
 "ep14",
 "L-ep04",
@@ -38656,11 +39820,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib3",
 "used": [
-"enc21a",
-"enc15a",
-"L-ep03v",
-"L-lf02",
 "en28",
+"L-ep03v",
+"enc21a",
+"L-lf02",
+"enc15a",
 "L-ep03",
 "ep27",
 "en09",
@@ -38688,9 +39852,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
+"enc03a",
 "L-lf02",
 "enc33a",
-"enc03a",
 "ep15",
 "ep20",
 "en06",
@@ -38726,9 +39890,9 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
-"enc20a",
 "en34",
+"enc20a",
+"L-lf02",
 "ep15",
 "ep20",
 "en06",
@@ -38756,8 +39920,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc38a",
+"L-lf02",
 "ep14",
 "ep19",
 "ep23",
@@ -38789,8 +39953,8 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib5",
 "used": [
-"L-lf02",
 "enc29a",
+"L-lf02",
 "ep12",
 "ep19",
 "ep23",
@@ -38822,8 +39986,8 @@
 "job": "EDL261105-lib5",
 "used": [
 "enc32a",
-"L-lf02",
 "enc46a",
+"L-lf02",
 "ep14",
 "L-ep04",
 "ep18",
@@ -38860,12 +40024,12 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib1",
 "used": [
+"enc19a",
+"enc27a",
 "ep29",
+"enc23a",
 "L-ep03v",
 "L-lf02",
-"enc27a",
-"enc19a",
-"enc23a",
 "L-ep03",
 "ep14",
 "L-ep04",
@@ -38902,9 +40066,9 @@
 "job": "EDL261105-lib6",
 "used": [
 "ep29",
+"enc13a",
 "enc32a",
 "enc47a",
-"enc13a",
 "L-lf02",
 "ep13",
 "ep18",
@@ -38942,11 +40106,11 @@
 "made": "2026-11-05",
 "job": "EDL261105-lib2",
 "used": [
-"L-ep03v",
-"L-lf02",
-"enc22a",
 "en34",
+"L-ep03v",
+"enc22a",
 "L-lf01",
+"L-lf02",
 "ep11",
 "L-ep03",
 "ep17",
@@ -39088,10 +40252,10 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
 "L-ep02v",
-"L-ep01v",
 "L-ep01",
 "L-ep02"
 ],
@@ -39149,9 +40313,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01"
 ],
 "n_used": 4,
@@ -39172,9 +40336,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01"
 ],
 "n_used": 4,
@@ -39195,9 +40359,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01"
 ],
 "n_used": 4,
@@ -39254,9 +40418,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-ep01_intro",
 "L-ep02v",
-"L-ep01v",
 "L-ep01",
 "L-ep02"
 ],
@@ -39278,9 +40442,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01"
 ],
 "n_used": 4,
@@ -39301,9 +40465,9 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01",
 "L-ep04"
 ],
@@ -39361,9 +40525,9 @@
 "made": "",
 "job": "",
 "used": [
+"L-ep01v",
 "L-pilot",
 "L-ep01_intro",
-"L-ep01v",
 "L-ep01"
 ],
 "n_used": 4,
@@ -39424,8 +40588,8 @@
 "made": "2026-11-03",
 "job": "EDL261103-pilot2",
 "used": [
-"L-ep01_intro",
-"L-ep01v"
+"L-ep01v",
+"L-ep01_intro"
 ],
 "n_used": 2,
 "usd": 0.05
