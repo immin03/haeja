@@ -1,0 +1,33 @@
+{
+ "id": "il_L261225x_floor_empty",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A large empty trading floor after hours, rows of dark monitors, one cleaner's cart in the distance.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a53d-cd82-7672-a649-8390203c3c8e",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a53d-cd82-7672-a649-8390203c3c8e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a53d-cd82-7672-a649-8390203c3c8e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a53d-cd82-7672-a649-8390203c3c8e",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a53d-cd82-7672-a649-8390203c3c8e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a53d-cd82-7672-a649-8390203c3c8e/cancel",
+  "expires_at": "2026-12-30T23:30:30.604998+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a53d-cd82-7672-a649-8390203c3c8e/0288a560-db83-4722-a7d5-ae21aef90608.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261225x_floor_empty.png"
+}
