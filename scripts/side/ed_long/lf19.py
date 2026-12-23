@@ -26,7 +26,7 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {}
+RETAKE = {"d034": 2}   # 12/23 조각 검사: 소리 끌림 0.64초 → take 2·0.9
 TITLE = "나를 깔보는 사람 앞에서 품위를 지키는 7가지 | 명상록"
 THESIS = "깔보는 말은 그 사람의 생각일 뿐이니 받아 들지도 맞받아치지도 말고, 마음을 먼저 가다듬어 그 속을 측은히 본 뒤 조용히 비켜서서 내 걸음으로 가라"
 
@@ -252,7 +252,10 @@ THUMBS = {
  f"{PFX}te_10": ("He stands by a still silver-grey lake on a bright misty morning, looking toward the camera with a calm, clear, quietly self-respecting face, "
                  "pale silver mist and soft pearl-white light, high-key." + THV_TAIL_BRIGHT),
 }
-REDO = {}
+REDO = {   # 12/23 격자: 명절 식탁 볼에 붉은 칠 · 포룸이 폐허(지금의 유적)로 나옴
+ "lf19s_07": f"{W} sitting at a crowded Korean family holiday dinner table with many dishes, forcing a stiff, awkward smile with an embarrassed, hurt look in her eyes, gripping her chopsticks tightly, her son-in-law in his thirties laughing beside her, natural skin with no makeup marks, warm indoor light",
+ "lf19s_16b": "a busy ancient Roman forum in its prime, newly built intact temples with complete roofs, painted columns and bright marble, crowds of citizens in tunics and togas, bright afternoon light, no ruins, no broken columns",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
