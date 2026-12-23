@@ -1,0 +1,33 @@
+{
+ "id": "il_L261225x_hands_table",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no human faces anywhere in the frame. Scene: Close-up of several pairs of hands on a dark boardroom table with folders and pens, suits visible only from the chest down, tense mood.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a54d-55c4-7e16-8976-6acbd395d8ae",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a54d-55c4-7e16-8976-6acbd395d8ae/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a54d-55c4-7e16-8976-6acbd395d8ae/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a54d-55c4-7e16-8976-6acbd395d8ae",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a54d-55c4-7e16-8976-6acbd395d8ae/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a54d-55c4-7e16-8976-6acbd395d8ae/cancel",
+  "expires_at": "2026-12-30T23:47:37.305598+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a54d-55c4-7e16-8976-6acbd395d8ae/fd16db1d-9a22-4b10-b248-a97a46e5eb0a.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/il_L261225x_hands_table.png"
+}

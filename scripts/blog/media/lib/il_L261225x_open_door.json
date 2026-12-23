@@ -1,0 +1,33 @@
+{
+ "id": "il_L261225x_open_door",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no human faces anywhere in the frame. Scene: A half-open office door with warm light spilling into a dark corridor, a jacket hanging on a chair inside.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a54d-a6da-7ec2-8f63-b54c367beb7b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a54d-a6da-7ec2-8f63-b54c367beb7b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a54d-a6da-7ec2-8f63-b54c367beb7b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a54d-a6da-7ec2-8f63-b54c367beb7b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a54d-a6da-7ec2-8f63-b54c367beb7b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a54d-a6da-7ec2-8f63-b54c367beb7b/cancel",
+  "expires_at": "2026-12-30T23:47:50.007060+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a54d-a6da-7ec2-8f63-b54c367beb7b/49dda879-5ea5-4df3-a83c-a2321f16d499.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261225x_open_door.png"
+}
