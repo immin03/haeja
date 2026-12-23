@@ -1,0 +1,33 @@
+{
+ "id": "lf19s_34",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair, rimless glasses and a navy quilted jacket over a grey sweater and his wife about 62 walking arm in arm along a quiet tree-lined park path in the early morning, both standing tall and smiling softly, soft sunlight through the trees. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a04d-d852-72cb-93c7-d3f1d006b844",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a04d-d852-72cb-93c7-d3f1d006b844/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a04d-d852-72cb-93c7-d3f1d006b844/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a04d-d852-72cb-93c7-d3f1d006b844",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a04d-d852-72cb-93c7-d3f1d006b844/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a04d-d852-72cb-93c7-d3f1d006b844/cancel",
+  "expires_at": "2026-12-30T00:29:57.573553+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a04d-d852-72cb-93c7-d3f1d006b844/78c85c00-750d-4e1d-a557-61bf5d48047e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf19s_34.png"
+}

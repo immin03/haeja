@@ -1,0 +1,33 @@
+{
+ "id": "lf19s_20b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Greek servant in a simple tunic holding up a burning wooden torch, leading the way down a dark stone-paved street of ancient Athens at night, warm torchlight on the walls. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a04f-2532-7a7d-bb7b-ea13b86839b0",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a04f-2532-7a7d-bb7b-ea13b86839b0/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a04f-2532-7a7d-bb7b-ea13b86839b0/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a04f-2532-7a7d-bb7b-ea13b86839b0",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a04f-2532-7a7d-bb7b-ea13b86839b0/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a04f-2532-7a7d-bb7b-ea13b86839b0/cancel",
+  "expires_at": "2026-12-30T00:31:18.722551+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a04f-2532-7a7d-bb7b-ea13b86839b0/db3af9ce-268b-4062-ad47-98e215702888.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf19s_20b.png"
+}

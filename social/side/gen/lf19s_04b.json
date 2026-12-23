@@ -1,0 +1,33 @@
+{
+ "id": "lf19s_04b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "rain falling on the worn stones of an empty Roman courtyard seen from under a stone archway, small puddles catching soft silver light Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a04e-1142-7f71-9ab9-9013e13a6eee",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a04e-1142-7f71-9ab9-9013e13a6eee/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a04e-1142-7f71-9ab9-9013e13a6eee/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a04e-1142-7f71-9ab9-9013e13a6eee",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a04e-1142-7f71-9ab9-9013e13a6eee/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a04e-1142-7f71-9ab9-9013e13a6eee/cancel",
+  "expires_at": "2026-12-30T00:30:10.680636+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a04e-1142-7f71-9ab9-9013e13a6eee/a75979da-4678-41e9-a043-465c85db28a6.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf19s_04b.png"
+}
