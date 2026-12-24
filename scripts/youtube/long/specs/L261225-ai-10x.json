@@ -65,7 +65,7 @@
  "plan": "P261225-ai-10x",
  "scheduled_at": "2026-12-25T12:30:00+09:00",
  "manual": true,
- "qa_rev": 1,
+ "qa_rev": 2,
  "opening": "실제 영상형: 잭 클라크 '내년은 올해의 10배… 크리스마스엔 자 두세요'(스카이뉴스 12/15) → 재산 41조 원 창업자 · 4,400만 번 읽힌 글 · 167쪽 편지 → 세 사람 모두 앤트로픽 주주(연결 그래픽) → 한 달 -67%·한국 반도체 · 1999년 Y2K 약속 → '누가, 무엇을 들고 했느냐'",
  "hook_type": "가장 센 실제 영상 한마디 → 숫자 3개 → 공통점 반전(전부 한 회사 주주) → 손실·1999년 약속",
  "endscreen_target": "L261223-china-ev",
@@ -125,13 +125,13 @@
  "voice_speed": 1.0,
  "photo_lift": 1.25,
  "thumb": {
-  "photo": "il_L261225x_market_wall.png",
+  "photo": "tx_thumb_three.jpg",
   "focus_x": 0.6,
-  "l1": "AI 10배 외친 3명",
-  "l2": "전부 앤트로픽에 걸었다",
+  "l1": "전부 앤트로픽에",
+  "l2": "돈을 걸었다",
   "pos": "left"
  },
- "thumb_note": "임시 — 3안은 thumbs.py로 따로: A 세 사람 얼굴 'AI 10배 외친 3명 / 전부 앤트로픽에 걸었다'(엘라드 길의 현재 보유는 미확인이라 '주주' 대신) · B 잭 클라크 '크리스마스엔 자 두세요 / 앤트로픽 창업자의 말' · C 아셴브레너 'AI에 다 건 25살 / 한 달에 -67%'",
+ "thumb_note": "3안은 drafts/L261225-ai-10x_thumbs.py(실제 인터뷰 화면): A 세 사람 얼굴 'AI 10배 외친 3명 / 전부 앤트로픽에 걸었다'(엘라드 길의 현재 보유는 미확인이라 '주주' 대신) · B 잭 클라크 '크리스마스엔 자 두세요 / 앤트로픽 창업자의 말' · C 아셴브레너 'AI에 다 건 25살 / 한 달에 -67%'",
  "scenes": [
   {
    "v": {
@@ -191,37 +191,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_a__90_8.mp4",
-      "d": 5.0
-     },
-     {
-      "lib": "tx_gil_b__0_5.mp4",
-      "d": 2.93,
-      "word": "2일 뒤에는"
-     },
-     {
-      "lib": "il_L261225x_post_phone.png",
-      "d": 2.93,
-      "word": "10배 빨라"
-     },
-     {
-      "lib": "tx_gil_b__6_5.mp4",
-      "d": 2.93,
-      "word": "3일 만에"
-     },
-     {
-      "lib": "tx_leo_b__0_5.mp4",
-      "d": 2.99,
-      "word": "한 달 전에"
-     },
-     {
-      "lib": "il_L261225x_letter_stack.png",
-      "d": 2.99,
-      "word": "한 해에 3"
-     },
-     {
-      "lib": "tx_leo_b__6_5.mp4",
-      "word": "편지를 투자"
+      "lib": "tx_clark_a__92_8.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -230,7 +200,7 @@
    },
    "sketch_add": [],
    "asof": false,
-   "src": "블룸버그 억만장자 지수(2026-11 S-1/A 지분 약 1.3%) · 포브스 2026-12 · 엘라드 길 'AI 10X acceleration in 2027' X 2026-12-17 · 조회 수 2026-12-20 기준 · 야후 파이낸스 2026-12-08 · 월스트리트저널 2026-11-25(시추에이셔널 어웨어니스 3분기 투자자 서한)",
+   "src": "블룸버그 억만장자 지수(2026-11 S-1/A 지분 약 1.3%) · 포브스 2026-12",
    "sketch": [
     {
      "kind": "punch",
@@ -242,23 +212,94 @@
      "hold": 2.6,
      "clock": true,
      "sync": false
-    },
+    }
+   ],
+   "lines": [
+    "이 말을 한 사람은 재산이 41조 원인 AI 회사 창업자입니다."
+   ],
+   "note": "[훅] 41조 원",
+   "pause_after": {
+    "0": 0.3
+   }
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "tx_gil_b__2_5.mp4",
+      "d": 2.93
+     },
+     {
+      "lib": "il_L261225x_post_phone.png",
+      "d": 2.93,
+      "word": "10배 빨라"
+     },
+     {
+      "lib": "tx_gil_b__8_5.mp4",
+      "word": "3일 만에"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "엘라드 길 'AI 10X acceleration in 2027' X 2026-12-17 · 조회 수 2026-12-20 기준",
+   "sketch": [
     {
      "kind": "punch",
      "text": "4,400만 번",
      "sub": "엘라드 길의 글 · 3일 동안",
-     "line": 1,
+     "line": 0,
      "at": 0.6,
      "color": "red",
      "hold": 2.6,
      "clock": true,
      "sync": false
-    },
+    }
+   ],
+   "lines": [
+    "2일 뒤에는 실리콘밸리 투자자가 내년 AI가 10배 빨라진다는 글을 올렸고, 이 글은 3일 만에 4,400만 번 읽혔습니다."
+   ],
+   "note": "[훅] 4,400만 번"
+  },
+  {
+   "v": {
+    "type": "media",
+    "full": true,
+    "wash": "none",
+    "cuts": [
+     {
+      "lib": "tx_leo_b__2_5.mp4",
+      "d": 2.99
+     },
+     {
+      "lib": "il_L261225x_letter_stack.png",
+      "d": 2.99,
+      "word": "한 해에 3"
+     },
+     {
+      "lib": "tx_leo_b__8_5.mp4",
+      "word": "편지를 투자"
+     }
+    ],
+    "wash_amt": 0.85,
+    "cine": true,
+    "doc_cine": true
+   },
+   "sketch_add": [],
+   "asof": false,
+   "src": "야후 파이낸스 2026-12-08 · 월스트리트저널 2026-11-25(시추에이셔널 어웨어니스 3분기 투자자 서한)",
+   "sketch": [
     {
      "kind": "punch",
      "text": "167쪽",
      "sub": "레오폴드 아셴브레너 투자자 서한",
-     "line": 2,
+     "line": 0,
      "at": 0.55,
      "color": "red",
      "hold": 2.6,
@@ -267,14 +308,9 @@
     }
    ],
    "lines": [
-    "이 말을 한 사람은 재산이 41조 원인 AI 회사 창업자입니다.",
-    "2일 뒤에는 실리콘밸리 투자자가 내년 AI가 10배 빨라진다는 글을 올렸고, 이 글은 3일 만에 4,400만 번 읽혔습니다.",
     "한 달 전에는 25살 펀드매니저가 2027년 한 해에 3년 치 발전이 온다는 167쪽짜리 편지를 투자자들에게 보냈습니다."
    ],
-   "note": "[훅] 세 사람",
-   "pause_after": {
-    "0": 0.3
-   }
+   "note": "[훅] 167쪽 편지"
   },
   {
    "v": {
@@ -292,8 +328,13 @@
       "word": "영상이 쏟아"
      },
      {
-      "lib": "tx_clark_a__46_10.mp4",
+      "lib": "tx_clark_a__48_6.mp4",
+      "d": 3.58,
       "word": "그런데 이"
+     },
+     {
+      "lib": "tx_clark_c__52_6.mp4",
+      "word": "세 사람에게"
      }
     ],
     "wash_amt": 0.85,
@@ -361,18 +402,13 @@
       "word": "많이 가진"
      },
      {
-      "lib": "tx_y2k_kens__54_5.mp4",
-      "d": 2.82,
+      "lib": "tx_y2k_kens__63_7.mp4",
+      "d": 4.23,
       "word": "27년 전에"
      },
      {
-      "lib": "tx_y2k_clinton_a__0_5.mp4",
-      "d": 2.82,
-      "word": "똑같이 떨었"
-     },
-     {
-      "lib": "tx_y2k_kens__24_5.mp4",
-      "word": "잃은 사람이"
+      "lib": "tx_y2k_clinton_a__1_7.mp4",
+      "word": "그때 돈을"
      }
     ],
     "wash_amt": 0.85,
@@ -410,11 +446,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_a__96_6.mp4",
+      "lib": "tx_clark_a__98_6.mp4",
       "d": 3.83
      },
      {
-      "lib": "tx_clark_b__69_6.mp4",
+      "lib": "tx_clark_b__49_6.mp4",
       "word": "이 말을 누"
      }
     ],
@@ -465,27 +501,22 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_a__6_6.mp4",
+      "lib": "tx_clark_a__8_6.mp4",
       "d": 3.26
      },
      {
-      "lib": "tx_clark_c__46_6.mp4",
+      "lib": "tx_clark_b__3_6.mp4",
       "d": 3.26,
       "word": "문예창작을"
      },
      {
-      "lib": "tx_clark_a__36_6.mp4",
+      "lib": "tx_clark_a__14_6.mp4",
       "d": 3.26,
       "word": "블룸버그에서"
      },
      {
       "lib": "il_L261225x_startup_table.png",
-      "d": 2.68,
       "word": "2021년,"
-     },
-     {
-      "lib": "il_L261225x_ai_lab_lobby.png",
-      "word": "함께 앤트로"
      }
     ],
     "wash_amt": 0.85,
@@ -511,16 +542,11 @@
     "cuts": [
      {
       "lib": "il_L261225x_market_wall.png",
-      "d": 3.04
+      "d": 4.56
      },
      {
-      "lib": "tx_clark_b__47_6.mp4",
-      "d": 3.04,
-      "word": "공모가는 8"
-     },
-     {
-      "lib": "tx_clark_a__110_6.mp4",
-      "word": "한 달 만에"
+      "lib": "tx_clark_b__37_7.mp4",
+      "word": "약 11만"
      }
     ],
     "wash_amt": 0.85,
@@ -583,26 +609,26 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_c__52_5.mp4",
+      "lib": "tx_clark_c__58_5.mp4",
       "d": 2.85
      },
      {
-      "lib": "tx_clark_a__102_5.mp4",
+      "lib": "tx_clark_a__104_5.mp4",
       "d": 2.85,
       "word": "주가 오르라"
      },
      {
-      "lib": "tx_clark_b__0_6.mp4",
+      "lib": "il_L261225x_self_build.png",
       "d": 3.37,
       "word": "그런데 같은"
      },
      {
-      "lib": "il_L261225x_self_build.png",
+      "lib": "il_L261225x_chip_blueprint.png",
       "d": 3.37,
       "word": "대목이 있습"
      },
      {
-      "lib": "il_L261225x_chip_blueprint.png",
+      "lib": "il_L261225x_server_blur.png",
       "word": "단계, 재귀"
      }
     ],
@@ -686,7 +712,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_c__12_6.mp4"
+      "lib": "tx_clark_a__56_6.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -774,18 +800,13 @@
       "word": "수 있고 법"
      },
      {
-      "lib": "tx_clark_b__42_5.mp4",
-      "d": 2.77,
+      "lib": "tx_clark_a__86_7.mp4",
+      "d": 4.16,
       "word": "빨라진다고"
      },
      {
-      "lib": "tx_clark_c__58_5.mp4",
-      "d": 2.77,
-      "word": "속도를 늦추"
-     },
-     {
-      "lib": "tx_clark_b__60_5.mp4",
-      "word": "퍼진 것은"
+      "lib": "tx_clark_b__44_7.mp4",
+      "word": "말했습니다."
      }
     ],
     "wash_amt": 0.85,
@@ -824,7 +845,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_c__66_6.mp4",
+      "lib": "tx_clark_c__68_6.mp4",
       "d": 3.99
      },
      {
@@ -855,7 +876,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_gil_b__12_6.mp4",
+      "lib": "tx_gil_b__14_6.mp4",
       "d": 3.58
      },
      {
@@ -864,7 +885,7 @@
       "word": "제목은 20"
      },
      {
-      "lib": "tx_gil_b__30_5.mp4",
+      "lib": "tx_gil_b__32_5.mp4",
       "d": 2.77,
       "word": "엘라드 길은"
      },
@@ -879,7 +900,7 @@
       "word": "코인베이스에"
      },
      {
-      "lib": "tx_gil_a__54_5.mp4",
+      "lib": "tx_gil_a__56_5.mp4",
       "word": "대표적인 개"
      }
     ],
@@ -905,7 +926,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_gil_b__42_6.mp4",
+      "lib": "tx_gil_b__38_6.mp4",
       "d": 3.55
      },
      {
@@ -947,7 +968,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_gil_a__66_7.mp4"
+      "lib": "tx_gil_a__68_7.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1073,7 +1094,7 @@
       "word": "지금 시작하"
      },
      {
-      "lib": "tx_gil_a__72_5.mp4",
+      "lib": "tx_gil_a__74_5.mp4",
       "d": 2.66,
       "word": "엘라드 길은"
      },
@@ -1083,7 +1104,7 @@
       "word": "글에서 예로"
      },
      {
-      "lib": "tx_gil_b__36_5.mp4",
+      "lib": "tx_gil_a__80_5.mp4",
       "word": "코그니션도"
      }
     ],
@@ -1111,11 +1132,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_gil_b__24_6.mp4",
+      "lib": "tx_gil_b__26_6.mp4",
       "d": 3.06
      },
      {
-      "lib": "tx_gil_a__78_6.mp4",
+      "lib": "tx_gil_a__84_6.mp4",
       "word": "잠이 모자란"
      }
     ],
@@ -1152,21 +1173,21 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_gil_c__0_5.mp4",
+      "lib": "tx_gil_c__1_5.mp4",
       "d": 2.88
      },
      {
-      "lib": "tx_gil_b__66_5.mp4",
+      "lib": "tx_gil_b__68_5.mp4",
       "d": 2.88,
       "word": "적었습니다."
      },
      {
-      "lib": "tx_gil_c__44_5.mp4",
+      "lib": "tx_gil_c__41_5.mp4",
       "d": 2.88,
       "word": "틀릴 수 있다는"
      },
      {
-      "lib": "tx_gil_a__84_6.mp4",
+      "lib": "il_L261225x_tv_sofa.png",
       "word": "이 단서는"
      }
     ],
@@ -1194,32 +1215,22 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_a__84_5.mp4",
-      "d": 2.7
+      "lib": "tx_clark_b__61_7.mp4",
+      "d": 4.04
      },
      {
-      "lib": "il_L261225x_tv_sofa.png",
-      "d": 2.7,
-      "word": "AI 회사"
+      "lib": "tx_gil_c__53_7.mp4",
+      "d": 4.04,
+      "word": "자기 주식"
      },
      {
-      "lib": "tx_clark_c__70_5.mp4",
-      "d": 2.7,
-      "word": "오르라고 하"
-     },
-     {
-      "lib": "tx_y2k_kens__66_5.mp4",
-      "d": 2.72,
+      "lib": "tx_y2k_abc__87_7.mp4",
+      "d": 4.07,
       "word": "그런데 우리"
      },
      {
       "lib": "il_L261225x_crt_1999.png",
-      "d": 2.72,
-      "word": "적이 있습니"
-     },
-     {
-      "lib": "tx_y2k_kens__78_5.mp4",
-      "word": "했던 사람들"
+      "word": "전부 과장이"
      }
     ],
     "wash_amt": 0.85,
@@ -1251,7 +1262,7 @@
       "d": 3.29
      },
      {
-      "lib": "tx_y2k_kens__30_6.mp4",
+      "lib": "tx_y2k_kens__57_6.mp4",
       "word": "2000년"
      }
     ],
@@ -1323,22 +1334,22 @@
       "d": 1.95
      },
      {
-      "lib": "il_L261225x_atm_queue.png",
+      "lib": "tx_y2k_abc__57_4.mp4",
       "d": 1.95,
       "word": "사라진다,"
      },
      {
-      "lib": "tx_y2k_kens__42_4.mp4",
+      "lib": "il_L261225x_atm_queue.png",
       "d": 1.95,
       "word": "멈춘다는 말"
      },
      {
-      "lib": "tx_y2k_clinton_a__12_5.mp4",
+      "lib": "tx_y2k_clinton_a__15_5.mp4",
       "d": 2.68,
       "word": "타임지는 1"
      },
      {
-      "lib": "tx_y2k_nbc__54_5.mp4",
+      "lib": "tx_y2k_abc__63_5.mp4",
       "word": "이렇게 썼습"
      }
     ],
@@ -1377,11 +1388,11 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_y2k_kens__36_6.mp4",
+      "lib": "tx_y2k_kens__39_6.mp4",
       "d": 3.5
      },
      {
-      "lib": "tx_y2k_kens__90_6.mp4",
+      "lib": "tx_y2k_kens__93_6.mp4",
       "d": 3.5,
       "word": "식량 창고를"
      },
@@ -1391,12 +1402,12 @@
       "word": "한국 정부도"
      },
      {
-      "lib": "tx_y2k_nbc__60_5.mp4",
+      "lib": "tx_y2k_abc__69_5.mp4",
       "d": 2.06,
       "word": "종합상황실을"
      },
      {
-      "lib": "tx_y2k_nbc__66_5.mp4",
+      "lib": "tx_y2k_abc__75_5.mp4",
       "word": "직접 점검했"
      }
     ],
@@ -1421,7 +1432,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_y2k_nbc__72_5.mp4",
+      "lib": "tx_y2k_abc__81_5.mp4",
       "d": 2.37
      },
      {
@@ -1435,7 +1446,7 @@
       "word": "그러면 전부"
      },
      {
-      "lib": "tx_y2k_nbc__78_5.mp4",
+      "lib": "tx_y2k_abc__93_5.mp4",
       "word": "버그는 진짜"
      }
     ],
@@ -1492,7 +1503,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_y2k_clinton_a__30_7.mp4"
+      "lib": "tx_y2k_clinton_a__33_7.mp4"
      }
     ],
     "wash_amt": 0.85,
@@ -1566,42 +1577,27 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_y2k_clinton_a__50_5.mp4",
-      "d": 2.35
-     },
-     {
-      "lib": "tx_y2k_nbc__84_5.mp4",
-      "d": 2.35,
-      "word": "공포는 과했"
+      "lib": "tx_y2k_clinton_a__53_7.mp4",
+      "d": 4.71
      },
      {
       "lib": "il_L261225x_survival_store.png",
-      "d": 2.99,
+      "d": 4.48,
       "word": "그리고 그"
      },
      {
-      "lib": "tx_y2k_kens__60_5.mp4",
-      "d": 2.99,
-      "word": "생존 용품을"
-     },
-     {
       "lib": "il_L261225x_generator_garage.png",
-      "d": 2.99,
-      "word": "비판을 받은"
+      "d": 4.48,
+      "word": "그리고 위험"
      },
      {
       "lib": "il_L261225x_basement_cans.png",
-      "d": 2.72,
+      "d": 4.37,
       "word": "손해를 본"
      },
      {
-      "lib": "tx_y2k_kens__96_5.mp4",
-      "d": 2.72,
-      "word": "아니었습니다"
-     },
-     {
-      "lib": "tx_y2k_nbc__90_5.mp4",
-      "word": "않아도 될"
+      "lib": "tx_y2k_kens__99_7.mp4",
+      "word": "겁을 먹고"
      }
     ],
     "wash_amt": 0.85,
@@ -1615,12 +1611,13 @@
    "lines": [
     "문제는 진짜였고, 사람들이 고쳤고, 공포는 과했습니다.",
     "그리고 그 공포로 돈을 번 쪽이 있었습니다. 생존 용품을 판 사람들, 그리고 위험을 부풀렸다는 비판을 받은 컨설팅 회사들입니다.",
-    "손해를 본 사람은 컴퓨터를 무시한 사람이 아니었습니다. 겁을 먹고 쓰지 않아도 될 돈을 쓴 사람이었습니다."
+    "손해를 본 사람은 컴퓨터를 무시한 사람이 아니었습니다.",
+    "겁을 먹고 쓰지 않아도 될 돈을 쓴 사람이었습니다."
    ],
    "note": "[3장] 누가 벌고 누가 잃었나",
    "pause_after": {
     "0": 0.5,
-    "2": 0.5
+    "3": 0.6
    }
   },
   {
@@ -1662,7 +1659,7 @@
       "d": 4.32
      },
      {
-      "lib": "tx_leo_b__40_7.mp4",
+      "lib": "tx_leo_b__42_7.mp4",
       "word": "이 미래에"
      }
     ],
@@ -1689,7 +1686,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_leo_b__46_5.mp4",
+      "lib": "tx_leo_b__48_5.mp4",
       "d": 2.71
      },
      {
@@ -1799,7 +1796,7 @@
       "word": "같은 이름의"
      },
      {
-      "lib": "tx_leo_b__52_5.mp4",
+      "lib": "tx_leo_b__54_5.mp4",
       "word": "이 예측에"
      }
     ],
@@ -1864,7 +1861,7 @@
       "word": "반도체였습니"
      },
      {
-      "lib": "tx_leo_b__64_5.mp4",
+      "lib": "tx_leo_b__66_5.mp4",
       "word": "샌디스크,"
      }
     ],
@@ -1932,7 +1929,7 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_leo_b__58_5.mp4",
+      "lib": "tx_leo_b__60_5.mp4",
       "d": 2.63
      },
      {
@@ -2016,17 +2013,17 @@
       "word": "자신에게 있"
      },
      {
-      "lib": "tx_leo_b__12_5.mp4",
+      "lib": "il_L261225x_open_door.png",
       "d": 2.22,
       "word": "빚을 줄였다"
      },
      {
-      "lib": "tx_clark_a__18_6.mp4",
+      "lib": "tx_leo_b__13_6.mp4",
       "d": 3.06,
       "word": "그리고 지금"
      },
      {
-      "lib": "tx_clark_b__6_6.mp4",
+      "lib": "tx_clark_c__14_6.mp4",
       "word": "들어가 있습"
      }
     ],
@@ -2125,27 +2122,22 @@
     "wash": "none",
     "cuts": [
      {
-      "lib": "tx_clark_a__12_5.mp4",
+      "lib": "tx_clark_a__38_5.mp4",
       "d": 2.88
      },
      {
-      "lib": "tx_gil_c__50_5.mp4",
+      "lib": "tx_gil_c__47_5.mp4",
       "d": 2.88,
       "word": "자기 돈과"
      },
      {
-      "lib": "tx_clark_a__54_5.mp4",
-      "d": 2.61,
+      "lib": "il_L261225x_glass_tower_dusk.png",
+      "d": 3.91,
       "word": "다만 세 사"
      },
      {
       "lib": "il_L261225x_chip_hand.png",
-      "d": 2.61,
-      "word": "이익을 보는"
-     },
-     {
-      "lib": "il_L261225x_server_blur.png",
-      "word": "쪽은 그걸"
+      "word": "있습니다."
      }
     ],
     "wash_amt": 0.85,
@@ -2293,32 +2285,32 @@
       "d": 2.9
      },
      {
-      "lib": "tx_clark_b__36_5.mp4",
+      "lib": "il_L261225x_xmas_city.png",
       "d": 2.9,
       "word": "들은 이 말"
      },
      {
-      "lib": "tx_clark_a__2_6.mp4",
+      "lib": "tx_gil_b__20_6.mp4",
       "d": 3.53,
       "word": "내년이 정말"
      },
      {
-      "lib": "il_L261225x_xmas_city.png",
+      "lib": "il_L261225x_ai_lab_lobby.png",
       "d": 3.53,
       "word": "AI가 빨라"
      },
      {
-      "lib": "tx_y2k_clinton_b__0_5.mp4",
+      "lib": "tx_y2k_clinton_b__2_5.mp4",
       "d": 2.7,
       "word": "다만 날짜를"
      },
      {
-      "lib": "tx_y2k_clinton_a__70_5.mp4",
+      "lib": "tx_y2k_clinton_a__73_5.mp4",
       "d": 2.7,
       "word": "그 말을 한"
      },
      {
-      "lib": "tx_y2k_clinton_b__44_5.mp4",
+      "lib": "tx_y2k_clinton_b__46_5.mp4",
       "word": "있는지부터"
      }
     ],
@@ -2397,6 +2389,5 @@
    "src": "",
    "note": "[북엔드] 끝 화면"
   }
- ],
- "draft": true
+ ]
 }
