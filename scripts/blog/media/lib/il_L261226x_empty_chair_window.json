@@ -1,0 +1,33 @@
+{
+ "id": "il_L261226x_empty_chair_window",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no faces at all, no photographs or picture frames in the scene. Scene: An empty armchair facing a large living room window on a quiet morning, a blanket folded on the arm, soft sunlight on the floor, no people.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a7a7-e718-7f95-b35b-e2c131aefd95",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a7a7-e718-7f95-b35b-e2c131aefd95/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a7a7-e718-7f95-b35b-e2c131aefd95/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a7a7-e718-7f95-b35b-e2c131aefd95",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a7a7-e718-7f95-b35b-e2c131aefd95/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a7a7-e718-7f95-b35b-e2c131aefd95/cancel",
+  "expires_at": "2026-12-31T10:45:41.780634+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a7a7-e718-7f95-b35b-e2c131aefd95/88417f88-6e82-48d6-a281-699337a378da.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261226x_empty_chair_window.png"
+}

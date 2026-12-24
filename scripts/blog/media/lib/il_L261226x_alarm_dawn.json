@@ -1,0 +1,33 @@
+{
+ "id": "il_L261226x_alarm_dawn",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no faces at all, no photographs or picture frames in the scene. Scene: A simple analog alarm clock with plain unmarked face on a bedside table at dawn beside neatly folded work clothes, soft blue morning light, no people.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a7a7-96f7-7043-8830-b3c88e9011c4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a7a7-96f7-7043-8830-b3c88e9011c4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a7a7-96f7-7043-8830-b3c88e9011c4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a7a7-96f7-7043-8830-b3c88e9011c4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a7a7-96f7-7043-8830-b3c88e9011c4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a7a7-96f7-7043-8830-b3c88e9011c4/cancel",
+  "expires_at": "2026-12-31T10:45:33.514948+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a7a7-96f7-7043-8830-b3c88e9011c4/b3b0ab7d-543b-4022-959b-423ecef03edd.png"
+   }
+  ]
+ },
+ "seconds": 32,
+ "file": "scripts/blog/media/lib/il_L261226x_alarm_dawn.png"
+}
