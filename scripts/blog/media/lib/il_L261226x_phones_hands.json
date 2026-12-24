@@ -1,0 +1,33 @@
+{
+ "id": "il_L261226x_phones_hands",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no faces at all, no photographs or picture frames in the scene. Scene: Top-down view of many hands holding glowing smartphones around a dark cafe table, the screens just abstract blurs of light, only hands and sleeves visible.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a770-d7c7-72f2-919b-a3e94dba8482",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a770-d7c7-72f2-919b-a3e94dba8482/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a770-d7c7-72f2-919b-a3e94dba8482/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a770-d7c7-72f2-919b-a3e94dba8482",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a770-d7c7-72f2-919b-a3e94dba8482/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a770-d7c7-72f2-919b-a3e94dba8482/cancel",
+  "expires_at": "2026-12-31T09:45:40.172381+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a770-d7c7-72f2-919b-a3e94dba8482/4d9225e0-991c-40cc-9a14-cc585e81b1eb.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/il_L261226x_phones_hands.png"
+}

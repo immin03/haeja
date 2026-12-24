@@ -1,0 +1,33 @@
+{
+ "id": "il_L261226x_coin_jar2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no faces at all, no photographs or picture frames in the scene. Scene: A large glass jar half filled with coins and folded banknotes on a bare wooden shelf against a plain plaster wall, warm lamp light, nothing else on the shelf.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a770-9e59-715e-a9a2-d3a208d430a8",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a770-9e59-715e-a9a2-d3a208d430a8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a770-9e59-715e-a9a2-d3a208d430a8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a770-9e59-715e-a9a2-d3a208d430a8",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a770-9e59-715e-a9a2-d3a208d430a8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a770-9e59-715e-a9a2-d3a208d430a8/cancel",
+  "expires_at": "2026-12-31T09:45:23.283624+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a770-9e59-715e-a9a2-d3a208d430a8/2e6117ef-dea6-451c-81a9-90c85064ff0e.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261226x_coin_jar2.png"
+}
