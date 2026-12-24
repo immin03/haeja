@@ -497,7 +497,7 @@ for _i, _s in enumerate(sc):
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261216-ai-swarm.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'design', 'synthetic_media'] if k in base}
 spec["music"] = dict(base["music"])
-TITLE = "일론 머스크 \"노후 자금 걱정 마세요, 의미 없습니다\" | 그 말을 믿어도 되는지 끝까지 따져 봤다"
+TITLE = "일론 머스크 \"노후 자금 걱정 마세요, 10~20년 뒤엔 의미 없습니다\" | 믿어도 되는지 끝까지 따져 봤다"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261226-musk-retire",
  "scheduled_at": "2026-12-26T12:30:00+09:00", "manual": True, "qa_rev": 2,
