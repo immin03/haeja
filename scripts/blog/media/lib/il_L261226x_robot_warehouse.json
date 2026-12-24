@@ -1,0 +1,33 @@
+{
+ "id": "il_L261226x_robot_warehouse",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An enormous automated warehouse, humanoid robots carrying boxes along endless full shelves, no people, bright clean light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2a764-d2de-77e1-acec-b0250c447ed3",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a764-d2de-77e1-acec-b0250c447ed3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a764-d2de-77e1-acec-b0250c447ed3/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2a764-d2de-77e1-acec-b0250c447ed3",
+  "status_url": "https://api.higgsfield.ai/requests/01a2a764-d2de-77e1-acec-b0250c447ed3/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2a764-d2de-77e1-acec-b0250c447ed3/cancel",
+  "expires_at": "2026-12-31T09:32:31.612393+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2a764-d2de-77e1-acec-b0250c447ed3/4d284313-1ceb-4224-89d4-9f4b33c666d8.png"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "scripts/blog/media/lib/il_L261226x_robot_warehouse.png"
+}
