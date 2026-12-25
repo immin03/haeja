@@ -255,7 +255,13 @@ THUMBS = {
  f"{PFX}te_9": ("He stands in a garden of bright blue hydrangeas, looking toward the camera with a calm, letting-go, quietly sad but peaceful face, "
                 "vivid cornflower blue flowers and soft white daylight." + THV_TAIL_BRIGHT),
 }
-REDO = {}
+REDO = {   # 12/25 격자: 빈 식탁에 아이·가족 · 밀랍판이 현대 쟁반 · 며느리가 시어머니 또래 · 남편 대신 젊은 남자 · 등잔에 유리 갓
+ "lf20s_08b": "an empty family dinner table after an argument in a quiet Korean apartment, half-eaten dishes, a small soju glass beside a rice bowl, two pairs of chopsticks laid down, chairs pushed back, warm lamp light. Empty scene with no people at all, no children",
+ "lf20s_09b": "close-up of an ancient Roman wax writing tablet: two hinged wooden leaves filled with dark yellow beeswax with scratched lines, a pointed bronze stylus lying on it, on a rough stone table in morning sunlight. Empty scene with no people at all",
+ "lf20s_18": f"{W} and her young daughter-in-law about 33 with long straight black hair and a light blue blouse, clearly much younger, sitting together at a kitchen table sharing a plate of sliced fruit, both smiling warmly, a small kimchi container between them, bright soft light",
+ "lf20s_30": f"{W} lying awake in bed at night, her grey-haired husband about 64 asleep with his back to her, she holds her phone face down on her chest and stares at the ceiling with a deeply worried face, faint warm light from the hallway, no young people",
+ "lf20s_31b": f"a {LAMP} burning on a plain wooden table in a quiet Roman room at night beside a small carved wooden toy horse, open flame only, no chimney, no glass. Empty scene with no people at all",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
