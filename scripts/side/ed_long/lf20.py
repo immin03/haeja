@@ -27,7 +27,8 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {"d032": 2, "d039": 2, "d078": 2}   # 12/25 조각 검사: 소리 끌림 0.67~0.73초 → take 2·0.9
+RETAKE = {"d032": 3}   # 12/25 조각 검사: d032·d039·d078 소리 끌림 → take 2·0.9(d039·d078 통과, 파일 번호 02·03), d032 는 take 2 도 끌림 → 문장 손보고 take 3
+RETAKE_FILE = {"d039": "voice_lf20_02_d039.mp3", "d078": "voice_lf20_03_d078.mp3"}
 TITLE = "식구끼리 자꾸 언성이 높아질 때 기억할 7가지 | 명상록"
 THESIS = "식구 싸움은 늘 같은 장면의 되풀이이니, 나부터 지키고 한 번 가르친 뒤엔 너그러이, 몰라서인지 먼저 묻고, 먼저 화해의 말을 건네며, 다 큰 자식의 몫은 자식에게 맡겨라"
 
@@ -115,7 +116,7 @@ G = [
   (2, f"{M} and {W} sitting at opposite ends of a living room sofa, both turned away from each other with stiff, sulking faces, the television on but neither watching, soft evening light", "m")),
  (f"{EMP} sitting at a wooden table in a sunlit villa room, patiently explaining something to a young servant with open, gentle hands and a kind, forbearing face, warm afternoon light", "e", [
   "황제는 이렇게 적었습니다.",
-  "할 수 있거든, 잘못하는 사람을 가르쳐 바로잡아라. 그럴 수 없거든, 너그러움은 바로 이런 때를 위해 너에게 주어졌음을 기억하라. 신들조차 그런 사람들에게 너그럽다. 너에게도 그럴 힘이 있다. 누가 너를 막는가. [9.11]",
+  "할 수 있거든, 잘못하는 사람을 가르쳐 바로잡아라. 그럴 수 없거든, 너그러움이 바로 이럴 때 쓰라고 너에게 주어졌음을 잊지 마라. 신들조차 그런 사람들에게 너그럽다. 그 힘은 너에게도 있다. 누가 너를 막는가. [9.11]",
   "황제는 두 가지 길만 말했습니다. 가르치거나, 너그러이 넘기거나.",
   "같은 말을 삼십 년 되풀이하는 것은, 그 둘 중 어느 쪽도 아닙니다. 그것은 가르침도 아니고 너그러움도 아니고, 그냥 다툼입니다."]),
  (f"{W} folding laundry at a sunny window and laughing softly to herself as she turns a sock right side out, a light, amused face, bright soft morning light", "m", [
@@ -195,8 +196,7 @@ G = [
  (f"{EMP} sitting by a {LAMP} at night in a quiet stone room, holding a small wooden toy horse in his hands and looking at it with a tender, worried, fatherly face, warm lamp light", "e", [
   "에픽테토스의 『강의』에는, 어린 딸이 몹시 아프자 차마 지켜보지 못하고 집을 뛰쳐나간 아버지가 나옵니다. 딸이 나았다는 소식을 듣고서야 돌아왔습니다.",
   "그는 그것이 자식을 너무 사랑해서라고 했습니다. 에픽테토스가 물었습니다. 그렇다면 어머니도, 유모도 모두 집을 나갔어야 하는가. 사랑이라면, 곁에 남아 할 일을 했어야 하지 않는가.",
-  "걱정이 너무 크면, 사랑이 오히려 자식 곁을 떠나게 만듭니다. 다그치는 전화도, 어쩌면 그런 뛰쳐나감입니다."],
-  (2, f"a {LAMP} burning on a plain wooden table in a quiet Roman room at night beside a small wooden toy horse" + NOP, "r")),
+  "걱정이 너무 크면, 사랑이 오히려 자식 곁을 떠나게 만듭니다. 다그치는 전화도, 어쩌면 그런 뛰쳐나감입니다."]),   # 12/25: 등잔 배경이 두 번 다 유리 갓으로 나와 나누지 않음
  (f"{EMP} standing at the doorway of a sunlit villa, watching a young man in a travelling cloak walk away down the road, his hand raised in a quiet blessing, his face loving and letting go, warm golden morning light", "e", [
   "황제는 이렇게 적었습니다.",
   "내 이웃의 뜻은, 그의 숨과 살이 그렇듯 내 뜻과는 따로 있다. 우리는 서로를 위해 태어났지만, 저마다의 마음은 제 몫이 있다. 그렇지 않으면 남의 잘못이 곧 나의 불행이 될 것인데, 신은 내 불행이 남에게 달려 있지 않도록 그렇게 하지 않았다. [8.56]",
@@ -260,7 +260,6 @@ REDO = {   # 12/25 격자: 빈 식탁에 아이·가족 · 밀랍판이 현대 �
  "lf20s_09b": "close-up of an ancient Roman wax writing tablet: two hinged wooden leaves filled with dark yellow beeswax with scratched lines, a pointed bronze stylus lying on it, on a rough stone table in morning sunlight. Empty scene with no people at all",
  "lf20s_18": f"{W} and her young daughter-in-law about 33 with long straight black hair and a light blue blouse, clearly much younger, sitting together at a kitchen table sharing a plate of sliced fruit, both smiling warmly, a small kimchi container between them, bright soft light",
  "lf20s_30": f"{W} lying awake in bed at night, her grey-haired husband about 64 asleep with his back to her, she holds her phone face down on her chest and stares at the ceiling with a deeply worried face, faint warm light from the hallway, no young people",
- "lf20s_31b": f"a {LAMP} burning on a plain wooden table in a quiet Roman room at night beside a small carved wooden toy horse, open flame only, no chimney, no glass. Empty scene with no people at all",
 }
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
@@ -352,6 +351,7 @@ def spec():
         if hit:
             num = lambda f: int(os.path.basename(f).split("_")[2])
             vf[k] = os.path.basename(min(hit, key=num) if k in RETAKE and len(hit) > 1 else max(hit, key=num))
+    vf.update(RETAKE_FILE)
     subs = {r["k"]: subs_of(r["text"]) for r in R_}
     shots = [{"type": "black", "dur": 0.3, "fixed": True}]
     groups = {}
