@@ -470,7 +470,7 @@ spec["music"] = dict(base["music"])
 TITLE = "일론 머스크 \"노후 자금 걱정 마세요, 10~20년 뒤엔 의미 없습니다\" | 믿어도 되는지 끝까지 따져 봤다"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261226-musk-retire",
- "scheduled_at": "2026-12-26T12:30:00+09:00", "manual": True, "qa_rev": 2,
+ "scheduled_at": "2026-12-25T17:00:00+09:00", "manual": True, "qa_rev": 2,
  "opening": "실제 영상형: 일론 머스크 '은퇴를 위해 돈을 쌓아 두는 걱정은 하지 마세요. 의미 없을 겁니다'(Moonshots 2026-01-06) → 추정 재산 938조 원 → 지금 모으는 사람은 헛수고인가 → 약속 셋(바로 뒤의 한 문장 · 96년 전 닮은 예언 · 맞아도 틀려도 손해 보지 않는 방법)",
  "hook_type": "가장 센 실제 영상 한마디 → 말한 사람의 재산 → 시청자의 돈으로 질문 → 약속 셋",
  "endscreen_target": "L261223-china-ev", "endscreen_also": "L261225-ai-10x",
