@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_26",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "two ancient Greek brothers in plain himations standing face to face in a sunlit stone street of Megara, the younger one shouting angrily with a clenched fist, the older one about 50 with a short grey beard answering with an open hand and a calm, warm, pleading face, bright daylight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa93-b5d3-7f10-8a6c-5742e63f96d4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa93-b5d3-7f10-8a6c-5742e63f96d4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa93-b5d3-7f10-8a6c-5742e63f96d4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa93-b5d3-7f10-8a6c-5742e63f96d4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa93-b5d3-7f10-8a6c-5742e63f96d4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa93-b5d3-7f10-8a6c-5742e63f96d4/cancel",
+  "expires_at": "2027-01-01T00:22:28.229017+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa93-b5d3-7f10-8a6c-5742e63f96d4/46f27151-a74d-42c1-8e11-90903dd4a5ad.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_26.png"
+}

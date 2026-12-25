@@ -1,0 +1,36 @@
+{
+ "id": "lf20e_05",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on a stone bench in a quiet garden courtyard, holding a half-open scroll on his knee and looking up from it with a weary, knowing, slightly rueful face, soft late morning light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa91-2bd6-7202-9d9d-a5af42183e5f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa91-2bd6-7202-9d9d-a5af42183e5f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa91-2bd6-7202-9d9d-a5af42183e5f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.049,
+ "usd_hf": 0.049,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa91-2bd6-7202-9d9d-a5af42183e5f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa91-2bd6-7202-9d9d-a5af42183e5f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa91-2bd6-7202-9d9d-a5af42183e5f/cancel",
+  "expires_at": "2027-01-01T00:20:16.966869+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa91-2bd6-7202-9d9d-a5af42183e5f/5b314225-f80f-4855-b125-1dd32c6689cb.jpeg"
+   }
+  ]
+ },
+ "seconds": 51,
+ "file": "social/side/gen/lf20e_05.jpeg"
+}

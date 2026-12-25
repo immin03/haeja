@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_08b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a family dinner table left half-finished in a quiet Korean apartment, a small soju glass beside an empty rice bowl, chopsticks laid down, warm lamp light Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa95-7038-737a-a5e4-68c3af846a47",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-7038-737a-a5e4-68c3af846a47/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-7038-737a-a5e4-68c3af846a47/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa95-7038-737a-a5e4-68c3af846a47",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-7038-737a-a5e4-68c3af846a47/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-7038-737a-a5e4-68c3af846a47/cancel",
+  "expires_at": "2027-01-01T00:24:21.251998+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa95-7038-737a-a5e4-68c3af846a47/2c4413a5-fad5-4859-a08d-428dd8d372f8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_08b.png"
+}

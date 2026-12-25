@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_12",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with permed shoulder-length dark grey hair and a plum-coloured knit sweater in a bright laundry corner of an apartment holding up a pair of inside-out grey socks with an exasperated, half-angry face, a laundry basket at her feet, soft daylight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa95-a793-7f75-811d-4fb7ae8b609b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-a793-7f75-811d-4fb7ae8b609b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-a793-7f75-811d-4fb7ae8b609b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa95-a793-7f75-811d-4fb7ae8b609b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-a793-7f75-811d-4fb7ae8b609b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-a793-7f75-811d-4fb7ae8b609b/cancel",
+  "expires_at": "2027-01-01T00:24:32.925916+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa95-a793-7f75-811d-4fb7ae8b609b/5d438a7a-fd81-4e2a-8cf5-54e14ff9282f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_12.png"
+}

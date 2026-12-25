@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_36",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean family of four, grey-haired parents in their sixties with their son about 40 and daughter about 35, laughing together around a warm dinner table with simple home-cooked food, warm golden indoor light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa94-ab62-787a-8cb7-49360fc9c99a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa94-ab62-787a-8cb7-49360fc9c99a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa94-ab62-787a-8cb7-49360fc9c99a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa94-ab62-787a-8cb7-49360fc9c99a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa94-ab62-787a-8cb7-49360fc9c99a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa94-ab62-787a-8cb7-49360fc9c99a/cancel",
+  "expires_at": "2027-01-01T00:23:30.159931+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa94-ab62-787a-8cb7-49360fc9c99a/4519cf8e-9726-4105-8cef-e5ae413548f2.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_36.png"
+}

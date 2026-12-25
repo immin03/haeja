@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_30b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 40 with short black hair in a plain dark sweater standing alone by the window of a small apartment at night, holding his phone and looking out with a tense, frustrated face, soft city light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa94-3890-7adf-9aed-1d9d40f413ea",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa94-3890-7adf-9aed-1d9d40f413ea/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa94-3890-7adf-9aed-1d9d40f413ea/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa94-3890-7adf-9aed-1d9d40f413ea",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa94-3890-7adf-9aed-1d9d40f413ea/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa94-3890-7adf-9aed-1d9d40f413ea/cancel",
+  "expires_at": "2027-01-01T00:23:18.226533+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa94-3890-7adf-9aed-1d9d40f413ea/043f196d-eba0-4641-a4c6-cb611482dac1.png"
+   }
+  ]
+ },
+ "seconds": 32,
+ "file": "social/side/gen/lf20s_30b.png"
+}

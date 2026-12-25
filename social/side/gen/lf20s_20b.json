@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_20b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 63 with thinning grey hair, a grey cardigan over a checked shirt and a Korean woman about 61 with permed shoulder-length dark grey hair and a plum-coloured knit sweater eating breakfast in silence at opposite sides of a small kitchen table, avoiding each other's eyes with stiff, stubborn faces, soft morning light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa95-fb30-71ae-b8ca-121d54736927",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-fb30-71ae-b8ca-121d54736927/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-fb30-71ae-b8ca-121d54736927/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa95-fb30-71ae-b8ca-121d54736927",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-fb30-71ae-b8ca-121d54736927/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-fb30-71ae-b8ca-121d54736927/cancel",
+  "expires_at": "2027-01-01T00:24:53.146498+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa95-fb30-71ae-b8ca-121d54736927/1f115bdb-211f-49af-84be-b8f636a2f226.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_20b.png"
+}

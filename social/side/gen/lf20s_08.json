@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_08",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 63 with thinning grey hair, a grey cardigan over a checked shirt at a family dinner table pointing his finger and lecturing a Korean man about 40 with short black hair in a plain dark sweater, who looks down at his plate with a stiff, resentful face, a bottle of soju and a small glass in front of the father, warm indoor light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa95-6d72-753c-9ba1-4f252560a3ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-6d72-753c-9ba1-4f252560a3ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-6d72-753c-9ba1-4f252560a3ad/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa95-6d72-753c-9ba1-4f252560a3ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-6d72-753c-9ba1-4f252560a3ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-6d72-753c-9ba1-4f252560a3ad/cancel",
+  "expires_at": "2027-01-01T00:24:19.422885+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa95-6d72-753c-9ba1-4f252560a3ad/656dadc9-590f-4f5b-935a-757546563ce2.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_08.png"
+}

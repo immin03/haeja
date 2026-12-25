@@ -1,0 +1,33 @@
+{
+ "id": "lf20s_06",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 61 with permed shoulder-length dark grey hair and a plum-coloured knit sweater and a Korean woman about 35 with long dark hair tied back, in a cream blouse walking side by side in a bright park in autumn, the mother smiling and pointing at something ahead while the daughter laughs, soft golden light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2aa95-4da1-73ba-8d82-f047655a35c1",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-4da1-73ba-8d82-f047655a35c1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-4da1-73ba-8d82-f047655a35c1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2aa95-4da1-73ba-8d82-f047655a35c1",
+  "status_url": "https://api.higgsfield.ai/requests/01a2aa95-4da1-73ba-8d82-f047655a35c1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2aa95-4da1-73ba-8d82-f047655a35c1/cancel",
+  "expires_at": "2027-01-01T00:24:11.018966+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2aa95-4da1-73ba-8d82-f047655a35c1/509d779c-c05d-45ad-9af1-b747160bb998.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf20s_06.png"
+}
