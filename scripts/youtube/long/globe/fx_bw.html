@@ -32,10 +32,10 @@ function txt(s,x,y,size,col,w,align,a){ size=size*(window.FS||1); if(!window.TYP
 /* 2026-11-18 대표: 핵심(이름·결론)은 크게, 보조(연결 설명·항목·부제)는 덜 키운다 → FS2 */
 function txtS(s,x,y,size,col,w,align,a){ const f=window.FS; window.FS=window.FS2||1; txt(s,x,y,size,col,w,align,a); window.FS=f; }
 function _badge(C,t){ const a=ease(cl((t-(C.badge_at||0.3))/0.6)); if(a<=0) return; const m=String(C.badge).match(/^(.*?)(\S+)$/)||['',C.badge,'']; const ky=(C.ky||96)+66;
-  g.save(); g.font='800 36px SUIT'; const w1=g.measureText(m[1]).width; g.font='800 60px SUIT'; const w2=g.measureText(m[2]).width; g.restore();
+  const ls_=window.TYPE_OFF?36:Math.max(36,TYPE.min); /* 2026-12-28: 글자 최소 크기 규칙으로 라벨이 40px로 커지면서 숫자와 겹치던 것 — 잴 때도 같은 크기로 */ g.save(); g.font=`800 ${ls_}px SUIT`; const w1=g.measureText(m[1]+' ').width; g.font='800 60px SUIT'; const w2=g.measureText(m[2]).width; g.restore();
   const pw=w1+w2+104, px=(C.badge_r||W-150)-pw;   /* 2026-11-24 대표 '위치가 어정쩡': 제목과 같은 줄, 카드 오른쪽 끝선에 맞춤 */
   g.save(); g.globalAlpha=a; g.fillStyle='rgba(255,77,109,0.16)'; g.strokeStyle=PINK; g.lineWidth=3; g.shadowColor='rgba(255,77,109,0.45)'; g.shadowBlur=30; g.beginPath(); g.roundRect(px,ky-44,pw,88,44); g.fill(); g.shadowBlur=0; g.stroke(); g.restore();
-  const f_=window.FS; window.FS=1; txt(m[1],px+48,ky+2,36,IVORY,800,'left',a); txt(m[2],px+48+w1,ky,60,PINK,800,'left',a); window.FS=f_; }
+  const f_=window.FS; window.FS=1; txt(m[1],px+48,ky+2,ls_,IVORY,800,'left',a); txt(m[2],px+48+w1,ky,60,PINK,800,'left',a); window.FS=f_; }
 function kicker(C,t){ if(window.NOKICK) return; const f_=window.FS; window.FS=1; kicker0(C,t); window.FS=f_; }
 function kicker0(C,t){ const a=ease(cl(t/0.6)); if(C.badge) _badge(C,t); g.save(); g.globalAlpha=a; g.fillStyle=PINK; const ky=C.ky||96; g.fillRect(120,ky,64,5); g.restore(); txt(C.kicker||'',200,ky+2,40,'#dcdcdc',600,'left',a); txt(C.title||'',120,ky+72,66,IVORY,800,'left',a); }   // ky: 롱폼 왼쪽 위 목차와 겹치지 않게 내림 (2026-11-17)
 function glow(x,y,r,col,a){ const gr=g.createRadialGradient(x,y,0,x,y,r); gr.addColorStop(0,col.replace('A',a)); gr.addColorStop(1,col.replace('A',0)); g.fillStyle=gr; g.beginPath(); g.arc(x,y,r,0,7); g.fill(); }
@@ -258,7 +258,7 @@ function gauge(C,t){
 
 // ⑪ 세로 카드 계기판(gauge5) — 2026-11-24 대표 "가로 줄이 빡빡하다, 세로로 5개, 디자인 강화" (금값 3편부터)
 // cfg: {kicker,title, rows:[{name, now, goal, state:'off'|'near'|'on', p:0~1(선택)}], focus:index|null, cont:bool, answer, foot}
-function _fit(s,x,y,maxW,size,col,w,align,a){ let z=size; g.save(); for(;z>18;z-=1){ g.font=`${w||800} ${z}px SUIT`; if(g.measureText(s).width<=maxW) break; } g.restore(); txt(s,x,y,z,col,w,align,a); }
+function _fit(s,x,y,maxW,size,col,w,align,a){ let z=size; const lo_=window.TYPE_OFF?18:TYPE.min; /* 2026-12-28: 최소 크기 아래로 줄여 봐야 txt()가 다시 키워 카드 밖으로 넘치던 것 */ g.save(); for(;z>lo_;z-=1){ g.font=`${w||800} ${z}px SUIT`; if(g.measureText(s).width<=maxW) break; } g.restore(); txt(s,x,y,z,col,w,align,a); }
 function _wrap(s,maxW,size,w){ g.save(); g.font=`${w||600} ${size}px SUIT`; const ws=String(s).split(' '); const L=[]; let cur=''; ws.forEach(x=>{ const t=cur?cur+' '+x:x; if(g.measureText(t).width>maxW&&cur){ L.push(cur); cur=x; } else cur=t; }); if(cur) L.push(cur); g.restore(); return L; }
 function gauge5(C,t){
   bg(); kicker(C,C.cont?99:t);
@@ -295,11 +295,11 @@ function gauge5(C,t){
     _fit(String(q.now||''),cx,y+416,cw-36,50,on?IVORY:'#e8e8ea',800,'center',a);
     // 기준
     g.save(); g.globalAlpha=a; g.fillStyle='rgba(225,225,228,0.12)'; g.fillRect(x+30,y+452,cw-60,1.5); g.restore();
-    txt('기준',cx,y+478,26,PINK,700,'center',a);
-    _wrap(q.goal||'',cw-36,28,600).slice(0,2).forEach((l,k)=>txtS(l,cx,y+510+k*30,29,'rgba(225,225,228,0.75)',600,'center',a));
+    // 2026-12-28 대표 "계기판 디자인 깔끔하게": 작은 '기준' 글자(26·29px)는 글자 최소 크기 규칙에 걸려 빠지고 빈칸만 남았다 → 기준을 한 줄, 분홍, 최소 크기 이상으로
+    _fit(String(q.goal||''),cx,y+492,cw-36,42,PINK,700,'center',a);
   });
   // 켜진 개수 알약은 제목 줄 가운데(kicker0 의 C.badge)로 올림 — 2026-11-24 대표 "켜진 신호 좀 더 위로, 계기판은 더 크게"
-  if(C.foot){ const a=C.cont?1:ease(cl((t-0.5-n*st)/0.6)); if(a>0) txtS(C.foot,W/2,Y0+ch+40,24,GRAY,600,'center',a); }
+  if(C.foot){ const a=C.cont?1:ease(cl((t-0.5-n*st)/0.6)); if(a>0) txt(C.foot,W/2,Y0+ch+58,40,GRAY,600,'center',a); }
 }
 
 // ⑫ 백테스트 카드(btest) — 2026-11-24 대표 "과거 금 바닥에서 신호가 몇 개 켜져 있었는지 백테스트로" (금값 3편)
