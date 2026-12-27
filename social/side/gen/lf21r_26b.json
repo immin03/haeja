@@ -1,0 +1,33 @@
+{
+ "id": "lf21r_26b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a quiet Roman stone room with a wooden chair, a closed scroll on a small table and a shaft of warm afternoon light from a small open window hole in the thick stone wall with no frame and no panes. Empty scene with no people at all. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558/cancel",
+  "expires_at": "2027-01-03T00:49:17.277135+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4f9-0e6a-74d4-ae1c-5f1bb70ea558/2d9b38a2-2e2e-476a-850a-881c7f659e54.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21r_26b.png"
+}
