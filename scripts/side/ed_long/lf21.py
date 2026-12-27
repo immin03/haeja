@@ -260,7 +260,16 @@ THUMBS = {
  f"{PFX}te_9": ("He sits in a judgment chair before deep burgundy wool curtains, his chin resting on his hand, looking toward the camera with a composed, patient, unreadable face, "
                 "rich burgundy and warm bronze light." + THV_TAIL),
 }
-REDO = {}
+REDO = {   # 12/27 격자: 상대가 황제와 닮음(e_09·e_17) · 격자창 유리(e_26·s_26b·s_30b) · 배에 현대식 조타륜(s_17b) · 말뚝이 십자가 모양(s_29b) · 농부가 둘(s_32)
+ "lf21e_09": f"{EMP} standing in a sunlit villa garden, listening to a worried bald old Roman man with a white fringe of hair and a clean-shaven wrinkled face in a grey wool cloak who speaks anxiously, the emperor's face thoughtful and understanding, warm afternoon light",
+ "lf21e_17": f"{EMP} standing alone at the stern rail of an ancient wooden ship under a grey windy sky, looking toward the shouting crew off-frame with a grave, calm, wise face, a long wooden steering oar beside him, no other people visible",
+ "lf21e_26": f"{EMP} sitting alone in a quiet stone room with a scroll open on his knees, looking up from it with a humble, self-questioning face, warm afternoon light falling through a small open square window hole in the thick stone wall with no frame and no panes",
+ "lf21s_17b": "the curved wooden stern of an ancient Roman merchant ship with one long wooden steering oar hanging over the side into a choppy grey-blue sea under a windy sky, no wheel. Empty scene with no people at all",
+ "lf21s_26b": "a quiet Roman stone room with a wooden chair, a closed scroll on a small table and a shaft of warm afternoon light from a small open window hole in the thick stone wall with no frame and no panes. Empty scene with no people at all",
+ "lf21s_29b": "a small Korean countryside vegetable field with rows of red pepper plants and one short thick plain wooden stake post about knee high marking the boundary at the edge of the field, bright daylight. Empty scene with no people at all",
+ "lf21s_30b": "a grand empty stone judgment hall of a Roman town with a raised stone seat, tall columns and warm daylight falling from high open arched openings with no windows and no panes. Empty scene with no people at all",
+ "lf21s_32": f"{M} in a work cap tending pepper plants in a sunny field, waving a friendly greeting to one old Korean farmer in a straw hat on the field path, who nods back with a small smile, only two people, warm morning light",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
