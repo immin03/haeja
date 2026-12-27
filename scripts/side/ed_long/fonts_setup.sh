@@ -14,8 +14,8 @@ g "hahmlet/Hahmlet%5Bwght%5D.ttf" "Hahmlet[wght].ttf"
 g "anton/Anton-Regular.ttf" Anton.ttf; cp "$D/Anton.ttf" "$D/Anton.woff"
 P=https://raw.githubusercontent.com/orioncactus/pretendard/main/packages/pretendard/dist/public/static
 for w in SemiBold Medium Bold ExtraBold; do curl -sSL --retry 3 --max-time 120 -o "$D/Pretendard-$w.otf" "$P/Pretendard-$w.otf"; done
-# fontsource (woff) — 영어 글꼴 체계 (a) 는 woff 그대로, 한국어 렌더러는 ttf 이름으로 찾으므로 바꿔 둔다
-(cd "$T" && for p in eb-garamond cormorant-garamond cormorant-sc; do npm pack -s "@fontsource/$p" >/dev/null; done
+# fontsource (woff) — 2026-12-27: 6.0.0(12/25)에서 files/*.woff 가 빠져 렌더 실패 → 5.3.1 고정. 영어 글꼴 체계 (a) 는 woff 그대로, 한국어 렌더러는 ttf 이름으로 찾으므로 바꿔 둔다
+(cd "$T" && for p in eb-garamond cormorant-garamond cormorant-sc; do npm pack -s "@fontsource/$p@5.3.1" >/dev/null; done
  for f in *.tgz; do n=$(basename "$f" .tgz | sed 's/^fontsource-//; s/-[0-9.]*$//'); mkdir -p "$D/fs_$n"; tar xzf "$f"; cp package/files/*.woff "$D/fs_$n/"; rm -rf package; done)
 python3 - "$D" <<'EOF'
 import sys, os, glob
