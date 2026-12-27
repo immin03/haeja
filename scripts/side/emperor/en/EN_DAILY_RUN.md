@@ -1,5 +1,16 @@
 # The Emperor's Diary (EN) — 영어 쇼츠 하루 3편 제작·게시 절차
 
+## ★★ 2026-12-28 대표 결정 — 영어 쇼츠 주 4편 + API 업로드 (이 절이 아래 모든 편수·시각·업로드 방법 표현보다 우선)
+- 대표 12/28 01:33 "영어 쇼츠도 똑같은 스타일로" / "쇼츠도 똑같이 규칙 바꾸고". 한국 쇼츠 12/28 규칙(../TEMPLATE.md '★ 현재 게시 규칙'의 12/28 칸)을 영어에도 그대로 적용한다.
+- 편성: **주 4편, 미국 동부 일·월·목·금 19:00 = KST 월·화·금·토 09:00 = publish_at `<날짜>T00:00:00Z`(UTC 월·화·금·토)**. 21:47·01:47·08:47 칸은 더 채우지 않는다. 하루 1편 상한(ed_posts_daily_cap)은 그대로.
+- 재고 규칙: 공개 전(scheduled_at > now, paused 아님) reel_en 이 **4편 이상이면 새로 만들지 않는다**(12/28 현재 enc40~51 12편 = 1/16분까지 참). 3편 이하일 때만 다음 빈 칸부터 채운다. 한 번 실행에 최대 4편.
+- 기획(한국과 동일): 검증된 큰 주제만(사람·무례·가족·나이 듦·돈·후회·미루기), 같은 소재 묶음 14일 금지, 40초 단정형·80초 N가지 우선(history형 4편 중 최대 1편), 첫 3초에 제목 낭독 금지·1.5초 안에 첫 컷 전환, 할 일+엔딩 7초 이하(엔딩 3초 이하), 화면 밝기 평균 70 목표·자막 받침, 소리 −14 LUFS, 표지 그림 30일 재사용 금지. 렌더 도구가 못 하는 항목은 실행 기록에 '미적용'으로 적는다.
+- 제목·설명: 제목에 #Shorts 금지. 설명·고정 댓글에 "every day" 를 쓰지 않는다 → "every week" / "four times a week". 한국 채널·번역 언급 금지(독립 채널)는 그대로.
+- ★ 업로드는 API 로 한다(크롬 스튜디오 업로드는 12/17부터 멈춰 폐기): `ED_KEY=<app_config ed_yt_long_key> en/yt_up_en.sh <id> docs/emperor/en/<id>_reels.mp4 meta_<id>.json docs/emperor/en/cover_<id>.jpg` — meta = {"title","description"(ed_posts.ig_caption),"tags"(images.yt_tags),"publish_at"}. Supabase 함수 ed-yt-en(youtube_account id=3, 채널 UCRvSvKOjbsEXKY03TCP9I1w 확인 뒤에만 올림). 마지막 줄 `VIDEO_ID=` 를 ed_posts.yt_video_id 에 적는다. 이미 yt_video_id 가 있는 편은 다시 올리지 않는다.
+- 매 실행 첫 일: yt_video_id 가 없고 scheduled_at 이 7일 안인 reel_en 을 전부 위 명령으로 올린다(유튜브 API 하루 한도 때문에 한 번에 최대 4편). 실패하면 PushNotification "영어 쇼츠 업로드 실패: <id> <원인>".
+- scheduled_at 을 여러 편 한꺼번에 옮길 때는 daily_cap 트리거가 중간 상태를 막는다 → 먼저 전부 +500일로 밀고 나서 새 시각을 넣는다.
+- 고정 댓글(yt_comment_status 'pin_pending')은 스튜디오에서만 고정할 수 있어 집 PC 크롬 작업 몫이다. 크롬이 없으면 건너뛴다(업로드를 막지 않는다).
+
 대표 결정: 2026-11-11 15:26 KST "쇼츠 전부 배포해, 일 3회 또는 4회 너가 판단해서, 최대한 사람들 많이 보는 시간대에" → 하루 3편.
 첫 편 en05b(JjXKNtvMzsc, 11/11 15:30 공개)가 기준 완성본이다. 글꼴·구성·길이는 이 편과 똑같이 만든다(대표 15:11 "롱폼 스타일과 폰트 맞춰서").
 채널: The Emperor's Diary, @EmperorsDiary-en (UCRvSvKOjbsEXKY03TCP9I1w). 독립 채널로 보이게 한다 — 제목·설명·고정 댓글·링크에 한국 채널, 번역판, 한국어판 같은 말을 절대 쓰지 않는다(대표 15:04).
