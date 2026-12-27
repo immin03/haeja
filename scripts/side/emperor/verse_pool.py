@@ -27,7 +27,7 @@ import json, os, re, sys, difflib
 HERE = os.path.dirname(os.path.abspath(__file__))
 MED = json.load(open(os.path.join(HERE, "meditations_long.json"), encoding="utf-8"))
 SIM = 0.55
-SUBJ_GROUP_DAYS = 60   # 돈·후회 같은 큰 소재는 60일 안 재사용 금지 (구체적 소재 키는 영구 1회)
+SUBJ_GROUP_DAYS = 14   # 12/28 대표 승인 60→14일 · 돈·후회 같은 큰 소재는 60일 안 재사용 금지 (구체적 소재 키는 영구 1회)
 
 
 def arg(name, default=None):
