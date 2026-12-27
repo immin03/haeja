@@ -4,10 +4,10 @@ import os, sys, importlib.util
 from PIL import ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("g3", os.path.join(HERE, "L261124-gold-3_thumbs_v2.py")); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
-SETS = [   # 12/27 16:59 "기존 금 편 참고, 모호한 말 금지" · 23:48 "단위 통일" · 12/28 00:00 "가격이 많이 떨어진 게 직관적으로 보이게" → 내려가는 화살표
-    dict(file="thumb_a.jpg", photo="il_L261124g_goldvault_wide.jpeg", shift=.34, top="금 한 돈, 1월보다 -42%", l1=[("101만 → ", "w"), ("58만 원", "pink")], l2=[("내년엔 오를까?", "w")], arrow=True),
-    dict(file="thumb_b.jpg", photo="il_L261124g_thumb_goldbars.jpeg", shift=.36, top="금 한 돈 101만 → 58만 원", l1=[("월가 ", "w"), ("내년 80만 원", "pink")], l2=[("이번엔 맞을까?", "w")], arrow=True),
-    dict(file="thumb_c.jpg", photo="il_L261124g_ring_box_macro.jpeg", shift=.2, top="금 한 돈, 1월엔 101만 원", l1=[("지금 ", "w"), ("58만 원", "pink")], l2=[("2027년 금값은?", "w")], arrow=True),
+SETS = [   # 12/28 00:15 대표 "2027년 금값 전망이 썸네일 메인 캐치프레이즈 및 제목" → 큰 첫 줄은 세 안 모두 "2027년 금값 전망", 둘째 줄만 다르게. 내려가는 화살표 유지
+    dict(file="thumb_a.jpg", photo="il_L261124g_goldvault_wide.jpeg", shift=.34, top="금 한 돈, 1월보다 -42%", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("101만 → 58만 원", "w")], arrow=True),
+    dict(file="thumb_b.jpg", photo="il_L261124g_thumb_goldbars.jpeg", shift=.36, top="금 한 돈 101만 → 58만 원", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("지금 사도 될까?", "w")], arrow=True),
+    dict(file="thumb_c.jpg", photo="il_L261124g_ring_box_macro.jpeg", shift=.2, top="금 한 돈 101만 → 58만 원", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("월가는 80만 원", "w")], arrow=True),
 ]
 def render(t, out):
     th = T.base(t); L = T.vn2.logo_layer(30); th.alpha_composite(L, (T.TW - 40 - L.width + 12, 34))

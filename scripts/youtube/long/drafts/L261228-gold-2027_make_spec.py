@@ -219,7 +219,7 @@ sc.append(CH(FX("bt", "vs2", V4("과거 4번의 금 바닥 · 바닥이던 날 �
     [I_("2008년 11월", "1개", "12일 뒤 2개", bs=84), I_("2015년 12월", "0개", "50일 뒤 2개", bs=84),
      I_("2020년 3월", "1개", "7일 뒤 2개", bs=84), I_("2022년 11월", "1개", "6일 뒤 2개", bs=84)],
     "밸류노트 계산 · 금 선물 종가 · FRED · 달러지수 · VIX · 금 ETF 신호는 과거 일별 자료가 없어 제외"), _l, SRC_BT, "[4장] 과거 4번 백테스트 + 리후킹 [R5]",
-    hl=[("2008년엔 12일", 0), ("2015년엔 50일", 1), ("2020년엔 7일", 2), ("2022년엔 6일", 3)]), "금 바닥 신호, 과거와 지금"))
+    hl=[("2008년, 2015년", 0), ("2015년, 2020년", 1), ("2020년, 2022년", 2), ("2022년, 4번의", 3), ("2008년엔 12일", 0), ("2015년엔 50일", 1), ("2020년엔 7일", 2), ("2022년엔 6일", 3)]), "금 바닥 신호, 과거와 지금"))
 sc.append(S(["il_L261113g3_three_marks", "il_L261113g3_one_gram", "il_base_retail_investor_night", "il_L261105g_cin_vaultclose", "il_L261113g2_gold_2015", "il_L261124g_gold_certificate", "il_L261105g_cin_tradingfloor", "il_L261124g_thumb_goldbars", "il_L261113g_cargo_plane"],
     ["정리하면 이 신호는 바닥을 미리 알려 주지 않습니다. 바닥을 지난 뒤에, 거기가 바닥이었다는 걸 확인해 주는 지표입니다.",
      "그래서 신호만 기다리면 바닥에서 5%에서 16%는 놓칩니다. 반대로 신호 없이 미리 사면 더 내려갈 수 있습니다. 2015년 7월에도 신호는 1개였는데, 금값은 그 뒤 5달 동안 10% 더 내려갔습니다.",
@@ -273,7 +273,7 @@ dups = sorted({l for l in ph if ph.count(l) > 1}); assert not dups, dups
 
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261124-gold-3.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'music', 'design', 'synthetic_media'] if k in base}
-TITLE = "금값 전망 2027, 지금 사도 될까? | 한 돈 96만 원 본 월가, 실제는 58만 원"
+TITLE = "2027년 금값 전망, 지금 사도 될까? | 한 돈 96만 원 본 월가, 실제는 58만 원"
 spec.update({
  "id": ID, "company": "GOLD", "no_data": True, "series": "금값 전망 시리즈", "plan": "P261228-gold-2027",
  "scheduled_at": "2026-12-28T11:30:00+09:00", "manual": True,
@@ -296,11 +296,11 @@ spec.update({
  "format_note": "2026-12-27 대표: 1·2편 간단 요약 → 2027년 전망 디테일 → 금 레이더(금 바닥 계기판)로 마무리. 23:48 검수: 단위 통일(한 돈·원), 훅에서 신호 설명, 과거 4번 바닥 사례와 3번 나누기 논리, 신호별 시점 추정, 원음 1곳(케빈 워시 12월 9일)",
  "voice_speed": 1.03, "orig_mode": "sot_test", "voice_rebuy_ok": "2026-12-27 23:48 대표 검수: 단위를 한 돈·원으로 통일, 훅·신호 설명 보강, 신호별 시점 분석 추가 — 원고 대폭 수정 지시",
  "thumb_fixed": "2026-12-27 16:59 대표: 기존 금 편(금값 + 숫자 + 질문) 참고, 모호한 말 금지 — drafts/L261228-gold-2027_thumbs.py",
- "thumb": {"photo": "il_L261124g_goldvault_wide.jpeg", "focus_x": 0.6, "l1": "101만 → 58만 원", "l2": "내년엔 오를까?", "pos": "left"},
+ "thumb": {"photo": "il_L261124g_goldvault_wide.jpeg", "focus_x": 0.6, "l1": "2027년 금값 전망", "l2": "101만 → 58만 원", "pos": "left"},
  "ab_sets": [
-  {"key": "a", "default": True, "title": TITLE, "file": "thumb_a.jpg", "type": "A 금 한 돈, 1월보다 -42% / 101만 → 58만 원 / 내년엔 오를까? (내려가는 화살표)"},
-  {"key": "b", "title": TITLE, "file": "thumb_b.jpg", "type": "B 금 한 돈 101만 → 58만 원 / 월가 내년 80만 원 / 이번엔 맞을까?"},
-  {"key": "c", "title": TITLE, "file": "thumb_c.jpg", "type": "C 금 한 돈, 1월엔 101만 원 / 지금 58만 원 / 2027년 금값은?"}],
+  {"key": "a", "default": True, "title": TITLE, "file": "thumb_a.jpg", "type": "A 금 한 돈, 1월보다 -42% / 2027년 금값 전망 / 101만 → 58만 원 (내려가는 화살표)"},
+  {"key": "b", "title": TITLE, "file": "thumb_b.jpg", "type": "B 금 한 돈 101만 → 58만 원 / 2027년 금값 전망 / 지금 사도 될까?"},
+  {"key": "c", "title": TITLE, "file": "thumb_c.jpg", "type": "C 금 한 돈 101만 → 58만 원 / 2027년 금값 전망 / 월가는 80만 원"}],
  "scenes": sc,
 })
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
