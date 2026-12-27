@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_25b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt standing alone at the bottom of a steep outdoor concrete stairway of an old hillside apartment, one hand on the railing, looking up the stairs with a quiet, self-questioning face, soft evening light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d0-8f36-7978-9d39-6b713ad79ff5",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-8f36-7978-9d39-6b713ad79ff5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-8f36-7978-9d39-6b713ad79ff5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d0-8f36-7978-9d39-6b713ad79ff5",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-8f36-7978-9d39-6b713ad79ff5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-8f36-7978-9d39-6b713ad79ff5/cancel",
+  "expires_at": "2027-01-03T00:05:03.579310+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d0-8f36-7978-9d39-6b713ad79ff5/9c138915-d8ff-4a6b-afc7-447b336d7412.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_25b.png"
+}

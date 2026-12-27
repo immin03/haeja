@@ -1,0 +1,36 @@
+{
+ "id": "lf21e_34",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing on a stone terrace at sunset with his red cloak around his shoulders, looking out over a wide river valley with a calm, steady, gentle face, golden light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4cf-5685-7cc1-9428-cba396c89e01",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4cf-5685-7cc1-9428-cba396c89e01/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4cf-5685-7cc1-9428-cba396c89e01/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.049,
+ "usd_hf": 0.049,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4cf-5685-7cc1-9428-cba396c89e01",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4cf-5685-7cc1-9428-cba396c89e01/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4cf-5685-7cc1-9428-cba396c89e01/cancel",
+  "expires_at": "2027-01-03T00:04:00.059927+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4cf-5685-7cc1-9428-cba396c89e01/a132f091-a898-4fb6-a97a-57278f11b3d9.jpeg"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "social/side/gen/lf21e_34.jpeg"
+}

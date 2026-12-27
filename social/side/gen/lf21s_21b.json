@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_21b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt sitting alone at his kitchen table late at night with his reading glasses pushed up, rubbing his eyes with a torn, exhausted face, his phone face down beside a cup of tea, warm lamp light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f/cancel",
+  "expires_at": "2027-01-03T00:07:07.873202+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d2-72fe-70f3-9ff6-eaa64f69df5f/f98b7dae-45f5-4838-8deb-3b79b09146be.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_21b.png"
+}

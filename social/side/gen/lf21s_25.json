@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_25",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 40 with short black hair in a dark green sweater sitting at a dining table with his father a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt, showing him a printed apartment floor plan and explaining earnestly, while the father turns his face away with crossed arms and a stubborn, dismissive look, soft afternoon light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d0-8b04-74f3-840a-8c74de695461",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-8b04-74f3-840a-8c74de695461/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-8b04-74f3-840a-8c74de695461/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d0-8b04-74f3-840a-8c74de695461",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-8b04-74f3-840a-8c74de695461/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-8b04-74f3-840a-8c74de695461/cancel",
+  "expires_at": "2027-01-03T00:05:02.678878+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d0-8b04-74f3-840a-8c74de695461/197b7a0f-fe84-462e-ace6-4e7a0e682363.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_25.png"
+}

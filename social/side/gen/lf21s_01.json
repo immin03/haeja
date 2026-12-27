@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_01",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt sitting alone by the window of a city bus at night, staring out at the passing street lights with a tired, frustrated, deflated face, warm interior light of the bus. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d1-34c3-7852-b249-508bac9ce73a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d1-34c3-7852-b249-508bac9ce73a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d1-34c3-7852-b249-508bac9ce73a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d1-34c3-7852-b249-508bac9ce73a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d1-34c3-7852-b249-508bac9ce73a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d1-34c3-7852-b249-508bac9ce73a/cancel",
+  "expires_at": "2027-01-03T00:05:47.694417+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d1-34c3-7852-b249-508bac9ce73a/963f86fe-7e0a-4bae-a522-2e200e68f0ee.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_01.png"
+}

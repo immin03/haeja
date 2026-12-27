@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_01b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt walking alone up a quiet apartment complex path at night under warm street lamps, hands in his vest pockets, shaking his head slightly with a weary sigh. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d1-35bf-708c-940f-9fb406c9e83d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d1-35bf-708c-940f-9fb406c9e83d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d1-35bf-708c-940f-9fb406c9e83d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d1-35bf-708c-940f-9fb406c9e83d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d1-35bf-708c-940f-9fb406c9e83d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d1-35bf-708c-940f-9fb406c9e83d/cancel",
+  "expires_at": "2027-01-03T00:05:46.277616+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d1-35bf-708c-940f-9fb406c9e83d/aaf03c36-e595-477e-b573-b89dd4819eaa.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_01b.png"
+}

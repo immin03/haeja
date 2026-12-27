@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_23",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt and a Korean man about 64 with a bald head and a grey moustache, in a brown padded jacket sitting at a simple Korean restaurant sharing a hot stew, the man with glasses calmly pouring a drink for his friend with a kind but firm face, the friend nodding, resigned but warm, warm evening light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d0-56de-7daa-9487-fadf3f3291cb",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-56de-7daa-9487-fadf3f3291cb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-56de-7daa-9487-fadf3f3291cb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d0-56de-7daa-9487-fadf3f3291cb",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-56de-7daa-9487-fadf3f3291cb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-56de-7daa-9487-fadf3f3291cb/cancel",
+  "expires_at": "2027-01-03T00:04:48.983000+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d0-56de-7daa-9487-fadf3f3291cb/78093027-50ea-4e33-a1dc-6509fe4da16e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_23.png"
+}

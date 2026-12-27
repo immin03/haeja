@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_32",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short grey hair and thin metal glasses, a navy quilted vest over a light blue shirt in a work cap tending his pepper plants in a sunny countryside field, waving a friendly greeting to a Korean countryside farmer about 76 with a weathered tanned face and white stubble, in a straw hat and a faded work jacket on the field path, who nods back with a small smile, warm morning light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d0-fc36-79c7-877e-b9fd22b5691d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-fc36-79c7-877e-b9fd22b5691d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-fc36-79c7-877e-b9fd22b5691d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d0-fc36-79c7-877e-b9fd22b5691d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d0-fc36-79c7-877e-b9fd22b5691d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d0-fc36-79c7-877e-b9fd22b5691d/cancel",
+  "expires_at": "2027-01-03T00:05:31.160616+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d0-fc36-79c7-877e-b9fd22b5691d/303c639e-d4b9-4863-a793-bec6a89174fc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_32.png"
+}

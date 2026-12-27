@@ -1,0 +1,33 @@
+{
+ "id": "lf21s_17b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "the wooden steering oar and stern of an ancient Roman merchant ship on a choppy grey-blue sea under a windy sky Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2b4d2-23e8-78c7-b559-012244ce1b92",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d2-23e8-78c7-b559-012244ce1b92/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d2-23e8-78c7-b559-012244ce1b92/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2b4d2-23e8-78c7-b559-012244ce1b92",
+  "status_url": "https://api.higgsfield.ai/requests/01a2b4d2-23e8-78c7-b559-012244ce1b92/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2b4d2-23e8-78c7-b559-012244ce1b92/cancel",
+  "expires_at": "2027-01-03T00:06:46.913680+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2b4d2-23e8-78c7-b559-012244ce1b92/d742ed32-abe0-42df-9ad1-a43cf64c4655.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf21s_17b.png"
+}
