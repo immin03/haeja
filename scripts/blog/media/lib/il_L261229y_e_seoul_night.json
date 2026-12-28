@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_e_seoul_night",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no signs, no signboards, no banners, no screens with content, no watermark, no recognizable faces, nobody facing the camera. Scene: A quiet Seoul side street late at night after closing time, shutters down on all shops, one warm streetlight, wet pavement, no people.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd81-69cf-71a0-adde-0c1e96989d19",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd81-69cf-71a0-adde-0c1e96989d19/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd81-69cf-71a0-adde-0c1e96989d19/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd81-69cf-71a0-adde-0c1e96989d19",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd81-69cf-71a0-adde-0c1e96989d19/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd81-69cf-71a0-adde-0c1e96989d19/cancel",
+  "expires_at": "2027-01-04T16:35:11.857548+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd81-69cf-71a0-adde-0c1e96989d19/d264242a-9491-4a1a-8710-cda44ed6557b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_e_seoul_night.png"
+}

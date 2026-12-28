@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c6_wallet",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no signs, no signboards, no banners, no screens with content, no watermark, no recognizable faces, nobody facing the camera. Scene: An open leather wallet on a wooden table with the edges of a few banknotes showing, a passport cover without any markings beside it, soft window light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd81-3310-7884-81c1-bb73b0bd16dc",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd81-3310-7884-81c1-bb73b0bd16dc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd81-3310-7884-81c1-bb73b0bd16dc/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd81-3310-7884-81c1-bb73b0bd16dc",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd81-3310-7884-81c1-bb73b0bd16dc/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd81-3310-7884-81c1-bb73b0bd16dc/cancel",
+  "expires_at": "2027-01-04T16:35:37.179840+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd81-3310-7884-81c1-bb73b0bd16dc/3c887c3b-8dcc-45af-9595-d757733c3aa1.png"
+   }
+  ]
+ },
+ "seconds": 50,
+ "file": "scripts/blog/media/lib/il_L261229y_c6_wallet.png"
+}
