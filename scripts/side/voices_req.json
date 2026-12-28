@@ -1,82 +1,988 @@
 {
- "requested": "2026-12-28T05:20",
- "note": "데일리 쇼츠 ep86 (12/28 20:00, list) 묶음별 A·B",
- "tag": "d261228",
+ "requested": "2026-12-28T16:30",
+ "note": "enlf01 EN long-form list type · narrator Ron 1.0 · Marcus Robert 0.92",
+ "tag": "enlf01",
  "keep": true,
- "lang": "kor",
+ "lang": "eng",
  "model": "ssfm-v30",
  "emotion": "tonedown",
  "tempo": 1.0,
  "voices": [
   {
-   "name": "ep86_n1_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "친구 사진 한 장에, 내 하루가 갑자기 작아 보입니다. 황제는 명상록 8권에, 부러움을 다르게 셈하는 법을 남겼습니다.",
+   "name": "d001",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It's a holiday dinner, and your brother-in-law makes a joke about your job.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n1_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "친구 사진 한 장에, 내 하루가 갑자기 작아 보입니다. 황제는 명상록 8권에, 부러움을 다르게 셈하는 법을 남겼습니다.",
+   "name": "d002",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Everyone laughs, except you.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n2_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "첫째, 남의 좋은 날이 전부라는 생각. 남이 보여 주는 건, 하루 중 가장 빛나는 장면뿐입니다.",
+   "name": "d003",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Here are six things to do when someone disrespects you, so you keep your dignity without starting a war.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n2_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "첫째, 남의 좋은 날이 전부라는 생각. 남이 보여 주는 건, 하루 중 가장 빛나는 장면뿐입니다.",
+   "name": "d004",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Each one comes with a line from Marcus Aurelius, and one small thing you can try today.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n3_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "둘째, 남의 키로 나를 재야 한다는 생각. 잴 상대는 남이 아니라, 어제의 나입니다.",
+   "name": "d005",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Number one. Don't answer in the first three seconds.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n3_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "둘째, 남의 키로 나를 재야 한다는 생각. 잴 상대는 남이 아니라, 어제의 나입니다.",
+   "name": "d006",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Back at that table, the joke is still hanging in the air, and you can feel your face getting warm.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n4_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "셋째, 더 가진 사람이 더 편하다는 생각. 세상을 손에 넣은 정복자들을, 황제는 이렇게 적었습니다.",
+   "name": "d007",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A sharp answer is already on your tongue. You know exactly where it would hurt him.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_n4_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "셋째, 더 가진 사람이 더 편하다는 생각. 세상을 손에 넣은 정복자들을, 황제는 이렇게 적었습니다.",
+   "name": "d008",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "But if you say it, the whole evening becomes about what you said, and not about what he did.",
    "emotion": "tonedown",
+   "intensity": 1.0,
    "tempo": 1.0
   },
   {
-   "name": "ep86_e5_A",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "얼마나 많은 것을 돌봐야 했고, 얼마나 많은 것의 노예였던가.",
+   "name": "d009",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus Aurelius ruled an empire, and people still talked down to him.",
    "emotion": "tonedown",
-   "tempo": 0.9
+   "intensity": 1.0,
+   "tempo": 1.0
   },
   {
-   "name": "ep86_e5_B",
-   "id": "tc_62d66c2d1523be99355fda02",
-   "line": "얼마나 많은 것을 돌봐야 했고, 얼마나 많은 것의 노예였던가.",
+   "name": "d010",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In his private notebook, he wrote this.",
    "emotion": "tonedown",
-   "tempo": 0.9
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d011",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Take away your opinion, and the complaint, I have been harmed, is taken away.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d012",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Take away the complaint, I have been harmed, and the harm is taken away.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d013",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He is not saying the joke was fine. He is saying that two things happened here, not one.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d014",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The first is the words that left another man's mouth.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d015",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The second is the verdict you pass on yourself: I have been made small.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d016",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The first one belongs to him. The second one belongs to you, and it takes a moment to form.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d017",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That moment is where all of your power lives.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d018",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So today, when a remark stings, do one thing. Let three slow seconds pass before you say anything at all.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d019",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Take a sip of water. Look at the person. Let the silence do some of the work.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d020",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Very often, the room hears the insult more clearly in that silence than in any comeback.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d021",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Three seconds of quiet is not weakness. It is you, deciding who is in charge of your answer.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d022",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Number two. Look closely at who is talking.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d023",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Imagine a Monday meeting. You are halfway through a sentence when a younger manager cuts in.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d024",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He says, let's move on to something useful.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d025",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nobody says a word. You close your notebook, and twenty years of work seem to shrink to nothing.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d026",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Before you believe him, do what Marcus did with every critic.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d027",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "When another blames you or hates you, or when men say anything injurious about you, approach their poor souls, look within, and see what kind of men they are.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d028",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "You will discover that there is no reason to take any trouble that these men may have this or that opinion about you.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d029",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Look within. What is this man afraid of? What does he need the room to believe about him?",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d030",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A person who is steady inside has no need to make someone else smaller.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d031",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Contempt is usually a symptom. It is not a verdict.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d032",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Socrates understood this. The ancient biographer Diogenes Laertius records that a man once kicked him in the street.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d033",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "People were amazed that he took it so quietly.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d034",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And Socrates asked them: if a donkey had kicked me, should I have taken it to court?",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d035",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He was not being clever. He was saying that a kick tells you about the one who kicks.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d036",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So today, when someone talks down to you, quietly finish one sentence in your head. This is a person who.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d037",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "This is a person who is scared of looking slow. This is a person who was never shown another way.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d038",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to say it out loud. You only have to see it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d039",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Once you see who is talking, the words lose most of their weight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d040",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Number three. Stop being surprised.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d041",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Picture a crowded parking lot on a Saturday. You have waited with your blinker on, and a truck swings into your space.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d042",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You roll down the window. The driver looks straight at you, shrugs, and walks away.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d043",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Half of your anger is about the parking space.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d044",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The other half is a single thought: how can people be like this?",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d045",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus had an answer for that thought.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d046",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "When you are offended by any man's shameless conduct, immediately ask yourself: is it possible that shameless men should not be in the world?",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d047",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "It is not possible. Do not, then, require what is impossible.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d048",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And in another place, he put it even more bluntly.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d049",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "To expect bad men not to do wrong is madness.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d050",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "This is not cynicism. It is the difference between being rained on, and being rained on while shouting that it ought to be sunny.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d051",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Seneca tells a story about Cato, one of the most respected men in Rome.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d052",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In the public baths, a stranger who did not recognize him struck him.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d053",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Later the man came to apologize. And Cato said: I do not remember being struck.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d054",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He did not win the argument. He declined to have one.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d055",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So today, before you leave the house, tell yourself plainly: I will meet at least one rude person today.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d056",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Then, when that person appears, you can almost nod. There you are. Right on schedule.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d057",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Rudeness that you expected cannot ambush you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d058",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Number four. Ask whose opinion you are carrying.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d059",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Imagine an old friend visits your home. He looks around the living room and says: well, it's cozy.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d060",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "I guess not everyone needs much.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d061",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He leaves at four. At midnight you are still awake, looking at your own furniture through his eyes.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d062",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus noticed this strange habit in himself, and in everyone around him.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d063",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "I have often wondered how it is that every man loves himself more than all the rest of men, yet sets less value on his own opinion of himself than on the opinion of others.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d064",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You know your whole life. He saw your living room for two hours. And somehow his sentence outweighs yours.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d065",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus decided to put the weight back where it belonged.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d066",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Suppose any man shall despise me. Let him look to that himself.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d067",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "But I will look to this: that I be not discovered doing or saying anything deserving of contempt.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d068",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That is the whole division of labor. His contempt is his job. Your conduct is yours.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d069",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "If you have done nothing that deserves contempt, then his opinion is only a noise he made in your house.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d070",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And if there is a grain of truth in it, you can keep the grain and leave the tone.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d071",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So today, write one sentence on paper: what I think of the way I am living.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d072",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Not what he thinks. What you think.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d073",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Read it once, and let that be the opinion you carry to bed.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d074",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You were there for your whole life. Your vote counts for more.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d075",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Number five. Say it once, calmly, and in private.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d076",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Staying calm does not mean staying silent forever. Some disrespect repeats until someone names it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d077",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Imagine your grown son on the phone. You offer a piece of advice, and he snaps: you never know what you're talking about.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d078",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It is the third time this month. If you shout, you lose him for weeks. If you swallow it, it happens again.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d079",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus wrote down exactly how to correct someone.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d080",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Do it affectionately, and without any rancor in your soul; not as if you were lecturing him, nor so that any bystander may admire.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d081",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Mildness and gentleness, as they are more agreeable to human nature, so also are they more manly.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d082",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "He who possesses these qualities possesses strength, nerves and courage, and not the man who is subject to fits of passion.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d083",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So the Stoic way is not to explode, and it is not to pretend. It is one clear sentence, said without heat.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d084",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Wait until the moment has cooled. Then say it privately.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d085",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "When you speak to me like that, I end the call. And I would like to keep talking with you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d086",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "No speech. No list of old offenses. One sentence, and then you do what you said.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d087",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And if the person cannot change, Marcus borrowed a picture from the wrestling ground, where a rough opponent is simply avoided.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d088",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "We are on our guard against him, yet not as an enemy, nor with suspicion; we quietly get out of his way.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d089",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You may step back from someone without hating them. Distance is allowed. Bitterness is optional.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d090",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So today, pick the one remark that keeps repeating, and write your one sentence for it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d091",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Keep it short enough to say in a single breath.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d092",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A limit spoken calmly is heard. A limit that is shouted is only another fight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d093",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Number six. Refuse to become like them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d094",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Imagine learning that a neighbor has been telling a story about you, and the story is not true.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d095",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "By evening you have written three replies in your head, each one crueler than the last.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d096",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You could embarrass her in a single post. And for a day or two, it would feel wonderful.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d097",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus kept one short line for exactly this hour.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d098",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "The best way of avenging yourself is not to become like the wrongdoer.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d099",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He lived it, too.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d100",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The writer Philostratus records a trial held before Marcus at Sirmium, on the northern frontier.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d101",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Herodes Atticus, one of the richest men in Greece and once the emperor's own teacher, lost his temper.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d102",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He attacked Marcus to his face, in open court.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d103",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "An officer warned him that he seemed to be asking for death.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d104",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Herodes answered that an old man fears very little, and he walked out.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d105",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Philostratus says that Marcus did not frown, and did not change his expression.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d106",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He had every power to destroy the man, and he used none of it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d107",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Later, when Herodes wrote to him, Marcus answered with a warm letter.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d108",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Why? Because of a rule he repeated to himself like a promise.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d109",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Whatever anyone does or says, I must be good; just as if the emerald were always saying this:",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d110",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Whatever anyone does or says, I must be emerald, and keep my color.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d111",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "An emerald does not turn gray because someone spoke badly of it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d112",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Their rudeness is their color. If you answer with cruelty, you have let them repaint you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d113",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So today, delete the reply you were drafting.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d114",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Then do one decent thing that the insult tried to talk you out of.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d115",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Wave to the neighbor. Do your work well. Be the same person you were before they spoke.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d116",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The victory is not that they suffer. The victory is that you are still you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d117",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So, six things. Wait three seconds. See who is talking. Stop being surprised.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d118",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Ask whose opinion you are carrying. Say it once, calmly. And refuse to become like them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d119",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "None of this makes rude people disappear. Marcus never promised that.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d120",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Men exist for the sake of one another. Teach them then, or bear with them.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.92
+  },
+  {
+   "name": "d121",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The next time someone tries to make you small, you will have three quiet seconds, and a choice.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
+  },
+  {
+   "name": "d122",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Use them the way an emperor would.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 1.0
   }
  ]
 }
