@@ -34,6 +34,7 @@ def load():
     src = open(SRC, encoding="utf-8").read()
     for a, b in STR:
         src = src.replace(a, b)
+    src = src.replace("loudnorm=I=-16:TP=-1.5:LRA=11", "loudnorm=I=-14:TP=-1.5:LRA=11")   # 2026-12-28 English long-forms: about -14 LUFS
     src = src.replace('FONTS = "/root/fonts/"', 'FONTS = os.environ.get("ED_FONTS", "/root/fonts/").rstrip("/") + "/"')
     src = src.replace('if __name__ == "__main__":', 'if __name__ == "__main_disabled__":')
     m = types.ModuleType("longform"); m.__file__ = SRC; sys.modules["longform"] = m

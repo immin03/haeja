@@ -1,0 +1,2032 @@
+{
+ "root": "../../../..",
+ "gen_dir": "social/side/gen",
+ "sfx_dir": "social/side/ed_long/sfx",
+ "music_dir": "social/side/ed_long/music",
+ "out_dir": "_long",
+ "intro": {
+  "logo": "docs/emperor/profile_final.png"
+ },
+ "monologue_fx": "highpass=f=70,",
+ "narr_fx": "",
+ "voice_gain": {
+  "mono": 3.8,
+  "narr": 1.2,
+  "cast": 1.2
+ },
+ "cap_scale": 1.55,
+ "bar": 0,
+ "corner_logo": "scripts/side/ed_long/en/corner_logo_en.png",
+ "lang": "en",
+ "id": "enlf01",
+ "voice_dir": "social/side/voice_samples/enlf01",
+ "voice_files": {
+  "d001": "voice_enlf01_01_d001.mp3",
+  "d002": "voice_enlf01_02_d002.mp3",
+  "d003": "voice_enlf01_03_d003.mp3",
+  "d004": "voice_enlf01_04_d004.mp3",
+  "d005": "voice_enlf01_05_d005.mp3",
+  "d006": "voice_enlf01_06_d006.mp3",
+  "d007": "voice_enlf01_07_d007.mp3",
+  "d008": "voice_enlf01_08_d008.mp3",
+  "d009": "voice_enlf01_09_d009.mp3",
+  "d010": "voice_enlf01_10_d010.mp3",
+  "d011": "voice_enlf01_11_d011.mp3",
+  "d012": "voice_enlf01_12_d012.mp3",
+  "d013": "voice_enlf01_13_d013.mp3",
+  "d014": "voice_enlf01_14_d014.mp3",
+  "d015": "voice_enlf01_15_d015.mp3",
+  "d016": "voice_enlf01_16_d016.mp3",
+  "d017": "voice_enlf01_17_d017.mp3",
+  "d018": "voice_enlf01_18_d018.mp3",
+  "d019": "voice_enlf01_19_d019.mp3",
+  "d020": "voice_enlf01_20_d020.mp3",
+  "d021": "voice_enlf01_21_d021.mp3",
+  "d022": "voice_enlf01_22_d022.mp3",
+  "d023": "voice_enlf01_23_d023.mp3",
+  "d024": "voice_enlf01_24_d024.mp3",
+  "d025": "voice_enlf01_25_d025.mp3",
+  "d026": "voice_enlf01_26_d026.mp3",
+  "d027": "voice_enlf01_27_d027.mp3",
+  "d028": "voice_enlf01_28_d028.mp3",
+  "d029": "voice_enlf01_29_d029.mp3",
+  "d030": "voice_enlf01_30_d030.mp3",
+  "d031": "voice_enlf01_31_d031.mp3",
+  "d032": "voice_enlf01_32_d032.mp3",
+  "d033": "voice_enlf01_33_d033.mp3",
+  "d034": "voice_enlf01_34_d034.mp3",
+  "d035": "voice_enlf01_35_d035.mp3",
+  "d036": "voice_enlf01_36_d036.mp3",
+  "d037": "voice_enlf01_37_d037.mp3",
+  "d038": "voice_enlf01_38_d038.mp3",
+  "d039": "voice_enlf01_39_d039.mp3",
+  "d040": "voice_enlf01_40_d040.mp3",
+  "d041": "voice_enlf01_41_d041.mp3",
+  "d042": "voice_enlf01_42_d042.mp3",
+  "d043": "voice_enlf01_43_d043.mp3",
+  "d044": "voice_enlf01_44_d044.mp3",
+  "d045": "voice_enlf01_45_d045.mp3",
+  "d046": "voice_enlf01_46_d046.mp3",
+  "d047": "voice_enlf01_47_d047.mp3",
+  "d048": "voice_enlf01_48_d048.mp3",
+  "d049": "voice_enlf01_49_d049.mp3",
+  "d050": "voice_enlf01_50_d050.mp3",
+  "d051": "voice_enlf01_51_d051.mp3",
+  "d052": "voice_enlf01_52_d052.mp3",
+  "d053": "voice_enlf01_53_d053.mp3",
+  "d054": "voice_enlf01_54_d054.mp3",
+  "d055": "voice_enlf01_55_d055.mp3",
+  "d056": "voice_enlf01_56_d056.mp3",
+  "d057": "voice_enlf01_57_d057.mp3",
+  "d058": "voice_enlf01_58_d058.mp3",
+  "d059": "voice_enlf01_59_d059.mp3",
+  "d060": "voice_enlf01_60_d060.mp3",
+  "d061": "voice_enlf01_61_d061.mp3",
+  "d062": "voice_enlf01_62_d062.mp3",
+  "d063": "voice_enlf01_63_d063.mp3",
+  "d064": "voice_enlf01_64_d064.mp3",
+  "d065": "voice_enlf01_65_d065.mp3",
+  "d066": "voice_enlf01_66_d066.mp3",
+  "d067": "voice_enlf01_67_d067.mp3",
+  "d068": "voice_enlf01_68_d068.mp3",
+  "d069": "voice_enlf01_69_d069.mp3",
+  "d070": "voice_enlf01_70_d070.mp3",
+  "d071": "voice_enlf01_71_d071.mp3",
+  "d072": "voice_enlf01_72_d072.mp3",
+  "d073": "voice_enlf01_73_d073.mp3",
+  "d074": "voice_enlf01_74_d074.mp3",
+  "d075": "voice_enlf01_75_d075.mp3",
+  "d076": "voice_enlf01_76_d076.mp3",
+  "d077": "voice_enlf01_77_d077.mp3",
+  "d078": "voice_enlf01_78_d078.mp3",
+  "d079": "voice_enlf01_79_d079.mp3",
+  "d080": "voice_enlf01_80_d080.mp3",
+  "d081": "voice_enlf01_81_d081.mp3",
+  "d082": "voice_enlf01_82_d082.mp3",
+  "d083": "voice_enlf01_83_d083.mp3",
+  "d084": "voice_enlf01_84_d084.mp3",
+  "d085": "voice_enlf01_85_d085.mp3",
+  "d086": "voice_enlf01_86_d086.mp3",
+  "d087": "voice_enlf01_87_d087.mp3",
+  "d088": "voice_enlf01_88_d088.mp3",
+  "d089": "voice_enlf01_89_d089.mp3",
+  "d090": "voice_enlf01_90_d090.mp3",
+  "d091": "voice_enlf01_91_d091.mp3",
+  "d092": "voice_enlf01_92_d092.mp3",
+  "d093": "voice_enlf01_93_d093.mp3",
+  "d094": "voice_enlf01_94_d094.mp3",
+  "d095": "voice_enlf01_95_d095.mp3",
+  "d096": "voice_enlf01_96_d096.mp3",
+  "d097": "voice_enlf01_97_d097.mp3",
+  "d098": "voice_enlf01_98_d098.mp3",
+  "d099": "voice_enlf01_99_d099.mp3",
+  "d100": "voice_enlf01_100_d100.mp3",
+  "d101": "voice_enlf01_101_d101.mp3",
+  "d102": "voice_enlf01_102_d102.mp3",
+  "d103": "voice_enlf01_103_d103.mp3",
+  "d104": "voice_enlf01_104_d104.mp3",
+  "d105": "voice_enlf01_105_d105.mp3",
+  "d106": "voice_enlf01_106_d106.mp3",
+  "d107": "voice_enlf01_107_d107.mp3",
+  "d108": "voice_enlf01_108_d108.mp3",
+  "d109": "voice_enlf01_109_d109.mp3",
+  "d110": "voice_enlf01_110_d110.mp3",
+  "d111": "voice_enlf01_111_d111.mp3",
+  "d112": "voice_enlf01_112_d112.mp3",
+  "d113": "voice_enlf01_113_d113.mp3",
+  "d114": "voice_enlf01_114_d114.mp3",
+  "d115": "voice_enlf01_115_d115.mp3",
+  "d116": "voice_enlf01_116_d116.mp3",
+  "d117": "voice_enlf01_117_d117.mp3",
+  "d118": "voice_enlf01_118_d118.mp3",
+  "d119": "voice_enlf01_119_d119.mp3",
+  "d120": "voice_enlf01_120_d120.mp3",
+  "d121": "voice_enlf01_121_d121.mp3",
+  "d122": "voice_enlf01_122_d122.mp3"
+ },
+ "subs": {
+  "d001": [
+   "It's a holiday dinner,",
+   "and your brother-in-law makes a joke about your job."
+  ],
+  "d002": [
+   "Everyone laughs, except you."
+  ],
+  "d003": [
+   "Here are six things to do when someone disrespects you,",
+   "so you keep your dignity without starting a war."
+  ],
+  "d004": [
+   "Each one comes with a line from Marcus Aurelius,",
+   "and one small thing you can try today."
+  ],
+  "d005": [
+   "Number one. Don't answer in the first three seconds."
+  ],
+  "d006": [
+   "Back at that table, the joke is still hanging in the air,",
+   "and you can feel your face getting warm."
+  ],
+  "d007": [
+   "A sharp answer is already on your tongue.",
+   "You know exactly where it would hurt him."
+  ],
+  "d008": [
+   "But if you say it,",
+   "the whole evening becomes about what you said,",
+   "and not about what he did."
+  ],
+  "d009": [
+   "Marcus Aurelius ruled an empire,",
+   "and people still talked down to him."
+  ],
+  "d010": [
+   "In his private notebook, he wrote this."
+  ],
+  "d011": [
+   "Take away your opinion, and the complaint,",
+   "I have been harmed, is taken away."
+  ],
+  "d012": [
+   "Take away the complaint, I have been harmed,",
+   "and the harm is taken away."
+  ],
+  "d013": [
+   "He is not saying the joke was fine.",
+   "He is saying that two things happened here, not one."
+  ],
+  "d014": [
+   "The first is the words that left another man's mouth."
+  ],
+  "d015": [
+   "The second is the verdict you pass on yourself:",
+   "I have been made small."
+  ],
+  "d016": [
+   "The first one belongs to him.",
+   "The second one belongs to you, and it takes a moment to form."
+  ],
+  "d017": [
+   "That moment is where all of your power lives."
+  ],
+  "d018": [
+   "So today, when a remark stings, do one thing.",
+   "Let three slow seconds pass before you say anything at all."
+  ],
+  "d019": [
+   "Take a sip of water.",
+   "Look at the person.",
+   "Let the silence do some of the work."
+  ],
+  "d020": [
+   "Very often, the room hears the insult more clearly",
+   "in that silence than in any comeback."
+  ],
+  "d021": [
+   "Three seconds of quiet is not weakness.",
+   "It is you, deciding who is in charge of your answer."
+  ],
+  "d022": [
+   "Number two. Look closely at who is talking."
+  ],
+  "d023": [
+   "Imagine a Monday meeting.",
+   "You are halfway through a sentence",
+   "when a younger manager cuts in."
+  ],
+  "d024": [
+   "He says, let's move on to something useful."
+  ],
+  "d025": [
+   "Nobody says a word.",
+   "You close your notebook,",
+   "and twenty years of work seem to shrink to nothing."
+  ],
+  "d026": [
+   "Before you believe him, do what Marcus did with every critic."
+  ],
+  "d027": [
+   "When another blames you or hates you,",
+   "or when men say anything injurious about you,",
+   "approach their poor souls, look within,",
+   "and see what kind of men they are."
+  ],
+  "d028": [
+   "You will discover that there is no reason to take any",
+   "trouble that these men may have",
+   "this or that opinion about you."
+  ],
+  "d029": [
+   "Look within. What is this man afraid of?",
+   "What does he need the room to believe about him?"
+  ],
+  "d030": [
+   "A person who is steady inside has",
+   "no need to make someone else smaller."
+  ],
+  "d031": [
+   "Contempt is usually a symptom.",
+   "It is not a verdict."
+  ],
+  "d032": [
+   "Socrates understood this.",
+   "The ancient biographer Diogenes Laertius records that",
+   "a man once kicked him in the street."
+  ],
+  "d033": [
+   "People were amazed that he took it so quietly."
+  ],
+  "d034": [
+   "And Socrates asked them: if a donkey had kicked me,",
+   "should I have taken it to court?"
+  ],
+  "d035": [
+   "He was not being clever.",
+   "He was saying that a kick tells you about the one who kicks."
+  ],
+  "d036": [
+   "So today, when someone talks down to you,",
+   "quietly finish one sentence in your head.",
+   "This is a person who."
+  ],
+  "d037": [
+   "This is a person who is scared of looking slow.",
+   "This is a person who was never shown another way."
+  ],
+  "d038": [
+   "You do not have to say it out loud.",
+   "You only have to see it."
+  ],
+  "d039": [
+   "Once you see who is talking,",
+   "the words lose most of their weight."
+  ],
+  "d040": [
+   "Number three. Stop being surprised."
+  ],
+  "d041": [
+   "Picture a crowded parking lot on a Saturday.",
+   "You have waited with your blinker on,",
+   "and a truck swings into your space."
+  ],
+  "d042": [
+   "You roll down the window.",
+   "The driver looks straight at you, shrugs, and walks away."
+  ],
+  "d043": [
+   "Half of your anger is about the parking space."
+  ],
+  "d044": [
+   "The other half is a single thought:",
+   "how can people be like this?"
+  ],
+  "d045": [
+   "Marcus had an answer for that thought."
+  ],
+  "d046": [
+   "When you are offended by any man's shameless conduct,",
+   "immediately ask yourself:",
+   "is it possible that shameless men should not be in the world?"
+  ],
+  "d047": [
+   "It is not possible.",
+   "Do not, then, require what is impossible."
+  ],
+  "d048": [
+   "And in another place, he put it even more bluntly."
+  ],
+  "d049": [
+   "To expect bad men not to do wrong is madness."
+  ],
+  "d050": [
+   "This is not cynicism.",
+   "It is the difference between being rained on,",
+   "and being rained on while shouting that it ought to be sunny."
+  ],
+  "d051": [
+   "Seneca tells a story about Cato,",
+   "one of the most respected men in Rome."
+  ],
+  "d052": [
+   "In the public baths,",
+   "a stranger who did not recognize him struck him."
+  ],
+  "d053": [
+   "Later the man came to apologize.",
+   "And Cato said: I do not remember being struck."
+  ],
+  "d054": [
+   "He did not win the argument.",
+   "He declined to have one."
+  ],
+  "d055": [
+   "So today, before you leave the house, tell yourself plainly:",
+   "I will meet at least one rude person today."
+  ],
+  "d056": [
+   "Then, when that person appears, you can almost nod.",
+   "There you are.",
+   "Right on schedule."
+  ],
+  "d057": [
+   "Rudeness that you expected cannot ambush you."
+  ],
+  "d058": [
+   "Number four. Ask whose opinion you are carrying."
+  ],
+  "d059": [
+   "Imagine an old friend visits your home.",
+   "He looks around the living room and says: well, it's cozy."
+  ],
+  "d060": [
+   "I guess not everyone needs much."
+  ],
+  "d061": [
+   "He leaves at four.",
+   "At midnight you are still awake,",
+   "looking at your own furniture through his eyes."
+  ],
+  "d062": [
+   "Marcus noticed this strange habit in himself,",
+   "and in everyone around him."
+  ],
+  "d063": [
+   "I have often wondered how it is that every",
+   "man loves himself more than all the rest of men,",
+   "yet sets less value on his own opinion",
+   "of himself than on the opinion of others."
+  ],
+  "d064": [
+   "You know your whole life.",
+   "He saw your living room for two hours.",
+   "And somehow his sentence outweighs yours."
+  ],
+  "d065": [
+   "Marcus decided to put the weight back where it belonged."
+  ],
+  "d066": [
+   "Suppose any man shall despise me.",
+   "Let him look to that himself."
+  ],
+  "d067": [
+   "But I will look to this:",
+   "that I be not discovered doing",
+   "or saying anything deserving of contempt."
+  ],
+  "d068": [
+   "That is the whole division of labor.",
+   "His contempt is his job.",
+   "Your conduct is yours."
+  ],
+  "d069": [
+   "If you have done nothing that deserves contempt,",
+   "then his opinion is only a noise he made in your house."
+  ],
+  "d070": [
+   "And if there is a grain of truth in it,",
+   "you can keep the grain and leave the tone."
+  ],
+  "d071": [
+   "So today, write one sentence on paper:",
+   "what I think of the way I am living."
+  ],
+  "d072": [
+   "Not what he thinks.",
+   "What you think."
+  ],
+  "d073": [
+   "Read it once, and let that be the opinion you carry to bed."
+  ],
+  "d074": [
+   "You were there for your whole life.",
+   "Your vote counts for more."
+  ],
+  "d075": [
+   "Number five. Say it once, calmly, and in private."
+  ],
+  "d076": [
+   "Staying calm does not mean staying silent forever.",
+   "Some disrespect repeats until someone names it."
+  ],
+  "d077": [
+   "Imagine your grown son on the phone.",
+   "You offer a piece of advice, and he snaps:",
+   "you never know what you're talking about."
+  ],
+  "d078": [
+   "It is the third time this month.",
+   "If you shout, you lose him for weeks.",
+   "If you swallow it, it happens again."
+  ],
+  "d079": [
+   "Marcus wrote down exactly how to correct someone."
+  ],
+  "d080": [
+   "Do it affectionately, and without any rancor in your soul;",
+   "not as if you were lecturing him,",
+   "nor so that any bystander may admire."
+  ],
+  "d081": [
+   "Mildness and gentleness,",
+   "as they are more agreeable to human nature,",
+   "so also are they more manly."
+  ],
+  "d082": [
+   "He who possesses these qualities possesses strength,",
+   "nerves and courage,",
+   "and not the man who is subject to fits of passion."
+  ],
+  "d083": [
+   "So the Stoic way is not to explode, and it is not to pretend.",
+   "It is one clear sentence, said without heat."
+  ],
+  "d084": [
+   "Wait until the moment has cooled.",
+   "Then say it privately."
+  ],
+  "d085": [
+   "When you speak to me like that, I end the call.",
+   "And I would like to keep talking with you."
+  ],
+  "d086": [
+   "No speech. No list of old offenses.",
+   "One sentence, and then you do what you said."
+  ],
+  "d087": [
+   "And if the person cannot change,",
+   "Marcus borrowed a picture from the wrestling ground,",
+   "where a rough opponent is simply avoided."
+  ],
+  "d088": [
+   "We are on our guard against him, yet not as an enemy,",
+   "nor with suspicion; we quietly get out of his way."
+  ],
+  "d089": [
+   "You may step back from someone without hating them.",
+   "Distance is allowed.",
+   "Bitterness is optional."
+  ],
+  "d090": [
+   "So today, pick the one remark that keeps repeating,",
+   "and write your one sentence for it."
+  ],
+  "d091": [
+   "Keep it short enough to say in a single breath."
+  ],
+  "d092": [
+   "A limit spoken calmly is heard.",
+   "A limit that is shouted is only another fight."
+  ],
+  "d093": [
+   "Number six. Refuse to become like them."
+  ],
+  "d094": [
+   "Imagine learning that a neighbor has",
+   "been telling a story about you,",
+   "and the story is not true."
+  ],
+  "d095": [
+   "By evening you have written three replies in your head,",
+   "each one crueler than the last."
+  ],
+  "d096": [
+   "You could embarrass her in a single post.",
+   "And for a day or two, it would feel wonderful."
+  ],
+  "d097": [
+   "Marcus kept one short line for exactly this hour."
+  ],
+  "d098": [
+   "The best way of avenging yourself",
+   "is not to become like the wrongdoer."
+  ],
+  "d099": [
+   "He lived it, too."
+  ],
+  "d100": [
+   "The writer Philostratus records a",
+   "trial held before Marcus at Sirmium,",
+   "on the northern frontier."
+  ],
+  "d101": [
+   "Herodes Atticus, one of the richest men in",
+   "Greece and once the emperor's own teacher,",
+   "lost his temper."
+  ],
+  "d102": [
+   "He attacked Marcus to his face, in open court."
+  ],
+  "d103": [
+   "An officer warned him that he seemed to be asking for death."
+  ],
+  "d104": [
+   "Herodes answered that an old man fears very little,",
+   "and he walked out."
+  ],
+  "d105": [
+   "Philostratus says that Marcus did not frown,",
+   "and did not change his expression."
+  ],
+  "d106": [
+   "He had every power to destroy the man, and he used none of it."
+  ],
+  "d107": [
+   "Later, when Herodes wrote to him,",
+   "Marcus answered with a warm letter."
+  ],
+  "d108": [
+   "Why? Because of a rule he repeated to himself like a promise."
+  ],
+  "d109": [
+   "Whatever anyone does or says, I must be good;",
+   "just as if the emerald were always saying this:"
+  ],
+  "d110": [
+   "Whatever anyone does or says,",
+   "I must be emerald, and keep my color."
+  ],
+  "d111": [
+   "An emerald does not turn gray",
+   "because someone spoke badly of it."
+  ],
+  "d112": [
+   "Their rudeness is their color.",
+   "If you answer with cruelty, you have let them repaint you."
+  ],
+  "d113": [
+   "So today, delete the reply you were drafting."
+  ],
+  "d114": [
+   "Then do one decent thing that the",
+   "insult tried to talk you out of."
+  ],
+  "d115": [
+   "Wave to the neighbor.",
+   "Do your work well.",
+   "Be the same person you were before they spoke."
+  ],
+  "d116": [
+   "The victory is not that they suffer.",
+   "The victory is that you are still you."
+  ],
+  "d117": [
+   "So, six things.",
+   "Wait three seconds.",
+   "See who is talking.",
+   "Stop being surprised."
+  ],
+  "d118": [
+   "Ask whose opinion you are carrying.",
+   "Say it once, calmly.",
+   "And refuse to become like them."
+  ],
+  "d119": [
+   "None of this makes rude people disappear.",
+   "Marcus never promised that."
+  ],
+  "d120": [
+   "Men exist for the sake of one another.",
+   "Teach them then, or bear with them."
+  ],
+  "d121": [
+   "The next time someone tries to make you small,",
+   "you will have three quiet seconds, and a choice."
+  ],
+  "d122": [
+   "Use them the way an emperor would."
+  ]
+ },
+ "monologue_voices": [
+  "d011",
+  "d012",
+  "d027",
+  "d028",
+  "d046",
+  "d047",
+  "d049",
+  "d063",
+  "d066",
+  "d067",
+  "d080",
+  "d081",
+  "d082",
+  "d088",
+  "d098",
+  "d109",
+  "d110",
+  "d120"
+ ],
+ "music": [
+  {
+   "file": "cinematic_2.mp3",
+   "at_shot": 1,
+   "offset": 0.3,
+   "start": 0,
+   "until_shot": 22,
+   "vol": 0.08,
+   "fin": 4,
+   "fout": 4
+  },
+  {
+   "file": "sad_3.mp3",
+   "at_shot": 22,
+   "offset": 0.3,
+   "start": 0,
+   "until_shot": 44,
+   "vol": 0.08,
+   "fin": 4,
+   "fout": 4
+  },
+  {
+   "file": "cinematic_1.mp3",
+   "at_shot": 44,
+   "offset": 0.3,
+   "start": 0,
+   "until_shot": 67,
+   "vol": 0.08,
+   "fin": 4,
+   "fout": 4
+  }
+ ],
+ "shots": [
+  {
+   "type": "black",
+   "dur": 0.2,
+   "fixed": true
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_01",
+   "voice": [
+    "d001"
+   ],
+   "pre": 0.25,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01r_02",
+   "voice": [
+    "d002"
+   ],
+   "pre": 0.3,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_03",
+   "voice": [
+    "d003"
+   ],
+   "pre": 0.3,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_04",
+   "voice": [
+    "d004"
+   ],
+   "pre": 0.3,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "card",
+   "num": "1",
+   "num_size": 220,
+   "title": "Don't Answer Yet",
+   "en": "Take away the complaint, and the harm is taken away",
+   "voice": [
+    "d005"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_06",
+   "voice": [
+    "d006",
+    "d007"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_07",
+   "voice": [
+    "d008"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01r_08",
+   "voice": [
+    "d009",
+    "d010"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_09",
+   "voice": [
+    "d011",
+    "d012"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.7",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_10",
+   "voice": [
+    "d013",
+    "d014",
+    "d015"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_11",
+   "voice": [
+    "d016",
+    "d017"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_12",
+   "voice": [
+    "d018",
+    "d019",
+    "d020"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_13",
+   "voice": [
+    "d021"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "2",
+   "num_size": 220,
+   "title": "See Who Is Talking",
+   "en": "See what kind of men they are",
+   "voice": [
+    "d022"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_15",
+   "voice": [
+    "d023",
+    "d024"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_16",
+   "voice": [
+    "d025",
+    "d026"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_17",
+   "voice": [
+    "d027",
+    "d028"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.27",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_18",
+   "voice": [
+    "d029",
+    "d030",
+    "d031"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01x_19",
+   "voice": [
+    "d032",
+    "d033"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_20",
+   "voice": [
+    "d034",
+    "d035"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_21",
+   "voice": [
+    "d036",
+    "d037",
+    "d038"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_22",
+   "voice": [
+    "d039"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "3",
+   "num_size": 220,
+   "title": "Stop Being Surprised",
+   "en": "Do not require what is impossible",
+   "voice": [
+    "d040"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_24",
+   "voice": [
+    "d041"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_25",
+   "voice": [
+    "d042"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_26",
+   "voice": [
+    "d043",
+    "d044",
+    "d045"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_27",
+   "voice": [
+    "d046",
+    "d047",
+    "d048",
+    "d049"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.42 · Meditations 11.18",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_28",
+   "voice": [
+    "d050"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_29",
+   "voice": [
+    "d051",
+    "d052"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_30",
+   "voice": [
+    "d053",
+    "d054"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_31",
+   "voice": [
+    "d055",
+    "d056"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_32",
+   "voice": [
+    "d057"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "4",
+   "num_size": 220,
+   "title": "Whose Opinion Is It?",
+   "en": "Let him look to that himself",
+   "voice": [
+    "d058"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_34",
+   "voice": [
+    "d059",
+    "d060"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_35",
+   "voice": [
+    "d061",
+    "d062"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_36",
+   "voice": [
+    "d063"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 12.4",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_37",
+   "voice": [
+    "d064",
+    "d065"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_38",
+   "voice": [
+    "d066",
+    "d067",
+    "d068"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 11.13",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_39",
+   "voice": [
+    "d069",
+    "d070"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_40",
+   "voice": [
+    "d071",
+    "d072",
+    "d073"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_41",
+   "voice": [
+    "d074"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "5",
+   "num_size": 220,
+   "title": "Once. Calmly. In Private.",
+   "en": "Mildness and gentleness are more manly",
+   "voice": [
+    "d075"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_43",
+   "voice": [
+    "d076",
+    "d077"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_44",
+   "voice": [
+    "d078",
+    "d079"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_45",
+   "voice": [
+    "d080",
+    "d081",
+    "d082"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 11.18",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_46",
+   "voice": [
+    "d083"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_47",
+   "voice": [
+    "d084",
+    "d085",
+    "d086"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_48",
+   "voice": [
+    "d087",
+    "d088"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.20",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_49",
+   "voice": [
+    "d089",
+    "d090",
+    "d091"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_50",
+   "voice": [
+    "d092"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "6",
+   "num_size": 220,
+   "title": "Don't Become Like Them",
+   "en": "I must be emerald, and keep my color",
+   "voice": [
+    "d093"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_52",
+   "voice": [
+    "d094"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_53",
+   "voice": [
+    "d095",
+    "d096",
+    "d097"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01r_54",
+   "voice": [
+    "d098",
+    "d099"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.6",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_55",
+   "voice": [
+    "d100"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_56",
+   "voice": [
+    "d101",
+    "d102"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_57",
+   "voice": [
+    "d103",
+    "d104"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_58",
+   "voice": [
+    "d105",
+    "d106",
+    "d107"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_59",
+   "voice": [
+    "d108"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_60",
+   "voice": [
+    "d109",
+    "d110",
+    "d111",
+    "d112"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.15",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_61",
+   "voice": [
+    "d113",
+    "d114"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_62",
+   "voice": [
+    "d115",
+    "d116"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_63",
+   "voice": [
+    "d117",
+    "d118"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf01e_64",
+   "voice": [
+    "d120"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 8.59",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf01s_65",
+   "voice": [
+    "d121",
+    "d122"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "finale",
+   "dur": 8.0,
+   "voice": [],
+   "pre": 0.8,
+   "gap": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "tin": "black",
+   "slogan": "Think like an emperor, every night.",
+   "brand_ko": "Marcus Aurelius  ·  Meditations",
+   "cta": "See you in the next one",
+   "endcard": "v2",
+   "amb": [
+    "wind_2.mp3",
+    0.12
+   ],
+   "sfx": []
+  }
+ ],
+ "cast_voices": []
+}

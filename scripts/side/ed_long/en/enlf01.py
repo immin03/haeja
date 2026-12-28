@@ -321,6 +321,8 @@ def jobs():
 
 
 REDO_T = {}
+FIX = {"enlf01r_19": "enlf01x_19"}   # 12/28 grid: the philosopher wore a dark wristband like a watch → painted out locally (cv2 inpaint), saved as enlf01x_19
+SKIP = {"d119"}   # 12/28 plan: closing ran 23 s after the recap (rule: under 20 s) → drop the lead-in line, the 8.59 quote follows the recap directly
 
 
 def gen():
@@ -381,7 +383,8 @@ def spec():
     subs = {r["k"]: subs_of(r["text"]) for r in R_}
     shots = [{"type": "black", "dur": 0.2, "fixed": True}]
     groups = {}
-    for r in R_: groups.setdefault(r["g"], []).append(r)
+    for r in R_:
+        if r["k"] not in SKIP: groups.setdefault(r["g"], []).append(r)
     j = 0; prev = None
     for g, rs in sorted(groups.items()):
         if rs[0]["kind"] == "c":
@@ -390,7 +393,7 @@ def spec():
                           "pre": 0.8, "post": 1.0, "nocap": True, "sfx": [["paper_3.mp3", 0.25, 0.4]]})
             continue
         op = all(r["n"] <= OPEN_N for r in rs)
-        s = {"type": "still", "src": rs[0]["img"], "voice": [r["k"] for r in rs], "pre": 0.25 if j == 0 else (0.3 if op else 0.6),
+        s = {"type": "still", "src": FIX.get(rs[0]["img"], rs[0]["img"]), "voice": [r["k"] for r in rs], "pre": 0.25 if j == 0 else (0.3 if op else 0.6),
              "gap": OPEN_GAP if op else (M_GAP if any(r["emp"] for r in rs) else GAP), "post": 0.35 if op else 0.9,
              "move": {"zoom": [1.0, 1.07] if j % 2 == 0 else [1.07, 1.0]}}
         if j > 0 and prev != "c" and not op: s.update({"tin": "dissolve", "fin": 0.8})
@@ -398,7 +401,7 @@ def spec():
         if srcs:
             s["overlays"] = [{"kind": "caption", "text": " · ".join(dict.fromkeys(label(x) for x in srcs)), "at": 0.4, "pos": "top", "left": 150}]
         shots.append(s); j += 1; prev = rs[0]["kind"]
-    shots.append({"type": "finale", "dur": 10.0, "voice": [], "pre": 0.8, "gap": 0.8, "post": 1.0, "nocap": True, "tin": "black",
+    shots.append({"type": "finale", "dur": 8.0, "voice": [], "pre": 0.8, "gap": 0.8, "post": 1.0, "nocap": True, "tin": "black",
                   "slogan": "Think like an emperor, every night.", "brand_ko": "Marcus Aurelius  ·  Meditations", "cta": "See you in the next one",
                   "endcard": "v2", "amb": ["wind_2.mp3", 0.12], "sfx": []})
     n = len(shots); q = n // 3
@@ -406,7 +409,7 @@ def spec():
            for f, a, b in [("cinematic_2.mp3", 1, q), ("sad_3.mp3", q, 2 * q), ("cinematic_1.mp3", 2 * q, n)]]
     S = {"root": "../../../..", "gen_dir": "social/side/gen", "sfx_dir": "social/side/ed_long/sfx", "music_dir": "social/side/ed_long/music", "out_dir": "_long",
          "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,", "narr_fx": "", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 1.2},
-         "cap_scale": 1.35, "bar": 0, "corner_logo": "scripts/side/ed_long/en/corner_logo_en.png",
+         "cap_scale": 1.55, "bar": 0, "corner_logo": "scripts/side/ed_long/en/corner_logo_en.png",
          "lang": "en", "id": TAG, "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
          "monologue_voices": [r["k"] for r in R_ if r["emp"]], "music": mus, "shots": shots, "cast_voices": []}
     bad = [x for x in json.dumps(S, ensure_ascii=False).split('"') if re.search(r"[\u3131-\uD7A3]", x)]
