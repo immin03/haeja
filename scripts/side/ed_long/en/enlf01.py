@@ -275,7 +275,12 @@ THUMBS = {
                 "warm amber torchlight against a deep navy night." + THV_TAIL),
 }
 
-REDO = {}
+REDO = {   # 12/28 grid check: s_02 the man was laughing (line says "except you") · e_08 senators looked like the emperor · s_19 modern-looking market awnings · e_54 feather quill + scribbled grid
+ "enlf01s_02": f"close portrait of {D} sitting at a crowded holiday dinner table, not smiling, lips pressed together, eyes lowered to his plate, quietly hurt and embarrassed, while blurred relatives around him laugh, warm candle light",
+ "enlf01e_08": f"{EMP} standing in the foreground of a marble audience hall looking ahead with calm, knowing eyes, while far behind him two old bald clean-shaven Roman senators in white togas whisper to each other with sneering faces, out of focus",
+ "enlf01s_19": "an old Greek philosopher about 65 with a bald head, a snub nose and a short white beard, in a plain worn grey cloak, walking barefoot across a sunny ancient Athenian square paved with stone, a marble colonnade and olive trees behind him, a calm amused face",
+ "enlf01e_54": f"{EMP} writing one short line on a papyrus scroll with a thin plain reed pen, no feather, no quill, at night by the warm glow of a {LAMP}, a resolved quiet face, rough stone wall behind him",
+}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
@@ -402,7 +407,7 @@ def spec():
     S = {"root": "../../../..", "gen_dir": "social/side/gen", "sfx_dir": "social/side/ed_long/sfx", "music_dir": "social/side/ed_long/music", "out_dir": "_long",
          "intro": {"logo": "docs/emperor/profile_final.png"}, "monologue_fx": "highpass=f=70,", "narr_fx": "", "voice_gain": {"mono": 3.8, "narr": 1.2, "cast": 1.2},
          "cap_scale": 1.35, "bar": 0, "corner_logo": "scripts/side/ed_long/en/corner_logo_en.png",
-         "id": TAG, "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
+         "lang": "en", "id": TAG, "voice_dir": f"social/side/voice_samples/{TAG}", "voice_files": vf, "subs": subs,
          "monologue_voices": [r["k"] for r in R_ if r["emp"]], "music": mus, "shots": shots, "cast_voices": []}
     bad = [x for x in json.dumps(S, ensure_ascii=False).split('"') if re.search(r"[\u3131-\uD7A3]", x)]
     assert not bad, bad

@@ -48,7 +48,7 @@ def manifest(S):
                 t = S["subs"].get(n)
                 t = " ".join(t) if isinstance(t, list) else t
             t = t or FIXED.get(n)
-            if not t or not re.search("[가-힣]", t): t = None   # 자막을 숨긴 줄 — 소리 검사만 한다
+            if not t or not (re.search("[가-힣]", t) or (S.get("lang") == "en" and re.search("[A-Za-z]", t))): t = None   # 자막을 숨긴 줄 — 소리 검사만 한다 (12/28: 영어 롱폼 spec "lang":"en" 은 영어 대본도 받아쓰기 대조)
             out.append(dict(name=n, file=f, text=t, fx=S.get("monologue_fx") if n in mono else None))
     return out
 
@@ -62,6 +62,8 @@ def stt_long(asr, y, step=45):
 
 def main(argv):
     S = json.load(open(argv[0])); mp4s = argv[1:]
+    if S.get("lang") == "en":   # 12/28 영어 롱폼(The Emperor's Diary): 영어 받아쓰기 모델 + 영어 말 속도 기준(글자/초). 한국어 기본값은 그대로
+        global RATE_MIN; G.LANG = "en"; RATE_MIN = 8.0
     M = manifest(S); fail = []; asr = G.recognizer()
     print(f"[A] 목소리 {len(M)}개")
     for m in M:

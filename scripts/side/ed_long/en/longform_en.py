@@ -118,6 +118,13 @@ def pace(m):
 
 if __name__ == "__main__":
     L = load(); a = sys.argv[1:]; spec = a[0]
+    import json as _json
+    _bar = _json.load(open(spec)).get("bar")   # 2026-12-28 English long-forms: spec "bar": 0 = no letterbox bars (Korean renderer and specs without the key are unchanged)
+    if _bar is not None:
+        L.BAR = int(_bar); _cl0 = L.corner_logo
+        def _cl(path, alpha):
+            x, y, rgb, al = _cl0(path, alpha); return (x, max(y, 30), rgb, al) if L.BAR < 60 else (x, y, rgb, al)
+        L.corner_logo = _cl
     tf = float(a[a.index("--from") + 1]) if "--from" in a else 0.0
     tt = float(a[a.index("--to") + 1]) if "--to" in a else None
     if "--plan" in a: L.build(spec, 0, 0.001, True, True); sys.exit()

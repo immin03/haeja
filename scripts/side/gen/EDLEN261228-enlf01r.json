@@ -1,0 +1,46 @@
+[
+ {
+  "id": "enlf01r_08",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) standing in the foreground of a marble audience hall looking ahead with calm, knowing eyes, while far behind him two old bald clean-shaven Roman senators in white togas whisper to each other with sneering faces, out of focus. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "enlf01r_54",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) writing one short line on a papyrus scroll with a thin plain reed pen, no feather, no quill, at night by the warm glow of a small flat open terracotta oil lamp shaped like a shallow saucer with one tiny flame at its spout, no chimney, no lantern, no glass, a resolved quiet face, rough stone wall behind him. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "enlf01r_02",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "close portrait of a white American man about 58 with short grey hair and a trimmed grey beard, in a dark green flannel shirt sitting at a crowded holiday dinner table, not smiling, lips pressed together, eyes lowered to his plate, quietly hurt and embarrassed, while blurred relatives around him laugh, warm candle light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "enlf01r_19",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "an old Greek philosopher about 65 with a bald head, a snub nose and a short white beard, in a plain worn grey cloak, walking barefoot across a sunny ancient Athenian square paved with stone, a marble colonnade and olive trees behind him, a calm amused face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ }
+]
