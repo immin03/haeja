@@ -356,7 +356,7 @@ function lchart(C,t){
   const vs=S.map(q=>q[1]).concat((C.hl||[]).map(h=>h.v)), lo=Math.min(...vs)*0.97, hi=Math.max(...vs)*1.02;
   const px=d=>gx0+(Date.parse(d)-d0)/(d1-d0)*(gx1-gx0), py=v=>gy1-(v-lo)/(hi-lo)*(gy1-gyT);
   g.save(); g.globalAlpha=a; g.strokeStyle='rgba(225,225,228,0.10)'; g.lineWidth=1; for(let k=0;k<=3;k++){ const yy=gy0+(gy1-gy0)*k/3; g.beginPath(); g.moveTo(gx0,yy); g.lineTo(gx1,yy); g.stroke(); } g.restore();
-  (C.xl||[]).forEach(x=>txtS(x[1],px(x[0]),gy1+44,28,GRAY,700,'center',a));
+  (C.xl||[]).forEach(x=>txt(x[1],px(x[0]),gy1+46,window.TYPE_OFF?28:Math.max(28,TYPE.min),GRAY,700,'center',a)); /* 2026-12-28: 28px 날짜 라벨이 최소 크기 규칙에 걸려 빠지던 것 */
   const pr=ease(cl((t-(C.t0||0.9))/(C.dur||2.4))), m=Math.max(2,Math.round(S.length*pr));
   g.save(); g.globalAlpha=a; const ar=g.createLinearGradient(0,gy0,0,gy1); ar.addColorStop(0,'rgba(242,242,242,0.20)'); ar.addColorStop(1,'rgba(242,242,242,0)');
   g.beginPath(); S.slice(0,m).forEach((q,k)=>{ const X=px(q[0]),Y=py(q[1]); k?g.lineTo(X,Y):g.moveTo(X,Y); }); g.lineTo(px(S[m-1][0]),gy1); g.lineTo(px(S[0][0]),gy1); g.closePath(); g.fillStyle=ar; g.fill();
@@ -378,9 +378,9 @@ function lchart(C,t){
     g.save(); g.globalAlpha=am; g.fillStyle=col; g.shadowColor=col; g.shadowBlur=22; g.beginPath(); g.arc(X,Y,12,0,7); g.fill(); g.restore();
     if(!mk.label) return;
     const up=mk.up!==false, by=up?Math.max(gy0-20,Y-92):Math.min(gy1+10,Y+92); g.save(); g.globalAlpha=am*0.7; g.strokeStyle=col; g.lineWidth=2; g.beginPath(); g.moveTo(X,Y+(up?-14:14)); g.lineTo(X,by+(up?34:-34)); g.stroke(); g.restore();
-    g.save(); g.font='800 36px SUIT'; let lw=g.measureText(mk.label).width; g.font='700 28px SUIT'; if(mk.sub) lw=Math.max(lw,g.measureText(mk.sub).width); g.restore(); lw+=40; const lh=mk.sub?92:56; const lx=Math.min(gx1-lw/2+30,Math.max(gx0+lw/2-30,X)); const ly=up?by-lh+34:by-34;
+    const ms_=window.TYPE_OFF?36:Math.max(36,TYPE.min), ss_=window.TYPE_OFF?28:Math.max(28,TYPE.min); /* 2026-12-28: 글자 최소 크기 규칙으로 표지 글자가 커지면서 알약 밖으로 넘치던 것 — 잴 때도 같은 크기로 */ g.save(); g.font=`800 ${ms_}px SUIT`; let lw=g.measureText(mk.label).width; g.font=`700 ${ss_}px SUIT`; if(mk.sub) lw=Math.max(lw,g.measureText(mk.sub).width); g.restore(); lw+=48; const lh=mk.sub?104:64; const lx=Math.min(gx1-lw/2+30,Math.max(gx0+lw/2-30,X)); const ly=up?by-lh+34:by-34;
     g.save(); g.globalAlpha=am; g.fillStyle='rgba(18,18,20,0.94)'; g.strokeStyle=col; g.lineWidth=2; g.beginPath(); g.roundRect(lx-lw/2,ly,lw,lh,18); g.fill(); g.stroke(); g.restore();
-    txt(mk.label,lx,ly+(mk.sub?34:28),36,col===PINK?PINK:IVORY,800,'center',am); if(mk.sub) txt(mk.sub,lx,ly+70,28,'#e8e8ea',700,'center',am); });
+    txt(mk.label,lx,ly+(mk.sub?36:32),ms_,col===PINK?PINK:IVORY,800,'center',am); if(mk.sub) txt(mk.sub,lx,ly+78,ss_,'#e8e8ea',700,'center',am); });
   if(C.foot){ const af=ease(cl((t-4.0)/0.6)); if(af>0) txtS(C.foot,W/2,Y0+ch+40,24,GRAY,600,'center',af); }
 }
 // vs2 cfg: {kicker,title,badge, items:[{k,big,unit,sub,color}], foot}
