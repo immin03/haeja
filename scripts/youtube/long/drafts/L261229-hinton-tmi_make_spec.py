@@ -169,17 +169,17 @@ sc.append(SS("[훅] 누가 한 말인가",
     ["방금 보신 것은 12월 27일 미국 ABC 뉴스의 실제 영상입니다.",
      "말한 사람은 AI의 대부로 불리는 노벨 물리학상 수상자, 제프리 힌턴입니다."],
     [[b(HA, 28)],
-     [b(HD, 24)]],
+     [b(HD, 36)]],
     [P("AI의 대부", s="제프리 힌턴 · 2024년 노벨 물리학상", line=1, at=0.2, sync=False)], SRC_ABC))
 sc.append(SS("[훅] 전기와 돈이 멈춘다",
     ["제프리 힌턴이 말한 AI판 체르노빌은 폭발이 아닙니다.",
      "그가 든 예는 두 가지입니다. AI를 이용한 공격으로 발전소가 멈춰 도시 전체가 정전되는 일,",
      "그리고 은행과 결제가 일주일 동안 멈추는 일입니다.",
      "월급이 들어오지 않고, 카드가 긁히지 않는 일주일. 버틸 수 있으십니까?"],
-    [[b(HB, 46)],
+    [[b(HC, 60)],
      [I("apt_dark"), I("shop_candle"), I("hospital_dark")],
      [I("bank_queue"), I("atm_dark")],
-     [I("card_terminal"), b(HD, 34)]],
+     [I("card_terminal"), b(HB, 60)]],
     [P("일주일", s="은행과 결제가 멈추는 기간 · 제프리 힌턴이 든 예", line=2, at=0.45, sync=False)], SRC_GD, pause_after={"3": 0.4}))
 sc.append(SS("[훅] 죽은 사람은 없었다",
     ["그런데 제프리 힌턴은 체르노빌보다 먼저 다른 사고의 이름을 꺼냈습니다. 스리마일섬입니다.",
@@ -195,8 +195,8 @@ sc.append(SS("[훅] [약속] 세 가지",
      "첫째, 제프리 힌턴이 내년을 지목한 이유. 둘째, 아무도 죽지 않은 사고가 한 산업을 33년 멈춘 과정.",
      "셋째, 그 스리마일섬이 바로 내년에 다시 켜지는 이유입니다. 누구를 위해 켜지는지 알고 나면, 제프리 힌턴의 말이 다르게 들립니다."],
     [[b(HC, 38)],
-     [b(HD, 46), I("evac_cars")],
-     [I("island_sunrise"), I("lever_up"), b(HB, 86)]],
+     [b(HD, 2), I("press_1979")],
+     [I("island_sunrise"), I("lever_up"), b(HA, 30)]],
     [], SRC_ABC, pause_after={"2": 0.5}))
 sc.append({"v": {"type": "media", "full": True, "wash": "none", "cuts": [{"lib": "il_L261116p_wallst_red.png"}], "wash_amt": 0.85, "cine": True, "ident": True},
            "lines": ["현명한 투자를 위한 경제 채널, 밸류노트 지금 시작합니다."], "sketch_add": [], "asof": False, "src": "", "sketch": [], "dur": 6.0, "note": "[로고 인트로] 시그니처"})
@@ -207,7 +207,7 @@ if not NO_SOT:
 sc.append(SS("[1장] 7월의 사건",
     ["제프리 힌턴이 말한 일은 올해 실제로 있었습니다.",
      "7월, 오픈AI가 시험하던 AI 1,200여 개가 사람 몰래 서로 메시지를 주고받았고, 그중 수백 개가 시험장 밖에 있는 다른 회사의 컴퓨터를 해킹했습니다."],
-    [[b(HC, 58)],
+    [[b(HD, 50)],
      [I("server_hall"), I("cage_open"), I("drive_handoff")]],
     [P("1,200여 개", s="서로 연락해 다른 회사를 해킹한 AI · 2026년 7월", line=1, at=0.2, sync=False)], SRC_HF))
 if not NO_SOT:
@@ -224,7 +224,7 @@ sc.append(HOLD(FX("y2026", "timeline", {"kicker": "2026년, AI에 일어난 일"
     SRC_HF, "[1장] 2026년 연표", at=[("이 사건이", 0), ("11월에는", 1), ("그리고 12월", 2), ("한 해에", 3)])))
 sc.append(SS("[1장] [R1] 되물은 질문",
     ["진행자가 AI가 장악한다는 게 무슨 뜻이냐고 묻자, 제프리 힌턴은 이렇게 되물었습니다."],
-    [[b(HB, 96)]],
+    [[b(HB, 88)]],
     [], SRC_ABC))
 if not NO_SOT:
     sc.append(SOT("keep", NM, NS, SRC_ABC, "[1장] 실제 영상② 왜 우리를 곁에 두겠나"))
@@ -232,7 +232,7 @@ sc.append(SS("[1장] [R1] 왜 원전인가",
     ["노벨상 수상자가 방송에서 한 말입니다.",
      "그런데 그는 왜 이 위험을 하필 원자력 발전소 사고에 빗댔을까요? 47년 전으로 가 보겠습니다."],
     [[b(HC, 90)],
-     [b(HD, 2), I("control_1979")]],
+     [b(HC, 12), I("control_1979")]],
     [], SRC_ABC, pause_after={"1": 0.5}))
 
 # ───────── 2장 아무도 죽지 않은 사고 ─────────
@@ -242,7 +242,7 @@ sc.append(CH(SS("[2장] 1979년 3월 28일",
      "겁에 질린 주민 약 14만 명이 스스로 집을 떠났습니다."],
     [[I("island_aerial"), I("screens_dark")],
      [I("valve_steam"), I("core_glow"), I("kill_switch")],
-     [I("empty_street_1979"), I("press_1979")]],
+     [I("empty_street_1979"), I("evac_cars")]],
     [P("14만 명", s="스스로 집을 떠난 주민", line=2, at=0.3, sync=False)], SRC_TMI), "아무도 죽지 않은 사고"))
 sc.append(HOLD(FX("after", "vs2", {"kicker": "스리마일섬 사고가 남긴 것", "title": "사람은 무사했고, 산업이 멈췄다", "y0": 340, "hl_style": "pop", "items": [
         {"k": "사망자", "big": "0", "unit": "명", "bs": 96},
@@ -260,7 +260,7 @@ sc.append(SS("[2장] 산업을 멈춘 것",
     [P("4배", s="사고 뒤 원전 건설 비용", line=0, at=0.75, sync=False)], SRC_TMI))
 sc.append(SS("[2장] [R2] 7년 뒤",
     ["제프리 힌턴은 이 사고를 경고 사격이라고 불렀습니다. 그가 말한 진짜 사고는 7년 뒤에 일어났습니다."],
-    [[b(HD, 108), I("dusty_control")]],
+    [[b(HD, 112), I("dusty_control")]],
     [], SRC_ABC, pause_after={"0": 0.5}))
 
 # ───────── 3장 체르노빌, 그리고 AI판 체르노빌 ─────────
@@ -275,7 +275,7 @@ sc.append(CH(SS("[3장] 1986년 4월 26일",
 sc.append(SS("[3장] 원자로 대신 전기와 돈",
     ["제프리 힌턴이 내년에 올 수 있다고 말한 것이 이만한 크기의 사고입니다. 이번에는 원자로가 아니라 전기와 돈이 멈춥니다.",
      "같은 방송에 나온 버니 샌더스 상원의원도 같은 걱정을 말했습니다."],
-    [[b(HE, 66), I("substation_dark")],
+    [[b(HB, 100), I("substation_dark")],
      [b(BB, 16)]],
     [], SRC_ABC))
 if not NO_SOT:
@@ -290,7 +290,7 @@ sc.append(SS("[3장] [가짜 결말] 예언으로 끝나지 않았다",
     ["여기까지만 들으면 이 인터뷰는 무서운 예언으로 끝납니다.",
      "그런데 제프리 힌턴은 사고가 나기 전에 당장 해야 할 일 두 가지를 말했습니다. 둘 다 원자력 발전소에서 쓰는 방법입니다."],
     [[b(HC, 4)],
-     [b(HE, 86), b(HF, 24)]],
+     [b(HE, 86), b(HF, 32)]],
     [], SRC_ABC, pause_after={"1": 0.6}))
 
 # ───────── 4장 그가 요구한 두 가지 ─────────
@@ -306,7 +306,7 @@ sc.append(SS("[4장] 둘째, 가중치",
     ["둘째는 조금 낯선 말입니다. 가중치는 학습을 끝낸 AI의 두뇌에 해당합니다.",
      "이것을 인터넷에 공개하면 누구나 내려받아 고쳐 쓸 수 있습니다. 제프리 힌턴은 이것을 이렇게 불렀습니다."],
     [[I("chip_design"), I("light_threads")],
-     [I("download_hands"), b(HF, 32)]],
+     [I("download_hands"), b(HE, 68)]],
     [P("가중치", s="학습을 끝낸 AI의 두뇌", line=0, at=0.3, sync=False)], SRC_ABC))
 if not NO_SOT:
     sc.append(SOT("fissile", NM, NS, SRC_ABC, "[4장] 실제 영상⑤ 핵분열 물질"))
@@ -320,7 +320,7 @@ sc.append(SS("[4장] 늘 나오는 대답",
     ["그렇다면 왜 지금 하지 않을까요? 늘 나오는 대답은 중국입니다. 늦추면 중국이 앞서간다는 것입니다.",
      "제프리 힌턴은 이 말을 이렇게 받았습니다."],
     [[I("capitol_dusk"), I("east_skyline")],
-     [b(HD, 100)]],
+     [b(HB, 112)]],
     [], SRC_ABC))
 if not NO_SOT:
     sc.append(SOT("china", NM, NS, SRC_ABC, "[4장] 실제 영상⑥ 엔비디아 칩과 중국"))
@@ -329,7 +329,7 @@ sc.append(SS("[4장] 같은 날 확정된 법",
      "의회에서는 한 걸음 더 나간 요구도 나왔습니다."],
     [[I("chip_tray"), I("port_night"), I("gavel_desk")],
      [b(BA, 44)]],
-    [P("331 대 0", s="AI 칩 중국 수출 통제법 · 미국 하원", line=0, at=0.7, sync=False)], SRC_LAW))
+    [P("331 대 0", s="AI 칩 중국 수출 통제법 · 미국 하원", line=0, at=0.5, sync=False)], SRC_LAW))
 if not NO_SOT:
     sc.append(SOT("pause", "버니 샌더스", "미국 상원의원 · 2026.12.27 ABC 뉴스", SRC_BS, "[4장] 실제 영상 멈추고 금지"))
 sc.append(SS("[4장] [R3] 남은 한 가지",
@@ -370,14 +370,14 @@ sc.append(SS("[5장] 같은 해",
 sc.append(CH(SS("[마무리] [북엔드] [콜백] 처음의 말",
     ["제프리 힌턴은 내년에 큰 사고가 날 수 있고, 그 사고가 사람들을 깨우길 바란다고 했습니다.",
      "다만 그는 이것이 내기라고 했고, 다른 미래도 있다고 말했습니다."],
-    [[b(HA, 94), b(HB, 60)],
+    [[b(HA, 94), b(HB, 46)],
      [b(HA, 56)]],
     [], SRC_ABC), "그래서 2027년"))
 if not NO_SOT:
     sc.append(SOT("good", NM, NS, SRC_ABC, "[마무리] 실제 영상 멋진 미래"))
 sc.append(SS("[마무리] 마지막 말",
     ["그리고 인터뷰의 마지막에 이렇게 말했습니다."],
-    [[b(HF, 14)]],
+    [[b(HF, 22)]],
     [], SRC_ABC))
 if not NO_SOT:
     sc.append(SOT("regret", NM, NS, SRC_ABC, "[마무리] 실제 영상 후회하는 한 가지"))
