@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_datacenter_dusk",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An enormous windowless data center campus at dusk with rows of cooling units on the roof and high-voltage power lines running toward it.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba8a-f265-7fe2-986d-1ad4eefd89d7",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba8a-f265-7fe2-986d-1ad4eefd89d7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba8a-f265-7fe2-986d-1ad4eefd89d7/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba8a-f265-7fe2-986d-1ad4eefd89d7",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba8a-f265-7fe2-986d-1ad4eefd89d7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba8a-f265-7fe2-986d-1ad4eefd89d7/cancel",
+  "expires_at": "2027-01-04T02:46:44.498364+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba8a-f265-7fe2-986d-1ad4eefd89d7/94951765-ba33-4e4b-850d-070f231b3dfb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229h_datacenter_dusk.png"
+}

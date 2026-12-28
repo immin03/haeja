@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_korea_fab",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A large modern semiconductor factory complex in Korea at dusk with lit windows and steam vents, seen from across a road.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba8a-d29d-78ac-8df5-dce8baad7e38",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba8a-d29d-78ac-8df5-dce8baad7e38/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba8a-d29d-78ac-8df5-dce8baad7e38/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba8a-d29d-78ac-8df5-dce8baad7e38",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba8a-d29d-78ac-8df5-dce8baad7e38/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba8a-d29d-78ac-8df5-dce8baad7e38/cancel",
+  "expires_at": "2027-01-04T02:46:37.373922+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba8a-d29d-78ac-8df5-dce8baad7e38/8152fbbd-8305-4465-8938-805608d24410.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229h_korea_fab.png"
+}

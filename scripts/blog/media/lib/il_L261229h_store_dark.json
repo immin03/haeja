@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_store_dark",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A convenience store at night with the power out, shelves lit only by a single flashlight beam, a customer seen from behind at the counter.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65/cancel",
+  "expires_at": "2027-01-04T02:44:57.536244+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba89-4f2d-7baf-95dd-4c8f1aa31c65/6ebf709e-7238-4b04-96e5-6ac6a4e81f06.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229h_store_dark.png"
+}
