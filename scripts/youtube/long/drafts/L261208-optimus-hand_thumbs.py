@@ -113,7 +113,7 @@ def render(t, out):
     if t.get("kind") == "chips": return render_chips(t, out)
     th = grade_full(t) if t.get("kind") == "full" else grade(t)
     L = vn2.logo_layer(30); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
-    D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * .60)
+    D = ImageDraw.Draw(th); LX = 64; MAXW = int(TW * t.get("maxw", .60))
     COL = {"w": WHITE, "pink": (*PINK, 255)}
     ft = F("ExtraBold", t.get("ts") or (80 if t.get("kind") == "full" else 74))   # 2026-11-30 23:40 대표 "첫째 줄도 좀 더 크게, 셋 다"
     z = t.get("bz", 124)
