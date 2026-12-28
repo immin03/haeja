@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c5_queue2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no signs, no signboards, no banners, no screens with content, no watermark, no recognizable faces, nobody facing the camera. Scene: A long queue of people in heavy winter coats seen from behind on a snowy Seoul sidewalk in December 1997 beside a plain grey stone wall, breath visible in the cold, grainy 1990s film look.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd77-6234-754c-b9ab-c2a16e3f4648",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd77-6234-754c-b9ab-c2a16e3f4648/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd77-6234-754c-b9ab-c2a16e3f4648/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd77-6234-754c-b9ab-c2a16e3f4648",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd77-6234-754c-b9ab-c2a16e3f4648/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd77-6234-754c-b9ab-c2a16e3f4648/cancel",
+  "expires_at": "2027-01-04T16:24:22.510394+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd77-6234-754c-b9ab-c2a16e3f4648/0c6a1a08-0050-4dc0-9f3f-8ab5ce3848ab.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261229y_c5_queue2.png"
+}
