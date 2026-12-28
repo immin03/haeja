@@ -193,7 +193,7 @@ sc.append(SS("[훅] 죽은 사람은 없었다",
 sc.append(SS("[훅] [약속] 세 가지",
     ["왜 그랬을까요? 오늘은 세 가지를 확인합니다.",
      "첫째, 제프리 힌턴이 내년을 지목한 이유. 둘째, 아무도 죽지 않은 사고가 한 산업을 33년 멈춘 과정.",
-     "셋째, 그 스리마일섬이 바로 내년에 다시 켜지는 이유입니다. 누구를 위해 켜지는지 알고 나면, 제프리 힌턴의 말이 다르게 들립니다."],
+     "셋째, 그 스리마일섬 원자력 발전소가 바로 내년에 재가동을 준비하는 이유입니다. 누구를 위한 재가동인지 알고 나면, 제프리 힌턴의 말이 다르게 들립니다."],
     [[b(HC, 38)],
      [b(HD, 2), I("press_1979")],
      [I("island_sunrise"), I("lever_up"), b(HA, 30)]],
@@ -245,9 +245,9 @@ sc.append(CH(SS("[2장] 1979년 3월 28일",
      [I("empty_street_1979"), I("evac_cars")]],
     [P("14만 명", s="스스로 집을 떠난 주민", line=2, at=0.3, sync=False)], SRC_TMI), "아무도 죽지 않은 사고"))
 sc.append(HOLD(FX("after", "vs2", {"kicker": "스리마일섬 사고가 남긴 것", "title": "사람은 무사했고, 산업이 멈췄다", "y0": 340, "hl_style": "pop", "items": [
-        {"k": "사망자", "big": "0", "unit": "명", "bs": 96},
-        {"k": "취소된 원전 주문", "big": "약 100", "unit": "건", "bs": 96, "color": "pink"},
-        {"k": "허가가 없던 기간", "big": "33", "unit": "년", "bs": 96, "color": "red"}]},
+        {"k": "사망자", "big": "0명", "unit": "", "bs": 88},
+        {"k": "취소된 원전 주문", "big": "약 100건", "unit": "", "bs": 88, "color": "pink"},
+        {"k": "허가가 없던 기간", "big": "33년", "unit": "", "bs": 88, "color": "red"}]},
     ["그런데 결과는 뜻밖이었습니다. 이 사고로 죽거나 다친 사람은 없었고, 밖으로 새어 나간 방사선도 아주 적었습니다.",
      "하지만 그 뒤 미국에서는 100건 가까운 원전 주문이 취소됐습니다.",
      "그리고 새 원전 건설 허가는 2012년까지, 33년 동안 한 건도 나오지 않았습니다."],
@@ -342,7 +342,7 @@ sc.append(SS("[4장] [R3] 남은 한 가지",
 # ───────── 5장 2027년, 스리마일섬 ─────────
 sc.append(CH(SS("[5장] 멈춰 있던 1호기",
     ["1979년에 사고가 난 것은 2호기였습니다. 바로 옆 1호기는 2019년에 수지가 맞지 않아 가동을 멈췄습니다.",
-     "그 1호기가 지금 다시 켜질 준비를 하고 있습니다. 한 회사가 이 발전소의 전기를 20년 동안 전부 사겠다고 계약했기 때문입니다."],
+     "그 1호기가 지금 재가동을 준비하고 있습니다. 한 회사가 이 발전소의 전기를 20년 동안 전부 사겠다고 계약했기 때문입니다."],
     [[I("control_modern"), I("plant_closed")],
      [b(CC, 52), I("turbine_hall"), b(CC, 59.5)]],
     [], SRC_CR), "2027년, 스리마일섬"))
@@ -360,7 +360,7 @@ sc.append(HOLD(FX("crane", "timeline", {"kicker": "스리마일섬 원자력 발
      "회사가 목표로 잡은 재가동 시점은 2027년입니다."],
     SRC_CR + " · " + SRC_FX, "[5장] 재가동 연표", at=[("1979년 사고", 0), ("2019년 가동", 1), ("2024년 마이크로", 2), ("회사가 목표로", 3)]), 1.4))
 sc.append(SS("[5장] 같은 해",
-    ["제프리 힌턴이 경고의 상징으로 고른 발전소가, 그가 지목한 바로 그 해에, AI에 전기를 대기 위해 다시 켜집니다.",
+    ["제프리 힌턴이 경고의 상징으로 고른 발전소가, 그가 지목한 바로 그 해에, AI에 전기를 대기 위해 다시 가동됩니다.",
      "다만 재가동은 미국 원자력규제위원회의 심사를 통과해야 하고, 날짜가 확정된 것은 아닙니다."],
     [[b(HC, 98), I("sunrise_towers"), I("pylons_plant")],
      [I("transformer_truck"), I("capitol_steps")]],
@@ -471,10 +471,10 @@ for _i, _s in enumerate(sc):
 base = json.load(open(HJ + '/scripts/youtube/long/specs/L261216-ai-swarm.json'))
 spec = {k: base[k] for k in ['format', 'world', 'notebook', 'overlay', 'look', 'roadmap', 'hook', 'design', 'synthetic_media'] if k in base}
 spec["music"] = dict(base["music"])
-TITLE = "제프리 힌턴 \"2027년, AI판 체르노빌이 올 수 있다\" | 사망자 0명 사고가 원전을 33년 멈춘 이유"
+TITLE = "AI 대부의 경고, 2027년 AI판 체르노빌이 터진다! | 노벨상 수상자 제프리 힌턴 인터뷰 분석"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261229-hinton-tmi",
- "scheduled_at": "2026-12-29T11:30:00+09:00", "manual": True, "qa_rev": 1,
+ "scheduled_at": "2026-12-28T19:30:00+09:00", "manual": True, "qa_rev": 2,
  "opening": "실제 영상형: 제프리 힌턴 '초기 경고 사격… 스리마일섬 같은 것… 2027년에는 체르노빌'(ABC 2026-12-27) → 노벨상 수상자 → 전기와 돈이 멈추는 일주일 → 먼저 꺼낸 스리마일섬(사망 0명, 33년) → 약속 셋",
  "hook_type": "가장 센 실제 영상 한마디 → 말한 사람 → 시청자의 일상으로 옮긴 공포 → 이상한 점(질문 하나) → 약속 셋(답은 가림)",
  "endscreen_target": "L261226-musk-retire", "endscreen_also": "L261216-ai-swarm",
@@ -484,7 +484,7 @@ spec.update({
  "description_head": "\"2027년에는 체르노빌에 해당하는 일이 있을 수 있습니다.\" AI의 대부로 불리는 노벨 물리학상 수상자 제프리 힌턴이 2026년 12월 27일 미국 ABC 뉴스에서 한 말입니다. 그는 그 앞에 다른 사고의 이름을 먼저 꺼냈습니다. 스리마일섬입니다.\n이 영상은 제프리 힌턴이 내년을 지목한 이유, 사망자가 없었던 스리마일섬 사고가 미국 원전 산업을 33년 동안 멈춰 세운 과정, 그가 당장 하자고 한 두 가지(출시 전 허가, 가중치 공개 금지), 그리고 그 스리마일섬 원전이 2027년 재가동을 목표로 다시 준비되고 있는 이유를 실제 영상으로 확인합니다.\n2027년에 무슨 일이 일어날지는 판단하지 않습니다. 특정 종목의 매수·매도 권유가 아닙니다.\n원고는 앤트로픽이 만든 AI(Claude)의 도움으로 작성했습니다. 앤트로픽은 이 영상이 다루는 AI 규제의 당사자이며, 공개된 사실과 발언만 다뤘습니다.",
  "description_en": "Geoffrey Hinton told ABC's This Week (Dec 27, 2026) that AI might have its Chernobyl in 2027, calling the Hugging Face incident its Three Mile Island. We follow his metaphor: what happened to US nuclear power after an accident that killed no one, the two rules he asks for, and why Three Mile Island Unit 1 is being prepared to restart for AI data centers. Not investment advice.",
  "pinned_comment": "2027년, 규칙이 사고보다 먼저 올 수 있을까요? 여러분의 생각을 댓글로 남겨 주세요.\n더 보기 👉 www.valuenote.co.kr\n\n※ 실제 영상: ABC 뉴스 「디스 위크」 2026-12-27(제프리 힌턴, 버니 샌더스). 숫자는 미국 원자력규제위원회·브루킹스연구소·네이처, 콘스텔레이션·미국 에너지부 발표 기준, 환율은 2026-12-22 기준. 매수·매도 권유가 아닙니다.",
- "hook_promises": ["제프리 힌턴이 내년을 지목한 이유", "아무도 죽지 않은 사고가 산업을 33년 멈춘 과정", "스리마일섬이 내년에 다시 켜지는 이유"],
+ "hook_promises": ["제프리 힌턴이 내년을 지목한 이유", "아무도 죽지 않은 사고가 산업을 33년 멈춘 과정", "스리마일섬 원전이 내년에 재가동을 준비하는 이유"],
  "hook_hide": ["마이크로소프트", "데이터센터"],
  "visual_review": {"photos_viewed": "2026-12-28 11:50~12:20 KST — 생성 사진 85장을 모음 시트 6장으로 직접 확인. 정면 얼굴(paper_stacks·blueprints_room·family_pack)·번호판(buses_1986)·글자(breaker_hand·store_dark·gauge_needle·plant_permit·wallet_coins)·맞지 않는 그림(blackout_city·city_dark·town_square_dark·steel_cask·cask_hall·factory_idle·reactor_ruin)은 쓰지 않음. ABC 방송 화면 12개 클립도 4초 간격 시트로 화면 속 인물 확인", "line_map": "2026-12-28: 모든 장면 화면을 문장별로 직접 지정(CUTS), 자동 채움 없음", "ai_person_ok": []},
  "viewer_question": "노벨상 수상자가 내년에 AI판 체르노빌이 온다는데, 실제로 무슨 일이 벌어진다는 건가",
@@ -496,7 +496,7 @@ spec.update({
  "orig_mode": "sot_test", "orig_mode_note": "실제 영상+한국어 자막(더빙 없음). 구간은 media/stt/ 받아쓰기와 무음 구간 측정으로 확정.",
  "voice_speed": 1.0,
  "photo_lift": base.get("photo_lift", 1.25),
- "thumb": {"photo": "hn_thumb_1.jpg", "focus_x": 0.6, "l1": "2027년", "l2": "AI판 체르노빌", "pos": "left"},
+ "thumb": {"photo": "hn_thumb_1.jpg", "focus_x": 0.6, "l1": "2027년 AI판", "l2": "체르노빌이 터진다!", "pos": "left"},
  "thumb_note": "3안은 drafts/L261229-hinton-tmi_thumbs.py(ABC 인터뷰 화면): A '노벨상 수상자 제프리 힌턴 / 2027년 / AI판 체르노빌' · B 'AI 대부가 먼저 꺼낸 원전 사고 / 사망자 0명 / 33년 멈췄다' · C '제프리 힌턴이 지목한 해 / 2027년 / 스리마일섬 재가동'",
  "scenes": sc,
 })
