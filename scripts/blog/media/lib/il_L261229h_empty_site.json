@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_empty_site",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A vast empty construction site with bare concrete foundations and rusted rebar where a power plant was never finished, weeds growing, grey sky.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba9d-8630-7e20-ab1f-231951c52f1b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9d-8630-7e20-ab1f-231951c52f1b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9d-8630-7e20-ab1f-231951c52f1b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba9d-8630-7e20-ab1f-231951c52f1b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9d-8630-7e20-ab1f-231951c52f1b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9d-8630-7e20-ab1f-231951c52f1b/cancel",
+  "expires_at": "2027-01-04T03:07:12.376323+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba9d-8630-7e20-ab1f-231951c52f1b/9e69479e-f0d4-4187-bbd2-f1c774b32167.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261229h_empty_site.png"
+}

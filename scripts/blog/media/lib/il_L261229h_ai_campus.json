@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_ai_campus",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A gigantic data center campus under construction at night, floodlit cranes and long windowless halls stretching to the horizon.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb/cancel",
+  "expires_at": "2027-01-04T03:08:40.383222+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba9f-06d9-77cd-8bd2-bc068ce24bdb/3db475ad-0b2a-4ce0-8670-f1fc0b5e97b6.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229h_ai_campus.png"
+}

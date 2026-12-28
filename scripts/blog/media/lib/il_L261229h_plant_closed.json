@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_plant_closed",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A nuclear power plant seen through a closed chain-link gate in autumn, cooling towers without any steam, fallen leaves on the access road.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba9e-ed62-74d5-b0c2-666056ece152",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9e-ed62-74d5-b0c2-666056ece152/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9e-ed62-74d5-b0c2-666056ece152/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba9e-ed62-74d5-b0c2-666056ece152",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9e-ed62-74d5-b0c2-666056ece152/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9e-ed62-74d5-b0c2-666056ece152/cancel",
+  "expires_at": "2027-01-04T03:08:33.484231+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba9e-ed62-74d5-b0c2-666056ece152/4640ef4e-00ec-48ea-b99a-7869711c1f59.png"
+   }
+  ]
+ },
+ "seconds": 7,
+ "file": "scripts/blog/media/lib/il_L261229h_plant_closed.png"
+}

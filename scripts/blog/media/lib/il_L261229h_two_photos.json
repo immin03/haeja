@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_two_photos",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Two faded old photographs lying on a wooden table, one showing cooling towers and one showing an abandoned ferris wheel, soft window light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03/cancel",
+  "expires_at": "2027-01-04T03:08:59.282598+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba9f-2ea5-7fc9-ba8c-bb9bbf04df03/ad2ec14c-6fc8-4a4f-a7c5-1f0d265129b6.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "scripts/blog/media/lib/il_L261229h_two_photos.png"
+}

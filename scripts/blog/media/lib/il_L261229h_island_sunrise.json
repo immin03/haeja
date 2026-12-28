@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229h_island_sunrise",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm tungsten and deep navy color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Aerial view at sunrise of a river island power plant with cooling towers, one tower starting to release a thin column of steam, golden light on the water.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2ba9f-07bd-7c79-8c95-67f397ffbb7d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9f-07bd-7c79-8c95-67f397ffbb7d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9f-07bd-7c79-8c95-67f397ffbb7d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2ba9f-07bd-7c79-8c95-67f397ffbb7d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2ba9f-07bd-7c79-8c95-67f397ffbb7d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2ba9f-07bd-7c79-8c95-67f397ffbb7d/cancel",
+  "expires_at": "2027-01-04T03:08:42.070542+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2ba9f-07bd-7c79-8c95-67f397ffbb7d/d607e938-40cf-4eed-af69-f739821385e9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229h_island_sunrise.png"
+}
