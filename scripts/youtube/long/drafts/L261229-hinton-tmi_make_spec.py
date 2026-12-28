@@ -474,7 +474,7 @@ spec["music"] = dict(base["music"])
 TITLE = "AI 대부의 경고, 2027년 AI판 체르노빌이 터진다! | 노벨상 수상자 제프리 힌턴 인터뷰 분석"
 spec.update({
  "id": ID, "company": "", "no_data": True, "series": "", "plan": "P261229-hinton-tmi",
- "scheduled_at": "2026-12-28T19:30:00+09:00", "manual": True, "qa_rev": 2,
+ "scheduled_at": "2026-12-28T19:30:00+09:00", "manual": True, "qa_rev": 3,
  "opening": "실제 영상형: 제프리 힌턴 '초기 경고 사격… 스리마일섬 같은 것… 2027년에는 체르노빌'(ABC 2026-12-27) → 노벨상 수상자 → 전기와 돈이 멈추는 일주일 → 먼저 꺼낸 스리마일섬(사망 0명, 33년) → 약속 셋",
  "hook_type": "가장 센 실제 영상 한마디 → 말한 사람 → 시청자의 일상으로 옮긴 공포 → 이상한 점(질문 하나) → 약속 셋(답은 가림)",
  "endscreen_target": "L261226-musk-retire", "endscreen_also": "L261216-ai-swarm",
