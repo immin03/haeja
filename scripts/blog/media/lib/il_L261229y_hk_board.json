@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_hk_board",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A currency exchange booth window on a Seoul shopping street at dusk, a softly glowing blurred rate board behind the glass, a customer seen from behind at the counter.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd71-8659-7576-8a69-ccf5c0e9fbdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd71-8659-7576-8a69-ccf5c0e9fbdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd71-8659-7576-8a69-ccf5c0e9fbdb/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd71-8659-7576-8a69-ccf5c0e9fbdb",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd71-8659-7576-8a69-ccf5c0e9fbdb/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd71-8659-7576-8a69-ccf5c0e9fbdb/cancel",
+  "expires_at": "2027-01-04T16:17:51.165034+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd71-8659-7576-8a69-ccf5c0e9fbdb/b5860b06-fdb9-4a98-a6c6-7c6ff57380c8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_hk_board.png"
+}

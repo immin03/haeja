@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c3_yeouido",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: The Seoul financial district skyline on a clear bright winter morning with the river in front, sunlight on glass towers.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd73-3acc-787a-b77f-eee9eeddef23",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-3acc-787a-b77f-eee9eeddef23/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-3acc-787a-b77f-eee9eeddef23/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd73-3acc-787a-b77f-eee9eeddef23",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-3acc-787a-b77f-eee9eeddef23/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-3acc-787a-b77f-eee9eeddef23/cancel",
+  "expires_at": "2027-01-04T16:19:41.824975+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd73-3acc-787a-b77f-eee9eeddef23/68f0cf5d-e12d-4450-aee6-8fc2d1b93dec.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c3_yeouido.png"
+}

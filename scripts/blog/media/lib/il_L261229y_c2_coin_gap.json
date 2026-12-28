@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c2_coin_gap",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Two stacks of coins on a dark table, one very tall and one short, lit from the side by a warm lamp.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd72-61e1-7d9a-969a-7714e77ad556",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd72-61e1-7d9a-969a-7714e77ad556/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd72-61e1-7d9a-969a-7714e77ad556/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd72-61e1-7d9a-969a-7714e77ad556",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd72-61e1-7d9a-969a-7714e77ad556/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd72-61e1-7d9a-969a-7714e77ad556/cancel",
+  "expires_at": "2027-01-04T16:18:47.507715+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd72-61e1-7d9a-969a-7714e77ad556/88ec50ce-0206-4f1c-b8f1-15dde7a7db12.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c2_coin_gap.png"
+}

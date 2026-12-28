@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c2_budget",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Tall stacks of budget binders on a long meeting table in a Japanese government office, officials in dark suits seen from behind.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd72-9679-7d33-b606-1b407f12f6db",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd72-9679-7d33-b606-1b407f12f6db/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd72-9679-7d33-b606-1b407f12f6db/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd72-9679-7d33-b606-1b407f12f6db",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd72-9679-7d33-b606-1b407f12f6db/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd72-9679-7d33-b606-1b407f12f6db/cancel",
+  "expires_at": "2027-01-04T16:19:03.040047+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd72-9679-7d33-b606-1b407f12f6db/01a2c499-5093-4f21-83f0-bf100e497a74.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c2_budget.png"
+}

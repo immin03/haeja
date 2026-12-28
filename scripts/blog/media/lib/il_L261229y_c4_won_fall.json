@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c4_won_fall",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A crumpled Korean banknote, out of focus, lying on a rain-wet pavement at night with city lights reflected around it.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd73-a530-747f-a156-f81209192441",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-a530-747f-a156-f81209192441/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-a530-747f-a156-f81209192441/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd73-a530-747f-a156-f81209192441",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-a530-747f-a156-f81209192441/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-a530-747f-a156-f81209192441/cancel",
+  "expires_at": "2027-01-04T16:20:09.374179+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd73-a530-747f-a156-f81209192441/89ef0d33-7be8-43a6-a6c9-f5243f5c4b3d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c4_won_fall.png"
+}

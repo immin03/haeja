@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c4_factory_owner",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A small factory owner seen from behind at a cluttered office desk at night in 2008 holding his head, loan papers spread out, machines visible through a window.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd73-a9cb-74b3-b6b7-3ae344699542",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-a9cb-74b3-b6b7-3ae344699542/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-a9cb-74b3-b6b7-3ae344699542/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd73-a9cb-74b3-b6b7-3ae344699542",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-a9cb-74b3-b6b7-3ae344699542/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-a9cb-74b3-b6b7-3ae344699542/cancel",
+  "expires_at": "2027-01-04T16:20:10.291140+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd73-a9cb-74b3-b6b7-3ae344699542/c2fea788-244a-4f3d-be78-a1e2ab384b1c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c4_factory_owner.png"
+}

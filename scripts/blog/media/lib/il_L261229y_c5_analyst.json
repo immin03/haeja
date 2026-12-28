@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c5_analyst",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An analyst's desk at night covered with printed line charts, fully blurred, a calculator and a ruler, a hand holding a pencil.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd73-e180-79de-b4a8-1943c3742709",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-e180-79de-b4a8-1943c3742709/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-e180-79de-b4a8-1943c3742709/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd73-e180-79de-b4a8-1943c3742709",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd73-e180-79de-b4a8-1943c3742709/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd73-e180-79de-b4a8-1943c3742709/cancel",
+  "expires_at": "2027-01-04T16:20:24.296538+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd73-e180-79de-b4a8-1943c3742709/3ed804d8-589f-41db-9593-87b8f9a63aeb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c5_analyst.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "il_L261229y_c3_two_boards",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, cool slate blue and warm amber color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Two dim glowing rate boards, fully blurred, on opposite walls of an empty bank trading hall at night.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bd72-cfb4-7843-a3a9-b446b7558576",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd72-cfb4-7843-a3a9-b446b7558576/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd72-cfb4-7843-a3a9-b446b7558576/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bd72-cfb4-7843-a3a9-b446b7558576",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bd72-cfb4-7843-a3a9-b446b7558576/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bd72-cfb4-7843-a3a9-b446b7558576/cancel",
+  "expires_at": "2027-01-04T16:19:14.165675+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bd72-cfb4-7843-a3a9-b446b7558576/c76c6003-5692-4969-8425-fbcd446d0a6e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L261229y_c3_two_boards.png"
+}
