@@ -53,6 +53,13 @@ P = {
  "power_lines": "High-voltage transmission towers marching across farmland toward a glowing horizon at sunset.",
  "breaker_hand": "A gloved hand gripping a large industrial breaker lever in a power plant switch room, about to push it up.",
  "transformer_truck": "A gigantic electrical transformer on a multi-axle heavy transport truck moving slowly through a plant gate, workers watching from behind.",
+ # 2차(12/28 모음 시트 검수 뒤 다시 생성): 불 켜진 창·번호판·상품 글자·컨테이너로 나온 컷 교체
+ "city_dark": "A wide view of a large city at night with the power completely out: every building is a black silhouette with no lit windows at all, a full moon and stars above, only a thin line of car headlights on one road.",
+ "apt_dark": "Korean apartment towers at night in a total power outage, all windows completely black, the towers as dark silhouettes against a moonlit cloudy sky, one tiny candle glow in a single window.",
+ "buses_far": "Seen from a rooftop far away, a very long column of cream-colored 1980s buses stretching down a wide Soviet avenue between apartment blocks on an overcast spring day, tiny figures boarding, no visible plates or markings.",
+ "shop_candle": "A small neighborhood shop counter at night during a power outage lit by one candle, bare wooden shelves in deep shadow, a customer's hands holding coins, everything else dark.",
+ "cask_hall": "A thick cylindrical stainless steel cask with heavy bolted lid standing alone on a concrete floor inside a secure hall with yellow safety rails, cool overhead light, no people, no markings.",
+ "town_square_dark": "People standing in a dark town square at dusk during a blackout looking up at unlit street lamps, seen from behind as silhouettes, deep blue sky.",
  # 마무리
  "sunrise_towers": "Sunrise behind the silhouettes of cooling towers on a river, calm water, a few birds, hopeful warm light.",
  "seoul_morning": "Morning commuters crossing a wide street in Seoul seen from behind, low winter sun between office towers.",
