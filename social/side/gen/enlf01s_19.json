@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_19",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an old Greek philosopher about 65 with a bald head, a snub nose and a short white beard, in a plain worn grey cloak, walking barefoot through a sunny ancient Athenian marketplace with a calm amused face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb7a-b6be-7e05-a942-d87442692389",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-b6be-7e05-a942-d87442692389/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-b6be-7e05-a942-d87442692389/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb7a-b6be-7e05-a942-d87442692389",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-b6be-7e05-a942-d87442692389/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-b6be-7e05-a942-d87442692389/cancel",
+  "expires_at": "2027-01-04T07:08:37.669084+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb7a-b6be-7e05-a942-d87442692389/6cf560fa-27df-423d-aff5-0b4615855562.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_19.png"
+}

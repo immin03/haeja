@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_18",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American man about 35 with slick dark hair, in a slim navy suit alone in an empty office late in the evening, tie loosened, rubbing his forehead anxiously while staring at papers on his desk, a worried insecure face, city dusk in the window behind. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb7a-9f96-726b-a6c1-a86c4c0086e9",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-9f96-726b-a6c1-a86c4c0086e9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-9f96-726b-a6c1-a86c4c0086e9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb7a-9f96-726b-a6c1-a86c4c0086e9",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-9f96-726b-a6c1-a86c4c0086e9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-9f96-726b-a6c1-a86c4c0086e9/cancel",
+  "expires_at": "2027-01-04T07:08:32.132122+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb7a-9f96-726b-a6c1-a86c4c0086e9/fb7db78f-5772-47c0-aba6-0a1dc15cf29a.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_18.png"
+}

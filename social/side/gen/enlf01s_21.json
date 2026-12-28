@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_21",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Black American woman about 55 with short natural grey hair, in a teal blouse and a grey blazer walking out of a glass office building into bright afternoon sun, shoulders back, a small private knowing smile, a bag on her shoulder. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22/cancel",
+  "expires_at": "2027-01-04T07:08:48.034381+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb7a-cb8b-7d64-bb9c-d7b60763ea22/1f8a51ed-7e13-4320-aa31-12d17897be61.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_21.png"
+}

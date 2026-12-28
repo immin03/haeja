@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_40",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American woman about 57 with shoulder-length silver-blonde hair, in a cream knitted cardigan sitting at a sunny kitchen table writing by hand in a paper notebook with a pen, a mug of coffee beside her, a thoughtful settled face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb78-ddc3-735c-a0cf-cea9f3d360a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb78-ddc3-735c-a0cf-cea9f3d360a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb78-ddc3-735c-a0cf-cea9f3d360a6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb78-ddc3-735c-a0cf-cea9f3d360a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb78-ddc3-735c-a0cf-cea9f3d360a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb78-ddc3-735c-a0cf-cea9f3d360a6/cancel",
+  "expires_at": "2027-01-04T07:06:37.041361+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb78-ddc3-735c-a0cf-cea9f3d360a6/c17c4e37-0fba-4252-9c62-939e980d9617.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_40.png"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "enlf01e_58",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. close portrait of the same man as the reference image (Roman emperor Marcus Aurelius) seated in a timber-beamed hall, his face completely calm and unchanged, steady gentle eyes looking slightly off-frame, soft daylight from the side. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb77-a852-7bb0-abf2-c78372bf881c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb77-a852-7bb0-abf2-c78372bf881c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb77-a852-7bb0-abf2-c78372bf881c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.049,
+ "usd_hf": 0.049,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb77-a852-7bb0-abf2-c78372bf881c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb77-a852-7bb0-abf2-c78372bf881c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb77-a852-7bb0-abf2-c78372bf881c/cancel",
+  "expires_at": "2027-01-04T07:05:34.983329+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb77-a852-7bb0-abf2-c78372bf881c/8880191d-b12e-4aeb-880a-339c7e4347fd.jpeg"
+   }
+  ]
+ },
+ "seconds": 25,
+ "file": "social/side/gen/enlf01e_58.jpeg"
+}

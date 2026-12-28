@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_47",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American man about 58 with short grey hair and a trimmed grey beard, in a dark green flannel shirt and a white American man about 30 with short brown hair and light stubble, in a grey hoodie sitting side by side on wooden porch steps in soft evening light, the older man speaking calmly with open hands, the younger man listening with his eyes lowered. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb79-2e8d-7df4-9fb4-2f218d29b207",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-2e8d-7df4-9fb4-2f218d29b207/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-2e8d-7df4-9fb4-2f218d29b207/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb79-2e8d-7df4-9fb4-2f218d29b207",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-2e8d-7df4-9fb4-2f218d29b207/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-2e8d-7df4-9fb4-2f218d29b207/cancel",
+  "expires_at": "2027-01-04T07:06:57.862611+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb79-2e8d-7df4-9fb4-2f218d29b207/6f96d75e-a6f7-46d3-b757-02cd9ee0af7b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_47.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_57",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a tall thin old Greek aristocrat about 75 with long white hair and a long thin white beard, in a deep-blue cloak, seen from behind striding out through the open wooden doors of a timber hall into daylight, two Roman guards with spears watching him go. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb79-9f75-7ff5-a7de-46c9ced36df1",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-9f75-7ff5-a7de-46c9ced36df1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-9f75-7ff5-a7de-46c9ced36df1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb79-9f75-7ff5-a7de-46c9ced36df1",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-9f75-7ff5-a7de-46c9ced36df1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-9f75-7ff5-a7de-46c9ced36df1/cancel",
+  "expires_at": "2027-01-04T07:07:26.053548+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb79-9f75-7ff5-a7de-46c9ced36df1/274c3a05-8155-46e6-a151-303d5767ffbb.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_57.png"
+}

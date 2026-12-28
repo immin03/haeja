@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_16",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Black American woman about 55 with short natural grey hair, in a teal blouse and a grey blazer sitting at an office meeting table slowly closing her notebook, eyes lowered, hurt but controlled face, blurred colleagues looking away. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb7a-9440-747e-bc10-3a00d3640213",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-9440-747e-bc10-3a00d3640213/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-9440-747e-bc10-3a00d3640213/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb7a-9440-747e-bc10-3a00d3640213",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb7a-9440-747e-bc10-3a00d3640213/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb7a-9440-747e-bc10-3a00d3640213/cancel",
+  "expires_at": "2027-01-04T07:08:29.265471+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb7a-9440-747e-bc10-3a00d3640213/42eb0dae-a16f-4827-b68a-757bb5d77bdc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_16.png"
+}

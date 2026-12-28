@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_43",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American man about 58 with short grey hair and a trimmed grey beard, in a dark green flannel shirt standing in his kitchen holding a phone to his ear, his face falling, hurt and taken aback, afternoon light through the kitchen window. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb79-1023-73fa-b997-9864918fdd7a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-1023-73fa-b997-9864918fdd7a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-1023-73fa-b997-9864918fdd7a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb79-1023-73fa-b997-9864918fdd7a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-1023-73fa-b997-9864918fdd7a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-1023-73fa-b997-9864918fdd7a/cancel",
+  "expires_at": "2027-01-04T07:06:49.527937+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb79-1023-73fa-b997-9864918fdd7a/eefef420-7121-4f4c-b17b-1b457bc4252b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_43.png"
+}

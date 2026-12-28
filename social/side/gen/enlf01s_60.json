@@ -1,0 +1,33 @@
+{
+ "id": "enlf01s_60",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a single rough-cut green emerald gemstone resting on a weathered grey stone slab in a shaft of warm sunlight, deep vivid green, ancient Roman courtyard blurred behind Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bb79-ba65-727b-b158-ea7a24995c0b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-ba65-727b-b158-ea7a24995c0b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-ba65-727b-b158-ea7a24995c0b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bb79-ba65-727b-b158-ea7a24995c0b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bb79-ba65-727b-b158-ea7a24995c0b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bb79-ba65-727b-b158-ea7a24995c0b/cancel",
+  "expires_at": "2027-01-04T07:07:34.405415+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bb79-ba65-727b-b158-ea7a24995c0b/a68948e8-29b3-42c6-aac0-1b06175ac88d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf01s_60.png"
+}
