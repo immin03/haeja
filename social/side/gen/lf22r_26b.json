@@ -1,0 +1,33 @@
+{
+ "id": "lf22r_26b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "the empty stalls of an ancient Athenian agora market at dawn before opening, painted clay pots, folded wool cloth and silver cups on wooden tables under linen awnings, stone colonnade behind. Empty scene with no people at all. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bf54-d5c9-771e-bd0e-e8c77f76a743",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf54-d5c9-771e-bd0e-e8c77f76a743/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf54-d5c9-771e-bd0e-e8c77f76a743/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bf54-d5c9-771e-bd0e-e8c77f76a743",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf54-d5c9-771e-bd0e-e8c77f76a743/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf54-d5c9-771e-bd0e-e8c77f76a743/cancel",
+  "expires_at": "2027-01-05T01:05:45.732350+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bf54-d5c9-771e-bd0e-e8c77f76a743/9eb0d09f-1b5a-4f5d-b970-58256a6f47b9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf22r_26b.png"
+}
