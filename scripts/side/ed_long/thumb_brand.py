@@ -102,9 +102,29 @@ def brand(im):
     put(im, (x2 + 22, y + 16), "아우렐리우스 황제", f2, IVORY, shadow=0.6)
 
 
+def plain_bg(top=(34, 30, 26), bot=(8, 7, 6)):
+    """12/28 대표 t3 = 문구만: 어두운 단색·그라데이션 바탕(그림 없음). 오른쪽 위가 살짝 밝은 대각선 그라데이션 + 가는 금색 테두리."""
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    t = np.clip((yy / H) * 0.6 + (1 - xx / W) * 0.4, 0, 1)[..., None]
+    a = np.array(top, np.float32) * (1 - t) + np.array(bot, np.float32) * t
+    im = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    ImageDraw.Draw(im).rectangle((18, 18, W - 19, H - 19), outline=(150, 112, 44), width=3)
+    return im
+
+
+def brand_small(im):
+    """t3 문구형 표식: 작은 「명상록」(명조 금색) 하나만, 오른쪽 아래."""
+    f = ImageFont.truetype(F_SERIF, 54)
+    w = ImageDraw.Draw(im).textlength("명상록", font=f)
+    put(im, (int(W - 60 - w), H - 104), "명상록", f, "gold", shadow=0.5)
+
+
 def make(spec, outdir):
-    im = bg(spec["bg"], spec.get("flip", False), spec.get("zoom", 1.25), spec.get("cx", 0.5),
-            spec.get("cy", 0.4), spec.get("to", 0.74), spec.get("ty", 0.44), spec.get("bright", 1.0))
+    if spec.get("plain"):
+        im = plain_bg(*(tuple(c) for c in spec.get("colors", [])[:2])) if spec.get("colors") else plain_bg()
+    else:
+        im = bg(spec["bg"], spec.get("flip", False), spec.get("zoom", 1.25), spec.get("cx", 0.5),
+                spec.get("cy", 0.4), spec.get("to", 0.74), spec.get("ty", 0.44), spec.get("bright", 1.0))
     d = ImageDraw.Draw(im)
     max_w = int(W * spec.get("width", 0.58))
     lines = spec["lines"]
@@ -119,7 +139,7 @@ def make(spec, outdir):
     fs = ImageFont.truetype(F_SUB, 46) if sub else None
     sub_h = (fs.size + 28) if sub else 0
     total = sum(b[3] - b[1] for *_, b in rows) + gap * (len(rows) - 1) + rule_h + sub_h
-    top, bottom = 150, H - 40            # 표식 아래 ~ 아래 여백
+    top, bottom = (60, H - 120) if spec.get("plain") else (150, H - 40)   # 표식 아래 ~ 아래 여백 (문구형은 표식이 아래 작게)
     y = top + max(0, (bottom - top - total) // 2)
     for t, c, f, b in rows:
         h = b[3] - b[1]
@@ -130,7 +150,7 @@ def make(spec, outdir):
             y += rule_h
     if sub:
         put(im, (LEFT, y + 6), sub, fs, (236, 230, 218), shadow=0.7)
-    brand(im)
+    brand_small(im) if spec.get("plain") else brand(im)
     out = os.path.join(outdir, spec["out"])
     im.save(out, quality=94)
     return out

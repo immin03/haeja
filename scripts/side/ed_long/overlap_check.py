@@ -133,6 +133,7 @@ def thumbs(new_files, past_glob=None):
     import glob
     past_glob = past_glob or os.path.join(HERE, "../../../docs/emperor/long/*_t[0-9].jpg")
     past = [p for p in sorted(glob.glob(past_glob)) if os.path.abspath(p) not in map(os.path.abspath, new_files)]
+    past = past[-12:]   # 12/28 대표 결정: 최근 12장하고만 비교(밝기를 올려 넘기지 말고 구도·배경색을 바꾼다)
     fails = []
     hs = {f: (_dhash(f), _layout(f)) for f in new_files + past}
     for i, a in enumerate(new_files):
