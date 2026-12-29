@@ -167,7 +167,7 @@ def copy_check(title, texts):
             fails.append(f"t{i}「{t}」: {len(flat)}자 — 22자 이하(두 줄, 줄당 8~11자)")
         if any(w[:2] in flat for w in words):
             hit_any = True
-        if not _re.search(r"\d|왜|\?|마라|하지|말고|된다|진다|않는|없다|이유|착각|순간|때", t):
+        if not _re.search(r"\d|왜|\?|마라|마세요|하지|말고|된다|진다|않는|없다|이유|착각|순간|때", t):
             fails.append(f"t{i}「{t}」: 숫자·질문·명령·결론이 없는 설명문 — 왜 눌러야 하는지 안 보임")
     if not hit_any:
         fails.append(f"3장 어디에도 제목 핵심어({' '.join(words[:4])})가 없음")

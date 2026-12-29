@@ -895,6 +895,8 @@ def caption_events(S, plan, vfile):
 # ---------- 본체 ----------
 def build(spec_path, t_from=0.0, t_to=None, preview=False, audio_only=False, chunk=None):
     S = json.load(open(spec_path)); base = os.path.dirname(os.path.abspath(spec_path))
+    global BAR
+    if S.get("bar") is not None: BAR = int(S["bar"])   # 12/28 대표: 위아래 검은 띠 없이 16:9 꽉 채움 — spec "bar": 0 (키가 없는 spec 은 그대로 131)
     root = os.path.abspath(os.path.join(base, S.get("root", "../../..")))
     P = lambda p: p if os.path.isabs(p) else os.path.join(root, p)
     vdir = P(S["voice_dir"]); gdir = P(S["gen_dir"])
@@ -1029,7 +1031,7 @@ def build(spec_path, t_from=0.0, t_to=None, preview=False, audio_only=False, chu
 def corner_logo(path, alpha):
     """우측 상단 로고: 위 검은 띠(BAR) 안 세로 가운데, 오른쪽 여백 56px. (x, y, rgb float, a float) 로 한 번만 준비."""
     lg = np.array(Image.open(path).convert("RGBA")); h, w = lg.shape[:2]
-    x = W - 56 - w; y = max(6, (BAR - h) // 2)
+    x = W - 56 - w; y = max(6, (BAR - h) // 2) if BAR >= 60 else 30   # 띠 없음: 화면 위 30px
     return x, y, lg[..., :3][..., ::-1].astype(np.float32), lg[..., 3:4].astype(np.float32) / 255.0 * alpha
 
 
