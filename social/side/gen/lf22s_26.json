@@ -1,0 +1,33 @@
+{
+ "id": "lf22s_26",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Greek philosopher about 65, short and stocky with a snub nose, a bald head and a bushy white beard, barefoot in a plain worn cloak, walking slowly through a crowded sunlit Athenian agora market full of pottery, fine cloth and silver cups on stalls, looking around with a cheerful, amused, contented face, bright daylight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bf34-8645-73da-ac28-19ff86158450",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf34-8645-73da-ac28-19ff86158450/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf34-8645-73da-ac28-19ff86158450/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bf34-8645-73da-ac28-19ff86158450",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf34-8645-73da-ac28-19ff86158450/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf34-8645-73da-ac28-19ff86158450/cancel",
+  "expires_at": "2027-01-05T00:30:26.638232+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bf34-8645-73da-ac28-19ff86158450/7ced3c97-8bdc-4dff-b85f-fbff4a00adf6.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf22s_26.png"
+}

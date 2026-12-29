@@ -1,0 +1,33 @@
+{
+ "id": "lf22tm_3",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "A Korean woman about 62 with a short grey bob and pearl earrings in a dark navy coat, sitting alone in a quiet taxi at night after a reunion, looking toward the camera with a lonely, envious, thoughtful face, soft passing amber street light. Photorealistic cinematic portrait photo, present-day Korea. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus dark background with no objects and no people. Crisp sharp detail on the skin and eyes, strong readable emotion. No text, no letters, no logos, no phone, no money.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bf34-68f1-7294-80e3-40d119c9c8a8",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf34-68f1-7294-80e3-40d119c9c8a8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf34-68f1-7294-80e3-40d119c9c8a8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bf34-68f1-7294-80e3-40d119c9c8a8",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf34-68f1-7294-80e3-40d119c9c8a8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf34-68f1-7294-80e3-40d119c9c8a8/cancel",
+  "expires_at": "2027-01-05T00:30:19.106056+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bf34-68f1-7294-80e3-40d119c9c8a8/cee8ffaf-73cb-46b1-9fdd-d80d274d32a3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf22tm_3.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf22tm_1",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "A Korean man about 63 with neatly combed grey hair, clean-shaven, in a charcoal wool coat, sitting alone in a dim apartment entrance at night after a reunion, looking toward the camera with a bitter, wistful, quietly hurt face, warm small ceiling light. Photorealistic cinematic portrait photo, present-day Korea. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus dark background with no objects and no people. Crisp sharp detail on the skin and eyes, strong readable emotion. No text, no letters, no logos, no phone, no money.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bf34-3875-70f6-8a87-b6d2489757d4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf34-3875-70f6-8a87-b6d2489757d4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf34-3875-70f6-8a87-b6d2489757d4/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bf34-3875-70f6-8a87-b6d2489757d4",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf34-3875-70f6-8a87-b6d2489757d4/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf34-3875-70f6-8a87-b6d2489757d4/cancel",
+  "expires_at": "2027-01-05T00:30:06.940700+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bf34-3875-70f6-8a87-b6d2489757d4/3309805d-d5cd-4c69-b610-71008c87842c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf22tm_1.png"
+}

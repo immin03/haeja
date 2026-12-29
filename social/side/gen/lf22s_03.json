@@ -1,0 +1,33 @@
+{
+ "id": "lf22s_03",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "five Korean men and women in their early sixties in smart casual clothes laughing and talking around a long table at a lively Korean restaurant reunion dinner, a Korean man about 63 with dyed black slicked-back hair and a broad confident grin, in a camel blazer at the centre raising his glass and talking proudly, warm evening light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2bf35-3272-7625-acbc-3f1d68384293",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf35-3272-7625-acbc-3f1d68384293/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf35-3272-7625-acbc-3f1d68384293/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2bf35-3272-7625-acbc-3f1d68384293",
+  "status_url": "https://api.higgsfield.ai/requests/01a2bf35-3272-7625-acbc-3f1d68384293/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2bf35-3272-7625-acbc-3f1d68384293/cancel",
+  "expires_at": "2027-01-05T00:31:10.672031+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2bf35-3272-7625-acbc-3f1d68384293/68ee5b44-658e-4f4e-adee-0c00dba5231f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf22s_03.png"
+}
