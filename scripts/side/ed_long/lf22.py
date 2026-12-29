@@ -26,8 +26,10 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {"d038": 2, "d051": 2}   # 12/29 조각 검사: d038 소리 끌림 0.63초 · d051 끝소리 끌기 1.59초 → take 2·0.9
+RETAKE = {"d038": 2, "d051": 2, "d003": 2}   # d003: 12/29 1차 렌더에서 1번 카드가 31.8초 → 3·4번째 줄을 한 줄로 합쳐 새로 녹음, d004 는 빼고(SKIP) 번호는 그대로   # 12/29 조각 검사: d038 소리 끌림 0.63초 · d051 끝소리 끌기 1.59초 → take 2·0.9
 RETAKE_FILE = {}
+SKIP = {"d004"}
+VOICE_ONLY = {"d003"}   # 이번 녹음 요청만   # 녹음 번호를 그대로 두려고 줄은 남기고 렌더·검사에서만 뺀다
 TITLE = "동창 모임만 다녀오면 마음이 쓰린 진짜 이유 | 명상록"
 THESIS = "남과 비교돼 쓰린 것은 그의 한 장면과 내 전부를 견주고, 겉옷만 보고, 한 가지 앞선 것을 전부로 여기고, 그가 치른 값을 안 보고, 내 기쁨을 잊고, 모두 곧 지나간다는 걸 잊어서이니, 전부를 전부와 견주고 내 기쁨으로 돌아가라"
 
@@ -70,7 +72,7 @@ G = [
  (f"{M} walking slowly home alone along a quiet lamp-lit neighbourhood street at night, hands in his coat pockets, head slightly lowered, deep in thought", "m", [
   "남과 비교돼 쓰린 그 마음이 왜 생기는지, 진짜 이유 여섯 가지와, 가라앉히는 법을 짚어 드리겠습니다."]),
  (f"{GRP} laughing and talking around a long table at a lively Korean restaurant reunion dinner, {F1} at the centre raising his glass and talking proudly, warm evening light", "m", [
-  "누구는 아들이 대기업 임원이 됐고, 누구는 제주에 집을 지었다는 얘기를, 웃으며 듣고 온 날입니다."]),
+  "임원이 된 아들, 제주에 지은 집 얘기를 웃으며 듣고 온 밤, 내 사십 년이 갑자기 초라해 보입니다."]),
  (f"{MH} sitting alone on a sofa in a dim quiet living room at night, his coat thrown over the armrest, looking at an old framed family photo on the side table with a sad, self-doubting face, warm lamp light", "m", [
   "그런데 집에 와 앉으니, 내가 살아온 사십 년이 갑자기 초라해 보입니다."]),
 
@@ -281,7 +283,7 @@ def rows():
             m = SRC_RE.search(t); src = m.group(1) if m else None; im = CROP.get(im, im)
             out.append({"k": f"d{n:03d}", "n": n, "g": gg, "img": im, "scene": sc, "kind": kd, "emp": True,
                         "text": SRC_RE.sub("", t).strip(), "src": src})
-    return out
+    return [r for r in out if r["k"] not in SKIP]
 
 
 def jobs():
@@ -319,9 +321,9 @@ def gen():
         for r in R_:
             rt = r["k"] in RETAKE
             V.append({"name": r["k"], "id": EMPV, "line": r["text"], "emotion": "tonedown",
-                      "tempo": 0.9 if rt else (OPEN_TEMPO if r["n"] <= OPEN_N else TEMPO), **({"take": RETAKE[r["k"]]} if rt else {})})
+                      "tempo": (OPEN_TEMPO if r["n"] <= OPEN_N else 0.9) if rt else (OPEN_TEMPO if r["n"] <= OPEN_N else TEMPO), **({"take": RETAKE[r["k"]]} if rt else {})})
         json.dump({"requested": "2026-12-29T09:40", "note": "lf22 동창 모임 비교 진짜 이유 6가지 · 황제 명일 첫 8줄 0.95 뒤 0.86", "tag": TAG, "keep": True,
-                   "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in V if not RETAKE or v["name"] in RETAKE]},
+                   "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in V if v["name"] in VOICE_ONLY] if VOICE_ONLY else [v for v in V if not RETAKE or v["name"] in RETAKE]},
                   open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(E_)}장 · 배경 {len(S_)}장 · 썸네일 {len(T_)}장 · 녹음 {len(R_)}줄 · 글자 {sum(len(r['text']) for r in R_)}")
 
