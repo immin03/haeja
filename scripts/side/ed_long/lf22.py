@@ -251,7 +251,12 @@ THUMBS_M = {   # t2 후보 — 현대 인물(황제와 한 화면에 섞지 않�
  f"{PFX}tm_2": "A Korean man about 63 with neatly combed grey hair and a grey turtleneck, standing on a cold street at night after a reunion dinner, glancing back toward the camera with a forced smile that does not reach his sad eyes, deep blue night and warm orange street light." + TM_TAIL,
  f"{PFX}tm_3": "A Korean woman about 62 with a short grey bob and pearl earrings in a dark navy coat, sitting alone in a quiet taxi at night after a reunion, looking toward the camera with a lonely, envious, thoughtful face, soft passing amber street light." + TM_TAIL,
 }
-REDO = {}
+REDO = {   # 12/29 격자: 사구 위 황제가 떠 있는 듯 작음(e_30) · 시장 배경에 현대 옷차림 사람들(s_26b) · 옛 사진 대신 젊은이들이 앉아 있음(s_29b) · 아내가 젊어 보임(s_06)
+ "lf22e_30": f"{EMP} standing firmly on the sandy crest of a low sea dune at sunset, seen from the waist up and close, fine golden sand blowing past his feet, his red cloak moving in the wind, looking at the drifting sand with a serene, wise face, golden light",
+ "lf22s_26b": "the empty stalls of an ancient Athenian agora market at dawn before opening, painted clay pots, folded wool cloth and silver cups on wooden tables under linen awnings, stone colonnade behind. Empty scene with no people at all",
+ "lf22s_29b": "close-up of one faded old printed paper group photograph with curled edges lying flat on a wooden restaurant table beside a glass of barley tea, the photo shows small blurry figures of a group of young people, warm light. Empty scene with no people at all",
+ "lf22s_06": f"{MH} lying awake in bed at midnight in a dark bedroom, his face lit softly by his phone screen, looking at it with an envious, sinking face, beside him {WF} asleep with her eyes closed, both clearly in their sixties",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
