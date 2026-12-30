@@ -1,0 +1,33 @@
+{
+ "id": "enlf02s_53",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American man about 64 with white hair and a weathered kind face, in a faded denim shirt standing on a back porch in fresh morning light, holding a folded sheet of paper in one hand and looking out over a frosty yard with a calm, released, lighter face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5d0-59bd-76be-9b01-f1f9b6896490",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d0-59bd-76be-9b01-f1f9b6896490/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d0-59bd-76be-9b01-f1f9b6896490/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5d0-59bd-76be-9b01-f1f9b6896490",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d0-59bd-76be-9b01-f1f9b6896490/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d0-59bd-76be-9b01-f1f9b6896490/cancel",
+  "expires_at": "2027-01-06T07:18:22.157386+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5d0-59bd-76be-9b01-f1f9b6896490/474d4b66-7a21-4ae6-8b1f-02ba77d5508e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02s_53.png"
+}

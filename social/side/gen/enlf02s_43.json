@@ -1,0 +1,33 @@
+{
+ "id": "enlf02s_43",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American woman about 56 with chin-length auburn hair streaked with grey, in a navy blue cardigan dropping an envelope into a blue street mailbox on a sunny sidewalk, a calm, relieved half smile, bare winter trees behind her. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5d0-130e-7884-8f68-67885be82893",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d0-130e-7884-8f68-67885be82893/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d0-130e-7884-8f68-67885be82893/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5d0-130e-7884-8f68-67885be82893",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d0-130e-7884-8f68-67885be82893/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d0-130e-7884-8f68-67885be82893/cancel",
+  "expires_at": "2027-01-06T07:18:04.275422+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5d0-130e-7884-8f68-67885be82893/e6dd5a8d-a6a6-49e8-9fdd-8e1936026283.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02s_43.png"
+}

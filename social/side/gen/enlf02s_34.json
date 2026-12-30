@@ -1,0 +1,33 @@
+{
+ "id": "enlf02s_34",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Latino American man about 52 with short black hair greying at the temples, in a blue work shirt and a Latino American man about 58 with a grey mustache and slicked-back grey hair, in a brown leather jacket standing a little apart at a smoking backyard grill on a sunny afternoon, not hugging, simply talking calmly, each holding a paper plate. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5d1-bda5-78aa-aa65-a3e7405d642c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-bda5-78aa-aa65-a3e7405d642c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-bda5-78aa-aa65-a3e7405d642c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5d1-bda5-78aa-aa65-a3e7405d642c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-bda5-78aa-aa65-a3e7405d642c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-bda5-78aa-aa65-a3e7405d642c/cancel",
+  "expires_at": "2027-01-06T07:19:53.257296+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5d1-bda5-78aa-aa65-a3e7405d642c/b3fd2835-0340-4ede-a4f9-cb5fbd70941e.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02s_34.png"
+}

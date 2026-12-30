@@ -1,0 +1,33 @@
+{
+ "id": "enlf02s_16",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wedding reception in a bright banquet hall, a white American man about 62 with thick grey hair and wire glasses, in a tan sport jacket smiling broadly and shaking hands with a Black American man about 60 with a bald head and a short white beard, in a grey quarter-zip sweater, who stands stiff and unsmiling in a dark suit, guests and white flowers blurred behind them. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5d1-0c4f-7188-b50f-9b14ee251cd1",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-0c4f-7188-b50f-9b14ee251cd1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-0c4f-7188-b50f-9b14ee251cd1/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5d1-0c4f-7188-b50f-9b14ee251cd1",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-0c4f-7188-b50f-9b14ee251cd1/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-0c4f-7188-b50f-9b14ee251cd1/cancel",
+  "expires_at": "2027-01-06T07:19:07.975517+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5d1-0c4f-7188-b50f-9b14ee251cd1/c4be73c5-fea4-48a7-a936-fb2224c7c0e1.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02s_16.png"
+}

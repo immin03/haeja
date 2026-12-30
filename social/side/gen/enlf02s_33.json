@@ -1,0 +1,33 @@
+{
+ "id": "enlf02s_33",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Latino American man about 52 with short black hair greying at the temples, in a blue work shirt sitting on the tailgate of a pickup truck in a driveway at golden hour, holding a small old photograph in both hands and looking at it with a softened, remembering face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5d1-b3ea-77ae-a93e-7da284ca113a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-b3ea-77ae-a93e-7da284ca113a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-b3ea-77ae-a93e-7da284ca113a/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5d1-b3ea-77ae-a93e-7da284ca113a",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-b3ea-77ae-a93e-7da284ca113a/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-b3ea-77ae-a93e-7da284ca113a/cancel",
+  "expires_at": "2027-01-06T07:19:51.750766+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5d1-b3ea-77ae-a93e-7da284ca113a/0b2f864d-ab64-4f81-b1ff-0d4de534c5ef.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02s_33.png"
+}

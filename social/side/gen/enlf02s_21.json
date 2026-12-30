@@ -1,0 +1,33 @@
+{
+ "id": "enlf02s_21",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Roman bronze theater mask with a fixed smiling face lying on a rough wooden table beside a folded wool cloak, soft window light on a plain stone wall Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5d1-3a0e-7e36-8f91-36e19daa2c12",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-3a0e-7e36-8f91-36e19daa2c12/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-3a0e-7e36-8f91-36e19daa2c12/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5d1-3a0e-7e36-8f91-36e19daa2c12",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5d1-3a0e-7e36-8f91-36e19daa2c12/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5d1-3a0e-7e36-8f91-36e19daa2c12/cancel",
+  "expires_at": "2027-01-06T07:19:24.467936+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5d1-3a0e-7e36-8f91-36e19daa2c12/9b092973-b99c-4a23-8cf3-551a978add6c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02s_21.png"
+}
