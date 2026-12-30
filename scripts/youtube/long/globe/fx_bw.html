@@ -401,8 +401,8 @@ function vs2(C,t){
     g.save(); g.globalAlpha=a; const gr=g.createLinearGradient(0,y,0,y+ch);
     if(act&&HS==='fill'){ gr.addColorStop(0,'rgba(255,92,124,'+(0.95*sw)+')'); gr.addColorStop(1,'rgba(230,60,95,'+(0.95*sw)+')'); } else { gr.addColorStop(0,'rgba(255,255,255,0.07)'); gr.addColorStop(1,'rgba(255,255,255,0.015)'); }
     g.fillStyle=gr; g.beginPath(); g.roundRect(x,y,cw,ch,28); g.fill(); g.lineWidth=it.hi?3+2*(1-sw):1.5; g.strokeStyle=it.hi?PINK:'rgba(225,225,228,0.16)'; if(it.hi){ g.shadowColor='rgba(255,77,109,0.55)'; g.shadowBlur=36+40*(1-sw)+(HS==='pop'?20:0); } g.stroke(); g.restore();
-    txt(it.k,cx,y+90,52,act&&HS==='fill'?'#15151a':IVORY,800,'center',a);
-    const an=ease(cl((t-TI-0.45)/0.6))*dim; txt(it.big,cx,y+(it.unit?250:280),Math.max(TYPE.big,it.bs||130),col,800,'center',an); if(it.unit) txt(it.unit,cx,y+345,52,col,800,'center',an);
+    /* 2026-12-30 대표 "칸이 꽉 차 답답하다": 칸 안 글자는 좌우 여백(칸 너비의 12%)을 남기고, 넘치면 그 칸 글자만 줄인다 */ const PADW=cw*0.76; _fit(it.k,cx,y+90,PADW,52,act&&HS==='fill'?'#15151a':IVORY,800,'center',a);
+    const an=ease(cl((t-TI-0.45)/0.6))*dim; _fit(it.big,cx,y+(it.unit?250:280),PADW,Math.max(TYPE.big,it.bs||130),col,800,'center',an); if(it.unit) _fit(it.unit,cx,y+345,PADW,52,col,800,'center',an);
     (it.sub?String(it.sub).split('\n'):[]).forEach((l,k)=>txtS(l,cx,y+420+k*44,40,act&&HS==='fill'?'#15151a':'#e8e8ea',700,'center',an));
     g.restore();
   });
