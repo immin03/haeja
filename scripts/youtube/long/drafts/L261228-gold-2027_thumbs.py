@@ -4,37 +4,31 @@ import os, sys, importlib.util
 from PIL import ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("g3", os.path.join(HERE, "L261124-gold-3_thumbs_v2.py")); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
-SETS = [   # 2026-12-30 18:47 대표: 몇 편인지 적고, "2027년 전망"을 크게, 금리 인상 확률 칩은 빼고, 이것만 보고도 알 수 있게
-    dict(file="thumb_a.jpg", g2=True, photo="gold_2862_a.jpg", fx=.6, chip="금값 4편", pink_chip=True, l0=[("2027년 전망", "w")], z0=1.0, l1=[("금값", "gold"), (" 1월보다 ", "w"), ("-43%", "pink")], l2=[("지금 사야 할까?", "w")]),
-    dict(file="thumb_b.jpg", g2=True, photo="il_L261124g_thumb_goldbars.jpeg", fx=.55, chip="금값 4편", pink_chip=True, l0=[("2027년 전망", "w")], z0=1.0, l1=[("금값", "gold"), (" 바닥 신호 5개", "w")], l2=[("지금 몇 개 켜졌나?", "pink")]),
-    dict(file="thumb_c.jpg", g2=True, photo="il_L261124g_goldvault_wide.jpeg", fx=.6, chip="금값 4편", pink_chip=True, l0=[("금 한 돈 ", "w"), ("101만 → 58만원", "pink")], l1=[("2027년 ", "w"), ("금값 전망", "gold")], l2=[("지금 사도 될까?", "w")]),
+SETS = [   # 2026-12-30 18:49 대표: 디자인 더 신경, 톤 일치(색이 너무 여러 개) → 흰색 + 핑크만, 세 안 같은 배치(작은 윗줄 · 큰 두 줄 · 핑크는 마지막 줄과 칩에만), 사진 밝기도 맞춤
+    dict(file="thumb_a.jpg", g2=True, photo="gold_2862_a.jpg", fx=.6, dim=.62, chip="금값 4편", top="금값, 1월보다 -43%", l1="2027년 금값 전망", l2="지금 사야 할까?"),
+    dict(file="thumb_b.jpg", g2=True, photo="il_L261124g_thumb_goldbars.jpeg", fx=.55, dim=.9, chip="금값 4편", top="금값 바닥 신호 5개", l1="2027년 금값 전망", l2="지금 몇 개 켜졌나?"),
+    dict(file="thumb_c.jpg", g2=True, photo="il_L261124g_goldvault_wide.jpeg", fx=.6, dim=.8, chip="금값 4편", top="금 한 돈, 1년 사이", l1="2027년 금값 전망", l2="101만 → 58만원"),
 ]
 sp3 = importlib.util.spec_from_file_location("g3a", os.path.join(HERE, "L261124-gold-3_thumbs.py")); G3 = importlib.util.module_from_spec(sp3); sp3.loader.exec_module(G3)
 def render_g2(t, out):
-    """금 2편 대표 썸네일 틀: 밝은 금괴 사진 + 위 칩 + 큰 두 줄('금값'은 금색, 숫자는 핑크)"""
-    from PIL import Image
+    """세 안 공통 틀: 어두운 금 사진 + 핑크 칩(몇 편) + 작은 윗줄(흰색) + 큰 두 줄(흰색 · 핑크). 색은 흰색과 핑크만"""
+    from PIL import Image, ImageEnhance
     th = G3.photo(t["photo"], t["fx"]); TW, TH = G3.TW, G3.TH
+    th = ImageEnhance.Brightness(ImageEnhance.Color(th.convert("RGB")).enhance(.85)).enhance(t.get("dim", .8)).convert("RGBA")
     g = Image.new("RGBA", (TW, TH)); d = ImageDraw.Draw(g)
-    for y in range(TH // 5, TH): d.line([0, y, TW, y], fill=(0, 0, 0, int(245 * ((y - TH / 5) / (TH * 4 / 5)) ** .9)))
-    th.alpha_composite(g); D = ImageDraw.Draw(th); fb = G3.F("ExtraBold", 50)
-    bw = D.textlength(t["chip"], font=fb) + 48
-    if t.get("pink_chip"): D.rounded_rectangle([40, 32, 40 + bw, 108], 14, fill=(*G3.PINK, 255)); D.text((64, 40), t["chip"], font=fb, fill=(255, 255, 255))
-    else: D.rounded_rectangle([40, 32, 40 + bw, 108], 14, fill=(255, 255, 255, 255)); D.text((64, 40), t["chip"], font=fb, fill=(16, 22, 40))
-    if t.get("ep"):
-        x2 = 40 + bw + 14; bw2 = D.textlength(t["ep"], font=fb) + 48; D.rounded_rectangle([x2, 32, x2 + bw2, 108], 14, fill=(16, 26, 54, 255)); D.text((x2 + 24, 40), t["ep"], font=fb, fill=(255, 255, 255))
+    for x in range(TW): d.line([x, 0, x, TH], fill=(6, 7, 10, int(120 * max(0, 1 - x / (TW * .9)) ** 1.1)))
+    th.alpha_composite(g); g = Image.new("RGBA", (TW, TH)); d = ImageDraw.Draw(g)
+    for y in range(TH // 4, TH): d.line([0, y, TW, y], fill=(6, 7, 10, int(235 * ((y - TH / 4) / (TH * 3 / 4)) ** 1.0)))
+    th.alpha_composite(g); D = ImageDraw.Draw(th); fb = G3.F("ExtraBold", 50); PK = (*G3.PINK, 255); LX = 64
+    bw = D.textlength(t["chip"], font=fb) + 48; D.rounded_rectangle([LX - 24, 32, LX - 24 + bw, 108], 14, fill=PK); D.text((LX, 40), t["chip"], font=fb, fill=(255, 255, 255))
     L = G3.vn2.logo_layer(34); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
-    COL = {"w": G3.WHITE, "gold": (240, 214, 150, 255), "pink": (*G3.PINK, 255)}; LX = 64; z = 128
-    while max(ImageDraw.Draw(th).textlength("".join(p_ for p_, _ in t[k]), font=G3.F("Heavy", z)) for k in ("l1", "l2")) > TW - LX - 40: z -= 4
-    f = G3.F("Heavy", z); y2 = TH - 62 - f.size; y1 = y2 - 22 - f.size
-    rows = [(t["l1"], y1, f), (t["l2"], y2, f)]
-    if t.get("l0"):
-        z0 = int(z * t.get("z0", .8))
-        while ImageDraw.Draw(th).textlength("".join(p_ for p_, _ in t["l0"]), font=G3.F("Heavy", z0)) > TW - LX - 40: z0 -= 4
-        f0 = G3.F("Heavy", z0); rows.insert(0, (t["l0"], y1 - 26 - f0.size, f0))
-    for parts, y, ff in rows:
-        x = LX
-        for txt, c in parts:
-            G3.shadow_text(th, (x, y), txt, ff, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=ff)
+    z = 132
+    while max(ImageDraw.Draw(th).textlength(t[k_], font=G3.F("Heavy", z)) for k_ in ("l1", "l2")) > TW - LX - 60: z -= 4
+    f = G3.F("Heavy", z); ft = G3.F("ExtraBold", 66)
+    y2 = TH - 58 - f.size; y1 = y2 - 20 - f.size; yt = y1 - 34 - ft.size
+    G3.shadow_text(th, (LX + 22, yt), t["top"], ft, (255, 255, 255, 255))
+    ImageDraw.Draw(th).rectangle([LX, yt + 8, LX + 8, yt + ft.size + 6], fill=PK)   # 윗줄 앞 핑크 세로 막대
+    G3.shadow_text(th, (LX, y1), t["l1"], f, G3.WHITE); G3.shadow_text(th, (LX, y2), t["l2"], f, PK)
     th.convert("RGB").save(out, quality=92); print(t["file"], z)
 def render(t, out):
     if t.get("g2"): return render_g2(t, out)
