@@ -1,0 +1,33 @@
+{
+ "id": "enlf02r_26",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a completely bare wooden workbench in an old home garage, the wall above it is an empty pegboard with nothing hanging on it, only bare metal hooks and faint dusty outlines, one forgotten work glove on the bench, afternoon light through a small window Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c5e3-334c-7396-895c-3f6116f90f5e",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5e3-334c-7396-895c-3f6116f90f5e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5e3-334c-7396-895c-3f6116f90f5e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c5e3-334c-7396-895c-3f6116f90f5e",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c5e3-334c-7396-895c-3f6116f90f5e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c5e3-334c-7396-895c-3f6116f90f5e/cancel",
+  "expires_at": "2027-01-06T07:39:00.653491+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c5e3-334c-7396-895c-3f6116f90f5e/8dd69c39-6265-44a0-99c3-d7c30faf895b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf02r_26.png"
+}
