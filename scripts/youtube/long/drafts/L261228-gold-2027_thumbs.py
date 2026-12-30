@@ -4,12 +4,35 @@ import os, sys, importlib.util
 from PIL import ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("g3", os.path.join(HERE, "L261124-gold-3_thumbs_v2.py")); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
-SETS = [   # 12/28 00:15 대표 "2027년 금값 전망이 썸네일 메인 캐치프레이즈 및 제목" → 큰 첫 줄은 세 안 모두 "2027년 금값 전망", 둘째 줄만 다르게. 내려가는 화살표 유지
-    dict(file="thumb_a.jpg", photo="il_L261124g_goldvault_wide.jpeg", shift=.34, top="금 한 돈, 1월보다 -42%", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("101만 → 58만원", "w")], arrow=True),
-    dict(file="thumb_b.jpg", photo="il_L261124g_thumb_goldbars.jpeg", shift=.36, top="금 한 돈 101만 → 58만원", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("지금 사도 될까?", "w")], arrow=True),
-    dict(file="thumb_c.jpg", photo="il_L261124g_ring_box_macro.jpeg", shift=.2, top="금 한 돈 101만 → 58만원", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("월가는 80만원", "w")], arrow=True),
+SETS = [   # 2026-12-30 17:44 대표: ① 금 1·2편에서 연속으로 쓴 썸네일 틀 ② 잘 됐던 바닥 신호(계기판) 틀 ③ 2027년 금값 전망
+    dict(file="thumb_a.jpg", g2=True, photo="gold_2862_a.jpg", fx=.6, chip="금리 인상 확률 85%", ep="2027 전망", l1=[("금값", "gold"), (" 1월보다 ", "w"), ("-43%", "pink")], l2=[("지금 사야 할까?", "w")]),
+    dict(file="thumb_b.jpg", g2=True, photo="il_L261124g_thumb_goldbars.jpeg", fx=.55, chip="2027 금값 전망", pink_chip=True, l1=[("금값", "gold"), (" 바닥 신호 5개", "w")], l2=[("지금 몇 개 켜졌나?", "pink")]),
+    dict(file="thumb_c.jpg", photo="il_L261124g_goldvault_wide.jpeg", shift=.34, top="금 한 돈, 1월보다 -43%", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("101만 → 58만원", "w")], arrow=True),
 ]
+sp3 = importlib.util.spec_from_file_location("g3a", os.path.join(HERE, "L261124-gold-3_thumbs.py")); G3 = importlib.util.module_from_spec(sp3); sp3.loader.exec_module(G3)
+def render_g2(t, out):
+    """금 2편 대표 썸네일 틀: 밝은 금괴 사진 + 위 칩 + 큰 두 줄('금값'은 금색, 숫자는 핑크)"""
+    from PIL import Image
+    th = G3.photo(t["photo"], t["fx"]); TW, TH = G3.TW, G3.TH
+    g = Image.new("RGBA", (TW, TH)); d = ImageDraw.Draw(g)
+    for y in range(TH // 3, TH): d.line([0, y, TW, y], fill=(0, 0, 0, int(240 * ((y - TH / 3) / (TH * 2 / 3)) ** 1.1)))
+    th.alpha_composite(g); D = ImageDraw.Draw(th); fb = G3.F("ExtraBold", 50)
+    bw = D.textlength(t["chip"], font=fb) + 48
+    if t.get("pink_chip"): D.rounded_rectangle([40, 32, 40 + bw, 108], 14, fill=(*G3.PINK, 255)); D.text((64, 40), t["chip"], font=fb, fill=(255, 255, 255))
+    else: D.rounded_rectangle([40, 32, 40 + bw, 108], 14, fill=(255, 255, 255, 255)); D.text((64, 40), t["chip"], font=fb, fill=(16, 22, 40))
+    if t.get("ep"):
+        x2 = 40 + bw + 14; bw2 = D.textlength(t["ep"], font=fb) + 48; D.rounded_rectangle([x2, 32, x2 + bw2, 108], 14, fill=(16, 26, 54, 255)); D.text((x2 + 24, 40), t["ep"], font=fb, fill=(255, 255, 255))
+    L = G3.vn2.logo_layer(34); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
+    COL = {"w": G3.WHITE, "gold": (240, 214, 150, 255), "pink": (*G3.PINK, 255)}; LX = 64; z = 128
+    while max(ImageDraw.Draw(th).textlength("".join(p_ for p_, _ in t[k]), font=G3.F("Heavy", z)) for k in ("l1", "l2")) > TW - LX - 40: z -= 4
+    f = G3.F("Heavy", z); y2 = TH - 70 - f.size; y1 = y2 - 30 - f.size
+    for parts, y in ((t["l1"], y1), (t["l2"], y2)):
+        x = LX
+        for txt, c in parts:
+            G3.shadow_text(th, (x, y), txt, f, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=f)
+    th.convert("RGB").save(out, quality=92); print(t["file"], z)
 def render(t, out):
+    if t.get("g2"): return render_g2(t, out)
     th = T.base(t); L = T.vn2.logo_layer(30); th.alpha_composite(L, (T.TW - 40 - L.width + 12, 34))
     if t.get("arrow"):   # 내려가는 꺾은선 화살표(자료 그래프가 아니라 기호) — 오른쪽 위에서 아래로
         from PIL import Image, ImageFilter
