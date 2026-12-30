@@ -20,7 +20,7 @@ NARR, EMPV = V["N"]["voice_id"], V["M"]["voice_id"]
 N_TEMPO, M_TEMPO = 1.0, 0.92          # Marcus's own words a little slower
 GAP, M_GAP = 0.75, 1.0
 OPEN_N, OPEN_GAP = 4, 0.35            # first 4 lines: tight, item 1 card before 25 s
-RETAKE = {}
+RETAKE = {"d016": 2}   # 12/30 voice gate piece check: d016 dragging sound 0.62 s → new take
 TITLE = "They Will NEVER Apologize. Do This Instead | Stoicism"
 THESIS = ("An apology is a line only the other person can write, so waiting for it hands them the key to your peace: stop rehearsing it, "
           "see what it would cost them, leave the wrong where it happened, settle your own side, and forgive without the meeting.")
