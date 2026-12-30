@@ -1,0 +1,180 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 코인베이스는 크리스마스 아침 입금 버그 하나로 어떻게 1천억 원 넘게 털렸을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">코인베이스는 크리스마스 아침 입금 버그 하나로 어떻게 1천억 원 넘게 털렸을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b261230w/01.jpg" alt="화면에 가득 찬 프로그램 코드" width="720"></p>
+<p><br></p>
+<p><span style="color:#000000">2026년 크리스마스 아침, 미국 가상자산 거래소 코인베이스의 지갑들이 이상하게 움직였습니다. 어떤 계좌에 돈이 들어오자마자 그중 99%가 빠져나갔어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">돈이 또 들어오면 또 거의 다 나갔습니다. 사람이 손으로 하기는 어려운 박자였어요. 블록체인 거래를 지켜보는 분석가들이 회사보다 먼저 이 장면을 퍼 날랐습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더 이상한 일은 그 전에도 있었습니다. 한 보안 연구자는 같은 지갑들에서 12월 20일과 23일에 작은 출금이 있었다고 짚었어요. 누군가 연습을 했을 수 있다는 거예요. 코인베이스는 같은 버그였는지 아직 확인하지 않았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">코인베이스의 보안 책임자는 그날 짧은 글을 올렸습니다. 입금을 처리하는 프로그램의 버그 때문에 회사 돈 &#39;적은 금액&#39;이 빠져나갔고, 고객 돈은 건드려지지 않았다는 내용이었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">분석 업체 룩온체인이 추정한 그 &#39;적은 금액&#39;은 약 8,600만 달러, 우리 돈 1천억 원이 넘습니다. 코인베이스가 지난 분기 본업으로 번 돈보다 많아요. 저는 이 소식을 보다가 2012년 뉴욕의 한 회사가 떠올랐습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">2012년, 45분 만에 회사를 내준 나이트캐피털</span></b></span></p>
+
+<p><span style="color:#000000">2012년 8월 1일 아침, 뉴욕 증시가 열렸습니다. 미국 주식 주문을 대신 내주던 나이트캐피털의 컴퓨터가 그 순간부터 엉뚱한 주문을 쏟아내기 시작했어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">고객 주문 몇백 건을 처리하려던 프로그램이 45분 동안 400만 건 넘는 주문을 냈습니다. 원인은 오래전에 쓰지 않게 된 코드였어요. 새 프로그램을 깔다가 잠자던 옛 코드가 다시 깨어난 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">미국 증권거래위원회 조사를 보면, 장이 열리기 전에 이미 경고 이메일이 97통이나 와 있었습니다. 아무도 그 메일을 보고 멈추지 않았어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">나이트캐피털이 잃은 돈은 4억 6천만 달러가 넘었습니다. 회사는 일주일도 안 돼 투자자들에게 급히 돈을 받아 겨우 살아남았어요. 그 대가로 회사 지분의 절반을 훌쩍 넘게 내줬고, 그해 12월 다른 회사에 팔리기로 했습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">2018년, 천 원이 천 주가 된 날</span></b></span></p>
+
+<p><span style="color:#000000">한국에도 비슷한 아침이 있었습니다. 2018년 4월 6일, 삼성증권 직원이 우리사주 배당을 입력하다가 &#39;천 원&#39;을 넣어야 할 자리에 &#39;천 주&#39;를 넣었어요. 결재한 팀장도 이 실수를 그냥 지나쳤습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">직원 계좌에 찍힌 주식은 28억 주가 넘었습니다. 삼성증권이 실제로 발행한 주식의 서른 배가 넘는 양이었어요. 세상에 없는 주식이 계좌에서는 진짜처럼 보였습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">직원 열여섯 명이 삼십 분 남짓 사이에 그 주식 일부를 시장에 팔았습니다. 주가는 거래가 몇 번이나 멈출 만큼 출렁였어요. 회사가 직원 계좌의 주문을 막기까지 37분이 걸렸습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">두 사건은 닮았습니다. 컴퓨터는 장부에 적힌 숫자를 그대로 믿었어요. 그 숫자가 진짜 돈인지 확인하는 일은 사람이 늦게 했고, 그 사이에 진짜 돈이 빠져나갔습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">털린 돈이 사상 최대였던 해</span></b></span></p>
+
+<p><span style="color:#000000">2026년은 가상자산 업계에 유난히 거친 해였습니다. 블록체인 분석 회사 체이널리시스는 이달, 올해 도난당한 가상자산이 사상 최대라고 발표했어요. 지난해의 두 배가 넘습니다. 그중 절반이 훨씬 넘는 돈이 10월 세계 최대 거래소 바이낸스 해킹 한 건에서 나왔고요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">한국 거래소도 예외가 아니었어요. 업비트는 지난해 11월 27일 새벽 약 445억 원어치의 가상자산을 도난당했습니다. 여섯 해 전 이더리움을 털렸던 날과 같은 11월 27일이었어요. 해커들도 기념일을 챙기는 모양입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">업비트는 잃은 돈을 회사 돈으로 전부 메우겠다고 발표했습니다. 이번 코인베이스도 고객 돈은 멀쩡하고 회사 돈이 나갔다고 했고요. 거래소가 사고를 당하면 결국 회사 돈으로 메웁니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">코인베이스가 버텨 온 해</span></b></span></p>
+
+<p><span style="color:#000000">코인베이스는 2021년 4월 나스닥에 상장했습니다. 미국 증시에 오른 첫 대형 가상자산 회사였고, 한국 개인 투자자들도 많이 산 종목이었어요. 2025년 5월에는 가상자산만 다루는 회사로는 처음으로 S&amp;P 500 지수에 들어갔습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">올해는 시장이 도와주지 않았어요. 비트코인 값이 크게 꺾였고, 코인베이스 주가는 크리스마스 직전까지 올해에만 약 55% 빠져 있었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 3분기 실적이 반가웠습니다. 영업이익 6,170만 달러로 올해 처음 본업에서 흑자를 냈거든요. 그리고 한 분기가 지난 크리스마스 아침, 버그 하나가 그보다 많은 돈을 가져갔습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">그래도 별일 아니라는 사람들</span></b></span></p>
+
+<p><span style="color:#000000">물론 이 사고를 크게 보지 않는 사람도 많습니다. 고객 돈은 무사했어요. 빼돌린 돈 일부는 다른 거래소에서 동결됐다는 보안 업체 발표도 나왔습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다만 거래소가 파는 건 결국 믿음입니다. 고객은 내 돈이 장부에 적힌 그대로 있다고 믿고 거래소에 돈을 맡겨요. 그 장부를 다루는 프로그램이 한 번 틀렸다는 사실은 금액보다 오래 남을 수 있습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">거래소 장부의 숫자와 지갑 속 진짜 코인</span></b></span></p>
+
+<p><span style="color:#000000">코인베이스는 버그가 정확히 어떻게 작동했는지 아직 밝히지 않았습니다. 그래서 거래소 입금이 원래 어떻게 처리되는지만 짚어 볼게요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">내가 거래소에 코인을 보내면 그 코인은 거래소가 관리하는 큰 지갑으로 들어갑니다. 거래소는 자기 장부에 &#39;이 사람 몫이 얼마&#39;라고 적어요. 내가 출금을 누르면 거래소는 장부를 보고 그 큰 지갑에서 진짜 코인을 꺼내 보내 줍니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">여기서 장부와 지갑이 어긋나면 문제가 생깁니다. 실제로 들어온 돈보다 장부에 더 많이 적히면, 그 차이만큼은 회사 코인이 대신 나가요. 삼성증권의 유령 주식이 계좌 숫자로는 멀쩡히 팔렸던 것과 같은 구조입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 거래소는 입금이 블록체인에서 몇 번 확인됐는지, 장부 합계와 지갑 잔고가 맞는지를 끊임없이 대조합니다. 이번 일은 그 대조 어딘가에 빈틈이 있었다는 뜻이에요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">사고 뉴스를 볼 때 쓰는 질문 하나</span></b></span></p>
+
+<p><span style="color:#000000">코인베이스 사고 같은 뉴스를 볼 때 제가 쓰는 계산이 하나 있습니다. 잃은 돈을 그 회사가 가진 현금으로 나눠 보는 거예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">코인베이스는 9월 말 기준 현금 86억 달러를 들고 있었습니다. 추정 손실을 이걸로 나누면 1% 정도예요. 통장에 백만 원 있는 사람이 만 원을 잃은 크기입니다. 아프지만 회사가 흔들릴 숫자는 아니에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">나이트캐피털은 반대였습니다. 잃은 돈이 회사가 감당할 수 있는 크기를 넘었어요. 그래서 구조 자금을 받는 대가로 회사의 주인이 바뀌었습니다.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b261230w/02.png" alt="코인베이스 크리스마스 사고 손실과 회사가 가진 돈" width="720"></p><p><span style="color:#555555;font-size:14px">코인베이스 크리스마스 사고 손실과 회사가 가진 돈</span></p>
+<p><br></p>
+<p><span style="color:#000000">내 돈을 맡긴 거래소나 증권사가 사고를 냈다는 뉴스를 봤다면, 이 질문 하나면 충분합니다. 잃은 돈이 그 회사 금고에서 몇 퍼센트인가. 그리고 그 돈을 고객이 아니라 회사가 메우는가.</span></p>
+<p><br></p>
+<p><span style="color:#000000">앞으로 저는 두 가지를 보려고 합니다. 코인베이스가 내년 초 4분기 실적에서 손실을 공식 금액으로 얼마라고 적는지, 그리고 이번 일 뒤에도 고객이 맡긴 돈이 줄지 않는지입니다. 거래소에게는 앞의 숫자보다 뒤의 숫자가 더 무섭습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">나이트캐피털에는 장이 열리기 전에 경고 메일 97통이 와 있었습니다. 삼성증권에는 결재 도장이 하나 더 있었고요. 컴퓨터는 크리스마스에도 장부에 적힌 숫자를 믿고 일합니다. 그 숫자가 진짜 돈인지 묻는 일만큼은 아직 사람 몫이에요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">코인베이스처럼 미국에 상장된 다른 회사들의 숫자가 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/?utm_source=naver&amp;utm_campaign=b261230w">기업 숫자 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#코인베이스 #코인베이스해킹 #가상자산거래소 #비트코인 #업비트 #삼성증권 #나이트캐피털 #체이널리시스 #바이낸스 #유령주식</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 코인베이스 사고는 더블록(2026년 12월 26일)·블리핑컴퓨터(2026년 12월 26일)·스톡트위츠(2026년 12월 27일)·스톡애널리시스(2026년 12월 25일)·TIKR, 나이트캐피털은 미국 증권거래위원회(2013년 10월 16일)·NPR(2012년 8월 2일)·NBC뉴스·폭스비즈니스(2012년 12월 19일), 삼성증권 배당 사고는 뉴시스(2018년 4월 9일·5월 8일)·서울신문(2018년 4월 9일), 가상자산 도난 규모는 체이널리시스 발표를 다룬 코인텔레그래프(2026년 12월 17일)·코인센트럴(2026년 12월 18일), 업비트 사고는 한국경제·뉴시스(2025년 11월 27~28일), 환율은 뉴시스(2026년 12월 24일, 1달러 1,335.4원), 코인베이스 상장과 지수 편입은 포천(2021년 4월 14일)·더블록(2025년 5월 12일), 2025년 5월 사고는 SBS Biz(2025년 5월 16일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b261230w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b261230w/01.jpg" download="valuenote-b261230w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b261230w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b261230w/02.png" download="valuenote-b261230w-2.png"><img src="https://www.valuenote.co.kr/naver/b261230w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2026-12-30 10:34</b> · 작성</div><div class="small" style="margin:4px 0"><b>2026-12-30 10:34</b> · 새 글 (v9)</div><div class="small" style="margin:4px 0"><b>2026-12-30 10:37</b> · 검토 2회 반영</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 화면에 가득 찬 프로그램 코드]\n\n2026년 크리스마스 아침, 미국 가상자산 거래소 코인베이스의 지갑들이 이상하게 움직였습니다. 어떤 계좌에 돈이 들어오자마자 그중 99%가 빠져나갔어요.\n\n돈이 또 들어오면 또 거의 다 나갔습니다. 사람이 손으로 하기는 어려운 박자였어요. 블록체인 거래를 지켜보는 분석가들이 회사보다 먼저 이 장면을 퍼 날랐습니다.\n\n더 이상한 일은 그 전에도 있었습니다. 한 보안 연구자는 같은 지갑들에서 12월 20일과 23일에 작은 출금이 있었다고 짚었어요. 누군가 연습을 했을 수 있다는 거예요. 코인베이스는 같은 버그였는지 아직 확인하지 않았습니다.\n\n코인베이스의 보안 책임자는 그날 짧은 글을 올렸습니다. 입금을 처리하는 프로그램의 버그 때문에 회사 돈 '적은 금액'이 빠져나갔고, 고객 돈은 건드려지지 않았다는 내용이었어요.\n\n분석 업체 룩온체인이 추정한 그 '적은 금액'은 약 8,600만 달러, 우리 돈 1천억 원이 넘습니다. 코인베이스가 지난 분기 본업으로 번 돈보다 많아요. 저는 이 소식을 보다가 2012년 뉴욕의 한 회사가 떠올랐습니다.\n\n■ 2012년, 45분 만에 회사를 내준 나이트캐피털\n\n2012년 8월 1일 아침, 뉴욕 증시가 열렸습니다. 미국 주식 주문을 대신 내주던 나이트캐피털의 컴퓨터가 그 순간부터 엉뚱한 주문을 쏟아내기 시작했어요.\n\n고객 주문 몇백 건을 처리하려던 프로그램이 45분 동안 400만 건 넘는 주문을 냈습니다. 원인은 오래전에 쓰지 않게 된 코드였어요. 새 프로그램을 깔다가 잠자던 옛 코드가 다시 깨어난 겁니다.\n\n미국 증권거래위원회 조사를 보면, 장이 열리기 전에 이미 경고 이메일이 97통이나 와 있었습니다. 아무도 그 메일을 보고 멈추지 않았어요.\n\n나이트캐피털이 잃은 돈은 4억 6천만 달러가 넘었습니다. 회사는 일주일도 안 돼 투자자들에게 급히 돈을 받아 겨우 살아남았어요. 그 대가로 회사 지분의 절반을 훌쩍 넘게 내줬고, 그해 12월 다른 회사에 팔리기로 했습니다.\n\n■ 2018년, 천 원이 천 주가 된 날\n\n한국에도 비슷한 아침이 있었습니다. 2018년 4월 6일, 삼성증권 직원이 우리사주 배당을 입력하다가 '천 원'을 넣어야 할 자리에 '천 주'를 넣었어요. 결재한 팀장도 이 실수를 그냥 지나쳤습니다.\n\n직원 계좌에 찍힌 주식은 28억 주가 넘었습니다. 삼성증권이 실제로 발행한 주식의 서른 배가 넘는 양이었어요. 세상에 없는 주식이 계좌에서는 진짜처럼 보였습니다.\n\n직원 열여섯 명이 삼십 분 남짓 사이에 그 주식 일부를 시장에 팔았습니다. 주가는 거래가 몇 번이나 멈출 만큼 출렁였어요. 회사가 직원 계좌의 주문을 막기까지 37분이 걸렸습니다.\n\n두 사건은 닮았습니다. 컴퓨터는 장부에 적힌 숫자를 그대로 믿었어요. 그 숫자가 진짜 돈인지 확인하는 일은 사람이 늦게 했고, 그 사이에 진짜 돈이 빠져나갔습니다.\n\n■ 털린 돈이 사상 최대였던 해\n\n2026년은 가상자산 업계에 유난히 거친 해였습니다. 블록체인 분석 회사 체이널리시스는 이달, 올해 도난당한 가상자산이 사상 최대라고 발표했어요. 지난해의 두 배가 넘습니다. 그중 절반이 훨씬 넘는 돈이 10월 세계 최대 거래소 바이낸스 해킹 한 건에서 나왔고요.\n\n한국 거래소도 예외가 아니었어요. 업비트는 지난해 11월 27일 새벽 약 445억 원어치의 가상자산을 도난당했습니다. 여섯 해 전 이더리움을 털렸던 날과 같은 11월 27일이었어요. 해커들도 기념일을 챙기는 모양입니다.\n\n업비트는 잃은 돈을 회사 돈으로 전부 메우겠다고 발표했습니다. 이번 코인베이스도 고객 돈은 멀쩡하고 회사 돈이 나갔다고 했고요. 거래소가 사고를 당하면 결국 회사 돈으로 메웁니다.\n\n■ 코인베이스가 버텨 온 해\n\n코인베이스는 2021년 4월 나스닥에 상장했습니다. 미국 증시에 오른 첫 대형 가상자산 회사였고, 한국 개인 투자자들도 많이 산 종목이었어요. 2025년 5월에는 가상자산만 다루는 회사로는 처음으로 S&P 500 지수에 들어갔습니다.\n\n올해는 시장이 도와주지 않았어요. 비트코인 값이 크게 꺾였고, 코인베이스 주가는 크리스마스 직전까지 올해에만 약 55% 빠져 있었습니다.\n\n그래서 3분기 실적이 반가웠습니다. 영업이익 6,170만 달러로 올해 처음 본업에서 흑자를 냈거든요. 그리고 한 분기가 지난 크리스마스 아침, 버그 하나가 그보다 많은 돈을 가져갔습니다.\n\n■ 그래도 별일 아니라는 사람들\n\n물론 이 사고를 크게 보지 않는 사람도 많습니다. 고객 돈은 무사했어요. 빼돌린 돈 일부는 다른 거래소에서 동결됐다는 보안 업체 발표도 나왔습니다.\n\n다만 거래소가 파는 건 결국 믿음입니다. 고객은 내 돈이 장부에 적힌 그대로 있다고 믿고 거래소에 돈을 맡겨요. 그 장부를 다루는 프로그램이 한 번 틀렸다는 사실은 금액보다 오래 남을 수 있습니다.\n\n■ 거래소 장부의 숫자와 지갑 속 진짜 코인\n\n코인베이스는 버그가 정확히 어떻게 작동했는지 아직 밝히지 않았습니다. 그래서 거래소 입금이 원래 어떻게 처리되는지만 짚어 볼게요.\n\n내가 거래소에 코인을 보내면 그 코인은 거래소가 관리하는 큰 지갑으로 들어갑니다. 거래소는 자기 장부에 '이 사람 몫이 얼마'라고 적어요. 내가 출금을 누르면 거래소는 장부를 보고 그 큰 지갑에서 진짜 코인을 꺼내 보내 줍니다.\n\n여기서 장부와 지갑이 어긋나면 문제가 생깁니다. 실제로 들어온 돈보다 장부에 더 많이 적히면, 그 차이만큼은 회사 코인이 대신 나가요. 삼성증권의 유령 주식이 계좌 숫자로는 멀쩡히 팔렸던 것과 같은 구조입니다.\n\n그래서 거래소는 입금이 블록체인에서 몇 번 확인됐는지, 장부 합계와 지갑 잔고가 맞는지를 끊임없이 대조합니다. 이번 일은 그 대조 어딘가에 빈틈이 있었다는 뜻이에요.\n\n■ 사고 뉴스를 볼 때 쓰는 질문 하나\n\n코인베이스 사고 같은 뉴스를 볼 때 제가 쓰는 계산이 하나 있습니다. 잃은 돈을 그 회사가 가진 현금으로 나눠 보는 거예요.\n\n코인베이스는 9월 말 기준 현금 86억 달러를 들고 있었습니다. 추정 손실을 이걸로 나누면 1% 정도예요. 통장에 백만 원 있는 사람이 만 원을 잃은 크기입니다. 아프지만 회사가 흔들릴 숫자는 아니에요.\n\n나이트캐피털은 반대였습니다. 잃은 돈이 회사가 감당할 수 있는 크기를 넘었어요. 그래서 구조 자금을 받는 대가로 회사의 주인이 바뀌었습니다.\n\n[사진: 코인베이스 크리스마스 사고 손실과 회사가 가진 돈]\n\n내 돈을 맡긴 거래소나 증권사가 사고를 냈다는 뉴스를 봤다면, 이 질문 하나면 충분합니다. 잃은 돈이 그 회사 금고에서 몇 퍼센트인가. 그리고 그 돈을 고객이 아니라 회사가 메우는가.\n\n앞으로 저는 두 가지를 보려고 합니다. 코인베이스가 내년 초 4분기 실적에서 손실을 공식 금액으로 얼마라고 적는지, 그리고 이번 일 뒤에도 고객이 맡긴 돈이 줄지 않는지입니다. 거래소에게는 앞의 숫자보다 뒤의 숫자가 더 무섭습니다.\n\n나이트캐피털에는 장이 열리기 전에 경고 메일 97통이 와 있었습니다. 삼성증권에는 결재 도장이 하나 더 있었고요. 컴퓨터는 크리스마스에도 장부에 적힌 숫자를 믿고 일합니다. 그 숫자가 진짜 돈인지 묻는 일만큼은 아직 사람 몫이에요.\n\n코인베이스처럼 미국에 상장된 다른 회사들의 숫자가 궁금한 분은 아래에 정리해 뒀어요.\n\n기업 숫자 더 보기 https://www.valuenote.co.kr/?utm_source=naver&utm_campaign=b261230w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 코인베이스 사고는 더블록(2026년 12월 26일)·블리핑컴퓨터(2026년 12월 26일)·스톡트위츠(2026년 12월 27일)·스톡애널리시스(2026년 12월 25일)·TIKR, 나이트캐피털은 미국 증권거래위원회(2013년 10월 16일)·NPR(2012년 8월 2일)·NBC뉴스·폭스비즈니스(2012년 12월 19일), 삼성증권 배당 사고는 뉴시스(2018년 4월 9일·5월 8일)·서울신문(2018년 4월 9일), 가상자산 도난 규모는 체이널리시스 발표를 다룬 코인텔레그래프(2026년 12월 17일)·코인센트럴(2026년 12월 18일), 업비트 사고는 한국경제·뉴시스(2025년 11월 27~28일), 환율은 뉴시스(2026년 12월 24일, 1달러 1,335.4원), 코인베이스 상장과 지수 편입은 포천(2021년 4월 14일)·더블록(2025년 5월 12일), 2025년 5월 사고는 SBS Biz(2025년 5월 16일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#코인베이스 #코인베이스해킹 #가상자산거래소 #비트코인 #업비트 #삼성증권 #나이트캐피털 #체이널리시스 #바이낸스 #유령주식";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b261230w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
