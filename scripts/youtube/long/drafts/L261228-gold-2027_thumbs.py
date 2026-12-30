@@ -4,10 +4,10 @@ import os, sys, importlib.util
 from PIL import ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("g3", os.path.join(HERE, "L261124-gold-3_thumbs_v2.py")); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
-SETS = [   # 2026-12-30 17:44 대표: ① 금 1·2편에서 연속으로 쓴 썸네일 틀 ② 잘 됐던 바닥 신호(계기판) 틀 ③ 2027년 금값 전망
-    dict(file="thumb_a.jpg", g2=True, photo="gold_2862_a.jpg", fx=.6, chip="금리 인상 확률 85%", ep="2027 전망", l1=[("금값", "gold"), (" 1월보다 ", "w"), ("-43%", "pink")], l2=[("지금 사야 할까?", "w")]),
-    dict(file="thumb_b.jpg", g2=True, photo="il_L261124g_thumb_goldbars.jpeg", fx=.55, chip="2027 금값 전망", pink_chip=True, l1=[("금값", "gold"), (" 바닥 신호 5개", "w")], l2=[("지금 몇 개 켜졌나?", "pink")]),
-    dict(file="thumb_c.jpg", photo="il_L261124g_goldvault_wide.jpeg", shift=.34, top="금 한 돈, 1월보다 -43%", l1=[("2027년 ", "w"), ("금값 전망", "pink")], l2=[("101만 → 58만원", "w")], arrow=True),
+SETS = [   # 2026-12-30 18:47 대표: 몇 편인지 적고, "2027년 전망"을 크게, 금리 인상 확률 칩은 빼고, 이것만 보고도 알 수 있게
+    dict(file="thumb_a.jpg", g2=True, photo="gold_2862_a.jpg", fx=.6, chip="금값 4편", pink_chip=True, l0=[("2027년 전망", "w")], z0=1.0, l1=[("금값", "gold"), (" 1월보다 ", "w"), ("-43%", "pink")], l2=[("지금 사야 할까?", "w")]),
+    dict(file="thumb_b.jpg", g2=True, photo="il_L261124g_thumb_goldbars.jpeg", fx=.55, chip="금값 4편", pink_chip=True, l0=[("2027년 전망", "w")], z0=1.0, l1=[("금값", "gold"), (" 바닥 신호 5개", "w")], l2=[("지금 몇 개 켜졌나?", "pink")]),
+    dict(file="thumb_c.jpg", g2=True, photo="il_L261124g_goldvault_wide.jpeg", fx=.6, chip="금값 4편", pink_chip=True, l0=[("금 한 돈 ", "w"), ("101만 → 58만원", "pink")], l1=[("2027년 ", "w"), ("금값 전망", "gold")], l2=[("지금 사도 될까?", "w")]),
 ]
 sp3 = importlib.util.spec_from_file_location("g3a", os.path.join(HERE, "L261124-gold-3_thumbs.py")); G3 = importlib.util.module_from_spec(sp3); sp3.loader.exec_module(G3)
 def render_g2(t, out):
@@ -15,7 +15,7 @@ def render_g2(t, out):
     from PIL import Image
     th = G3.photo(t["photo"], t["fx"]); TW, TH = G3.TW, G3.TH
     g = Image.new("RGBA", (TW, TH)); d = ImageDraw.Draw(g)
-    for y in range(TH // 3, TH): d.line([0, y, TW, y], fill=(0, 0, 0, int(240 * ((y - TH / 3) / (TH * 2 / 3)) ** 1.1)))
+    for y in range(TH // 5, TH): d.line([0, y, TW, y], fill=(0, 0, 0, int(245 * ((y - TH / 5) / (TH * 4 / 5)) ** .9)))
     th.alpha_composite(g); D = ImageDraw.Draw(th); fb = G3.F("ExtraBold", 50)
     bw = D.textlength(t["chip"], font=fb) + 48
     if t.get("pink_chip"): D.rounded_rectangle([40, 32, 40 + bw, 108], 14, fill=(*G3.PINK, 255)); D.text((64, 40), t["chip"], font=fb, fill=(255, 255, 255))
@@ -25,11 +25,16 @@ def render_g2(t, out):
     L = G3.vn2.logo_layer(34); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     COL = {"w": G3.WHITE, "gold": (240, 214, 150, 255), "pink": (*G3.PINK, 255)}; LX = 64; z = 128
     while max(ImageDraw.Draw(th).textlength("".join(p_ for p_, _ in t[k]), font=G3.F("Heavy", z)) for k in ("l1", "l2")) > TW - LX - 40: z -= 4
-    f = G3.F("Heavy", z); y2 = TH - 70 - f.size; y1 = y2 - 30 - f.size
-    for parts, y in ((t["l1"], y1), (t["l2"], y2)):
+    f = G3.F("Heavy", z); y2 = TH - 62 - f.size; y1 = y2 - 22 - f.size
+    rows = [(t["l1"], y1, f), (t["l2"], y2, f)]
+    if t.get("l0"):
+        z0 = int(z * t.get("z0", .8))
+        while ImageDraw.Draw(th).textlength("".join(p_ for p_, _ in t["l0"]), font=G3.F("Heavy", z0)) > TW - LX - 40: z0 -= 4
+        f0 = G3.F("Heavy", z0); rows.insert(0, (t["l0"], y1 - 26 - f0.size, f0))
+    for parts, y, ff in rows:
         x = LX
         for txt, c in parts:
-            G3.shadow_text(th, (x, y), txt, f, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=f)
+            G3.shadow_text(th, (x, y), txt, ff, COL[c]); x += ImageDraw.Draw(th).textlength(txt, font=ff)
     th.convert("RGB").save(out, quality=92); print(t["file"], z)
 def render(t, out):
     if t.get("g2"): return render_g2(t, out)
