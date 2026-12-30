@@ -9,6 +9,7 @@ The emperor (e) and modern people (m) never share a frame. No bars (spec "bar": 
 
 From the repository root:
   python3 scripts/side/ed_long/en/enlf02.py gen [img|voice|redo]  → scripts/side/gen/EDLEN261230-enlf02{e,s,q}.json + voices_req.json (tag enlf02)
+  python3 scripts/side/ed_long/en/enlf02.py gen voice add          → only the 13 lines added after the first recording (keys a01–a13)
   python3 scripts/side/ed_long/en/enlf02.py spec                  → scripts/side/ed_long/en/spec_enlf02.json
 """
 import glob, json, os, re, sys
@@ -89,9 +90,11 @@ G = [
  (f"{A} sitting at a kitchen table in morning light with both hands around a mug, her eyes closed, breathing out slowly, her shoulders dropping with relief", "m", [
   "So today, when the speech starts playing, interrupt it with one true sentence. She may never say it.",
   "Say it out loud, once. It stings for a second.",
-  "And then something in your chest sets down a very heavy bag."]),
+  "And then something in your chest sets down a very heavy bag.",
+  "+|It is not giving up on her. It is giving up on a script."]),
  (f"{A} walking along a quiet neighborhood sidewalk in bright winter sunshine in a wool coat and scarf, her hands in her pockets, a lighter, clearer face", "m", [
-  "You cannot write another person's lines. You can only stop holding the stage for them."]),
+  "You cannot write another person's lines. You can only stop holding the stage for them.",
+  "+|The play was never going to open. You are allowed to go home."]),
 
  # ── 2. See what it would cost them [7.26][2.1]
  ("c2", "c", ["Number two. See what an apology would cost them."]),
@@ -103,6 +106,7 @@ G = [
   "As if nothing had ever happened."]),
  (f"{B} in a dark suit standing alone at the edge of a wedding reception holding a glass, watching the dance floor with a puzzled, wounded, thoughtful face, warm string lights behind him", "m", [
   "And you stood there with one question going around in your head. How does he sleep at night?",
+  "+|It is a fair question. It is also one that you will never be able to answer from the outside.",
   "Marcus asked a more useful question."]),
  (f"{EMP} sitting in a quiet stone room lined with wooden shelves of papyrus scrolls, leaning forward with one hand at his beard, thinking carefully, soft side light from an open doorway", "e", [
   "M|When a man has done you any wrong, immediately consider with what opinion about good or evil he has done wrong. [7.26]",
@@ -118,20 +122,23 @@ G = [
   "M|All these things happen to them because of their ignorance of what is good and evil. [2.1]"]),
  ("an ancient Roman bronze theater mask with a fixed smiling face lying on a rough wooden table beside a folded wool cloak, soft window light on a plain stone wall" + NOP, "r", [
   "Ignorance, here, does not mean stupidity. It means a blindness about oneself.",
-  "And it is the most common blindness in the world."]),
+  "And it is the most common blindness in the world.",
+  "+|He is not hiding the truth from you. He is hiding it from himself."]),
  (f"{B} sitting at a wooden desk by a window writing by hand on a yellow legal pad with a pen, reading glasses low on his nose, a focused, calm face, morning light", "m", [
   "So today, take a sheet of paper and finish one sentence. To say sorry, he would have to admit that.",
   "Write whatever comes. That he was afraid. That he was jealous. That he was simply wrong.",
   "You are not excusing him. You are solving the mystery, so that it stops keeping you awake."]),
  (f"{B} walking a golden retriever along a lakeside path in early morning sun, relaxed, a small peaceful smile, mist on the water", "m", [
-  "His silence is not a message about your worth. It is a price he is not able to pay."]),
+  "His silence is not a message about your worth. It is a price he is not able to pay.",
+  "+|So you can stop waiting for a payment that was never in his pocket."]),
 
  # ── 3. Leave the wrong where it happened [7.29][9.4] — Epictetus's two handles
  ("c3", "c", ["Number three. Leave the wrong where it happened."]),
  (f"{C} standing in the open front doorway of an old family house, looking with shock into a living room that has been stripped almost bare, a few cardboard boxes on the floor, pale rectangles on the wallpaper where pictures used to hang", "m", [
   "Imagine the week after your father's funeral. You arrive at the house, and your brother has already emptied it."]),
  ("an empty wooden workbench in an old home garage with dusty outlines where tools used to hang on a pegboard, one forgotten work glove lying on the bench, afternoon light through a small window" + NOP, "m", [
-  "The watch. The tools. The box of photographs. Gone, and never mentioned again."]),
+  "The watch. The tools. The box of photographs. Gone, and never mentioned again.",
+  "+|When you finally ask, he shrugs, and says that somebody had to deal with it."]),
  (f"a Thanksgiving dinner table in a warm American dining room, {C} sitting stiffly and staring across the table with a hard, hurt face at {BRO}, who is carving a turkey and laughing with relatives, unaware", "m", [
   "That was six years ago. But you bring it to every holiday, like an extra chair at the table.",
   "He did it once. You have gone through it a thousand times.",
@@ -143,7 +150,8 @@ G = [
   "It does not have to ride in your car to every family dinner for the rest of your life.",
   "And Marcus was clear about who is really damaged by it."]),
  (f"{EMP} writing slowly on a scroll at a wooden desk beside an open stone archway that looks onto a sunlit garden, a serious, compassionate face", "e", [
-  "M|He who does wrong does wrong against himself. He who acts unjustly acts unjustly to himself, because he makes himself bad. [9.4]"]),
+  "M|He who does wrong does wrong against himself. He who acts unjustly acts unjustly to himself, because he makes himself bad. [9.4]",
+  "+|The watch is in his drawer. But what the taking did to him, he has to carry everywhere."]),
  ("an old Greek teacher about 70 with a long grey beard and a bald head, in a plain rough brown cloak, sitting on a stone bench in a simple sunlit courtyard with a wooden walking staff across his knees, speaking with one hand raised, kind sharp eyes", "r", [
   "The Stoic teacher Epictetus, whose lessons Marcus read as a young man, gave a picture for this in his handbook.",
   "Everything, he said, has two handles. By one of them it can be carried, and by the other it cannot."]),
@@ -155,7 +163,8 @@ G = [
   "Name one thing about this person that is true, and that has nothing to do with the injury.",
   "He taught you to ride a bike. He drove all night when your daughter was born."]),
  (f"{C} and {BRO} standing a little apart at a smoking backyard grill on a sunny afternoon, not hugging, simply talking calmly, each holding a paper plate", "m", [
-  "You are not saying the wrong was small. You are refusing to carry it by the sharp end."]),
+  "You are not saying the wrong was small. You are refusing to carry it by the sharp end.",
+  "+|Keeping the peace at one barbecue is not pretending. It is choosing which handle to hold."]),
 
  # ── 4. Settle your own side [10.30] — Seneca's nightly review
  ("c4", "c", ["Number four. Settle your own side of it."]),
@@ -172,7 +181,8 @@ G = [
   "M|For by attending to this, you will quickly forget your anger. [10.30]"]),
  ("a round polished ancient Roman bronze hand mirror lying on a folded linen cloth on a wooden table, warm light glinting softly on the metal, plain stone wall behind" + NOP, "r", [
   "This is not about taking the blame for what they did. Their part is still theirs.",
-  "It is about the only page of the ledger that you are able to close."]),
+  "It is about the only page of the ledger that you are able to close.",
+  "+|And oddly, it is the page that brings the most relief."]),
  ("a heavyset bald clean-shaven Roman man about 62 with a round face and a double chin, in a plain cream wool tunic, sitting on the edge of a simple wooden bed in a dim stone bedroom at night, eyes lowered in thought, one small clay oil lamp burning low on a stool", "r", [
   "The philosopher Seneca describes doing exactly this, every night, in his book On Anger.",
   "When the lamp had been taken away and the house was quiet, he went back over his whole day.",
@@ -186,13 +196,15 @@ G = [
   "If an apology comes back, good. If nothing comes back, you are still free.",
   "Your side of the street is clean, and that was the only side you ever owned."]),
  (f"{A} dropping an envelope into a blue street mailbox on a sunny sidewalk, a calm, relieved half smile, bare winter trees behind her", "m", [
-  "The person who is able to say sorry is never the weaker one in the room."]),
+  "The person who is able to say sorry is never the weaker one in the room.",
+  "+|It takes strength to go first, and it takes more to expect nothing back."]),
 
  # ── 5. Forgive without the meeting [7.22] — Marcus and Avidius Cassius
  ("c5", "c", ["Number five. Forgive without the meeting."]),
  (f"{E} sitting alone on a wooden bench under a large bare oak tree on a quiet grassy hillside in autumn, his hands folded, looking into the distance with a sad, unfinished expression, fallen leaves on the ground", "m", [
   "Sometimes the apology is not late. It is impossible.",
   "The person has died, or has gone out of your life for good.",
+  "+|There is no one left to call, and no door to knock on.",
   "And then it can feel as if the case will stay open forever."]),
  (f"{EMP} standing on a low wooden platform in an army camp, speaking calmly with one open hand raised to ranks of Roman legionaries seen from behind in the foreground, leather tents and standards behind him, overcast daylight", "e", [
   "Marcus knew this from the hardest year of his reign.",
@@ -213,13 +225,15 @@ G = [
   "M|And that soon both of you will die; and above all, that the wrongdoer has done you no harm, for he has not made your ruling faculty worse than it was before. [7.22]"]),
  ("red and gold autumn leaves drifting slowly on the dark surface of a quiet forest stream, soft sunlight through the trees" + NOP, "n", [
   "Soon both of you will die. Marcus did not mean that as a threat. He meant it as a sense of proportion.",
-  "And your ruling faculty, the part of you that chooses, is exactly as good as it was before they ever touched your life."]),
+  "And your ruling faculty, the part of you that chooses, is exactly as good as it was before they ever touched your life.",
+  "+|Nothing they did reached that part. And nothing they failed to say can reach it either."]),
  (f"{E} sitting at a kitchen table in warm lamplight writing a long letter by hand on plain paper with a pen, a concentrated, emotional face, a cup of coffee beside him", "m", [
   "So today, write the letter that you will never send.",
   "Say what happened. Say what it cost you. Leave nothing polite in it.",
   "Then write one last line: I am not waiting anymore."]),
  (f"{E} standing on a back porch in fresh morning light, holding a folded sheet of paper in one hand and looking out over a frosty yard with a calm, released, lighter face", "m", [
   "Fold it, and put it somewhere you will not look.",
+  "+|You do not need them in the room for this. You never did.",
   "Forgiveness is not a prize that they earn. It is a door that you stop guarding."]),
 
  # ── recap + close (under 20 s after the recap)
@@ -265,16 +279,19 @@ def prompt_of(scene, kind):
 
 
 def rows():
-    out = []; n = 0
+    out = []; n = 0; na = 0
     for g, (scene, kind, lines) in enumerate(G, 1):
         if kind == "c": img = scene
         else:
             img = f"{PFX}{'e' if kind == 'e' else 's'}_{g:02d}"
             if img in REDO: img, scene = PFX + "r_" + img.split("_", 1)[1], REDO[img]
         for t in lines:
-            n += 1; emp = t.startswith("M|"); t = t[2:] if emp else t
+            add = t.startswith("+|"); t = t[2:] if add else t   # "+|" = line added after the first recording (12/30: first cut ran 11:25, under 12 min) — own key a01…, so d-keys keep their recordings
+            if add: na += 1; k, kn = f"a{na:02d}", 900 + na
+            else: n += 1; k, kn = f"d{n:03d}", n
+            emp = t.startswith("M|"); t = t[2:] if emp else t
             m = SRC_RE.search(t); src = m.group(1) if m else None
-            out.append({"k": f"d{n:03d}", "n": n, "g": g, "img": img, "scene": scene, "kind": kind, "emp": emp,
+            out.append({"k": k, "n": kn, "g": g, "img": img, "scene": scene, "kind": kind, "emp": emp,
                         "text": SRC_RE.sub("", t).strip(), "src": src})
     return out
 
@@ -315,9 +332,9 @@ def gen():
         for r in R_:
             role = V["M"] if r["emp"] else V["N"]; rt = r["k"] in RETAKE
             VV.append({"name": r["k"], "id": role["voice_id"], "line": r["text"], "emotion": role["emotion"], "intensity": role.get("intensity", 1.0),
-                       "tempo": M_TEMPO if r["emp"] else N_TEMPO, **({"take": RETAKE[r["k"]]} if rt else {})})
+                       "tempo": M_TEMPO if r["emp"] else N_TEMPO, **({"take": RETAKE[r["k"]]} if rt and "add" not in sys.argv else {})})
         json.dump({"requested": "2026-12-30T16:20", "note": "enlf02 EN long-form list type · narrator Ron 1.0 · Marcus Robert 0.92", "tag": TAG, "keep": True,
-                   "lang": "eng", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in VV if not RETAKE or v["name"] in RETAKE]},
+                   "lang": "eng", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in VV if (v["name"].startswith("a") if "add" in sys.argv else (not RETAKE or v["name"] in RETAKE))]},
                   open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     short = [r["text"] for r in R_ if len(r["text"].split()) < 3]
     assert not short, short
