@@ -1,0 +1,1879 @@
+{
+ "root": "../../../..",
+ "gen_dir": "social/side/gen",
+ "sfx_dir": "social/side/ed_long/sfx",
+ "music_dir": "social/side/ed_long/music",
+ "out_dir": "_long",
+ "intro": {
+  "logo": "docs/emperor/profile_final.png"
+ },
+ "monologue_fx": "highpass=f=70,",
+ "narr_fx": "",
+ "voice_gain": {
+  "mono": 3.8,
+  "narr": 1.2,
+  "cast": 1.2
+ },
+ "cap_scale": 1.55,
+ "bar": 0,
+ "corner_logo": "scripts/side/ed_long/en/corner_logo_en.png",
+ "lang": "en",
+ "id": "enlf02",
+ "voice_dir": "social/side/voice_samples/enlf02",
+ "voice_files": {
+  "d001": "voice_enlf02_01_d001.mp3",
+  "d002": "voice_enlf02_02_d002.mp3",
+  "d003": "voice_enlf02_03_d003.mp3",
+  "d004": "voice_enlf02_04_d004.mp3",
+  "d005": "voice_enlf02_05_d005.mp3",
+  "d006": "voice_enlf02_06_d006.mp3",
+  "d007": "voice_enlf02_07_d007.mp3",
+  "d008": "voice_enlf02_08_d008.mp3",
+  "d009": "voice_enlf02_09_d009.mp3",
+  "d010": "voice_enlf02_10_d010.mp3",
+  "d011": "voice_enlf02_11_d011.mp3",
+  "d012": "voice_enlf02_12_d012.mp3",
+  "d013": "voice_enlf02_13_d013.mp3",
+  "d014": "voice_enlf02_14_d014.mp3",
+  "d015": "voice_enlf02_15_d015.mp3",
+  "d016": "voice_enlf02_01_d016.mp3",
+  "d017": "voice_enlf02_17_d017.mp3",
+  "d018": "voice_enlf02_18_d018.mp3",
+  "d019": "voice_enlf02_19_d019.mp3",
+  "d020": "voice_enlf02_20_d020.mp3",
+  "d021": "voice_enlf02_21_d021.mp3",
+  "d022": "voice_enlf02_22_d022.mp3",
+  "a01": "voice_enlf02_01_a01.mp3",
+  "d023": "voice_enlf02_23_d023.mp3",
+  "a02": "voice_enlf02_02_a02.mp3",
+  "d024": "voice_enlf02_24_d024.mp3",
+  "d025": "voice_enlf02_25_d025.mp3",
+  "d026": "voice_enlf02_26_d026.mp3",
+  "d027": "voice_enlf02_27_d027.mp3",
+  "d028": "voice_enlf02_28_d028.mp3",
+  "d029": "voice_enlf02_29_d029.mp3",
+  "a03": "voice_enlf02_03_a03.mp3",
+  "d030": "voice_enlf02_30_d030.mp3",
+  "d031": "voice_enlf02_31_d031.mp3",
+  "d032": "voice_enlf02_32_d032.mp3",
+  "d033": "voice_enlf02_33_d033.mp3",
+  "d034": "voice_enlf02_34_d034.mp3",
+  "d035": "voice_enlf02_35_d035.mp3",
+  "d036": "voice_enlf02_36_d036.mp3",
+  "d037": "voice_enlf02_37_d037.mp3",
+  "d038": "voice_enlf02_38_d038.mp3",
+  "d039": "voice_enlf02_39_d039.mp3",
+  "d040": "voice_enlf02_40_d040.mp3",
+  "d041": "voice_enlf02_41_d041.mp3",
+  "a04": "voice_enlf02_04_a04.mp3",
+  "d042": "voice_enlf02_42_d042.mp3",
+  "d043": "voice_enlf02_43_d043.mp3",
+  "d044": "voice_enlf02_44_d044.mp3",
+  "d045": "voice_enlf02_45_d045.mp3",
+  "a05": "voice_enlf02_05_a05.mp3",
+  "d046": "voice_enlf02_46_d046.mp3",
+  "d047": "voice_enlf02_47_d047.mp3",
+  "d048": "voice_enlf02_48_d048.mp3",
+  "a06": "voice_enlf02_06_a06.mp3",
+  "d049": "voice_enlf02_49_d049.mp3",
+  "d050": "voice_enlf02_50_d050.mp3",
+  "d051": "voice_enlf02_51_d051.mp3",
+  "d052": "voice_enlf02_52_d052.mp3",
+  "d053": "voice_enlf02_53_d053.mp3",
+  "d054": "voice_enlf02_54_d054.mp3",
+  "d055": "voice_enlf02_55_d055.mp3",
+  "d056": "voice_enlf02_56_d056.mp3",
+  "a07": "voice_enlf02_07_a07.mp3",
+  "d057": "voice_enlf02_57_d057.mp3",
+  "d058": "voice_enlf02_58_d058.mp3",
+  "d059": "voice_enlf02_59_d059.mp3",
+  "d060": "voice_enlf02_60_d060.mp3",
+  "d061": "voice_enlf02_61_d061.mp3",
+  "d062": "voice_enlf02_62_d062.mp3",
+  "d063": "voice_enlf02_63_d063.mp3",
+  "d064": "voice_enlf02_64_d064.mp3",
+  "a08": "voice_enlf02_08_a08.mp3",
+  "d065": "voice_enlf02_65_d065.mp3",
+  "d066": "voice_enlf02_66_d066.mp3",
+  "d067": "voice_enlf02_67_d067.mp3",
+  "d068": "voice_enlf02_68_d068.mp3",
+  "d069": "voice_enlf02_69_d069.mp3",
+  "d070": "voice_enlf02_70_d070.mp3",
+  "d071": "voice_enlf02_71_d071.mp3",
+  "d072": "voice_enlf02_72_d072.mp3",
+  "d073": "voice_enlf02_73_d073.mp3",
+  "d074": "voice_enlf02_74_d074.mp3",
+  "d075": "voice_enlf02_75_d075.mp3",
+  "a09": "voice_enlf02_09_a09.mp3",
+  "d076": "voice_enlf02_76_d076.mp3",
+  "d077": "voice_enlf02_77_d077.mp3",
+  "d078": "voice_enlf02_78_d078.mp3",
+  "d079": "voice_enlf02_79_d079.mp3",
+  "d080": "voice_enlf02_80_d080.mp3",
+  "d081": "voice_enlf02_81_d081.mp3",
+  "d082": "voice_enlf02_82_d082.mp3",
+  "d083": "voice_enlf02_83_d083.mp3",
+  "d084": "voice_enlf02_84_d084.mp3",
+  "d085": "voice_enlf02_85_d085.mp3",
+  "a10": "voice_enlf02_10_a10.mp3",
+  "d086": "voice_enlf02_86_d086.mp3",
+  "d087": "voice_enlf02_87_d087.mp3",
+  "d088": "voice_enlf02_88_d088.mp3",
+  "a11": "voice_enlf02_11_a11.mp3",
+  "d089": "voice_enlf02_89_d089.mp3",
+  "d090": "voice_enlf02_90_d090.mp3",
+  "d091": "voice_enlf02_91_d091.mp3",
+  "d092": "voice_enlf02_92_d092.mp3",
+  "d093": "voice_enlf02_93_d093.mp3",
+  "d094": "voice_enlf02_94_d094.mp3",
+  "d095": "voice_enlf02_95_d095.mp3",
+  "d096": "voice_enlf02_96_d096.mp3",
+  "d097": "voice_enlf02_97_d097.mp3",
+  "d098": "voice_enlf02_98_d098.mp3",
+  "d099": "voice_enlf02_99_d099.mp3",
+  "d100": "voice_enlf02_100_d100.mp3",
+  "d101": "voice_enlf02_101_d101.mp3",
+  "d102": "voice_enlf02_102_d102.mp3",
+  "d103": "voice_enlf02_103_d103.mp3",
+  "a12": "voice_enlf02_12_a12.mp3",
+  "d104": "voice_enlf02_104_d104.mp3",
+  "d105": "voice_enlf02_105_d105.mp3",
+  "d106": "voice_enlf02_106_d106.mp3",
+  "d107": "voice_enlf02_107_d107.mp3",
+  "a13": "voice_enlf02_13_a13.mp3",
+  "d108": "voice_enlf02_108_d108.mp3",
+  "d109": "voice_enlf02_109_d109.mp3",
+  "d110": "voice_enlf02_110_d110.mp3",
+  "d111": "voice_enlf02_111_d111.mp3",
+  "d112": "voice_enlf02_112_d112.mp3"
+ },
+ "subs": {
+  "d001": [
+   "It's your birthday, and you check your phone one more time."
+  ],
+  "d002": [
+   "Three years, and your sister still hasn't said she's sorry."
+  ],
+  "d003": [
+   "Here are five ways to stop waiting",
+   "for an apology that is never coming,",
+   "and get your peace back."
+  ],
+  "d004": [
+   "Each one comes with a line from Marcus Aurelius,",
+   "and one thing to do today."
+  ],
+  "d005": [
+   "Number one. Stop writing their apology for them."
+  ],
+  "d006": [
+   "You know the speech by heart, because you wrote it yourself."
+  ],
+  "d007": [
+   "In it, she calls.",
+   "Her voice shakes.",
+   "She says: I was wrong,",
+   "and I have thought about it every single day."
+  ],
+  "d008": [
+   "You have played that scene in the car,",
+   "in the shower, and at three in the morning."
+  ],
+  "d009": [
+   "And every time it ends, the phone is still quiet,",
+   "and it hurts all over again."
+  ],
+  "d010": [
+   "You are not only waiting.",
+   "You are doing her part of the work for her, night after night."
+  ],
+  "d011": [
+   "Marcus Aurelius spent his whole life",
+   "among people who never admitted a thing."
+  ],
+  "d012": [
+   "So he wrote himself a hard little reminder."
+  ],
+  "d013": [
+   "Consider that men will do the same things nevertheless,",
+   "even though you should burst."
+  ],
+  "d014": [
+   "You can burst with waiting.",
+   "It will not move her one inch."
+  ],
+  "d015": [
+   "Then he reached for a picture from the orchard."
+  ],
+  "d016": [
+   "He who would not have the bad man do wrong is like the",
+   "man who would not have the fig tree bear juice in the figs,",
+   "and infants cry, and the horse neigh."
+  ],
+  "d017": [
+   "A fig tree makes figs.",
+   "A person who cannot say sorry does not say sorry."
+  ],
+  "d018": [
+   "That is not approval.",
+   "It is only an accurate weather report."
+  ],
+  "d019": [
+   "And once you believe the forecast,",
+   "you can stop standing outside without a coat."
+  ],
+  "d020": [
+   "So today, when the speech starts playing,",
+   "interrupt it with one true sentence.",
+   "She may never say it."
+  ],
+  "d021": [
+   "Say it out loud, once.",
+   "It stings for a second."
+  ],
+  "d022": [
+   "And then something in your chest sets down a very heavy bag."
+  ],
+  "a01": [
+   "It is not giving up on her.",
+   "It is giving up on a script."
+  ],
+  "d023": [
+   "You cannot write another person's lines.",
+   "You can only stop holding the stage for them."
+  ],
+  "a02": [
+   "The play was never going to open.",
+   "You are allowed to go home."
+  ],
+  "d024": [
+   "Number two. See what an apology would cost them."
+  ],
+  "d025": [
+   "Imagine a friend of thirty years.",
+   "The two of you built a small business together."
+  ],
+  "d026": [
+   "Then one spring, he walked away,",
+   "and your best customers went with him."
+  ],
+  "d027": [
+   "He never explained.",
+   "At a wedding last year,",
+   "he shook your hand and asked about your golf game."
+  ],
+  "d028": [
+   "As if nothing had ever happened."
+  ],
+  "d029": [
+   "And you stood there with one",
+   "question going around in your head.",
+   "How does he sleep at night?"
+  ],
+  "a03": [
+   "It is a fair question.",
+   "It is also one that you will",
+   "never be able to answer from the outside."
+  ],
+  "d030": [
+   "Marcus asked a more useful question."
+  ],
+  "d031": [
+   "When a man has done you any wrong,",
+   "immediately consider with what opinion about",
+   "good or evil he has done wrong."
+  ],
+  "d032": [
+   "For when you have seen this, you will pity him,",
+   "and will neither wonder nor be angry."
+  ],
+  "d033": [
+   "In his own story, he is not a man who betrayed a friend."
+  ],
+  "d034": [
+   "He is a man who protected his family,",
+   "or who finally took what he believed he was owed."
+  ],
+  "d035": [
+   "To apologize, he would have to tear that story up,",
+   "and meet a man he does not want to meet."
+  ],
+  "d036": [
+   "Some people would rather lose a friend than lose that story."
+  ],
+  "d037": [
+   "Marcus prepared himself for such people before breakfast."
+  ],
+  "d038": [
+   "Begin the morning by saying to yourself:",
+   "I will encounter busybodies,",
+   "the ungrateful, arrogant, deceitful, envious, and unsociable."
+  ],
+  "d039": [
+   "All these things happen to them because of",
+   "their ignorance of what is good and evil."
+  ],
+  "d040": [
+   "Ignorance, here, does not mean stupidity.",
+   "It means a blindness about oneself."
+  ],
+  "d041": [
+   "And it is the most common blindness in the world."
+  ],
+  "a04": [
+   "He is not hiding the truth from you.",
+   "He is hiding it from himself."
+  ],
+  "d042": [
+   "So today, take a sheet of paper and finish one sentence.",
+   "To say sorry, he would have to admit that."
+  ],
+  "d043": [
+   "Write whatever comes.",
+   "That he was afraid.",
+   "That he was jealous.",
+   "That he was simply wrong."
+  ],
+  "d044": [
+   "You are not excusing him.",
+   "You are solving the mystery,",
+   "so that it stops keeping you awake."
+  ],
+  "d045": [
+   "His silence is not a message about your worth.",
+   "It is a price he is not able to pay."
+  ],
+  "a05": [
+   "So you can stop waiting for a",
+   "payment that was never in his pocket."
+  ],
+  "d046": [
+   "Number three. Leave the wrong where it happened."
+  ],
+  "d047": [
+   "Imagine the week after your father's funeral.",
+   "You arrive at the house,",
+   "and your brother has already emptied it."
+  ],
+  "d048": [
+   "The watch. The tools.",
+   "The box of photographs.",
+   "Gone, and never mentioned again."
+  ],
+  "a06": [
+   "When you finally ask, he shrugs,",
+   "and says that somebody had to deal with it."
+  ],
+  "d049": [
+   "That was six years ago.",
+   "But you bring it to every holiday,",
+   "like an extra chair at the table."
+  ],
+  "d050": [
+   "He did it once.",
+   "You have gone through it a thousand times."
+  ],
+  "d051": [
+   "Marcus wrote a short order to himself about that."
+  ],
+  "d052": [
+   "Let the wrong which is done by a",
+   "man stay there where the wrong was done."
+  ],
+  "d053": [
+   "The wrong happened in one house, on one afternoon.",
+   "It has an address."
+  ],
+  "d054": [
+   "It does not have to ride in your car",
+   "to every family dinner for the rest of your life."
+  ],
+  "d055": [
+   "And Marcus was clear about who is really damaged by it."
+  ],
+  "d056": [
+   "He who does wrong does wrong against himself.",
+   "He who acts unjustly acts unjustly to himself,",
+   "because he makes himself bad."
+  ],
+  "a07": [
+   "The watch is in his drawer.",
+   "But what the taking did to him, he has to carry everywhere."
+  ],
+  "d057": [
+   "The Stoic teacher Epictetus,",
+   "whose lessons Marcus read as a young man,",
+   "gave a picture for this in his handbook."
+  ],
+  "d058": [
+   "Everything, he said, has two handles.",
+   "By one of them it can be carried, and by the other it cannot."
+  ],
+  "d059": [
+   "If your brother wrongs you,",
+   "do not pick it up by the handle of the wrong.",
+   "By that handle, it cannot be carried."
+  ],
+  "d060": [
+   "Pick it up by the other one: that he is your brother,",
+   "and that you were brought up together."
+  ],
+  "d061": [
+   "So today, pick the memory up by the other handle, just once."
+  ],
+  "d062": [
+   "Name one thing about this person that is true,",
+   "and that has nothing to do with the injury."
+  ],
+  "d063": [
+   "He taught you to ride a bike.",
+   "He drove all night when your daughter was born."
+  ],
+  "d064": [
+   "You are not saying the wrong was small.",
+   "You are refusing to carry it by the sharp end."
+  ],
+  "a08": [
+   "Keeping the peace at one barbecue is not pretending.",
+   "It is choosing which handle to hold."
+  ],
+  "d065": [
+   "Number four. Settle your own side of it."
+  ],
+  "d066": [
+   "This one is uncomfortable, so most people skip it."
+  ],
+  "d067": [
+   "Go back to the sister who never called."
+  ],
+  "d068": [
+   "Was there anything you said, that day or afterward,",
+   "that you would not want played back to you?"
+  ],
+  "d069": [
+   "Maybe it was one sentence at the funeral."
+  ],
+  "d070": [
+   "Maybe it was three years of telling the",
+   "story so that you come out of it spotless."
+  ],
+  "d071": [
+   "Marcus used other people's faults as a mirror."
+  ],
+  "d072": [
+   "When you are offended at any man's fault,",
+   "immediately turn to yourself,",
+   "and reflect in what like manner you err yourself."
+  ],
+  "d073": [
+   "For by attending to this, you will quickly forget your anger."
+  ],
+  "d074": [
+   "This is not about taking the blame for what they did.",
+   "Their part is still theirs."
+  ],
+  "d075": [
+   "It is about the only page of",
+   "the ledger that you are able to close."
+  ],
+  "a09": [
+   "And oddly, it is the page that brings the most relief."
+  ],
+  "d076": [
+   "The philosopher Seneca describes doing exactly this,",
+   "every night, in his book On Anger."
+  ],
+  "d077": [
+   "When the lamp had been taken away and the house was quiet,",
+   "he went back over his whole day."
+  ],
+  "d078": [
+   "He says that he hid nothing from himself,",
+   "and passed nothing by."
+  ],
+  "d079": [
+   "And he ended by telling himself: I pardon you this time.",
+   "See that you do not do it again."
+  ],
+  "d080": [
+   "So today, look for your one percent."
+  ],
+  "d081": [
+   "If you find it, own it in one plain sentence,",
+   "with no but attached.",
+   "I am sorry for what I said that day."
+  ],
+  "d082": [
+   "Send it, or simply say it aloud in an empty room.",
+   "Only, do not send it as bait."
+  ],
+  "d083": [
+   "If an apology comes back, good.",
+   "If nothing comes back, you are still free."
+  ],
+  "d084": [
+   "Your side of the street is clean,",
+   "and that was the only side you ever owned."
+  ],
+  "d085": [
+   "The person who is able to say sorry",
+   "is never the weaker one in the room."
+  ],
+  "a10": [
+   "It takes strength to go first,",
+   "and it takes more to expect nothing back."
+  ],
+  "d086": [
+   "Number five. Forgive without the meeting."
+  ],
+  "d087": [
+   "Sometimes the apology is not late.",
+   "It is impossible."
+  ],
+  "d088": [
+   "The person has died, or has gone out of your life for good."
+  ],
+  "a11": [
+   "There is no one left to call, and no door to knock on."
+  ],
+  "d089": [
+   "And then it can feel as if the case will stay open forever."
+  ],
+  "d090": [
+   "Marcus knew this from the hardest year of his reign."
+  ],
+  "d091": [
+   "The historian Cassius Dio records",
+   "that one of his best generals,",
+   "Avidius Cassius, declared himself emperor in the east."
+  ],
+  "d092": [
+   "Marcus spoke to his soldiers,",
+   "and told them there was one thing he was afraid of."
+  ],
+  "d093": [
+   "That Cassius might die before he",
+   "had the chance to forgive him."
+  ],
+  "d094": [
+   "And that is exactly what happened."
+  ],
+  "d095": [
+   "A few months into the revolt,",
+   "Cassius was killed by one of his own officers.",
+   "The two men never met again."
+  ],
+  "d096": [
+   "When the head was brought to Marcus,",
+   "Dio says that he would not look at it,",
+   "and ordered it to be buried."
+  ],
+  "d097": [
+   "There was no confession.",
+   "There was no meeting.",
+   "There was never an apology."
+  ],
+  "d098": [
+   "And he forgave him anyway, alone."
+  ],
+  "d099": [
+   "He had already written down how that is done."
+  ],
+  "d100": [
+   "It is peculiar to man to love even those who do wrong.",
+   "And this happens if, when they do wrong,",
+   "it occurs to you that they are kinsmen,",
+   "and that they do wrong through ignorance and unintentionally."
+  ],
+  "d101": [
+   "And that soon both of you will die; and above all,",
+   "that the wrongdoer has done you no harm,",
+   "for he has not made your",
+   "ruling faculty worse than it was before."
+  ],
+  "d102": [
+   "Soon both of you will die.",
+   "Marcus did not mean that as a threat.",
+   "He meant it as a sense of proportion."
+  ],
+  "d103": [
+   "And your ruling faculty, the part of you that chooses,",
+   "is exactly as good as it",
+   "was before they ever touched your life."
+  ],
+  "a12": [
+   "Nothing they did reached that part.",
+   "And nothing they failed to say can reach it either."
+  ],
+  "d104": [
+   "So today, write the letter that you will never send."
+  ],
+  "d105": [
+   "Say what happened.",
+   "Say what it cost you.",
+   "Leave nothing polite in it."
+  ],
+  "d106": [
+   "Then write one last line: I am not waiting anymore."
+  ],
+  "d107": [
+   "Fold it, and put it somewhere you will not look."
+  ],
+  "a13": [
+   "You do not need them in the room for this.",
+   "You never did."
+  ],
+  "d108": [
+   "Forgiveness is not a prize that they earn.",
+   "It is a door that you stop guarding."
+  ],
+  "d109": [
+   "So, five things.",
+   "Stop writing their apology.",
+   "See what it would cost them.",
+   "Leave the wrong where it happened."
+  ],
+  "d110": [
+   "Settle your own side.",
+   "And forgive without the meeting."
+  ],
+  "d111": [
+   "Does another do me wrong?",
+   "Let him look to it.",
+   "He has his own disposition, his own activity."
+  ],
+  "d112": [
+   "The phone may stay quiet on your next birthday, too.",
+   "But you will not be standing by the door."
+  ]
+ },
+ "monologue_voices": [
+  "d013",
+  "d016",
+  "d031",
+  "d032",
+  "d038",
+  "d039",
+  "d052",
+  "d056",
+  "d072",
+  "d073",
+  "d100",
+  "d101",
+  "d111"
+ ],
+ "music": [
+  {
+   "file": "cinematic_2.mp3",
+   "at_shot": 1,
+   "offset": 0.3,
+   "start": 0,
+   "until_shot": 19,
+   "vol": 0.08,
+   "fin": 4,
+   "fout": 4
+  },
+  {
+   "file": "sad_3.mp3",
+   "at_shot": 19,
+   "offset": 0.3,
+   "start": 0,
+   "until_shot": 38,
+   "vol": 0.08,
+   "fin": 4,
+   "fout": 4
+  },
+  {
+   "file": "cinematic_1.mp3",
+   "at_shot": 38,
+   "offset": 0.3,
+   "start": 0,
+   "until_shot": 58,
+   "vol": 0.08,
+   "fin": 4,
+   "fout": 4
+  }
+ ],
+ "shots": [
+  {
+   "type": "black",
+   "dur": 0.2,
+   "fixed": true
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_01",
+   "voice": [
+    "d001"
+   ],
+   "pre": 0.25,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_02",
+   "voice": [
+    "d002"
+   ],
+   "pre": 0.3,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_03",
+   "voice": [
+    "d003"
+   ],
+   "pre": 0.3,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_04",
+   "voice": [
+    "d004"
+   ],
+   "pre": 0.3,
+   "gap": 0.35,
+   "post": 0.35,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "card",
+   "num": "1",
+   "num_size": 220,
+   "title": "Stop Writing Their Apology",
+   "en": "They will do the same, even if you burst",
+   "voice": [
+    "d005"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_06",
+   "voice": [
+    "d006",
+    "d007"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_07",
+   "voice": [
+    "d008",
+    "d009",
+    "d010"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_08",
+   "voice": [
+    "d011",
+    "d012"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_09",
+   "voice": [
+    "d013",
+    "d014"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 8.4",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_10",
+   "voice": [
+    "d015",
+    "d016"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 12.16",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_11",
+   "voice": [
+    "d017",
+    "d018",
+    "d019"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_12",
+   "voice": [
+    "d020",
+    "d021",
+    "d022",
+    "a01"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_13",
+   "voice": [
+    "d023",
+    "a02"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "2",
+   "num_size": 220,
+   "title": "See What It Would Cost Them",
+   "en": "Consider with what opinion he has done wrong",
+   "voice": [
+    "d024"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_15",
+   "voice": [
+    "d025",
+    "d026"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_16",
+   "voice": [
+    "d027",
+    "d028"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_17",
+   "voice": [
+    "d029",
+    "a03",
+    "d030"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_18",
+   "voice": [
+    "d031",
+    "d032"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.26",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_19",
+   "voice": [
+    "d033",
+    "d034",
+    "d035",
+    "d036"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_20",
+   "voice": [
+    "d037",
+    "d038",
+    "d039"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 2.1",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_21",
+   "voice": [
+    "d040",
+    "d041",
+    "a04"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_22",
+   "voice": [
+    "d042",
+    "d043",
+    "d044"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_23",
+   "voice": [
+    "d045",
+    "a05"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "3",
+   "num_size": 220,
+   "title": "Leave the Wrong Where It Happened",
+   "en": "Let the wrong stay where it was done",
+   "voice": [
+    "d046"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_25",
+   "voice": [
+    "d047"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02r_26",
+   "voice": [
+    "d048",
+    "a06"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_27",
+   "voice": [
+    "d049",
+    "d050",
+    "d051"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_28",
+   "voice": [
+    "d052"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.29",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_29",
+   "voice": [
+    "d053",
+    "d054",
+    "d055"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_30",
+   "voice": [
+    "d056",
+    "a07"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.4",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02r_31",
+   "voice": [
+    "d057",
+    "d058"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_32",
+   "voice": [
+    "d059",
+    "d060"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_33",
+   "voice": [
+    "d061",
+    "d062",
+    "d063"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_34",
+   "voice": [
+    "d064",
+    "a08"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "4",
+   "num_size": 220,
+   "title": "Settle Your Own Side",
+   "en": "Turn to yourself",
+   "voice": [
+    "d065"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_36",
+   "voice": [
+    "d066",
+    "d067",
+    "d068"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_37",
+   "voice": [
+    "d069",
+    "d070",
+    "d071"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_38",
+   "voice": [
+    "d072",
+    "d073"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 10.30",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02r_39",
+   "voice": [
+    "d074",
+    "d075",
+    "a09"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_40",
+   "voice": [
+    "d076",
+    "d077",
+    "d078",
+    "d079"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_41",
+   "voice": [
+    "d080",
+    "d081",
+    "d082"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_42",
+   "voice": [
+    "d083",
+    "d084"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_43",
+   "voice": [
+    "d085",
+    "a10"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "card",
+   "num": "5",
+   "num_size": 220,
+   "title": "Forgive Without the Meeting",
+   "en": "Soon both of you will die",
+   "voice": [
+    "d086"
+   ],
+   "dur": 4.0,
+   "pre": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "sfx": [
+    [
+     "paper_3.mp3",
+     0.25,
+     0.4
+    ]
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_45",
+   "voice": [
+    "d087",
+    "d088",
+    "a11",
+    "d089"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_46",
+   "voice": [
+    "d090",
+    "d091",
+    "d092",
+    "d093"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_47",
+   "voice": [
+    "d094",
+    "d095"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_48",
+   "voice": [
+    "d096"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_49",
+   "voice": [
+    "d097",
+    "d098",
+    "d099"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_50",
+   "voice": [
+    "d100",
+    "d101"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.22",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_51",
+   "voice": [
+    "d102",
+    "d103",
+    "a12"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_52",
+   "voice": [
+    "d104",
+    "d105",
+    "d106"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_53",
+   "voice": [
+    "d107",
+    "a13",
+    "d108"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_54",
+   "voice": [
+    "d109",
+    "d110"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf02e_55",
+   "voice": [
+    "d111"
+   ],
+   "pre": 0.6,
+   "gap": 1.0,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.07,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 5.25",
+     "at": 0.4,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf02s_56",
+   "voice": [
+    "d112"
+   ],
+   "pre": 0.6,
+   "gap": 0.75,
+   "post": 0.9,
+   "move": {
+    "zoom": [
+     1.0,
+     1.07
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "finale",
+   "dur": 8.0,
+   "voice": [],
+   "pre": 0.8,
+   "gap": 0.8,
+   "post": 1.0,
+   "nocap": true,
+   "tin": "black",
+   "slogan": "Think like an emperor, every night.",
+   "brand_ko": "Marcus Aurelius  ·  Meditations",
+   "cta": "See you in the next one",
+   "endcard": "v2",
+   "amb": [
+    "wind_2.mp3",
+    0.12
+   ],
+   "sfx": []
+  }
+ ],
+ "cast_voices": []
+}
