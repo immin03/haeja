@@ -251,7 +251,11 @@ THUMBS = {
                 "behind him a dark teal sea horizon at dawn with a thin line of bright gold light." + THV_TAIL),
 }
 
-REDO = {}
+REDO = {   # 12/30 grid check: s_26 tools were still hanging (line says they are gone) · s_39 the mirror looked like a glass magnifier · s_31 the staff looked like a modern cane
+ "enlf02s_26": "a completely bare wooden workbench in an old home garage, the wall above it is an empty pegboard with nothing hanging on it, only bare metal hooks and faint dusty outlines, one forgotten work glove on the bench, afternoon light through a small window" + NOP,
+ "enlf02s_39": "a round solid polished bronze disc with a short bronze handle, an ancient Roman metal hand mirror with a dull golden shine, lying on a folded linen cloth on a rough wooden table, solid metal with no glass and no lens, plain stone wall behind" + NOP,
+ "enlf02s_31": "an old Greek teacher about 70 with a long grey beard and a bald head, in a plain rough brown cloak, sitting on a stone bench in a simple sunlit courtyard, speaking with one hand raised, kind sharp eyes, a long straight rough tree-branch staff leaning against the wall beside him",
+}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
