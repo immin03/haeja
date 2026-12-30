@@ -24,10 +24,10 @@ def render_g2(t, out):
     L = G3.vn2.logo_layer(34); th.alpha_composite(L, (TW - 40 - L.width + 12, 34))
     z = 132
     while max(ImageDraw.Draw(th).textlength(t[k_], font=G3.F("Heavy", z)) for k_ in ("l1", "l2")) > TW - LX - 60: z -= 4
-    f = G3.F("Heavy", z); ft = G3.F("ExtraBold", 66)
-    y2 = TH - 58 - f.size; y1 = y2 - 20 - f.size; yt = y1 - 34 - ft.size
-    G3.shadow_text(th, (LX + 22, yt), t["top"], ft, (255, 255, 255, 255))
-    ImageDraw.Draw(th).rectangle([LX, yt + 8, LX + 8, yt + ft.size + 6], fill=PK)   # 윗줄 앞 핑크 세로 막대
+    f = G3.F("Heavy", z); ft = G3.F("Heavy", 84)   # 12/30 18:51 대표: 작은 윗줄이 잘 안 보인다 → 키움
+    y2 = TH - 50 - f.size; y1 = y2 - 16 - f.size; yt = y1 - 30 - ft.size
+    G3.shadow_text(th, (LX + 28, yt), t["top"], ft, (255, 255, 255, 255))
+    ImageDraw.Draw(th).rectangle([LX, yt + 10, LX + 10, yt + ft.size + 8], fill=PK)   # 윗줄 앞 핑크 세로 막대
     G3.shadow_text(th, (LX, y1), t["l1"], f, G3.WHITE); G3.shadow_text(th, (LX, y2), t["l2"], f, PK)
     th.convert("RGB").save(out, quality=92); print(t["file"], z)
 def render(t, out):
