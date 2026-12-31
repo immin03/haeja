@@ -71,7 +71,7 @@ def chan(pid):
 def load(path):
     d = json.load(open(path, encoding="utf-8"))
     pid = d.get("id") or os.path.basename(path)[5:-5]
-    m = re.search(r"(2026-\d\d-\d\d)(?:\s+(\d\d:\d\d))?", d.get("note", ""))
+    m = re.search(r"(20\d\d-\d\d-\d\d)(?:\s+(\d\d:\d\d))?", d.get("note", ""))   # 2027-01-01: 해가 바뀌어도 시각을 읽게
     at = (m.group(1) + " " + (m.group(2) or "00:00")) if m else ""
     sents = [" ".join(s[5]) if isinstance(s[5], list) else str(s[5]) for s in d.get("sents", []) if len(s) > 5]
     big = [" ".join(s[5]) for s in d.get("sents", []) if len(s) > 5 and s[4] == "big" and isinstance(s[5], list)]
