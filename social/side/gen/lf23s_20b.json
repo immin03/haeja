@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_20b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wide sunlit view of a simple stone shepherd's hut on a green mountain slope above a valley, a wooden fence and grazing sheep, clear morning sky Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c981-d23b-77ab-a9e3-d116cd021293",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-d23b-77ab-a9e3-d116cd021293/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-d23b-77ab-a9e3-d116cd021293/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c981-d23b-77ab-a9e3-d116cd021293",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-d23b-77ab-a9e3-d116cd021293/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-d23b-77ab-a9e3-d116cd021293/cancel",
+  "expires_at": "2027-01-07T00:31:04.499749+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c981-d23b-77ab-a9e3-d116cd021293/3ad34fbb-de65-4dd8-a75b-2d0a00606c91.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_20b.png"
+}

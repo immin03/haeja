@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_10",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Korean men and women in their late sixties sitting on the floor of a cosy senior centre room, talking and shaking their heads, a Korean man about 64 with short neat grey hair, clean-shaven, in a navy cardigan among them listening with a worried face, warm light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c981-0c08-7ffc-8ca0-04fe441d1330",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-0c08-7ffc-8ca0-04fe441d1330/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-0c08-7ffc-8ca0-04fe441d1330/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c981-0c08-7ffc-8ca0-04fe441d1330",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-0c08-7ffc-8ca0-04fe441d1330/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-0c08-7ffc-8ca0-04fe441d1330/cancel",
+  "expires_at": "2027-01-07T00:30:14.941403+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c981-0c08-7ffc-8ca0-04fe441d1330/960ae5b3-430e-4e57-b1eb-d234dbeb939b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_10.png"
+}

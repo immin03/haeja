@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_11b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a quiet ancient Greek house at dusk, a small clay oil lamp glowing beside a child's empty wooden cot with a wool blanket, long soft shadows on the plaster wall Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Greek setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no letters, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c981-2f11-760d-a973-86163f610882",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-2f11-760d-a973-86163f610882/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-2f11-760d-a973-86163f610882/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c981-2f11-760d-a973-86163f610882",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-2f11-760d-a973-86163f610882/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-2f11-760d-a973-86163f610882/cancel",
+  "expires_at": "2027-01-07T00:30:22.980166+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c981-2f11-760d-a973-86163f610882/fe79f6eb-7f8c-439f-9725-ddb1dd015121.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_11b.png"
+}

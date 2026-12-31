@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_19b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "close-up of faded pencil height marks with small dates scribbled beside them on an old white wooden door frame in an empty sunlit apartment room, blurred cardboard boxes behind Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c981-cf91-707c-8f34-8770ed6240a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-cf91-707c-8f34-8770ed6240a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-cf91-707c-8f34-8770ed6240a6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c981-cf91-707c-8f34-8770ed6240a6",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-cf91-707c-8f34-8770ed6240a6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-cf91-707c-8f34-8770ed6240a6/cancel",
+  "expires_at": "2027-01-07T00:31:03.720447+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c981-cf91-707c-8f34-8770ed6240a6/df038eb6-1590-49f5-bf0a-d0f101438a6a.png"
+   }
+  ]
+ },
+ "seconds": 7,
+ "file": "social/side/gen/lf23s_19b.png"
+}

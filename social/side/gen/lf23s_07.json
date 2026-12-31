@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_07",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an elderly ancient Roman philosopher about 65, bald on top with short white hair at the sides and a short white beard, a lean thoughtful face, in a plain off-white wool toga sitting at a wooden table in a sunlit Roman house courtyard, writing a letter on a wax tablet with a stylus, pausing to look up with a gentle, knowing, reassuring face, bright daylight. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c980-e403-7c6c-88e4-1fcb01390289",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-e403-7c6c-88e4-1fcb01390289/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-e403-7c6c-88e4-1fcb01390289/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c980-e403-7c6c-88e4-1fcb01390289",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-e403-7c6c-88e4-1fcb01390289/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-e403-7c6c-88e4-1fcb01390289/cancel",
+  "expires_at": "2027-01-07T00:30:28.636008+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c980-e403-7c6c-88e4-1fcb01390289/2d3871d7-ab12-47d8-bc31-179afbf604c8.png"
+   }
+  ]
+ },
+ "seconds": 38,
+ "file": "social/side/gen/lf23s_07.png"
+}

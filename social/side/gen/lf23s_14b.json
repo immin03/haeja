@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_14b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short neat grey hair, clean-shaven, in a navy cardigan standing alone in front of closed elevator doors in a bright hospital corridor, holding a paper envelope, looking back over his shoulder with a regretful, flustered face. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c981-6556-785c-a6ca-0737a7fe2531",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-6556-785c-a6ca-0737a7fe2531/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-6556-785c-a6ca-0737a7fe2531/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c981-6556-785c-a6ca-0737a7fe2531",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-6556-785c-a6ca-0737a7fe2531/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-6556-785c-a6ca-0737a7fe2531/cancel",
+  "expires_at": "2027-01-07T00:30:36.819323+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c981-6556-785c-a6ca-0737a7fe2531/3974c5b7-4eeb-4563-92f0-f8a173d922e8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_14b.png"
+}

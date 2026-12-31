@@ -1,0 +1,33 @@
+{
+ "id": "lf23tm_1",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "A Korean man about 64 with short neatly combed grey hair, clean-shaven, in a navy knit cardigan, sitting alone on a hospital waiting room bench, looking toward the camera with an anxious, hesitant, heavy face, soft cool hospital light with a warm accent. Photorealistic cinematic portrait photo, present-day Korea. Composition for a horizontal 16:9 frame: the man is on the right side, his head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus dark background with no objects and no people. Crisp sharp detail on the skin and eyes, strong readable emotion. No text, no letters, no logos, no phone, no money.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c97f-5c85-7894-98bd-6b29659f9067",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c97f-5c85-7894-98bd-6b29659f9067/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c97f-5c85-7894-98bd-6b29659f9067/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c97f-5c85-7894-98bd-6b29659f9067",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c97f-5c85-7894-98bd-6b29659f9067/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c97f-5c85-7894-98bd-6b29659f9067/cancel",
+  "expires_at": "2027-01-07T00:28:53.679398+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c97f-5c85-7894-98bd-6b29659f9067/d9b6b2fc-959a-4d87-b3a0-b6d7e3c574e0.png"
+   }
+  ]
+ },
+ "seconds": 38,
+ "file": "social/side/gen/lf23tm_1.png"
+}

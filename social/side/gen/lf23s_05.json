@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_05",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short neat grey hair, clean-shaven, in a navy cardigan lying awake in bed in a dark bedroom at midnight, eyes open, staring at the ceiling with a frightened, restless face, soft moonlight through the curtain, a Korean woman about 62 with a short grey permed bob in a soft beige cardigan asleep beside him. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c980-a427-72bd-ac52-14e1002c5058",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-a427-72bd-ac52-14e1002c5058/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-a427-72bd-ac52-14e1002c5058/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c980-a427-72bd-ac52-14e1002c5058",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-a427-72bd-ac52-14e1002c5058/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-a427-72bd-ac52-14e1002c5058/cancel",
+  "expires_at": "2027-01-07T00:29:54.595281+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c980-a427-72bd-ac52-14e1002c5058/d2affe12-19dd-4398-be48-92510c95b24a.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf23s_05.png"
+}

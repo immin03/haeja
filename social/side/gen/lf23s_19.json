@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_19",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short neat grey hair, clean-shaven, in a navy cardigan kneeling in a nearly empty old apartment room full of taped cardboard boxes, touching faded pencil height marks on a white wooden door frame with his fingertips, a moved, lingering, sad face, soft afternoon light. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c981-a059-785a-96df-acc2687de30b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-a059-785a-96df-acc2687de30b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-a059-785a-96df-acc2687de30b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c981-a059-785a-96df-acc2687de30b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c981-a059-785a-96df-acc2687de30b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c981-a059-785a-96df-acc2687de30b/cancel",
+  "expires_at": "2027-01-07T00:30:52.179620+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c981-a059-785a-96df-acc2687de30b/899409c7-3c07-445a-8928-414f68671cce.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_19.png"
+}

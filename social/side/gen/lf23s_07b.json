@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_07b",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a wax writing tablet, a bronze stylus and a sealed scroll on a wooden table in a sunlit Roman courtyard with a small fountain Empty scene with no people at all.. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c980-f673-7b6f-80fc-1eb5f26ed816",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-f673-7b6f-80fc-1eb5f26ed816/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-f673-7b6f-80fc-1eb5f26ed816/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c980-f673-7b6f-80fc-1eb5f26ed816",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-f673-7b6f-80fc-1eb5f26ed816/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-f673-7b6f-80fc-1eb5f26ed816/cancel",
+  "expires_at": "2027-01-07T00:30:13.467353+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c980-f673-7b6f-80fc-1eb5f26ed816/d8193c4d-729f-40f3-b100-02c62e097554.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_07b.png"
+}

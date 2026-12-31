@@ -1,0 +1,33 @@
+{
+ "id": "lf23s_01",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean man about 64 with short neat grey hair, clean-shaven, in a navy cardigan sitting on the edge of his bed at night in a quiet bedroom, holding a paper wall calendar with one date circled in red pen, staring at the circle with a tense, uneasy, hesitant face, a warm small bedside lamp. Photorealistic cinematic film still, warm soft natural light, gentle amber and cream tones, medium contrast, bright, not dark, not gloomy, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day Korea, ordinary real life, clear faces. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2c980-6a61-702a-ba14-15af7c3b1760",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-6a61-702a-ba14-15af7c3b1760/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-6a61-702a-ba14-15af7c3b1760/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.011,
+ "usd_hf": 0.011,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2c980-6a61-702a-ba14-15af7c3b1760",
+  "status_url": "https://api.higgsfield.ai/requests/01a2c980-6a61-702a-ba14-15af7c3b1760/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2c980-6a61-702a-ba14-15af7c3b1760/cancel",
+  "expires_at": "2027-01-07T00:29:32.482063+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2c980-6a61-702a-ba14-15af7c3b1760/50580a80-4895-4a67-8720-ac71a0a14b2f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf23s_01.png"
+}
