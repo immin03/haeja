@@ -393,13 +393,21 @@ body:not(.gold) .gold-only{display:none}
 <section class="gold-only">
   <div class="no">06</div>
   <h2>영상으로 다시 보기</h2>
-  <a class="yt" href="https://www.youtube.com/watch?v=mwYDQGNjF8U" target="_blank" rel="noopener" data-ev="ytg1">
-    <img src="https://i.ytimg.com/vi/mwYDQGNjF8U/mqdefault.jpg" alt="" loading="lazy">
-    <div><b>금값 전망, 돌반지 지금 팔면 64만 원? 1편</b><small>밸류노트 유튜브</small></div>
+  <a class="yt" href="https://www.youtube.com/watch?v=EMPphMictZs" target="_blank" rel="noopener" data-ev="ytg4">
+    <img src="https://i.ytimg.com/vi/EMPphMictZs/mqdefault.jpg" alt="" loading="lazy">
+    <div><b>2027년 금값 전망, 지금 사도 될까? 4편</b><small>밸류노트 유튜브 · 신호 5개 설명</small></div>
+  </a>
+  <a class="yt" style="margin-top:10px" href="https://www.youtube.com/watch?v=Ul1dHtOodts" target="_blank" rel="noopener" data-ev="ytg3">
+    <img src="https://i.ytimg.com/vi/Ul1dHtOodts/mqdefault.jpg" alt="" loading="lazy">
+    <div><b>금값 전망 3편, 지금 사야 할까?</b><small>밸류노트 유튜브</small></div>
   </a>
   <a class="yt" style="margin-top:10px" href="https://www.youtube.com/watch?v=SkfDOaT9grQ" target="_blank" rel="noopener" data-ev="ytg2">
     <img src="https://i.ytimg.com/vi/SkfDOaT9grQ/mqdefault.jpg" alt="" loading="lazy">
     <div><b>금값 전망, 지금 사도 될까? 2편</b><small>밸류노트 유튜브</small></div>
+  </a>
+  <a class="yt" style="margin-top:10px" href="https://www.youtube.com/watch?v=mwYDQGNjF8U" target="_blank" rel="noopener" data-ev="ytg1">
+    <img src="https://i.ytimg.com/vi/mwYDQGNjF8U/mqdefault.jpg" alt="" loading="lazy">
+    <div><b>금값 전망, 돌반지 지금 팔면 64만 원? 1편</b><small>밸류노트 유튜브</small></div>
   </a>
 </section>
 
@@ -538,6 +546,12 @@ function histTx(g){
   }).join('') + (old ? '<p>12/6 전에는 하루 기준으로 바꿔서 ① 실적이 12/1~12/4 매일 켜졌다 꺼졌습니다. 이제 ①·③은 미국 마감 기준 ' + (g.confirm || 3) + '거래일 연속 같은 상태여야 바뀌고, 그때만 알림을 보냅니다.</p>' : '');
   if(!box.dataset.jumped && /^#hist/.test(location.hash)){ box.dataset.jumped = 1; setTimeout(function(){ window.scrollTo(0, box.getBoundingClientRect().top + window.pageYOffset - 70); }, 400); }
 }
+/* 2026-12-31: 금 ETF 자금은 손으로 넣는 값이라 오래되면 날짜를 같이 보여 준다(14일 넘으면) */
+function staleTx(s){
+  var m = /^(\d{4}-\d{2}-\d{2})/.exec(String(s.note || ''));
+  if(s.id !== 'etf' || !m) return '';
+  return (Date.now() - Date.parse(m[1])) / 864e5 > 14 ? ' · ' + md(m[1]) + ' 자료' : '';
+}
 function render(g){
   SHARE.n = g.on || 0; SHARE.m = (g.signals || []).slice(0, 5).reduce(function(a, x, i){ return a + (x.on ? (1 << i) : 0); }, 0);
   if(g.on === 0) $('#h-t').innerHTML = (GOLD ? '금' : '반도체') + ' 바닥 계기판,<br>아직 <em>0</em>개입니다'; else $('#h-on').textContent = g.on;
@@ -550,7 +564,7 @@ function render(g){
   $('#sig').innerHTML = g.signals.map(function(s, i){
     return '<div class="sg' + (s.on ? ' on' : '') + '"><div class="rg">' + ring((s.pct || 0) / 100, s.on, 104, 10) + '<em>' + (s.on ? '켜짐' : '대기') + '</em></div>' +
       '<div><span class="no2">0' + (i + 1) + '</span><span class="nm">' + esc(String(s.name).replace(/^[①-⑩]\s*/, '')) + '</span>' +
-      '<span class="nw">' + esc(simp(s.now)) + '</span><span class="gl"><i>기준</i>' + esc(simp(String(s.target || '').replace(/^12월 9일\s*/, ''))) + '</span>' + pendTx(s) + '</div></div>'; }).join('');
+      '<span class="nw">' + esc(simp(s.now)) + staleTx(s) + '</span><span class="gl"><i>기준</i>' + esc(simp(String(s.target || '').replace(/^12월 9일\s*/, ''))) + '</span>' + pendTx(s) + '</div></div>'; }).join('');
   $('#sig-note').textContent = md(g.asof) + ' 미국 장 마감 기준 · 매일 아침 자동으로 바뀝니다' + (g.confirm > 1 ? ' · ①·③은 ' + g.confirm + '거래일 연속 같은 상태일 때 바뀝니다' : '');
   histTx(g);
   var s = GOLD ? g.gold : g.sox;
