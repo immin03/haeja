@@ -258,7 +258,9 @@ THUMBS_M = {   # t2 후보 — 현대 인물(황제와 한 화면에 섞지 않�
  f"{PFX}tm_2": "A Korean man about 64 with short grey hair in a grey sweater, standing in an emptied apartment among taped moving boxes in the evening, looking back toward the camera with a wistful, undecided, lingering face, warm golden dusk light." + TM_TAIL,
  f"{PFX}tm_3": "A Korean woman about 62 with a short grey permed bob in a beige cardigan, sitting by a window at night with her hands clasped, looking toward the camera with a worried, torn, thoughtful face, soft warm lamp light." + TM_TAIL.replace("the man is", "the woman is").replace("his head", "her head").replace("his face", "her face"),
 }
-REDO = {}
+REDO = {   # 12/31 격자: 문틀 눈금이 안 보임(s_19b)
+ "lf23s_19b": "close-up of the edge of an old white painted wooden door frame in an empty sunlit apartment room, with six short horizontal pencil lines drawn at different heights on the frame like a child's growth chart, tiny handwritten numbers beside each line, soft afternoon light. Empty scene with no people at all",
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
