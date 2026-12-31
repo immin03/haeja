@@ -26,10 +26,10 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제) — 한 목소리
 TEMPO = 0.86
 GAP = 1.3
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {}
+RETAKE = {"d002": 2, "d003": 2}   # 12/31 첫 계산에서 1번 카드가 26.4초 → 여는 2·3번째 줄을 줄여 새로 녹음(속도는 여는 줄 그대로 0.95)
 RETAKE_FILE = {}
 SKIP = set()
-VOICE_ONLY = set()
+VOICE_ONLY = {"d002", "d003"}   # 이번 녹음 요청만
 TITLE = "수술·이사 앞두고 망설일 때 절대 하지 마세요 | 명상록"
 THESIS = "큰일 앞의 망설임은 상상과 남의 소문과 묻지 못한 질문과 정하지 않은 날짜가 키우니, 상상은 지우고 질문은 적고 날짜를 정하고, 자리를 옮겨도 바뀐 삶도 내 몫으로 살면 된다"
 
@@ -69,9 +69,9 @@ G = [
  (f"{M} sitting on the edge of his bed at night in a quiet bedroom, holding a paper wall calendar with one date circled in red pen, staring at the circle with a tense, uneasy, hesitant face, a warm small bedside lamp", "m", [
   "예순넷, 무릎 수술 날짜를 받아 놓고, 달력에 친 동그라미만 몇 번이고 들여다보던 밤이 있으셨을 겁니다."]),
  (f"{M} standing alone by the window of a living room full of half-packed cardboard moving boxes in the late afternoon, looking out with a wistful, undecided face, warm golden light", "m", [
-  "수술이든 이사든, 큰일을 앞두고 망설일 때 절대 하지 말아야 할 여섯 가지와, 대신 할 일을 짚어 드리겠습니다."]),
+  "큰일을 앞두고 망설일 때, 절대 하지 말아야 할 여섯 가지와 대신 할 일을 짚어 드리겠습니다."]),
  (f"{M} and {WF} sitting at a small kitchen table at night with two cups of barley tea, she looking at him kindly, he rubbing his knee with a heavy, torn, thoughtful face, warm pendant light", "m", [
-  "평생 산 집을 내놓을지, 아픈 무릎에 칼을 댈지. 마음은 오늘도, 하자와 말자 사이를 오갑니다."]),
+  "집을 내놓을지, 무릎에 칼을 댈지. 마음은 오늘도 하자와 말자 사이를 오갑니다."]),
 
  # ── 1. 최악의 장면부터 그리지 마세요 [9.7] — 수술 일주일 앞의 밤 · 세네카 서한 13
  ("c1", "c", ["첫 번째. 최악의 장면부터, 그리지 마세요."]),
