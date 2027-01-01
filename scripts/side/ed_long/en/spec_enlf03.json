@@ -1,0 +1,3615 @@
+{
+ "root": "../../../..",
+ "gen_dir": "social/side/gen",
+ "sfx_dir": "social/side/ed_long/sfx",
+ "music_dir": "social/side/ed_long/music",
+ "out_dir": "_long",
+ "intro": {
+  "logo": "docs/emperor/profile_final.png"
+ },
+ "monologue_fx": "highpass=f=70,",
+ "narr_fx": "",
+ "voice_gain": {
+  "mono": 3.8,
+  "narr": 1.2,
+  "cast": 1.2
+ },
+ "cap_scale": 1.5,
+ "bar": 0,
+ "grain": 2.0,
+ "crf": 21,
+ "corner_logo": "scripts/side/ed_long/en/corner_logo_en.png",
+ "lang": "en",
+ "id": "enlf03",
+ "voice_dir": "social/side/voice_samples/enlf03",
+ "voice_files": {
+  "s001": "voice_enlf03_01_s001.mp3",
+  "s002": "voice_enlf03_02_s002.mp3",
+  "s003": "voice_enlf03_03_s003.mp3",
+  "s004": "voice_enlf03_04_s004.mp3",
+  "s005": "voice_enlf03_05_s005.mp3",
+  "s006": "voice_enlf03_06_s006.mp3",
+  "s007": "voice_enlf03_07_s007.mp3",
+  "s008": "voice_enlf03_08_s008.mp3",
+  "s009": "voice_enlf03_09_s009.mp3",
+  "s010": "voice_enlf03_10_s010.mp3",
+  "s011": "voice_enlf03_11_s011.mp3",
+  "s012": "voice_enlf03_12_s012.mp3",
+  "s013": "voice_enlf03_13_s013.mp3",
+  "s014": "voice_enlf03_14_s014.mp3",
+  "s015": "voice_enlf03_15_s015.mp3",
+  "s016": "voice_enlf03_16_s016.mp3",
+  "s017": "voice_enlf03_17_s017.mp3",
+  "s018": "voice_enlf03_18_s018.mp3",
+  "s019": "voice_enlf03_19_s019.mp3",
+  "s020": "voice_enlf03_20_s020.mp3",
+  "s021": "voice_enlf03_21_s021.mp3",
+  "s022": "voice_enlf03_22_s022.mp3",
+  "s023": "voice_enlf03_23_s023.mp3",
+  "s024": "voice_enlf03_24_s024.mp3",
+  "s025": "voice_enlf03_25_s025.mp3",
+  "s026": "voice_enlf03_26_s026.mp3",
+  "s027": "voice_enlf03_27_s027.mp3",
+  "s028": "voice_enlf03_28_s028.mp3",
+  "s029": "voice_enlf03_29_s029.mp3",
+  "s030": "voice_enlf03_30_s030.mp3",
+  "s031": "voice_enlf03_31_s031.mp3",
+  "s032": "voice_enlf03_32_s032.mp3",
+  "s033": "voice_enlf03_33_s033.mp3",
+  "s034": "voice_enlf03_34_s034.mp3",
+  "s035": "voice_enlf03_35_s035.mp3",
+  "s036": "voice_enlf03_36_s036.mp3",
+  "s037": "voice_enlf03_37_s037.mp3",
+  "s038": "voice_enlf03_38_s038.mp3",
+  "s039": "voice_enlf03_39_s039.mp3",
+  "s040": "voice_enlf03_40_s040.mp3",
+  "s041": "voice_enlf03_41_s041.mp3",
+  "s042": "voice_enlf03_42_s042.mp3",
+  "s043": "voice_enlf03_43_s043.mp3",
+  "s044": "voice_enlf03_44_s044.mp3",
+  "s045": "voice_enlf03_45_s045.mp3",
+  "s046": "voice_enlf03_46_s046.mp3",
+  "s047": "voice_enlf03_47_s047.mp3",
+  "s048": "voice_enlf03_48_s048.mp3",
+  "s049": "voice_enlf03_49_s049.mp3",
+  "s050": "voice_enlf03_50_s050.mp3",
+  "s051": "voice_enlf03_51_s051.mp3",
+  "s052": "voice_enlf03_52_s052.mp3",
+  "s053": "voice_enlf03_53_s053.mp3",
+  "s054": "voice_enlf03_54_s054.mp3",
+  "s055": "voice_enlf03_55_s055.mp3",
+  "s056": "voice_enlf03_56_s056.mp3",
+  "s057": "voice_enlf03_57_s057.mp3",
+  "s058": "voice_enlf03_58_s058.mp3",
+  "s059": "voice_enlf03_59_s059.mp3",
+  "s060": "voice_enlf03_60_s060.mp3",
+  "s061": "voice_enlf03_61_s061.mp3",
+  "s062": "voice_enlf03_62_s062.mp3",
+  "s063": "voice_enlf03_63_s063.mp3",
+  "s064": "voice_enlf03_64_s064.mp3",
+  "s065": "voice_enlf03_65_s065.mp3",
+  "s066": "voice_enlf03_66_s066.mp3",
+  "s067": "voice_enlf03_67_s067.mp3",
+  "s068": "voice_enlf03_68_s068.mp3",
+  "s069": "voice_enlf03_69_s069.mp3",
+  "s070": "voice_enlf03_70_s070.mp3",
+  "s071": "voice_enlf03_71_s071.mp3",
+  "s072": "voice_enlf03_72_s072.mp3",
+  "s073": "voice_enlf03_73_s073.mp3",
+  "s074": "voice_enlf03_74_s074.mp3",
+  "s075": "voice_enlf03_75_s075.mp3",
+  "s076": "voice_enlf03_76_s076.mp3",
+  "s077": "voice_enlf03_77_s077.mp3",
+  "s078": "voice_enlf03_78_s078.mp3",
+  "s079": "voice_enlf03_79_s079.mp3",
+  "s080": "voice_enlf03_80_s080.mp3",
+  "s081": "voice_enlf03_81_s081.mp3",
+  "s082": "voice_enlf03_82_s082.mp3",
+  "s083": "voice_enlf03_83_s083.mp3",
+  "s084": "voice_enlf03_84_s084.mp3",
+  "s085": "voice_enlf03_85_s085.mp3",
+  "s086": "voice_enlf03_86_s086.mp3",
+  "s087": "voice_enlf03_87_s087.mp3",
+  "s088": "voice_enlf03_88_s088.mp3",
+  "s089": "voice_enlf03_01_s089.mp3",
+  "s090": "voice_enlf03_90_s090.mp3",
+  "s091": "voice_enlf03_91_s091.mp3",
+  "s092": "voice_enlf03_92_s092.mp3",
+  "s093": "voice_enlf03_93_s093.mp3",
+  "s094": "voice_enlf03_94_s094.mp3",
+  "s095": "voice_enlf03_95_s095.mp3",
+  "s096": "voice_enlf03_96_s096.mp3",
+  "s097": "voice_enlf03_97_s097.mp3",
+  "s098": "voice_enlf03_98_s098.mp3",
+  "s099": "voice_enlf03_99_s099.mp3",
+  "s100": "voice_enlf03_100_s100.mp3",
+  "s101": "voice_enlf03_101_s101.mp3",
+  "s102": "voice_enlf03_102_s102.mp3",
+  "s103": "voice_enlf03_103_s103.mp3",
+  "s104": "voice_enlf03_104_s104.mp3",
+  "s105": "voice_enlf03_105_s105.mp3",
+  "s106": "voice_enlf03_106_s106.mp3",
+  "s107": "voice_enlf03_107_s107.mp3",
+  "s108": "voice_enlf03_108_s108.mp3",
+  "s109": "voice_enlf03_109_s109.mp3",
+  "s110": "voice_enlf03_110_s110.mp3",
+  "s111": "voice_enlf03_111_s111.mp3",
+  "s112": "voice_enlf03_112_s112.mp3",
+  "s113": "voice_enlf03_113_s113.mp3",
+  "s114": "voice_enlf03_114_s114.mp3",
+  "s115": "voice_enlf03_115_s115.mp3",
+  "s116": "voice_enlf03_116_s116.mp3",
+  "s117": "voice_enlf03_117_s117.mp3",
+  "s118": "voice_enlf03_118_s118.mp3",
+  "s119": "voice_enlf03_119_s119.mp3",
+  "s120": "voice_enlf03_120_s120.mp3",
+  "s121": "voice_enlf03_121_s121.mp3",
+  "s122": "voice_enlf03_122_s122.mp3",
+  "s123": "voice_enlf03_123_s123.mp3",
+  "s124": "voice_enlf03_124_s124.mp3",
+  "s125": "voice_enlf03_125_s125.mp3",
+  "s126": "voice_enlf03_126_s126.mp3",
+  "s127": "voice_enlf03_127_s127.mp3",
+  "s128": "voice_enlf03_128_s128.mp3",
+  "s129": "voice_enlf03_129_s129.mp3",
+  "s130": "voice_enlf03_130_s130.mp3",
+  "s131": "voice_enlf03_131_s131.mp3",
+  "s132": "voice_enlf03_132_s132.mp3",
+  "s133": "voice_enlf03_133_s133.mp3",
+  "s134": "voice_enlf03_134_s134.mp3",
+  "s135": "voice_enlf03_135_s135.mp3",
+  "s136": "voice_enlf03_136_s136.mp3",
+  "s137": "voice_enlf03_137_s137.mp3",
+  "s138": "voice_enlf03_138_s138.mp3",
+  "s139": "voice_enlf03_139_s139.mp3",
+  "s140": "voice_enlf03_140_s140.mp3",
+  "s141": "voice_enlf03_141_s141.mp3",
+  "s142": "voice_enlf03_142_s142.mp3",
+  "s143": "voice_enlf03_143_s143.mp3",
+  "s144": "voice_enlf03_144_s144.mp3",
+  "s145": "voice_enlf03_145_s145.mp3",
+  "s146": "voice_enlf03_146_s146.mp3",
+  "s147": "voice_enlf03_147_s147.mp3",
+  "s148": "voice_enlf03_148_s148.mp3",
+  "s149": "voice_enlf03_149_s149.mp3",
+  "s150": "voice_enlf03_150_s150.mp3",
+  "s151": "voice_enlf03_151_s151.mp3",
+  "s152": "voice_enlf03_152_s152.mp3",
+  "s153": "voice_enlf03_153_s153.mp3",
+  "s154": "voice_enlf03_154_s154.mp3",
+  "s155": "voice_enlf03_155_s155.mp3",
+  "s156": "voice_enlf03_156_s156.mp3",
+  "s157": "voice_enlf03_157_s157.mp3",
+  "s158": "voice_enlf03_158_s158.mp3",
+  "s159": "voice_enlf03_159_s159.mp3",
+  "s160": "voice_enlf03_160_s160.mp3",
+  "s161": "voice_enlf03_161_s161.mp3",
+  "s162": "voice_enlf03_162_s162.mp3",
+  "s163": "voice_enlf03_163_s163.mp3",
+  "s164": "voice_enlf03_164_s164.mp3",
+  "s165": "voice_enlf03_165_s165.mp3",
+  "s166": "voice_enlf03_166_s166.mp3",
+  "s167": "voice_enlf03_167_s167.mp3",
+  "s168": "voice_enlf03_168_s168.mp3",
+  "s169": "voice_enlf03_169_s169.mp3",
+  "s170": "voice_enlf03_170_s170.mp3",
+  "s171": "voice_enlf03_171_s171.mp3",
+  "s172": "voice_enlf03_172_s172.mp3",
+  "s173": "voice_enlf03_173_s173.mp3",
+  "s174": "voice_enlf03_174_s174.mp3",
+  "s175": "voice_enlf03_175_s175.mp3",
+  "s176": "voice_enlf03_176_s176.mp3",
+  "s177": "voice_enlf03_177_s177.mp3",
+  "s178": "voice_enlf03_178_s178.mp3",
+  "s179": "voice_enlf03_179_s179.mp3",
+  "s180": "voice_enlf03_180_s180.mp3",
+  "s181": "voice_enlf03_181_s181.mp3",
+  "s182": "voice_enlf03_182_s182.mp3",
+  "s183": "voice_enlf03_183_s183.mp3",
+  "s184": "voice_enlf03_184_s184.mp3",
+  "s185": "voice_enlf03_185_s185.mp3",
+  "s186": "voice_enlf03_186_s186.mp3",
+  "s187": "voice_enlf03_187_s187.mp3",
+  "s188": "voice_enlf03_188_s188.mp3",
+  "s189": "voice_enlf03_189_s189.mp3",
+  "s190": "voice_enlf03_190_s190.mp3",
+  "s191": "voice_enlf03_191_s191.mp3",
+  "s192": "voice_enlf03_192_s192.mp3",
+  "s193": "voice_enlf03_193_s193.mp3",
+  "s194": "voice_enlf03_194_s194.mp3",
+  "s195": "voice_enlf03_195_s195.mp3",
+  "s196": "voice_enlf03_196_s196.mp3",
+  "s197": "voice_enlf03_197_s197.mp3",
+  "s198": "voice_enlf03_198_s198.mp3",
+  "s199": "voice_enlf03_199_s199.mp3",
+  "s200": "voice_enlf03_200_s200.mp3",
+  "s201": "voice_enlf03_201_s201.mp3",
+  "s202": "voice_enlf03_202_s202.mp3",
+  "s203": "voice_enlf03_203_s203.mp3",
+  "s204": "voice_enlf03_204_s204.mp3",
+  "s205": "voice_enlf03_205_s205.mp3",
+  "s206": "voice_enlf03_206_s206.mp3",
+  "s207": "voice_enlf03_207_s207.mp3",
+  "s208": "voice_enlf03_208_s208.mp3",
+  "s209": "voice_enlf03_209_s209.mp3",
+  "s210": "voice_enlf03_210_s210.mp3",
+  "s211": "voice_enlf03_211_s211.mp3",
+  "s212": "voice_enlf03_02_s212.mp3",
+  "s213": "voice_enlf03_213_s213.mp3",
+  "s214": "voice_enlf03_214_s214.mp3",
+  "s215": "voice_enlf03_215_s215.mp3",
+  "s216": "voice_enlf03_216_s216.mp3",
+  "s217": "voice_enlf03_217_s217.mp3",
+  "s218": "voice_enlf03_218_s218.mp3",
+  "s219": "voice_enlf03_219_s219.mp3",
+  "s220": "voice_enlf03_220_s220.mp3",
+  "s221": "voice_enlf03_221_s221.mp3",
+  "s222": "voice_enlf03_222_s222.mp3",
+  "s223": "voice_enlf03_223_s223.mp3",
+  "s224": "voice_enlf03_224_s224.mp3",
+  "s225": "voice_enlf03_225_s225.mp3",
+  "s226": "voice_enlf03_226_s226.mp3",
+  "s227": "voice_enlf03_227_s227.mp3",
+  "s228": "voice_enlf03_228_s228.mp3",
+  "s229": "voice_enlf03_229_s229.mp3",
+  "s230": "voice_enlf03_230_s230.mp3",
+  "s231": "voice_enlf03_231_s231.mp3",
+  "s232": "voice_enlf03_232_s232.mp3",
+  "s233": "voice_enlf03_233_s233.mp3",
+  "s234": "voice_enlf03_234_s234.mp3",
+  "s235": "voice_enlf03_235_s235.mp3",
+  "s236": "voice_enlf03_236_s236.mp3",
+  "s237": "voice_enlf03_237_s237.mp3",
+  "s238": "voice_enlf03_238_s238.mp3",
+  "s239": "voice_enlf03_239_s239.mp3",
+  "s240": "voice_enlf03_240_s240.mp3",
+  "s241": "voice_enlf03_241_s241.mp3",
+  "s242": "voice_enlf03_242_s242.mp3",
+  "s243": "voice_enlf03_243_s243.mp3",
+  "s244": "voice_enlf03_244_s244.mp3",
+  "s245": "voice_enlf03_245_s245.mp3",
+  "s246": "voice_enlf03_246_s246.mp3",
+  "s247": "voice_enlf03_247_s247.mp3",
+  "s248": "voice_enlf03_248_s248.mp3",
+  "s249": "voice_enlf03_249_s249.mp3",
+  "s250": "voice_enlf03_250_s250.mp3",
+  "s251": "voice_enlf03_251_s251.mp3",
+  "s252": "voice_enlf03_252_s252.mp3",
+  "s253": "voice_enlf03_253_s253.mp3",
+  "s254": "voice_enlf03_254_s254.mp3",
+  "s255": "voice_enlf03_255_s255.mp3",
+  "s256": "voice_enlf03_256_s256.mp3",
+  "s257": "voice_enlf03_257_s257.mp3",
+  "s258": "voice_enlf03_258_s258.mp3",
+  "s259": "voice_enlf03_259_s259.mp3",
+  "s260": "voice_enlf03_260_s260.mp3",
+  "s261": "voice_enlf03_261_s261.mp3",
+  "s262": "voice_enlf03_262_s262.mp3",
+  "s263": "voice_enlf03_263_s263.mp3",
+  "s264": "voice_enlf03_264_s264.mp3",
+  "s265": "voice_enlf03_265_s265.mp3",
+  "s266": "voice_enlf03_266_s266.mp3",
+  "s267": "voice_enlf03_267_s267.mp3",
+  "s268": "voice_enlf03_268_s268.mp3",
+  "s269": "voice_enlf03_269_s269.mp3",
+  "s270": "voice_enlf03_270_s270.mp3",
+  "s271": "voice_enlf03_271_s271.mp3",
+  "s272": "voice_enlf03_272_s272.mp3",
+  "s273": "voice_enlf03_03_s273.mp3",
+  "s274": "voice_enlf03_274_s274.mp3",
+  "s275": "voice_enlf03_275_s275.mp3",
+  "s276": "voice_enlf03_276_s276.mp3",
+  "s277": "voice_enlf03_277_s277.mp3",
+  "s278": "voice_enlf03_278_s278.mp3",
+  "s279": "voice_enlf03_279_s279.mp3",
+  "s280": "voice_enlf03_280_s280.mp3",
+  "s281": "voice_enlf03_281_s281.mp3",
+  "s282": "voice_enlf03_282_s282.mp3",
+  "s283": "voice_enlf03_283_s283.mp3",
+  "s284": "voice_enlf03_284_s284.mp3",
+  "s285": "voice_enlf03_285_s285.mp3",
+  "s286": "voice_enlf03_286_s286.mp3",
+  "s287": "voice_enlf03_287_s287.mp3",
+  "s288": "voice_enlf03_288_s288.mp3",
+  "s289": "voice_enlf03_289_s289.mp3",
+  "s290": "voice_enlf03_290_s290.mp3",
+  "s291": "voice_enlf03_291_s291.mp3",
+  "s292": "voice_enlf03_292_s292.mp3",
+  "s293": "voice_enlf03_293_s293.mp3",
+  "s294": "voice_enlf03_294_s294.mp3",
+  "s295": "voice_enlf03_04_s295.mp3",
+  "s296": "voice_enlf03_296_s296.mp3",
+  "s297": "voice_enlf03_297_s297.mp3",
+  "s298": "voice_enlf03_298_s298.mp3",
+  "s299": "voice_enlf03_299_s299.mp3",
+  "s300": "voice_enlf03_300_s300.mp3",
+  "s301": "voice_enlf03_301_s301.mp3",
+  "s302": "voice_enlf03_302_s302.mp3",
+  "s303": "voice_enlf03_303_s303.mp3",
+  "s304": "voice_enlf03_304_s304.mp3",
+  "s305": "voice_enlf03_305_s305.mp3",
+  "s306": "voice_enlf03_306_s306.mp3",
+  "s307": "voice_enlf03_307_s307.mp3",
+  "s308": "voice_enlf03_308_s308.mp3",
+  "s309": "voice_enlf03_309_s309.mp3",
+  "s310": "voice_enlf03_310_s310.mp3",
+  "s311": "voice_enlf03_311_s311.mp3",
+  "s312": "voice_enlf03_312_s312.mp3",
+  "s313": "voice_enlf03_313_s313.mp3",
+  "s314": "voice_enlf03_314_s314.mp3",
+  "s315": "voice_enlf03_315_s315.mp3",
+  "s316": "voice_enlf03_316_s316.mp3",
+  "s317": "voice_enlf03_317_s317.mp3",
+  "s318": "voice_enlf03_318_s318.mp3",
+  "s319": "voice_enlf03_319_s319.mp3",
+  "s320": "voice_enlf03_320_s320.mp3",
+  "s321": "voice_enlf03_321_s321.mp3",
+  "s322": "voice_enlf03_322_s322.mp3",
+  "s323": "voice_enlf03_323_s323.mp3",
+  "s324": "voice_enlf03_324_s324.mp3",
+  "s325": "voice_enlf03_325_s325.mp3",
+  "s326": "voice_enlf03_326_s326.mp3",
+  "s327": "voice_enlf03_327_s327.mp3",
+  "s328": "voice_enlf03_328_s328.mp3",
+  "s329": "voice_enlf03_329_s329.mp3",
+  "s330": "voice_enlf03_330_s330.mp3",
+  "s331": "voice_enlf03_331_s331.mp3",
+  "s332": "voice_enlf03_332_s332.mp3",
+  "s333": "voice_enlf03_333_s333.mp3",
+  "s334": "voice_enlf03_334_s334.mp3",
+  "s335": "voice_enlf03_335_s335.mp3",
+  "s336": "voice_enlf03_336_s336.mp3",
+  "s337": "voice_enlf03_337_s337.mp3",
+  "s338": "voice_enlf03_338_s338.mp3",
+  "s339": "voice_enlf03_339_s339.mp3",
+  "s340": "voice_enlf03_340_s340.mp3",
+  "s341": "voice_enlf03_341_s341.mp3",
+  "s342": "voice_enlf03_342_s342.mp3",
+  "s343": "voice_enlf03_343_s343.mp3",
+  "s344": "voice_enlf03_344_s344.mp3",
+  "s345": "voice_enlf03_345_s345.mp3",
+  "s346": "voice_enlf03_346_s346.mp3",
+  "s347": "voice_enlf03_347_s347.mp3",
+  "s348": "voice_enlf03_348_s348.mp3"
+ },
+ "subs": {
+  "s001": [
+   "The house is finally quiet,",
+   "but the thing they said today is still talking."
+  ],
+  "s002": [
+   "You have answered it nine different ways,",
+   "and it is almost midnight."
+  ],
+  "s003": [
+   "For the next hour, you do not have to answer it at all."
+  ],
+  "s004": [
+   "We will set down what people did today,",
+   "one piece at a time, with the night notes of Marcus Aurelius."
+  ],
+  "s005": [
+   "Let your shoulders come down from your ears."
+  ],
+  "s006": [
+   "Let your jaw loosen, and let your tongue rest."
+  ],
+  "s007": [
+   "Let your hands open, wherever they are lying."
+  ],
+  "s008": [
+   "Breathe in slowly, through your nose."
+  ],
+  "s009": [
+   "And let it go, a little longer than it came."
+  ],
+  "s010": [
+   "Once more. Breathe in, slowly."
+  ],
+  "s011": [
+   "And let it all the way out."
+  ],
+  "s012": [
+   "There is nothing you need to do well tonight."
+  ],
+  "s013": [
+   "You do not need to follow every word."
+  ],
+  "s014": [
+   "If you drift away and come back, that is fine."
+  ],
+  "s015": [
+   "If you fall asleep halfway through, that is fine too."
+  ],
+  "s016": [
+   "Nothing here will be on a test."
+  ],
+  "s017": [
+   "You only have to lie here, and let a voice go by."
+  ],
+  "s018": [
+   "Picture an army camp, far in the north,",
+   "beside a cold river called the Danube."
+  ],
+  "s019": [
+   "The noise of the day is over.",
+   "The reports, the complaints, the arguments."
+  ],
+  "s020": [
+   "The fires are burning low, and the tents are quiet."
+  ],
+  "s021": [
+   "In one of them, a small lamp is still awake."
+  ],
+  "s022": [
+   "A tired man sits beside it, and writes a few lines to himself."
+  ],
+  "s023": [
+   "He is not writing for anyone else.",
+   "He is trying to settle his own mind."
+  ],
+  "s024": [
+   "This is one of the things he wrote."
+  ],
+  "s025": [
+   "People look for getaways:",
+   "country houses, seashores, and mountains.",
+   "You, too, often desire such things."
+  ],
+  "s026": [
+   "But you have the power to",
+   "retreat into yourself whenever you choose."
+  ],
+  "s027": [
+   "Nowhere can a person find more peace,",
+   "or more freedom from trouble, than within their own soul."
+  ],
+  "s028": [
+   "There was no seashore to escape to from that camp."
+  ],
+  "s029": [
+   "So he learned to go somewhere that needed no road."
+  ],
+  "s030": [
+   "You do not have to drive anywhere tonight."
+  ],
+  "s031": [
+   "You do not need the ocean, or a cabin in the mountains."
+  ],
+  "s032": [
+   "The quiet place he is talking",
+   "about is behind your own closed eyes."
+  ],
+  "s033": [
+   "It has been there all day, waiting under the noise."
+  ],
+  "s034": [
+   "Nobody who bothered you today has a key to it."
+  ],
+  "s035": [
+   "They were never inside it.",
+   "They only stood at the gate, and made noise."
+  ],
+  "s036": [
+   "Tranquility is nothing more than a good ordering of the mind."
+  ],
+  "s037": [
+   "So constantly give yourself this retreat, and renew yourself."
+  ],
+  "s038": [
+   "A good ordering.",
+   "Not an empty mind."
+  ],
+  "s039": [
+   "Only a mind with things put back where they belong."
+  ],
+  "s040": [
+   "So tonight, we will put a few things back where they belong."
+  ],
+  "s041": [
+   "Start with the words.",
+   "The sentence somebody said to you today."
+  ],
+  "s042": [
+   "Maybe it was a joke with a small hook in it."
+  ],
+  "s043": [
+   "Maybe it was a tone of voice,",
+   "from someone who should know better."
+  ],
+  "s044": [
+   "Maybe it was only a look, across a room."
+  ],
+  "s045": [
+   "You can probably still hear it exactly."
+  ],
+  "s046": [
+   "Notice something about it, though.",
+   "It is not being said now."
+  ],
+  "s047": [
+   "The room where it was said is dark and empty."
+  ],
+  "s048": [
+   "The person who said it is somewhere else,",
+   "thinking about something else."
+  ],
+  "s049": [
+   "The only place it is still being said is inside your own head."
+  ],
+  "s050": [
+   "Marcus kept two thoughts ready for nights like this.",
+   "Here is the first."
+  ],
+  "s051": [
+   "Things do not touch the soul,",
+   "for they are external and remain unmoving;",
+   "but our disturbances come only",
+   "from the opinion which is within."
+  ],
+  "s052": [
+   "The words stayed where they were spoken.",
+   "They did not follow you home."
+  ],
+  "s053": [
+   "What followed you home was your opinion of them."
+  ],
+  "s054": [
+   "That they mean you are small.",
+   "That everyone noticed.",
+   "That something has to be done."
+  ],
+  "s055": [
+   "And an opinion is a thing you are holding.",
+   "It is not a thing that is holding you."
+  ],
+  "s056": [
+   "If you are pained by any external thing,",
+   "it is not this thing that disturbs you,",
+   "but your own judgment about it."
+  ],
+  "s057": [
+   "And it is in your power to wipe out this judgment now."
+  ],
+  "s058": [
+   "He does not say the thing was pleasant.",
+   "He does not say it was fair."
+  ],
+  "s059": [
+   "He only says where the pain is coming from tonight."
+  ],
+  "s060": [
+   "And that is good news,",
+   "because tonight is the only place you can reach."
+  ],
+  "s061": [
+   "You cannot unsay their sentence.",
+   "You can stop repeating it for them."
+  ],
+  "s062": [
+   "So let it be said one last time, if it has to be."
+  ],
+  "s063": [
+   "And then, let the room go quiet."
+  ],
+  "s064": [
+   "Now the person.",
+   "The one who did it."
+  ],
+  "s065": [
+   "Maybe someone took credit for your work today."
+  ],
+  "s066": [
+   "Maybe someone cut you off, in traffic,",
+   "or in the middle of a sentence."
+  ],
+  "s067": [
+   "Maybe someone you love was short with you,",
+   "and did not even notice."
+  ],
+  "s068": [
+   "Part of you is still in a courtroom,",
+   "building the case against them."
+  ],
+  "s069": [
+   "You have the evidence.",
+   "You have the witnesses.",
+   "You have the closing speech."
+  ],
+  "s070": [
+   "But the court is closed for the night.",
+   "The judge has gone home."
+  ],
+  "s071": [
+   "Here is what Marcus told himself,",
+   "when his own case would not rest."
+  ],
+  "s072": [
+   "Do not disturb yourself.",
+   "Make yourself all simplicity."
+  ],
+  "s073": [
+   "Does anyone do wrong?",
+   "It is to himself that he does the wrong."
+  ],
+  "s074": [
+   "Whatever they did today,",
+   "they are the one who has to be the person who did it."
+  ],
+  "s075": [
+   "They take that home with them.",
+   "You do not have to carry it as well."
+  ],
+  "s076": [
+   "And in another place, he adds one small, honest sentence."
+  ],
+  "s077": [
+   "If any man has done wrong, the harm is his own.",
+   "But perhaps he has not done wrong."
+  ],
+  "s078": [
+   "Perhaps. It is such a gentle word."
+  ],
+  "s079": [
+   "Perhaps they were tired.",
+   "Perhaps they were frightened of something you could not see."
+  ],
+  "s080": [
+   "Perhaps they heard a different conversation",
+   "than the one you were having."
+  ],
+  "s081": [
+   "You do not have to decide tonight.",
+   "That is the whole relief of the word."
+  ],
+  "s082": [
+   "The case can stay open on the desk,",
+   "and you can still lie down."
+  ],
+  "s083": [
+   "Come back to your breath for a moment."
+  ],
+  "s084": [
+   "You do not have to change it.",
+   "Only notice it."
+  ],
+  "s085": [
+   "The air comes in, cool.",
+   "It goes out, a little warmer."
+  ],
+  "s086": [
+   "Like a small tide, in a very quiet harbor."
+  ],
+  "s087": [
+   "Nobody is asking you for anything right now."
+  ],
+  "s088": [
+   "In, and slowly out again."
+  ],
+  "s089": [
+   "It is your duty to leave another",
+   "man's wrongful act there where it is."
+  ],
+  "s090": [
+   "There where it is.",
+   "It has a place, and the place is not your bedroom."
+  ],
+  "s091": [
+   "It happened in an office, or a kitchen, or a parking lot."
+  ],
+  "s092": [
+   "Picture that place now, with the lights off."
+  ],
+  "s093": [
+   "The chairs are pushed in.",
+   "The floor is empty.",
+   "Nobody is there."
+  ],
+  "s094": [
+   "What happened there is lying on the floor,",
+   "like a coat that somebody dropped."
+  ],
+  "s095": [
+   "You do not have to go back and pick it up."
+  ],
+  "s096": [
+   "You do not have to fold it,",
+   "or clean it, or return it to its owner."
+  ],
+  "s097": [
+   "You can leave it there,",
+   "and close the door softly, and walk away."
+  ],
+  "s098": [
+   "It will still be theirs in the morning."
+  ],
+  "s099": [
+   "There is one more thing that tends to come home with us."
+  ],
+  "s100": [
+   "Not what they did, but how they see us."
+  ],
+  "s101": [
+   "We start to look at ourselves through their eyes."
+  ],
+  "s102": [
+   "Do not have such an opinion of",
+   "things as he has who does you wrong,",
+   "or such as he wishes you to have,",
+   "but look at them as they are in truth."
+  ],
+  "s103": [
+   "Someone treated you as if you did not matter."
+  ],
+  "s104": [
+   "That was their opinion, for one moment, on one day."
+  ],
+  "s105": [
+   "You are not required to adopt it."
+  ],
+  "s106": [
+   "Look at things as they are in truth."
+  ],
+  "s107": [
+   "In truth, you got up this morning, and did what the day asked."
+  ],
+  "s108": [
+   "In truth, there are people who are glad that you exist."
+  ],
+  "s109": [
+   "In truth, you are the same person you",
+   "were before they opened their mouth."
+  ],
+  "s110": [
+   "Their opinion is weather.",
+   "It passed over.",
+   "You are the ground."
+  ],
+  "s111": [
+   "Most of what tired you today was not your own work."
+  ],
+  "s112": [
+   "It was watching.",
+   "What did she mean by that.",
+   "Why did he not answer.",
+   "What are they saying now."
+  ],
+  "s113": [
+   "It is tiring to keep watch over other people's minds."
+  ],
+  "s114": [
+   "It is a second job, and nobody pays you for it."
+  ],
+  "s115": [
+   "How much trouble he avoids who does not look",
+   "to see what his neighbor says or does or thinks,",
+   "but only to what he does himself,",
+   "that it may be just and pure."
+  ],
+  "s116": [
+   "How much trouble.",
+   "You can almost hear him sigh."
+  ],
+  "s117": [
+   "Tonight, you are off duty."
+  ],
+  "s118": [
+   "You do not need to know what",
+   "anyone thinks of you at this hour."
+  ],
+  "s119": [
+   "Most of them are asleep.",
+   "The rest are worrying about what someone thinks of them."
+  ],
+  "s120": [
+   "Their thoughts are their own small rooms,",
+   "with the doors closed.",
+   "Let them stay closed."
+  ],
+  "s121": [
+   "The only thing left on your list is very short."
+  ],
+  "s122": [
+   "To lie here, and breathe, and mean no harm to anyone."
+  ],
+  "s123": [
+   "That is just, and that is pure,",
+   "and that is enough for one night."
+  ],
+  "s124": [
+   "Maybe there is a conversation you keep practicing."
+  ],
+  "s125": [
+   "The one where you finally say it perfectly,",
+   "and they finally understand."
+  ],
+  "s126": [
+   "You have given that speech many times today.",
+   "They have not heard it once."
+  ],
+  "s127": [
+   "It feels like doing something.",
+   "It is really a wheel, turning in the dark."
+  ],
+  "s128": [
+   "It is in our power to have no opinion about a thing,",
+   "and not to be disturbed in our soul;",
+   "for things themselves have no",
+   "natural power to form our judgments."
+  ],
+  "s129": [
+   "No opinion. Just for tonight."
+  ],
+  "s130": [
+   "You are allowed to not have a position on what happened."
+  ],
+  "s131": [
+   "You are allowed to not know what you will say tomorrow."
+  ],
+  "s132": [
+   "The thing itself is not asking you for a verdict.",
+   "It is only a thing that happened."
+  ],
+  "s133": [
+   "How easy it is to repel and to",
+   "wipe away every impression which is troublesome or unsuitable,",
+   "and immediately to be in all tranquility."
+  ],
+  "s134": [
+   "He says easy.",
+   "Most nights, it does not feel easy."
+  ],
+  "s135": [
+   "But think about how a thought actually leaves."
+  ],
+  "s136": [
+   "You do not push it out.",
+   "You simply do not pick it up again."
+  ],
+  "s137": [
+   "It comes to the door.",
+   "You notice it.",
+   "You leave the door closed."
+  ],
+  "s138": [
+   "It will probably knock again.",
+   "That is all right."
+  ],
+  "s139": [
+   "Each time, you just do not get up."
+  ],
+  "s140": [
+   "After a while, the knocking gets softer, and farther apart."
+  ],
+  "s141": [
+   "If you got upset today, that is not a failure."
+  ],
+  "s142": [
+   "Marcus did not expect to stay calm through everything.",
+   "He expected to be knocked off balance."
+  ],
+  "s143": [
+   "What he practiced was the coming back."
+  ],
+  "s144": [
+   "When you have been compelled by",
+   "circumstances to be disturbed in a manner,",
+   "quickly return to yourself,",
+   "and do not continue out of",
+   "tune longer than the compulsion lasts."
+  ],
+  "s145": [
+   "For you will have more mastery over",
+   "the harmony by continually recurring to it."
+  ],
+  "s146": [
+   "Out of tune.",
+   "He is thinking of an instrument."
+  ],
+  "s147": [
+   "A string gets pulled too tight during the day.",
+   "Nobody blames the string."
+  ],
+  "s148": [
+   "You only loosen it again, gently, until it sounds like itself."
+  ],
+  "s149": [
+   "The thing that pulled at you is over.",
+   "It ended hours ago."
+  ],
+  "s150": [
+   "You do not have to stay out of tune any longer than it lasted."
+  ],
+  "s151": [
+   "So come back.",
+   "You have done this before.",
+   "You know the way."
+  ],
+  "s152": [
+   "Retire into yourself.",
+   "The rational principle which rules has this nature,",
+   "that it is content with itself when it does what is just,",
+   "and so secures tranquility."
+  ],
+  "s153": [
+   "Content with itself.",
+   "Not with how the day went.",
+   "Not with what other people did."
+  ],
+  "s154": [
+   "Only with this: that as far as you could manage,",
+   "you tried to do right."
+  ],
+  "s155": [
+   "If you fell short somewhere,",
+   "tomorrow is a place where that can be mended."
+  ],
+  "s156": [
+   "Tonight, there is nothing to mend.",
+   "Tonight, you only come home."
+  ],
+  "s157": [
+   "Let that settle, and come down into your body."
+  ],
+  "s158": [
+   "Feel your feet, at the far end of the bed.",
+   "Let them be heavy."
+  ],
+  "s159": [
+   "Let your legs be heavy,",
+   "as if the mattress were holding them for you."
+  ],
+  "s160": [
+   "Let your back spread out, and your stomach soften."
+  ],
+  "s161": [
+   "Let your chest rise and fall without any help from you."
+  ],
+  "s162": [
+   "Let your arms grow heavy, all the way down to the fingertips."
+  ],
+  "s163": [
+   "Let the small muscles around your eyes let go."
+  ],
+  "s164": [
+   "Your forehead is smooth.",
+   "There is nothing left to frown at."
+  ],
+  "s165": [
+   "The bed is holding all of you now.",
+   "You do not have to hold anything."
+  ],
+  "s166": [
+   "Think of a piece of coast you have seen,",
+   "or one you can imagine."
+  ],
+  "s167": [
+   "A point of rock, standing out into the sea."
+  ],
+  "s168": [
+   "All day long, the waves come in against it.",
+   "Some of them are big."
+  ],
+  "s169": [
+   "They strike, and they rise up white, and they fall back."
+  ],
+  "s170": [
+   "The rock does not argue with them.",
+   "It does not chase them out to sea."
+  ],
+  "s171": [
+   "It does not take any of them personally."
+  ],
+  "s172": [
+   "Be like the promontory against",
+   "which the waves continually break,",
+   "but it stands firm and tames the fury of the water around it."
+  ],
+  "s173": [
+   "Today, some waves came in against you."
+  ],
+  "s174": [
+   "A hard word.",
+   "A cold shoulder.",
+   "A door closed a little too loudly."
+  ],
+  "s175": [
+   "They rose, and they fell back.",
+   "And you are still here."
+  ],
+  "s176": [
+   "You did not have to defeat them.",
+   "You only had to remain."
+  ],
+  "s177": [
+   "And look. You have remained."
+  ],
+  "s178": [
+   "And now the tide is going out."
+  ],
+  "s179": [
+   "Marcus had another picture of the sea, for the end of the day."
+  ],
+  "s180": [
+   "Consider that everything is opinion,",
+   "and opinion is in your power."
+  ],
+  "s181": [
+   "Take away then, when you choose, your opinion,",
+   "and like a mariner who has doubled the promontory,",
+   "you will find calm, everything stable, and a waveless bay."
+  ],
+  "s182": [
+   "A sailor comes around the headland, out of the wind."
+  ],
+  "s183": [
+   "Behind the rock, the water is suddenly flat."
+  ],
+  "s184": [
+   "The storm is still out there somewhere.",
+   "But it is not in here."
+  ],
+  "s185": [
+   "The boat slows down.",
+   "The sail hangs loose.",
+   "The ropes stop creaking."
+  ],
+  "s186": [
+   "Let yourself come around that point now."
+  ],
+  "s187": [
+   "Let the wind drop behind you."
+  ],
+  "s188": [
+   "Here is the waveless bay.",
+   "You can put down the oars."
+  ],
+  "s189": [
+   "One more picture, and it is a small one."
+  ],
+  "s190": [
+   "A spring of clear water, coming up out of the ground."
+  ],
+  "s191": [
+   "If a man should stand by a clear, pure spring, and curse it,",
+   "the spring never ceases sending up drinkable water."
+  ],
+  "s192": [
+   "And if he should cast clay into it, or filth,",
+   "it will speedily disperse them and wash them out,",
+   "and will not be at all polluted."
+  ],
+  "s193": [
+   "Somebody stood at the edge of your day,",
+   "and said something unkind."
+  ],
+  "s194": [
+   "Maybe they threw in a handful of mud."
+  ],
+  "s195": [
+   "For a little while, the water was cloudy.",
+   "That is only natural."
+  ],
+  "s196": [
+   "But a spring does not hold on to what is thrown into it."
+  ],
+  "s197": [
+   "It does not need to be cleaned.",
+   "It only needs to keep being a spring."
+  ],
+  "s198": [
+   "Fresh water keeps rising from underneath,",
+   "and the mud is carried off downstream."
+  ],
+  "s199": [
+   "By morning, you would not know that anyone had been there."
+  ],
+  "s200": [
+   "You do not have to scrub this day out of yourself."
+  ],
+  "s201": [
+   "Just lie still, and let the clear water keep coming up."
+  ],
+  "s202": [
+   "How then shall you possess a perpetual fountain,",
+   "and not a mere well?",
+   "By forming yourself hourly to freedom joined with contentment,",
+   "simplicity and modesty."
+  ],
+  "s203": [
+   "Now let the whole day begin to move away from you."
+  ],
+  "s204": [
+   "Time is like a river made up of the events which happen,",
+   "and a violent stream; for as soon as a thing has been seen,",
+   "it is carried away, and another comes in its place,",
+   "and this will be carried away too."
+  ],
+  "s205": [
+   "This morning is already far downstream."
+  ],
+  "s206": [
+   "The thing that happened at noon has gone around the bend."
+  ],
+  "s207": [
+   "Even this evening is drifting, slowly, out of sight."
+  ],
+  "s208": [
+   "You are sitting on the bank.",
+   "You do not have to wade in after any of it."
+  ],
+  "s209": [
+   "Watch the unkind word float past, like a leaf."
+  ],
+  "s210": [
+   "Watch the awkward silence float past."
+  ],
+  "s211": [
+   "Watch your own sharp reply float past, if there was one.",
+   "You can let that go too."
+  ],
+  "s212": [
+   "Often think of the rapidity with",
+   "which things pass by and disappear,",
+   "both the things which are and the things which are produced."
+  ],
+  "s213": [
+   "For substance is like a river in a continual flow,",
+   "and the activities of things are in constant change,",
+   "and there is hardly anything which stands still."
+  ],
+  "s214": [
+   "Hardly anything stands still.",
+   "That can sound sad.",
+   "Tonight, it is a kindness."
+  ],
+  "s215": [
+   "It means that today's trouble is not a wall.",
+   "It is water."
+  ],
+  "s216": [
+   "A month from now,",
+   "you may have to work to remember what it was."
+  ],
+  "s217": [
+   "A year from now, it may be one small bend in a long river."
+  ],
+  "s218": [
+   "The universe is transformation: life is opinion."
+  ],
+  "s219": [
+   "It is already changing into something else. Let it."
+  ],
+  "s220": [
+   "Maybe it is not today that is keeping you up.",
+   "Maybe it is tomorrow."
+  ],
+  "s221": [
+   "You will have to see that person again."
+  ],
+  "s222": [
+   "Sit across from them.",
+   "Pass them in the hallway.",
+   "Answer the phone when they call."
+  ],
+  "s223": [
+   "And your mind wants to go there now, and fight it in advance."
+  ],
+  "s224": [
+   "Let not future things disturb you,",
+   "for you will come to them, if it shall be necessary,",
+   "having with you the same reason",
+   "which now you use for present things."
+  ],
+  "s225": [
+   "You will come to them. Not tonight.",
+   "When it is time."
+  ],
+  "s226": [
+   "And you will not arrive empty-handed."
+  ],
+  "s227": [
+   "The same good sense that carried you",
+   "through today will be there in the morning."
+  ],
+  "s228": [
+   "It does not need to be used up tonight,",
+   "in the dark, on a meeting that has not happened."
+  ],
+  "s229": [
+   "Tomorrow's version of you will handle tomorrow."
+  ],
+  "s230": [
+   "That person will know more than you know now."
+  ],
+  "s231": [
+   "Do not disturb yourself by thinking of the whole of your life."
+  ],
+  "s232": [
+   "Remember that neither the future nor the past pains you,",
+   "but only the present."
+  ],
+  "s233": [
+   "Only the present.",
+   "And look at what the present actually is."
+  ],
+  "s234": [
+   "A bed. A pillow. A blanket.",
+   "A quiet room."
+  ],
+  "s235": [
+   "Air, coming in, and going out."
+  ],
+  "s236": [
+   "There is no difficult person in this room."
+  ],
+  "s237": [
+   "There is no meeting in this room.",
+   "There is no argument."
+  ],
+  "s238": [
+   "There is only this breath, and then the next one."
+  ],
+  "s239": [
+   "This much, you can carry.",
+   "This much, anyone can carry."
+  ],
+  "s240": [
+   "Occupy yourself with few things,",
+   "says the philosopher, if you would be tranquil."
+  ],
+  "s241": [
+   "For the greatest part of what we say and do being unnecessary,",
+   "if a person takes this away,",
+   "he will have more leisure and less uneasiness."
+  ],
+  "s242": [
+   "He gave himself one question to ask."
+  ],
+  "s243": [
+   "Is this one of the unnecessary things?"
+  ],
+  "s244": [
+   "Going over what they said, one more time.",
+   "Is this one of the unnecessary things?"
+  ],
+  "s245": [
+   "Planning what you should have answered.",
+   "Is this one of the unnecessary things?"
+  ],
+  "s246": [
+   "Guessing what they are telling other people.",
+   "Is this one of the unnecessary things?"
+  ],
+  "s247": [
+   "You do not have to argue with these thoughts."
+  ],
+  "s248": [
+   "Only ask the question, and let them answer for themselves."
+  ],
+  "s249": [
+   "A person should take away not only unnecessary acts,",
+   "but also unnecessary thoughts."
+  ],
+  "s250": [
+   "Imagine setting them down one at a time,",
+   "like things emptied out of your pockets at the end of the day."
+  ],
+  "s251": [
+   "Keys. Coins. A folded receipt.",
+   "A remark from this afternoon."
+  ],
+  "s252": [
+   "They can all sit on the dresser until morning."
+  ],
+  "s253": [
+   "Anything that truly matters will still be there when you wake."
+  ],
+  "s254": [
+   "Most of it, you will not even want to pick up again."
+  ],
+  "s255": [
+   "Rest here for a few breaths."
+  ],
+  "s256": [
+   "Nothing needs to be understood."
+  ],
+  "s257": [
+   "If your mind has wandered off, you do not need to fetch it."
+  ],
+  "s258": [
+   "It knows where the bed is.",
+   "It will come back on its own."
+  ],
+  "s259": [
+   "In, slowly. And out, slower still."
+  ],
+  "s260": [
+   "A hard moment with one person can",
+   "hide a whole day of decent ones."
+  ],
+  "s261": [
+   "So before the day closes, look for the others."
+  ],
+  "s262": [
+   "When you wish to delight yourself,",
+   "think of the virtues of those who live with you;",
+   "for instance, the activity of one,",
+   "and the modesty of another, and the liberality of a third."
+  ],
+  "s263": [
+   "Someone held a door for you today, or let you into the lane."
+  ],
+  "s264": [
+   "Someone asked how you were, and waited for the answer."
+  ],
+  "s265": [
+   "Someone did their job carefully, where you could not see it,",
+   "and your day went more smoothly because of them."
+  ],
+  "s266": [
+   "Think of one person who has been steadily kind to you,",
+   "over many years."
+  ],
+  "s267": [
+   "Let their face come to mind.",
+   "You do not have to do anything about it."
+  ],
+  "s268": [
+   "Think of one person who works hard,",
+   "and never makes a show of it."
+  ],
+  "s269": [
+   "Think of one person who is generous in small ways,",
+   "almost in secret."
+  ],
+  "s270": [
+   "For nothing delights so much as the examples of the virtues,",
+   "when they are exhibited in the",
+   "morals of those who live with us."
+  ],
+  "s271": [
+   "The difficult ones are loud.",
+   "The good ones are quiet,",
+   "so they have to be remembered on purpose."
+  ],
+  "s272": [
+   "There are more of them than it seemed this afternoon."
+  ],
+  "s273": [
+   "Adapt yourself to the things with",
+   "which your lot has been cast;",
+   "and the men among whom you have received your portion,",
+   "love them, but do it truly, sincerely."
+  ],
+  "s274": [
+   "The people in your life are not a mistake in the delivery."
+  ],
+  "s275": [
+   "They are your portion.",
+   "The easy ones, and the ones who test you."
+  ],
+  "s276": [
+   "You do not have to solve any of them tonight."
+  ],
+  "s277": [
+   "You can simply wish them a quiet night, too."
+  ],
+  "s278": [
+   "Even the one from today.",
+   "Perhaps, especially, the one from today."
+  ],
+  "s279": [
+   "They are lying down somewhere as well,",
+   "tired, under the same dark sky."
+  ],
+  "s280": [
+   "Look round at the courses of the stars,",
+   "as if you were going along with them."
+  ],
+  "s281": [
+   "For such thoughts purge away the filth of the earthly life."
+  ],
+  "s282": [
+   "Imagine the roof above you gone, and the sky open."
+  ],
+  "s283": [
+   "The same stars that stood over that tent",
+   "by the river are standing over your house."
+  ],
+  "s284": [
+   "They moved all day behind the daylight, and did not hurry."
+  ],
+  "s285": [
+   "Nothing that was said today reached them."
+  ],
+  "s286": [
+   "From up there, your town is a few warm lights."
+  ],
+  "s287": [
+   "Your street is one thin line.",
+   "Your house is one small glow."
+  ],
+  "s288": [
+   "And inside it, one person is lying down,",
+   "and letting go of a day."
+  ],
+  "s289": [
+   "Every person lives only this present moment,",
+   "which is an indivisible point,",
+   "and all the rest of their life is either past or uncertain."
+  ],
+  "s290": [
+   "Short then is the time every person lives,",
+   "and small the corner of the earth where they live."
+  ],
+  "s291": [
+   "A small corner.",
+   "It is not an insult.",
+   "It is a relief."
+  ],
+  "s292": [
+   "What happened today happened in a very small corner,",
+   "on a very short afternoon."
+  ],
+  "s293": [
+   "It does not have to fill the sky."
+  ],
+  "s294": [
+   "When you are troubled about anything, you have forgotten this,",
+   "that all things happen according to the universal nature;",
+   "and forgotten this,",
+   "that a man's wrongful act is nothing to you."
+  ],
+  "s295": [
+   "Nothing to you.",
+   "Not because you do not care about right and wrong."
+  ],
+  "s296": [
+   "Because their act belongs to them,",
+   "and your night belongs to you."
+  ],
+  "s297": [
+   "And lastly, you have forgotten that every man lives the present time only,",
+   "and loses only this."
+  ],
+  "s298": [
+   "The present time only. This breath. This pillow. This quiet."
+  ],
+  "s299": [
+   "There is something else about today that is easy to miss."
+  ],
+  "s300": [
+   "In the middle of all of it, you did some things right."
+  ],
+  "s301": [
+   "You held your tongue once,",
+   "when it would have been easy not to."
+  ],
+  "s302": [
+   "You finished something.",
+   "You showed up for someone.",
+   "You kept a small promise."
+  ],
+  "s303": [
+   "Nobody applauded. These things do not get applause."
+  ],
+  "s304": [
+   "Try how the life of the good man suits you,",
+   "the life of him who is satisfied",
+   "with his portion out of the whole,",
+   "and satisfied with his own",
+   "just acts and benevolent disposition."
+  ],
+  "s305": [
+   "Satisfied with his own just acts.",
+   "Try how that suits you, just for tonight."
+  ],
+  "s306": [
+   "Not proud. Not finished.",
+   "Only satisfied, the way you are after an honest day of work."
+  ],
+  "s307": [
+   "You are allowed to be on your own side as you fall asleep."
+  ],
+  "s308": [
+   "At the end of one long day,",
+   "Marcus wrote a single line that sounds almost surprised."
+  ],
+  "s309": [
+   "Today I have got out of all trouble,",
+   "or rather I have cast out all trouble,",
+   "for it was not outside, but within and in my opinions."
+  ],
+  "s310": [
+   "He thought he had escaped something.",
+   "Then he corrected himself."
+  ],
+  "s311": [
+   "The trouble had not been out there, among the people."
+  ],
+  "s312": [
+   "It had been in here,",
+   "in what he was telling himself about them."
+  ],
+  "s313": [
+   "And what is in here can be set outside the door,",
+   "like a pair of muddy boots."
+  ],
+  "s314": [
+   "You can do that now.",
+   "Whatever is left of today, put it outside the door."
+  ],
+  "s315": [
+   "It will not be stolen.",
+   "Nobody else wants it."
+  ],
+  "s316": [
+   "Your present opinion founded on understanding,",
+   "and your present conduct directed to social good,",
+   "and your present disposition of",
+   "contentment with everything which happens;",
+   "that is enough."
+  ],
+  "s317": [
+   "That is enough.",
+   "Hear him say it to you."
+  ],
+  "s318": [
+   "You understood what you could.",
+   "You did what good you could.",
+   "You accepted what you could."
+  ],
+  "s319": [
+   "Nobody gets a perfect day among other people.",
+   "He did not, either."
+  ],
+  "s320": [
+   "Whatever may happen to you,",
+   "it was prepared for you from all eternity;",
+   "and the implication of causes was from",
+   "eternity spinning the thread of your being,",
+   "and of that which is incident to it."
+  ],
+  "s321": [
+   "Even this day, with its rough places, is part of the thread."
+  ],
+  "s322": [
+   "It did not break.",
+   "It is still being spun, quietly, while you rest."
+  ],
+  "s323": [
+   "You do not have to hold the thread.",
+   "It is holding you."
+  ],
+  "s324": [
+   "We are almost at the end of the page."
+  ],
+  "s325": [
+   "Go back once more to that first note,",
+   "the one about the retreat."
+  ],
+  "s326": [
+   "Near the end of it,",
+   "he asks himself a question, and answers it."
+  ],
+  "s327": [
+   "What are you discontented with?",
+   "The badness of people?"
+  ],
+  "s328": [
+   "Recall to your mind this conclusion:",
+   "that rational beings exist for one another,",
+   "and that to endure is a part of justice,",
+   "and that people do wrong unintentionally."
+  ],
+  "s329": [
+   "And be quiet at last."
+  ],
+  "s330": [
+   "Be quiet at last.",
+   "He writes it again and again, like a hand on a shoulder."
+  ],
+  "s331": [
+   "The people were difficult.",
+   "Be quiet at last."
+  ],
+  "s332": [
+   "The day was long.",
+   "Be quiet at last."
+  ],
+  "s333": [
+   "You did not say the perfect thing.",
+   "Be quiet at last."
+  ],
+  "s334": [
+   "This then remains:",
+   "remember to retire into this little territory of your own,",
+   "and above all do not distract or strain yourself, but be free."
+  ],
+  "s335": [
+   "This little territory of your own."
+  ],
+  "s336": [
+   "It is not large.",
+   "It is about the size of one breath."
+  ],
+  "s337": [
+   "But it is entirely yours, and it was not damaged today."
+  ],
+  "s338": [
+   "Everywhere and at all times it is in",
+   "your power piously to acquiesce in your present condition,",
+   "and to behave justly to those who are about you."
+  ],
+  "s339": [
+   "Your present condition is simple now."
+  ],
+  "s340": [
+   "You are warm.",
+   "You are lying down.",
+   "The day is over."
+  ],
+  "s341": [
+   "Nothing more is being asked of you."
+  ],
+  "s342": [
+   "Let your breath go slow and low."
+  ],
+  "s343": [
+   "Let the words get farther away."
+  ],
+  "s344": [
+   "The camp is quiet.",
+   "The lamp is burning down."
+  ],
+  "s345": [
+   "The river keeps moving in the dark,",
+   "carrying the day away with it."
+  ],
+  "s346": [
+   "You were steadier today than you know."
+  ],
+  "s347": [
+   "Rest now, in your own quiet country."
+  ],
+  "s348": [
+   "Good night, and rest well."
+  ]
+ },
+ "monologue_voices": [
+  "s025",
+  "s026",
+  "s027",
+  "s036",
+  "s037",
+  "s051",
+  "s056",
+  "s057",
+  "s072",
+  "s073",
+  "s077",
+  "s089",
+  "s102",
+  "s115",
+  "s128",
+  "s133",
+  "s144",
+  "s145",
+  "s152",
+  "s172",
+  "s180",
+  "s181",
+  "s191",
+  "s192",
+  "s202",
+  "s204",
+  "s212",
+  "s213",
+  "s218",
+  "s224",
+  "s231",
+  "s232",
+  "s240",
+  "s241",
+  "s243",
+  "s249",
+  "s262",
+  "s270",
+  "s273",
+  "s280",
+  "s281",
+  "s289",
+  "s290",
+  "s294",
+  "s297",
+  "s304",
+  "s309",
+  "s316",
+  "s320",
+  "s327",
+  "s328",
+  "s329",
+  "s334",
+  "s338"
+ ],
+ "music": [
+  {
+   "file": "sad_3.mp3",
+   "at_shot": 1,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 10,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  },
+  {
+   "file": "cinematic_4.mp3",
+   "at_shot": 10,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 19,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  },
+  {
+   "file": "sad_1.mp3",
+   "at_shot": 19,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 28,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  },
+  {
+   "file": "cinematic_5.mp3",
+   "at_shot": 28,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 37,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  },
+  {
+   "file": "sad_5.mp3",
+   "at_shot": 37,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 46,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  },
+  {
+   "file": "sad_3.mp3",
+   "at_shot": 46,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 55,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  },
+  {
+   "file": "cinematic_4.mp3",
+   "at_shot": 55,
+   "offset": 0.0,
+   "start": 0,
+   "until_shot": 61,
+   "vol": 0.05,
+   "fin": 6,
+   "fout": 6
+  }
+ ],
+ "shots": [
+  {
+   "type": "black",
+   "dur": 0.2,
+   "fixed": true
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_01",
+   "voice": [
+    "s001"
+   ],
+   "pre": 0.25,
+   "gap": 0.5,
+   "post": 0.6,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   }
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_02",
+   "voice": [
+    "s002"
+   ],
+   "pre": 0.4,
+   "gap": 0.5,
+   "post": 0.6,
+   "move": {
+    "zoom": [
+     1.06,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_03",
+   "voice": [
+    "s003"
+   ],
+   "pre": 0.4,
+   "gap": 0.5,
+   "post": 0.6,
+   "move": {
+    "zoom": [
+     1.0,
+     1.06
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8
+  },
+  {
+   "type": "still",
+   "src": "enlf03r_04",
+   "voice": [
+    "s004"
+   ],
+   "pre": 0.4,
+   "gap": 0.5,
+   "post": 3.0,
+   "move": {
+    "zoom": [
+     1.06,
+     1.0
+    ]
+   },
+   "tin": "dissolve",
+   "fin": 0.8,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6s_02",
+   "voice": [
+    "s005",
+    "s006",
+    "s007",
+    "s008",
+    "s009",
+    "s010",
+    "s011"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_06",
+   "voice": [
+    "s012",
+    "s013",
+    "s014",
+    "s015",
+    "s016",
+    "s017"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6m_12",
+   "voice": [
+    "s018",
+    "s019",
+    "s020",
+    "s021"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03r_08",
+   "voice": [
+    "s022",
+    "s023",
+    "s024",
+    "s025",
+    "s026",
+    "s027",
+    "s028",
+    "s029"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.3",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6n_04",
+   "voice": [
+    "s030",
+    "s031",
+    "s032",
+    "s033",
+    "s034",
+    "s035"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6s_13",
+   "voice": [
+    "s036",
+    "s037",
+    "s038",
+    "s039",
+    "s040"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.3",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_11",
+   "voice": [
+    "s041",
+    "s042",
+    "s043",
+    "s044",
+    "s045",
+    "s046",
+    "s047",
+    "s048",
+    "s049"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6n_36",
+   "voice": [
+    "s050",
+    "s051",
+    "s052",
+    "s053",
+    "s054",
+    "s055"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.3",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_10",
+   "voice": [
+    "s056",
+    "s057",
+    "s058",
+    "s059",
+    "s060",
+    "s061",
+    "s062",
+    "s063"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 8.47",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_14",
+   "voice": [
+    "s064",
+    "s065",
+    "s066",
+    "s067",
+    "s068",
+    "s069",
+    "s070"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6n_48",
+   "voice": [
+    "s071",
+    "s072",
+    "s073",
+    "s074",
+    "s075"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.26",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_17",
+   "voice": [
+    "s076",
+    "s077",
+    "s078",
+    "s079",
+    "s080",
+    "s081",
+    "s082"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.38",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_05",
+   "voice": [
+    "s083",
+    "s084",
+    "s085",
+    "s086",
+    "s087",
+    "s088"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_18",
+   "voice": [
+    "s089",
+    "s090",
+    "s091",
+    "s092",
+    "s093",
+    "s094"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.20",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_19",
+   "voice": [
+    "s095",
+    "s096",
+    "s097",
+    "s098"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6n_23",
+   "voice": [
+    "s099",
+    "s100",
+    "s101",
+    "s102",
+    "s103",
+    "s104",
+    "s105"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.11",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_35",
+   "voice": [
+    "s106",
+    "s107",
+    "s108",
+    "s109",
+    "s110"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_22",
+   "voice": [
+    "s111",
+    "s112",
+    "s113",
+    "s114",
+    "s115",
+    "s116"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.18",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6n_18",
+   "voice": [
+    "s117",
+    "s118",
+    "s119",
+    "s120",
+    "s121",
+    "s122",
+    "s123"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6s_26",
+   "voice": [
+    "s124",
+    "s125",
+    "s126",
+    "s127",
+    "s128",
+    "s129"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.52",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03r_25",
+   "voice": [
+    "s130",
+    "s131",
+    "s132",
+    "s133",
+    "s134",
+    "s135",
+    "s136"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 5.2",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_26",
+   "voice": [
+    "s137",
+    "s138",
+    "s139",
+    "s140"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_27",
+   "voice": [
+    "s141",
+    "s142",
+    "s143",
+    "s144",
+    "s145",
+    "s146",
+    "s147",
+    "s148"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.11",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_40",
+   "voice": [
+    "s149",
+    "s150",
+    "s151",
+    "s152",
+    "s153",
+    "s154",
+    "s155",
+    "s156"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.28",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_46",
+   "voice": [
+    "s157",
+    "s158",
+    "s159",
+    "s160",
+    "s161",
+    "s162",
+    "s163",
+    "s164",
+    "s165"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03r_30",
+   "voice": [
+    "s166",
+    "s167",
+    "s168",
+    "s169",
+    "s170",
+    "s171",
+    "s172"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.49",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6m_19",
+   "voice": [
+    "s173",
+    "s174",
+    "s175",
+    "s176",
+    "s177"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_32",
+   "voice": [
+    "s178",
+    "s179",
+    "s180",
+    "s181"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 12.22",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_49",
+   "voice": [
+    "s182",
+    "s183",
+    "s184",
+    "s185",
+    "s186",
+    "s187",
+    "s188"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_34",
+   "voice": [
+    "s189",
+    "s190",
+    "s191",
+    "s192",
+    "s193",
+    "s194",
+    "s195"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 8.51",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_41",
+   "voice": [
+    "s196",
+    "s197",
+    "s198",
+    "s199",
+    "s200",
+    "s201",
+    "s202"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 8.51",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_24",
+   "voice": [
+    "s203",
+    "s204",
+    "s205",
+    "s206",
+    "s207"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.43",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_37",
+   "voice": [
+    "s208",
+    "s209",
+    "s210",
+    "s211",
+    "s212",
+    "s213"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 5.23",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_07",
+   "voice": [
+    "s214",
+    "s215",
+    "s216",
+    "s217",
+    "s218",
+    "s219"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.3",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_47",
+   "voice": [
+    "s220",
+    "s221",
+    "s222",
+    "s223",
+    "s224"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.8",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_40",
+   "voice": [
+    "s225",
+    "s226",
+    "s227",
+    "s228",
+    "s229",
+    "s230",
+    "s231",
+    "s232"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 8.36",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6n_44",
+   "voice": [
+    "s233",
+    "s234",
+    "s235",
+    "s236",
+    "s237",
+    "s238",
+    "s239"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "lf6n_09",
+   "voice": [
+    "s240",
+    "s241",
+    "s242",
+    "s243",
+    "s244",
+    "s245",
+    "s246"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.24",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_43",
+   "voice": [
+    "s247",
+    "s248",
+    "s249",
+    "s250",
+    "s251",
+    "s252",
+    "s253",
+    "s254"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.24",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_38",
+   "voice": [
+    "s255",
+    "s256",
+    "s257",
+    "s258",
+    "s259"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_45",
+   "voice": [
+    "s260",
+    "s261",
+    "s262",
+    "s263",
+    "s264",
+    "s265"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.48",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_31",
+   "voice": [
+    "s266",
+    "s267",
+    "s268",
+    "s269",
+    "s270",
+    "s271",
+    "s272"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.48",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6n_30",
+   "voice": [
+    "s273",
+    "s274",
+    "s275",
+    "s276",
+    "s277",
+    "s278",
+    "s279"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 6.39",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_48",
+   "voice": [
+    "s280",
+    "s281",
+    "s282",
+    "s283",
+    "s284",
+    "s285"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.47",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_29",
+   "voice": [
+    "s286",
+    "s287",
+    "s288",
+    "s289",
+    "s290",
+    "s291",
+    "s292",
+    "s293"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 3.10",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_50",
+   "voice": [
+    "s294",
+    "s295",
+    "s296",
+    "s297",
+    "s298"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 12.26",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_51",
+   "voice": [
+    "s299",
+    "s300",
+    "s301",
+    "s302",
+    "s303",
+    "s304",
+    "s305",
+    "s306",
+    "s307"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.25",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_52",
+   "voice": [
+    "s308",
+    "s309",
+    "s310",
+    "s311",
+    "s312"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.13",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03r_53",
+   "voice": [
+    "s313",
+    "s314",
+    "s315",
+    "s316",
+    "s317",
+    "s318",
+    "s319"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 9.6",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6n_50",
+   "voice": [
+    "s320",
+    "s321",
+    "s322",
+    "s323"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 10.5",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_55",
+   "voice": [
+    "s324",
+    "s325",
+    "s326",
+    "s327",
+    "s328",
+    "s329"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.3",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "lf6s_52",
+   "voice": [
+    "s330",
+    "s331",
+    "s332",
+    "s333",
+    "s334"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 4.3",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_57",
+   "voice": [
+    "s335",
+    "s336",
+    "s337",
+    "s338",
+    "s339",
+    "s340",
+    "s341"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5,
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Meditations 7.54",
+     "at": 1.0,
+     "pos": "top",
+     "left": 150
+    }
+   ]
+  },
+  {
+   "type": "still",
+   "src": "enlf03e_58",
+   "voice": [
+    "s342",
+    "s343",
+    "s344",
+    "s345"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.05,
+     1.0
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "still",
+   "src": "enlf03s_59",
+   "voice": [
+    "s346",
+    "s347",
+    "s348"
+   ],
+   "pre": 3.0,
+   "gap": 3.3,
+   "post": 5.0,
+   "move": {
+    "zoom": [
+     1.0,
+     1.05
+    ]
+   },
+   "tin": "black",
+   "fin": 2.5,
+   "tout": "black",
+   "fout": 2.5
+  },
+  {
+   "type": "black",
+   "dur": 6.0,
+   "fixed": true
+  }
+ ],
+ "cast_voices": []
+}
