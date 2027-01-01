@@ -1,26 +1,2796 @@
 {
- "requested": "2027-01-01T05:40",
- "note": "데일리 쇼츠 ep88 n1 문구 바꿔 다시 녹음(소리 끌기 A·B)",
- "tag": "d270101b",
+ "requested": "2027-01-01T17:00",
+ "note": "enlf03 EN long-form sleep type · narrator Ron 0.86 · Marcus Robert 0.82",
+ "tag": "enlf03",
  "keep": true,
- "lang": "kor",
+ "lang": "eng",
  "model": "ssfm-v30",
  "emotion": "tonedown",
  "tempo": 1.0,
  "voices": [
   {
-   "name": "ep88_n1_A",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "새해 첫날 세운 계획이 벌써 내일로 밀립니다. 황제는 명상록 4권에, 무너진 결심을 다시 세우는 길을 남겼습니다.",
+   "name": "s001",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The house is finally quiet, but the thing they said today is still talking.",
    "emotion": "tonedown",
-   "tempo": 1.0
+   "intensity": 1.0,
+   "tempo": 0.86
   },
   {
-   "name": "ep88_n1_B",
-   "id": "tc_6731b2e0855f351b98d30c48",
-   "line": "새해 첫날 세운 계획이 벌써 내일로 밀립니다. 황제는 명상록 4권에, 무너진 결심을 다시 세우는 길을 남겼습니다.",
+   "name": "s002",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You have answered it nine different ways, and it is almost midnight.",
    "emotion": "tonedown",
-   "tempo": 1.0
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s003",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "For the next hour, you do not have to answer it at all.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s004",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "We will set down what people did today, one piece at a time, with the night notes of Marcus Aurelius.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s005",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your shoulders come down from your ears.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s006",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your jaw loosen, and let your tongue rest.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s007",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your hands open, wherever they are lying.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s008",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Breathe in slowly, through your nose.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s009",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And let it go, a little longer than it came.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s010",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Once more. Breathe in, slowly.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s011",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And let it all the way out.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s012",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There is nothing you need to do well tonight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s013",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not need to follow every word.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s014",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "If you drift away and come back, that is fine.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s015",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "If you fall asleep halfway through, that is fine too.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s016",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nothing here will be on a test.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s017",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You only have to lie here, and let a voice go by.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s018",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Picture an army camp, far in the north, beside a cold river called the Danube.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s019",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The noise of the day is over. The reports, the complaints, the arguments.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s020",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The fires are burning low, and the tents are quiet.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s021",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In one of them, a small lamp is still awake.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s022",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A tired man sits beside it, and writes a few lines to himself.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s023",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He is not writing for anyone else. He is trying to settle his own mind.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s024",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "This is one of the things he wrote.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s025",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "People look for getaways: country houses, seashores, and mountains. You, too, often desire such things.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s026",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "But you have the power to retreat into yourself whenever you choose.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s027",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Nowhere can a person find more peace, or more freedom from trouble, than within their own soul.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s028",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There was no seashore to escape to from that camp.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s029",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So he learned to go somewhere that needed no road.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s030",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to drive anywhere tonight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s031",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not need the ocean, or a cabin in the mountains.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s032",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The quiet place he is talking about is behind your own closed eyes.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s033",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It has been there all day, waiting under the noise.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s034",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nobody who bothered you today has a key to it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s035",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They were never inside it. They only stood at the gate, and made noise.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s036",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Tranquility is nothing more than a good ordering of the mind.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s037",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "So constantly give yourself this retreat, and renew yourself.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s038",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A good ordering. Not an empty mind.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s039",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Only a mind with things put back where they belong.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s040",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So tonight, we will put a few things back where they belong.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s041",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Start with the words. The sentence somebody said to you today.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s042",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe it was a joke with a small hook in it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s043",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe it was a tone of voice, from someone who should know better.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s044",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe it was only a look, across a room.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s045",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You can probably still hear it exactly.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s046",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Notice something about it, though. It is not being said now.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s047",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The room where it was said is dark and empty.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s048",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The person who said it is somewhere else, thinking about something else.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s049",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The only place it is still being said is inside your own head.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s050",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus kept two thoughts ready for nights like this. Here is the first.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s051",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Things do not touch the soul, for they are external and remain unmoving; but our disturbances come only from the opinion which is within.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s052",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The words stayed where they were spoken. They did not follow you home.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s053",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "What followed you home was your opinion of them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s054",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That they mean you are small. That everyone noticed. That something has to be done.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s055",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And an opinion is a thing you are holding. It is not a thing that is holding you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s056",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "If you are pained by any external thing, it is not this thing that disturbs you, but your own judgment about it.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s057",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "And it is in your power to wipe out this judgment now.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s058",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He does not say the thing was pleasant. He does not say it was fair.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s059",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He only says where the pain is coming from tonight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s060",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And that is good news, because tonight is the only place you can reach.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s061",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You cannot unsay their sentence. You can stop repeating it for them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s062",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So let it be said one last time, if it has to be.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s063",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And then, let the room go quiet.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s064",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Now the person. The one who did it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s065",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe someone took credit for your work today.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s066",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe someone cut you off, in traffic, or in the middle of a sentence.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s067",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe someone you love was short with you, and did not even notice.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s068",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Part of you is still in a courtroom, building the case against them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s069",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You have the evidence. You have the witnesses. You have the closing speech.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s070",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "But the court is closed for the night. The judge has gone home.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s071",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Here is what Marcus told himself, when his own case would not rest.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s072",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Do not disturb yourself. Make yourself all simplicity.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s073",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Does anyone do wrong? It is to himself that he does the wrong.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s074",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Whatever they did today, they are the one who has to be the person who did it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s075",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They take that home with them. You do not have to carry it as well.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s076",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And in another place, he adds one small, honest sentence.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s077",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "If any man has done wrong, the harm is his own. But perhaps he has not done wrong.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s078",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Perhaps. It is such a gentle word.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s079",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Perhaps they were tired. Perhaps they were frightened of something you could not see.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s080",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Perhaps they heard a different conversation than the one you were having.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s081",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to decide tonight. That is the whole relief of the word.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s082",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The case can stay open on the desk, and you can still lie down.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s083",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Come back to your breath for a moment.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s084",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to change it. Only notice it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s085",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The air comes in, cool. It goes out, a little warmer.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s086",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Like a small tide, in a very quiet harbor.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s087",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nobody is asking you for anything right now.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s088",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In, and slowly out again.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s089",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "It is your duty to leave another man's wrongful act there where it is.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s090",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There where it is. It has a place, and the place is not your bedroom.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s091",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It happened in an office, or a kitchen, or a parking lot.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s092",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Picture that place now, with the lights off.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s093",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The chairs are pushed in. The floor is empty. Nobody is there.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s094",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "What happened there is lying on the floor, like a coat that somebody dropped.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s095",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to go back and pick it up.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s096",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to fold it, or clean it, or return it to its owner.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s097",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You can leave it there, and close the door softly, and walk away.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s098",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It will still be theirs in the morning.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s099",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There is one more thing that tends to come home with us.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s100",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Not what they did, but how they see us.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s101",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "We start to look at ourselves through their eyes.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s102",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Do not have such an opinion of things as he has who does you wrong, or such as he wishes you to have, but look at them as they are in truth.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s103",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Someone treated you as if you did not matter.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s104",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That was their opinion, for one moment, on one day.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s105",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You are not required to adopt it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s106",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Look at things as they are in truth.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s107",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In truth, you got up this morning, and did what the day asked.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s108",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In truth, there are people who are glad that you exist.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s109",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In truth, you are the same person you were before they opened their mouth.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s110",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Their opinion is weather. It passed over. You are the ground.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s111",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Most of what tired you today was not your own work.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s112",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It was watching. What did she mean by that. Why did he not answer. What are they saying now.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s113",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It is tiring to keep watch over other people's minds.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s114",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It is a second job, and nobody pays you for it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s115",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "How much trouble he avoids who does not look to see what his neighbor says or does or thinks, but only to what he does himself, that it may be just and pure.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s116",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "How much trouble. You can almost hear him sigh.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s117",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Tonight, you are off duty.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s118",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not need to know what anyone thinks of you at this hour.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s119",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Most of them are asleep. The rest are worrying about what someone thinks of them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s120",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Their thoughts are their own small rooms, with the doors closed. Let them stay closed.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s121",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The only thing left on your list is very short.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s122",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "To lie here, and breathe, and mean no harm to anyone.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s123",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That is just, and that is pure, and that is enough for one night.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s124",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe there is a conversation you keep practicing.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s125",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The one where you finally say it perfectly, and they finally understand.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s126",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You have given that speech many times today. They have not heard it once.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s127",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It feels like doing something. It is really a wheel, turning in the dark.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s128",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "It is in our power to have no opinion about a thing, and not to be disturbed in our soul; for things themselves have no natural power to form our judgments.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s129",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "No opinion. Just for tonight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s130",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You are allowed to not have a position on what happened.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s131",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You are allowed to not know what you will say tomorrow.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s132",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The thing itself is not asking you for a verdict. It is only a thing that happened.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s133",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "How easy it is to repel and to wipe away every impression which is troublesome or unsuitable, and immediately to be in all tranquility.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s134",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He says easy. Most nights, it does not feel easy.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s135",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "But think about how a thought actually leaves.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s136",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not push it out. You simply do not pick it up again.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s137",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It comes to the door. You notice it. You leave the door closed.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s138",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It will probably knock again. That is all right.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s139",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Each time, you just do not get up.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s140",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "After a while, the knocking gets softer, and farther apart.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s141",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "If you got upset today, that is not a failure.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s142",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus did not expect to stay calm through everything. He expected to be knocked off balance.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s143",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "What he practiced was the coming back.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s144",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "When you have been compelled by circumstances to be disturbed in a manner, quickly return to yourself, and do not continue out of tune longer than the compulsion lasts.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s145",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "For you will have more mastery over the harmony by continually recurring to it.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s146",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Out of tune. He is thinking of an instrument.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s147",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A string gets pulled too tight during the day. Nobody blames the string.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s148",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You only loosen it again, gently, until it sounds like itself.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s149",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The thing that pulled at you is over. It ended hours ago.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s150",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to stay out of tune any longer than it lasted.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s151",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So come back. You have done this before. You know the way.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s152",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Retire into yourself. The rational principle which rules has this nature, that it is content with itself when it does what is just, and so secures tranquility.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s153",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Content with itself. Not with how the day went. Not with what other people did.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s154",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Only with this: that as far as you could manage, you tried to do right.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s155",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "If you fell short somewhere, tomorrow is a place where that can be mended.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s156",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Tonight, there is nothing to mend. Tonight, you only come home.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s157",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let that settle, and come down into your body.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s158",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Feel your feet, at the far end of the bed. Let them be heavy.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s159",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your legs be heavy, as if the mattress were holding them for you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s160",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your back spread out, and your stomach soften.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s161",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your chest rise and fall without any help from you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s162",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your arms grow heavy, all the way down to the fingertips.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s163",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let the small muscles around your eyes let go.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s164",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Your forehead is smooth. There is nothing left to frown at.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s165",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The bed is holding all of you now. You do not have to hold anything.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s166",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Think of a piece of coast you have seen, or one you can imagine.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s167",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A point of rock, standing out into the sea.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s168",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "All day long, the waves come in against it. Some of them are big.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s169",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They strike, and they rise up white, and they fall back.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s170",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The rock does not argue with them. It does not chase them out to sea.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s171",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It does not take any of them personally.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s172",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s173",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Today, some waves came in against you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s174",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A hard word. A cold shoulder. A door closed a little too loudly.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s175",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They rose, and they fell back. And you are still here.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s176",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You did not have to defeat them. You only had to remain.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s177",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And look. You have remained.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s178",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And now the tide is going out.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s179",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Marcus had another picture of the sea, for the end of the day.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s180",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Consider that everything is opinion, and opinion is in your power.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s181",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Take away then, when you choose, your opinion, and like a mariner who has doubled the promontory, you will find calm, everything stable, and a waveless bay.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s182",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A sailor comes around the headland, out of the wind.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s183",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Behind the rock, the water is suddenly flat.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s184",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The storm is still out there somewhere. But it is not in here.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s185",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The boat slows down. The sail hangs loose. The ropes stop creaking.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s186",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let yourself come around that point now.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s187",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let the wind drop behind you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s188",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Here is the waveless bay. You can put down the oars.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s189",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "One more picture, and it is a small one.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s190",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A spring of clear water, coming up out of the ground.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s191",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "If a man should stand by a clear, pure spring, and curse it, the spring never ceases sending up drinkable water.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s192",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "And if he should cast clay into it, or filth, it will speedily disperse them and wash them out, and will not be at all polluted.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s193",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Somebody stood at the edge of your day, and said something unkind.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s194",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe they threw in a handful of mud.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s195",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "For a little while, the water was cloudy. That is only natural.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s196",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "But a spring does not hold on to what is thrown into it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s197",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It does not need to be cleaned. It only needs to keep being a spring.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s198",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Fresh water keeps rising from underneath, and the mud is carried off downstream.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s199",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "By morning, you would not know that anyone had been there.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s200",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to scrub this day out of yourself.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s201",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Just lie still, and let the clear water keep coming up.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s202",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "How then shall you possess a perpetual fountain, and not a mere well? By forming yourself hourly to freedom joined with contentment, simplicity and modesty.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s203",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Now let the whole day begin to move away from you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s204",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s205",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "This morning is already far downstream.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s206",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The thing that happened at noon has gone around the bend.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s207",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Even this evening is drifting, slowly, out of sight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s208",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You are sitting on the bank. You do not have to wade in after any of it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s209",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Watch the unkind word float past, like a leaf.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s210",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Watch the awkward silence float past.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s211",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Watch your own sharp reply float past, if there was one. You can let that go too.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s212",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Often think of the rapidity with which things pass by and disappear, both the things which are and the things which are produced.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s213",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "For substance is like a river in a continual flow, and the activities of things are in constant change, and there is hardly anything which stands still.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s214",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Hardly anything stands still. That can sound sad. Tonight, it is a kindness.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s215",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It means that today's trouble is not a wall. It is water.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s216",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A month from now, you may have to work to remember what it was.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s217",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A year from now, it may be one small bend in a long river.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s218",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "The universe is transformation: life is opinion.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s219",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It is already changing into something else. Let it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s220",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Maybe it is not today that is keeping you up. Maybe it is tomorrow.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s221",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You will have to see that person again.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s222",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Sit across from them. Pass them in the hallway. Answer the phone when they call.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s223",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And your mind wants to go there now, and fight it in advance.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s224",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Let not future things disturb you, for you will come to them, if it shall be necessary, having with you the same reason which now you use for present things.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s225",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You will come to them. Not tonight. When it is time.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s226",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And you will not arrive empty-handed.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s227",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The same good sense that carried you through today will be there in the morning.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s228",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It does not need to be used up tonight, in the dark, on a meeting that has not happened.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s229",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Tomorrow's version of you will handle tomorrow.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s230",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That person will know more than you know now.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s231",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Do not disturb yourself by thinking of the whole of your life.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s232",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Remember that neither the future nor the past pains you, but only the present.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s233",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Only the present. And look at what the present actually is.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s234",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A bed. A pillow. A blanket. A quiet room.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s235",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Air, coming in, and going out.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s236",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There is no difficult person in this room.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s237",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There is no meeting in this room. There is no argument.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s238",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There is only this breath, and then the next one.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s239",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "This much, you can carry. This much, anyone can carry.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s240",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Occupy yourself with few things, says the philosopher, if you would be tranquil.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s241",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "For the greatest part of what we say and do being unnecessary, if a person takes this away, he will have more leisure and less uneasiness.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s242",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He gave himself one question to ask.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s243",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Is this one of the unnecessary things?",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s244",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Going over what they said, one more time. Is this one of the unnecessary things?",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s245",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Planning what you should have answered. Is this one of the unnecessary things?",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s246",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Guessing what they are telling other people. Is this one of the unnecessary things?",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s247",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to argue with these thoughts.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s248",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Only ask the question, and let them answer for themselves.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s249",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "A person should take away not only unnecessary acts, but also unnecessary thoughts.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s250",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Imagine setting them down one at a time, like things emptied out of your pockets at the end of the day.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s251",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Keys. Coins. A folded receipt. A remark from this afternoon.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s252",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They can all sit on the dresser until morning.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s253",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Anything that truly matters will still be there when you wake.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s254",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Most of it, you will not even want to pick up again.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s255",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Rest here for a few breaths.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s256",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nothing needs to be understood.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s257",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "If your mind has wandered off, you do not need to fetch it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s258",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It knows where the bed is. It will come back on its own.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s259",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In, slowly. And out, slower still.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s260",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A hard moment with one person can hide a whole day of decent ones.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s261",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "So before the day closes, look for the others.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s262",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "When you wish to delight yourself, think of the virtues of those who live with you; for instance, the activity of one, and the modesty of another, and the liberality of a third.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s263",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Someone held a door for you today, or let you into the lane.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s264",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Someone asked how you were, and waited for the answer.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s265",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Someone did their job carefully, where you could not see it, and your day went more smoothly because of them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s266",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Think of one person who has been steadily kind to you, over many years.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s267",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let their face come to mind. You do not have to do anything about it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s268",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Think of one person who works hard, and never makes a show of it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s269",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Think of one person who is generous in small ways, almost in secret.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s270",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "For nothing delights so much as the examples of the virtues, when they are exhibited in the morals of those who live with us.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s271",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The difficult ones are loud. The good ones are quiet, so they have to be remembered on purpose.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s272",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There are more of them than it seemed this afternoon.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s273",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Adapt yourself to the things with which your lot has been cast; and the men among whom you have received your portion, love them, but do it truly, sincerely.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s274",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The people in your life are not a mistake in the delivery.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s275",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They are your portion. The easy ones, and the ones who test you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s276",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to solve any of them tonight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s277",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You can simply wish them a quiet night, too.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s278",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Even the one from today. Perhaps, especially, the one from today.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s279",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They are lying down somewhere as well, tired, under the same dark sky.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s280",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Look round at the courses of the stars, as if you were going along with them.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s281",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "For such thoughts purge away the filth of the earthly life.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s282",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Imagine the roof above you gone, and the sky open.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s283",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The same stars that stood over that tent by the river are standing over your house.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s284",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "They moved all day behind the daylight, and did not hurry.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s285",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nothing that was said today reached them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s286",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "From up there, your town is a few warm lights.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s287",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Your street is one thin line. Your house is one small glow.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s288",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And inside it, one person is lying down, and letting go of a day.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s289",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Every person lives only this present moment, which is an indivisible point, and all the rest of their life is either past or uncertain.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s290",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Short then is the time every person lives, and small the corner of the earth where they live.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s291",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "A small corner. It is not an insult. It is a relief.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s292",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "What happened today happened in a very small corner, on a very short afternoon.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s293",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It does not have to fill the sky.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s294",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "When you are troubled about anything, you have forgotten this, that all things happen according to the universal nature; and forgotten this, that a man's wrongful act is nothing to you.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s295",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nothing to you. Not because you do not care about right and wrong.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s296",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Because their act belongs to them, and your night belongs to you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s297",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "And lastly, you have forgotten that every man lives the present time only, and loses only this.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s298",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The present time only. This breath. This pillow. This quiet.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s299",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "There is something else about today that is easy to miss.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s300",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "In the middle of all of it, you did some things right.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s301",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You held your tongue once, when it would have been easy not to.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s302",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You finished something. You showed up for someone. You kept a small promise.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s303",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nobody applauded. These things do not get applause.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s304",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Try how the life of the good man suits you, the life of him who is satisfied with his portion out of the whole, and satisfied with his own just acts and benevolent disposition.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s305",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Satisfied with his own just acts. Try how that suits you, just for tonight.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s306",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Not proud. Not finished. Only satisfied, the way you are after an honest day of work.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s307",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You are allowed to be on your own side as you fall asleep.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s308",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "At the end of one long day, Marcus wrote a single line that sounds almost surprised.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s309",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Today I have got out of all trouble, or rather I have cast out all trouble, for it was not outside, but within and in my opinions.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s310",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "He thought he had escaped something. Then he corrected himself.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s311",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The trouble had not been out there, among the people.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s312",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It had been in here, in what he was telling himself about them.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s313",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "And what is in here can be set outside the door, like a pair of muddy boots.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s314",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You can do that now. Whatever is left of today, put it outside the door.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s315",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It will not be stolen. Nobody else wants it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s316",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Your present opinion founded on understanding, and your present conduct directed to social good, and your present disposition of contentment with everything which happens; that is enough.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s317",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "That is enough. Hear him say it to you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s318",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You understood what you could. You did what good you could. You accepted what you could.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s319",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nobody gets a perfect day among other people. He did not, either.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s320",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Whatever may happen to you, it was prepared for you from all eternity; and the implication of causes was from eternity spinning the thread of your being, and of that which is incident to it.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s321",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Even this day, with its rough places, is part of the thread.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s322",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It did not break. It is still being spun, quietly, while you rest.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s323",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You do not have to hold the thread. It is holding you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s324",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "We are almost at the end of the page.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s325",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Go back once more to that first note, the one about the retreat.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s326",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Near the end of it, he asks himself a question, and answers it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s327",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "What are you discontented with? The badness of people?",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s328",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Recall to your mind this conclusion: that rational beings exist for one another, and that to endure is a part of justice, and that people do wrong unintentionally.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s329",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "And be quiet at last.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s330",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Be quiet at last. He writes it again and again, like a hand on a shoulder.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s331",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The people were difficult. Be quiet at last.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s332",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The day was long. Be quiet at last.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s333",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You did not say the perfect thing. Be quiet at last.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s334",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "This then remains: remember to retire into this little territory of your own, and above all do not distract or strain yourself, but be free.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s335",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "This little territory of your own.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s336",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "It is not large. It is about the size of one breath.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s337",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "But it is entirely yours, and it was not damaged today.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s338",
+   "id": "tc_66bc600762cab997910b107b",
+   "line": "Everywhere and at all times it is in your power piously to acquiesce in your present condition, and to behave justly to those who are about you.",
+   "emotion": "normal",
+   "intensity": 1.3,
+   "tempo": 0.82
+  },
+  {
+   "name": "s339",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Your present condition is simple now.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s340",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You are warm. You are lying down. The day is over.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s341",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Nothing more is being asked of you.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s342",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let your breath go slow and low.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s343",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Let the words get farther away.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s344",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The camp is quiet. The lamp is burning down.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s345",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "The river keeps moving in the dark, carrying the day away with it.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s346",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "You were steadier today than you know.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s347",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Rest now, in your own quiet country.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
+  },
+  {
+   "name": "s348",
+   "id": "tc_6620ee223bc61e2f6b79fdb5",
+   "line": "Good night, and rest well.",
+   "emotion": "tonedown",
+   "intensity": 1.0,
+   "tempo": 0.86
   }
  ]
 }
