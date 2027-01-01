@@ -20,9 +20,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.pat
 TAG = PFX = "enlf03"; DAY = "270101"
 V = json.load(open(os.path.join(HERE, "voices_en.json")))["roles"]
 N_TEMPO, M_TEMPO = 0.86, 0.82         # sleep type: slow narrator, Marcus's own words slower still
-GAP = float(os.environ.get("ENLF03_GAP", "3.0"))   # long pauses between lines
+GAP = float(os.environ.get("ENLF03_GAP", "3.3"))   # long pauses between lines
 OPEN_N = 4                            # first 4 lines: one image each, tight
-RETAKE = {}
+RETAKE = {"s089": 2, "s212": 2, "s273": 2, "s295": 2}   # 1/1 piece check: dragging sound (s089 0.70 s, s212 0.65 s), held middle (s273 1.76 s), held ending (s295 1.38 s) → new takes
 TITLE = "Let Go of What They Did TODAY (Sleep) | Marcus Aurelius"
 THESIS = ("What people did today is finished and stays where it happened; the only part that came home with you is your opinion of it, "
           "and an opinion can be set down for the night — so retire into the little territory of your own mind, and be quiet at last.")
@@ -517,7 +517,13 @@ THUMBS = {
                 "behind him the dark copper-brown inside of a tent with tiny gold points of lamplight." + THV_TAIL),
 }
 
-REDO = {}
+REDO = {   # 1/1 grid check: glass lanterns in e_04 e_08 e_25 · a lighthouse lamp on the headland s_30 · a modern lampshade inside the tent s_53
+ "enlf03e_04": f"{EMP} sitting at a rough wooden table inside a plain leather army tent at night, an unrolled papyrus scroll under his hand, looking toward the camera with a calm, kind, tired face. The only light is one small flat open clay oil lamp with one tiny flame on the table in front of him; no lantern anywhere, bare leather tent walls",
+ "enlf03e_08": f"{EMP} writing slowly on a papyrus scroll with a thin reed pen at a rough wooden camp table inside a plain leather tent at night, a peaceful, concentrated face. The only light is one small flat open clay oil lamp with one tiny flame beside his hand; no lantern anywhere, bare leather tent walls",
+ "enlf03e_25": f"{EMP} sitting on a stone bench in a quiet walled garden at night with his eyes closed and his hands folded loosely in his lap, a serene, resting face, warm moonlight on the leaves. The only flame is one small flat open clay oil lamp with one tiny flame on the bench beside him; no lantern anywhere, a bare stone garden wall behind him",
+ "enlf03s_30": "a bare rugged natural rocky headland standing out into the sea at dusk, white waves breaking softly against its base and falling back, warm gold and rose sky, only bare rock, water and sky, the top of the rock is empty and dark, nothing built, no lighthouse, no tower, no lamp, no fire, no lights anywhere" + NOP,
+ "enlf03s_53": "a pair of worn ancient Roman leather sandals set neatly side by side on trampled grass in front of the tightly closed leather door flap of a dark brown Roman army tent at night, a thin line of warm firelight showing under the edge of the flap, soft moonlight on the grass, no lamp visible, no lantern, no lampshade" + NOP,
+}
 REDO_T = {}
 FIX = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")

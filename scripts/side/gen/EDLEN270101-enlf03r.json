@@ -1,0 +1,58 @@
+[
+ {
+  "id": "enlf03r_04",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting at a rough wooden table inside a plain leather army tent at night, an unrolled papyrus scroll under his hand, looking toward the camera with a calm, kind, tired face. The only light is one small flat open clay oil lamp with one tiny flame on the table in front of him; no lantern anywhere, bare leather tent walls. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "enlf03r_08",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) writing slowly on a papyrus scroll with a thin reed pen at a rough wooden camp table inside a plain leather tent at night, a peaceful, concentrated face. The only light is one small flat open clay oil lamp with one tiny flame beside his hand; no lantern anywhere, bare leather tent walls. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "enlf03r_25",
+  "kind": "image",
+  "endpoint": "xai/grok-imagine-image-2.0",
+  "ref": [
+   "social/side/gen/ref_emp_face.jpeg"
+  ],
+  "body": {
+   "aspect_ratio": "16:9",
+   "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. the same man as the reference image (Roman emperor Marcus Aurelius) sitting on a stone bench in a quiet walled garden at night with his eyes closed and his hands folded loosely in his lap, a serene, resting face, warm moonlight on the leaves. The only flame is one small flat open clay oil lamp with one tiny flame on the bench beside him; no lantern anywhere, a bare stone garden wall behind him. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos."
+  }
+ },
+ {
+  "id": "enlf03r_30",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a bare rugged natural rocky headland standing out into the sea at dusk, white waves breaking softly against its base and falling back, warm gold and rose sky, only bare rock, water and sky, the top of the rock is empty and dark, nothing built, no lighthouse, no tower, no lamp, no fire, no lights anywhere Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Timeless natural landscape. No buildings, no modern objects, no people, no text, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ },
+ {
+  "id": "enlf03r_53",
+  "kind": "image",
+  "endpoint": "z-image/turbo",
+  "raw_prompt": true,
+  "body": {
+   "prompt": "a pair of worn ancient Roman leather sandals set neatly side by side on trampled grass in front of the tightly closed leather door flap of a dark brown Roman army tent at night, a thin line of warm firelight showing under the edge of the flap, soft moonlight on the grass, no lamp visible, no lantern, no lampshade Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+   "aspect_ratio": "16:9"
+  }
+ }
+]
