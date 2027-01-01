@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>미국 주식 3분 브리핑 · 밸류노트</title>
+<meta name="description" content="미국 장 마감 뒤 매일 아침, 3분이면 읽는 미국 주식 브리핑. 3대 지수와 그날의 뉴스 3가지를 짧게 정리합니다.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="밸류노트 ValueNote">
+<meta property="og:title" content="미국 주식 3분 브리핑 — 매일 아침 3분">
+<meta property="og:description" content="미국 장 마감 뒤 매일 아침, 지수와 뉴스 3가지를 짧게 정리합니다.">
+<meta property="og:image" content="https://www.valuenote.co.kr/og.png">
+<meta property="og:url" content="https://www.valuenote.co.kr/brief">
+<meta property="og:locale" content="ko_KR">
+<link rel="canonical" href="https://www.valuenote.co.kr/brief">
+<link rel="icon" type="image/png" href="/favicon-64.png?v=6">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=6">
+<meta name="theme-color" content="#161616">
+<link rel="preload" href="/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+@font-face{font-family:"SUIT Variable";src:url(/fonts/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"VN Arrow";src:url(/fonts/vn-arrow-400.woff2) format("woff2");font-weight:100 599;unicode-range:U+2190-21FF,U+27F6;font-display:swap}
+@font-face{font-family:"VN Arrow";src:url(/fonts/vn-arrow-700.woff2) format("woff2");font-weight:600 1000;unicode-range:U+2190-21FF,U+27F6;font-display:swap}
+@font-face{font-family:"Montserrat";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/montserrat-800.woff2) format("woff2")}
+:root{--navy:#161616;--navy2:#212121;--gold:#E9E9E9;--pink:#FF4D6D;--ivory:#F2F2F2;--paper:#F8F8F8;--ink:#202020;--muted:#666;--line:#DFDFDF;--up:#0E8F63;--down:#D9304F}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"VN Arrow","SUIT Variable","SUIT",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;word-break:keep-all;overflow-wrap:break-word;line-height:1.7;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:0 20px}
+.wm{font-family:"Montserrat",sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1;color:#fff;text-decoration:none;font-size:20px;display:inline-flex;flex-direction:column;align-items:center}
+.wm .e{display:block;padding-bottom:.2em;border-bottom:1px solid var(--gold)}
+.wm i{font-style:normal;color:var(--gold)}
+.wm small{display:block;margin-top:.32em;font-family:"SUIT Variable",sans-serif;font-weight:700;font-size:.5em;letter-spacing:.22em;padding-left:.22em;color:var(--gold)}
+.hero{background:linear-gradient(170deg,var(--navy2) 0%,var(--navy) 75%);color:var(--ivory);padding:18px 0 34px}
+.hero .wm{margin-bottom:30px}
+.eyebrow{font-size:14px;font-weight:800;letter-spacing:.06em;color:var(--pink)}
+.hero h1{margin:8px 0 12px;font-size:32px;line-height:1.3;font-weight:850;letter-spacing:-.02em;color:#fff}
+.hero p{margin:0;font-size:18px;color:rgba(242,242,242,.86)}
+.cta{display:grid;gap:10px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:58px;border-radius:14px;font-weight:850;font-size:18px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.kakao{background:#FEE500;color:#191600}
+.btn.main{background:#fff;color:#161616}
+.hint{margin-top:10px;font-size:14.5px;color:rgba(242,242,242,.62)}
+main{padding:26px 0 8px}
+.days{display:flex;gap:8px;overflow-x:auto;padding:2px 0 14px;-webkit-overflow-scrolling:touch}
+.days button{flex:0 0 auto;height:46px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font:inherit;font-weight:800;font-size:16px;color:var(--muted);cursor:pointer}
+.days button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.date{font-size:15px;font-weight:800;color:var(--muted)}
+.card h2{margin:6px 0 10px;font-size:25px;line-height:1.4;font-weight:850;letter-spacing:-.02em}
+.one{margin:0;font-size:18px}
+.lab{margin:26px 0 10px;font-size:15px;font-weight:850;color:var(--pink);letter-spacing:.02em}
+.idx{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.idx div{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.idx small{display:block;font-size:14.5px;font-weight:800;color:var(--muted)}
+.idx b{display:block;font-size:22px;font-weight:850;letter-spacing:-.01em}
+.idx span{font-size:17px;font-weight:850}
+.idx span.big{display:block;font-size:24px;line-height:1.5}
+.up{color:var(--up)}.down{color:var(--down)}
+.lab u{text-decoration:none;font-weight:700;color:var(--muted);margin-left:6px}
+.tiles{display:grid;gap:8px}
+.tiles.t3{grid-template-columns:repeat(3,1fr)}
+.tiles div{border-radius:12px;padding:10px 10px 9px;background:#F1F1F1;min-width:0}
+.tiles div.up{background:#E4F5EE;color:inherit}.tiles div.down{background:#FDE9ED;color:inherit}
+.tiles small{display:block;font-size:14px;font-weight:800;color:#444;line-height:1.35;letter-spacing:-.02em}
+.tiles b{display:block;font-size:18px;font-weight:850;letter-spacing:-.01em}
+.tiles .up b{color:var(--up)}.tiles .down b{color:var(--down)}
+.news{margin:0;padding:0;list-style:none;display:grid;gap:20px}
+.news li{display:grid;grid-template-columns:30px 1fr;gap:10px}
+.news i{font-style:normal;font-family:"Montserrat",sans-serif;font-weight:800;font-size:17px;color:var(--pink);padding-top:3px}
+.news small{display:block;font-size:14px;font-weight:800;color:var(--muted)}
+.news li b{display:block;font-size:19px;font-weight:850;line-height:1.45}
+.news li span{font-size:17px;color:#444}
+.news li > div > span{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.chip{display:inline-flex;align-items:baseline;gap:6px;padding:5px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
+.chip em{font-style:normal;font-size:14.5px;font-weight:700;color:#444}
+.chip b{display:inline !important;font-size:15.5px !important;font-weight:850}
+.cmt{border-left:4px solid var(--pink);padding:4px 0 4px 14px}
+.cmt > b{display:block;font-size:21px;font-weight:850;line-height:1.45}
+.cmt div{margin-top:10px}
+.cmt small{display:block;font-size:14px;font-weight:800;color:var(--muted)}
+.cmt span{font-size:17px;font-weight:800}
+.cmt em{display:block;font-style:normal;font-size:16px;color:#444}
+.sched{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.sched li{display:grid;grid-template-columns:150px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.sched small{font-size:15px;font-weight:700;color:var(--muted)}
+.sched b{font-size:17.5px;font-weight:850}
+.note{margin:12px 0 0;font-size:17px;color:#444}
+.vid{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:24px;height:54px;border-radius:14px;border:1.5px solid var(--navy);font-weight:850;font-size:17px;text-decoration:none}
+.fine{margin:18px 2px 0;font-size:14px;color:var(--muted)}
+.end{margin:36px 0 0;background:linear-gradient(170deg,var(--navy2),var(--navy));color:var(--ivory);padding:34px 0 44px}
+.end h2{margin:0 0 8px;color:#fff;font-size:25px;line-height:1.4;font-weight:850}
+.end p{margin:0 0 18px;font-size:17px;color:rgba(242,242,242,.84)}
+.end small{display:block;margin-top:16px;font-size:13.5px;color:rgba(242,242,242,.55)}
+@media (max-width:380px){.hero h1{font-size:28px}.card h2{font-size:22px}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <a class="wm" href="/start?utm_source=brief"><span class="e">Value<i>Note</i></span><small>밸류노트</small></a>
+    <div class="eyebrow">매일 아침 · 화~토</div>
+    <h1>미국 주식 3분 브리핑</h1>
+    <p>미국 장이 끝난 뒤, 지수·업종·뉴스 3가지와<br>보유 종목 등락까지 3분에 정리합니다.</p>
+    <div class="cta">
+      <a class="btn main" href="/?kakao=1&amp;from=brief&amp;alert=brief&amp;utm_source=brief-hero" data-ev="alert-hero" data-out>매일 아침 알림 받기</a>
+      <a class="btn kakao" href="https://pf.kakao.com/_TxcBvX/friend" target="_blank" rel="noopener" data-ev="ch-hero"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#191600" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.85c.49.07 1 .11 1.51.11 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg> 카카오톡 채널 추가</a>
+    </div>
+    <div class="hint">밸류노트에 가입해 알림을 켜 두시면, 브리핑이 올라올 때 바로 알려 드립니다.</div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="days" id="days" role="tablist" aria-label="날짜 고르기"></div>
+    <article class="card" id="card" aria-live="polite"></article>
+    <p class="fine">숫자는 미국 장 종가 기준입니다. 투자 판단의 책임은 본인에게 있으며, 매수·매도 권유가 아닙니다.</p>
+  </div>
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <h2>내일 아침 브리핑도<br>놓치지 마세요</h2>
+    <p>알림을 켜 두시면 브리핑이 올라올 때 바로 알려 드립니다.</p>
+    <div class="cta" style="margin-top:0">
+      <a class="btn main" href="/?kakao=1&amp;from=brief&amp;alert=brief&amp;utm_source=brief-end" data-ev="alert-end" data-out>매일 아침 알림 받기</a>
+      <a class="btn kakao" href="https://pf.kakao.com/_TxcBvX/friend" target="_blank" rel="noopener" data-ev="ch-end"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#191600" d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.84 5.31 4.6 6.73l-.98 3.62c-.09.33.29.59.57.39l4.3-2.85c.49.07 1 .11 1.51.11 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/></svg> 카카오톡 채널 추가</a>
+    </div>
+    <small>주식회사 더트러스티스 · 밸류노트(ValueNote) · 문의 value.note.korea@gmail.com</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+var esc = function(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); };
+var SEED = {"updated": "2027-01-01", "days": [{"date": "2026-12-30", "dow": "수", "title": "연준 추가 인상 신호에 11개 업종 모두 하락", "one": "연준 12월 회의 의사록에서 거의 모든 위원이 추가 금리 인상이 적절하다고 봤습니다. 11개 업종이 모두 내렸고, 다우는 5만 선 아래로 마감했습니다.", "idx": [{"n": "S&P500", "v": "7,331.43", "c": "-0.84%"}, {"n": "나스닥", "v": "24,729.82", "c": "-0.83%"}, {"n": "다우", "v": "49,962.51", "c": "-0.98%"}, {"n": "필라델피아 반도체지수", "v": "", "c": "-1.49%"}], "secT": "11개 업종 모두 하락", "sec": [{"n": "기술", "c": "-0.66%"}, {"n": "커뮤니케이션", "c": "-1.32%"}, {"n": "금융", "c": "-0.96%"}, {"n": "헬스케어", "c": "-0.56%"}, {"n": "산업재", "c": "-0.72%"}, {"n": "에너지", "c": "-0.70%"}, {"n": "소재", "c": "-1.66%"}, {"n": "필수소비재", "c": "-1.26%"}, {"n": "부동산", "c": "-1.29%"}, {"n": "임의소비재", "c": "-0.58%"}, {"n": "유틸리티", "c": "-1.32%"}, {"n": "반도체지수", "c": "-1.49%"}], "news": [{"k": "연준", "t": "연준 의사록, \"금리 더 올려야\"", "b": "거의 모든 위원이 \"추가 인상이 적절하다\"고 봤습니다. 일부는 더 큰 폭의 인상도 열어 뒀습니다.", "s": [{"n": "S&P500", "c": "-0.84%"}, {"n": "다우", "c": "-0.98%"}, {"n": "러셀2000", "c": "-1.54%"}]}, {"k": "메모리", "t": "D램 가격, 오름세 느려진다", "b": "1분기 계약가격은 3~8% 오를 전망입니다. 이번 분기 10~15%의 절반 수준입니다(트렌드포스).", "s": [{"n": "반도체지수", "c": "-1.49%"}, {"n": "엔비디아", "c": "-2.46%"}, {"n": "마이크론", "c": "-1.98%"}]}, {"k": "사이버보안", "t": "사이버보안 주식, 이틀째 강세", "b": "11개 업종이 모두 내린 날에도 사이버보안 종목은 올랐습니다.", "s": [{"n": "크라우드스트라이크", "c": "+3.41%"}, {"n": "팔로알토 네트웍스", "c": "+3.00%"}]}], "hold": [{"n": "테슬라", "c": "+0.86%"}, {"n": "엔비디아", "c": "-2.46%"}, {"n": "알파벳", "c": "-1.23%"}, {"n": "VOO", "c": "-0.87%"}, {"n": "QQQ", "c": "-0.75%"}, {"n": "애플", "c": "-1.00%"}, {"n": "팔란티어", "c": "+2.11%"}, {"n": "SCHD", "c": "-0.76%"}, {"n": "SOXL", "c": "-4.91%"}, {"n": "스페이스X", "c": "-2.27%"}, {"n": "TQQQ", "c": "-2.24%"}, {"n": "마이크론", "c": "-1.98%"}, {"n": "아이온큐", "c": "+5.87%"}, {"n": "마이크로소프트", "c": "+0.07%"}, {"n": "브로드컴", "c": "-1.08%"}], "kr": [{"n": "삼성전자", "c": "-2.76%"}, {"n": "SK하이닉스", "c": "-2.85%"}, {"n": "코스피", "c": "-1.16%"}], "krT": "한국장 · 올해 마지막 거래일", "cmt": {"k": "새해를 앞두고", "t": "새해 점검은 지금의 이익부터", "nextK": "다음 연준 회의 · 금리 결정", "nextV": "1월 28일 목요일 새벽"}, "sched": [["12월 31일 목요일 밤", "올해 마지막 거래일"], ["1월 1일 금요일", "미국 증시 휴장 · 새해 첫날"]], "video": "timjCErXt6I"}, {"date": "2026-12-29", "dow": "화", "title": "반도체 하루 만에 다시 하락, 금리는 5% 위", "one": "반도체지수가 1.94% 내리며 하루 만에 다시 밀렸습니다. 미국 10년물 금리는 5.06%로 5% 위에 머물렀습니다.", "idx": [{"n": "S&P500", "v": "7,393.40", "c": "-0.34%"}, {"n": "나스닥", "v": "24,936.33", "c": "-0.61%"}, {"n": "다우", "v": "50,455.94", "c": "-0.05%"}, {"n": "필라델피아 반도체지수", "v": "", "c": "-1.94%"}], "secT": "3개 업종 상승, 8개 업종 하락", "sec": [{"n": "기술", "c": "-0.62%"}, {"n": "커뮤니케이션", "c": "-0.84%"}, {"n": "금융", "c": "-0.02%"}, {"n": "헬스케어", "c": "+0.20%"}, {"n": "산업재", "c": "-0.31%"}, {"n": "에너지", "c": "+1.30%"}, {"n": "소재", "c": "+0.22%"}, {"n": "필수소비재", "c": "-0.06%"}, {"n": "부동산", "c": "-0.69%"}, {"n": "임의소비재", "c": "-0.08%"}, {"n": "유틸리티", "c": "-0.09%"}, {"n": "반도체지수", "c": "-1.94%"}], "news": [{"k": "희토류", "t": "희토류 주식, 크게 올라", "b": "중국의 맞대응 카드가 될 수 있다는 관측 때문입니다. 중국은 아직 조치를 발표하지 않았습니다.", "s": [{"n": "크리티컬 메탈스", "c": "+19.09%"}, {"n": "USA 레어어스", "c": "+5.00%"}, {"n": "MP 머티리얼스", "c": "+1.62%"}]}, {"k": "반도체", "t": "반도체주, 하루 만에 다시 하락", "b": "마이크론은 닷새 연속 내려 712달러까지 내려왔습니다.", "s": [{"n": "반도체지수", "c": "-1.94%"}, {"n": "마이크론", "c": "-4.54%"}, {"n": "엔비디아", "c": "-1.23%"}]}, {"k": "금리", "t": "미국 10년물 금리, 5% 위에 머물러", "b": "12월 29일 5.06%로, 전날 5.04%보다 올랐습니다. FOMC 의사록은 12월 31일 목요일 새벽 4시(한국 시간)에 공개됩니다.", "s": [{"n": "미국 10년물 금리", "c": "5.06%"}]}], "hold": [{"n": "테슬라", "c": "-0.41%"}, {"n": "엔비디아", "c": "-1.23%"}, {"n": "알파벳", "c": "-1.59%"}, {"n": "VOO", "c": "-0.35%"}, {"n": "QQQ", "c": "-0.58%"}, {"n": "애플", "c": "-0.10%"}, {"n": "팔란티어", "c": "+0.83%"}, {"n": "SCHD", "c": "+0.11%"}, {"n": "SOXL", "c": "-6.16%"}, {"n": "스페이스X", "c": "+0.02%"}, {"n": "TQQQ", "c": "-1.85%"}, {"n": "마이크론", "c": "-4.54%"}, {"n": "아이온큐", "c": "+8.39%"}, {"n": "마이크로소프트", "c": "-0.41%"}, {"n": "브로드컴", "c": "-1.52%"}], "kr": [{"n": "SK하이닉스", "c": "+2.03%"}, {"n": "삼성전자", "c": "+1%대"}, {"n": "코스피", "c": "+1.93%"}], "krT": "한국장", "cmt": {"k": "연말 투자자에게", "t": "판단은 의사록과 새해 첫 장 뒤에", "nextK": "FOMC 의사록 공개", "nextV": "12월 31일 목요일 새벽"}, "sched": [["12월 31일 목요일 새벽", "FOMC 의사록 공개"], ["12월 31일 목요일 밤", "올해 마지막 거래일"]], "video": "xZqvqIaAS1s"}, {"date": "2026-12-28", "dow": "월", "title": "쿠바 공격·법안 소식에도 반도체는 반등", "one": "쿠바 공격과 반도체 수출 통제 법안 소식에 장 초반 흔들렸지만, 반도체지수는 0.84% 오르며 마감했습니다.", "idx": [{"n": "S&P500", "v": "7,418.97", "c": "-0.16%"}, {"n": "나스닥", "v": "25,090.63", "c": "-0.38%"}, {"n": "다우", "v": "50,481.92", "c": "-0.11%"}, {"n": "필라델피아 반도체지수", "v": "", "c": "+0.84%"}, {"n": "미국 10년물 금리", "v": "5.04%", "c": ""}, {"n": "비트코인", "v": "", "c": "-1.22%"}], "secT": "5개 업종 상승, 6개 업종 하락", "sec": [{"n": "기술", "c": "-0.13%"}, {"n": "커뮤니케이션", "c": "-0.89%"}, {"n": "금융", "c": "-0.18%"}, {"n": "헬스케어", "c": "-0.07%"}, {"n": "산업재", "c": "+0.01%"}, {"n": "에너지", "c": "+0.37%"}, {"n": "소재", "c": "+0.30%"}, {"n": "필수소비재", "c": "+0.29%"}, {"n": "부동산", "c": "+0.01%"}, {"n": "임의소비재", "c": "-0.40%"}, {"n": "유틸리티", "c": "-0.11%"}, {"n": "반도체지수", "c": "+0.84%"}], "news": [{"k": "미국과 쿠바", "t": "미국, 쿠바 공격", "b": "아바나 해군 조선소를 타격했습니다. 공격용 드론을 만들던 곳으로 지목됐습니다.", "s": [{"n": "노르웨이지안 크루즈", "c": "-3.09%"}, {"n": "카니발", "c": "-1.93%"}, {"n": "S&P500", "c": "-0.16%"}]}, {"k": "반도체 법안", "t": "트럼프, \"서명은 하지 않겠다\"", "b": "거부권도 쓰지 않아, 새해 첫날 서명 없이 법이 될 예정입니다. 반도체주는 장 초반 크게 밀렸다가 되살아났습니다.", "s": [{"n": "반도체지수", "c": "+0.84%"}, {"n": "엔비디아", "c": "+0.01%"}, {"n": "브로드컴", "c": "+1.44%"}]}, {"k": "마이크론", "t": "마이크론, 나흘 연속 하락", "b": "종가 746달러입니다. 12월 21일 800달러에서 6.7% 내렸습니다.", "s": [{"n": "마이크론", "c": "-1.83%"}]}], "hold": [{"n": "테슬라", "c": "-1.95%"}, {"n": "엔비디아", "c": "+0.01%"}, {"n": "알파벳", "c": "-0.94%"}, {"n": "VOO", "c": "-0.21%"}, {"n": "QQQ", "c": "-0.32%"}, {"n": "애플", "c": "-0.55%"}, {"n": "팔란티어", "c": "-0.64%"}, {"n": "SCHD", "c": "+0.32%"}, {"n": "SOXL", "c": "+2.30%"}, {"n": "스페이스X", "c": "-0.44%"}, {"n": "TQQQ", "c": "-0.88%"}, {"n": "마이크론", "c": "-1.83%"}, {"n": "아이온큐", "c": "-4.74%"}, {"n": "마이크로소프트", "c": "-0.62%"}, {"n": "브로드컴", "c": "+1.44%"}], "kr": [{"n": "삼성전자", "c": "-2.72%"}, {"n": "SK하이닉스", "c": "-3.74%"}, {"n": "코스피", "c": "-2.05%"}], "krT": "한국장", "cmt": {"k": "반도체 보유자에게", "t": "관건은 얼마나 세게 적용하나", "nextK": "정부의 첫 적용 조치 · 법이 되는 날", "nextV": "1월 1일 금요일"}, "sched": [["12월 31일 목요일 밤", "올해 마지막 거래일"], ["1월 1일 금요일", "미국 증시 휴장 · 새해 첫날"]], "video": "07madaG2yMM"}]};
+var D = SEED.days, cur = 0;
+function md(d){ var p = d.split('-'); return (+p[1]) + '월 ' + (+p[2]) + '일'; }
+function cls(c){ return /^-/.test(c) ? 'down' : /^\+/.test(c) ? 'up' : ''; }
+function chips(a){ return (a || []).map(function(k){ return '<span class="chip"><em>' + esc(k.n) + '</em><b class="' + cls(k.c) + '">' + esc(k.c) + '</b></span>'; }).join(''); }
+function tiles(a, c){ return '<div class="tiles ' + c + '">' + (a || []).map(function(k){ return '<div class="' + cls(k.c) + '"><small>' + esc(k.n) + '</small><b>' + esc(k.c) + '</b></div>'; }).join('') + '</div>'; }
+function draw(){
+  var tabs = document.getElementById('days'), x = D[cur];
+  tabs.innerHTML = D.map(function(d, i){ return '<button type="button" role="tab" aria-selected="' + (i === cur) + '" class="' + (i === cur ? 'on' : '') + '" data-i="' + i + '">' + esc(md(d.date)) + '(' + esc(d.dow) + ')</button>'; }).join('');
+  document.getElementById('card').innerHTML =
+    '<div class="date">' + esc(md(x.date)) + '(' + esc(x.dow) + ') 미국 장 마감</div>' +
+    '<h2>' + esc(x.title) + '</h2><p class="one">' + esc(x.one) + '</p>' +
+    ((x.idx || []).length ? '<div class="lab">지수</div><div class="idx">' + x.idx.map(function(k){ return '<div><small>' + esc(k.n) + '</small>' + (k.v ? '<b>' + esc(k.v) + '</b>' : '') + (k.c ? '<span class="' + cls(k.c) + (k.v ? '' : ' big') + '">' + esc(k.c) + '</span>' : '') + '</div>'; }).join('') + '</div>' : '') +
+    ((x.sec || []).length ? '<div class="lab">업종별 등락' + (x.secT ? ' <u>' + esc(x.secT) + '</u>' : '') + '</div>' + tiles(x.sec, 't3') : '') +
+    ((x.news || []).length ? '<div class="lab">오늘의 뉴스 ' + x.news.length + '가지</div><ol class="news">' + x.news.map(function(n, i){ return '<li><i>0' + (i + 1) + '</i><div>' + (n.k ? '<small>' + esc(n.k) + '</small>' : '') + '<b>' + esc(n.t) + '</b><span>' + esc(n.b || '') + '</span>' + ((n.s || []).length ? '<div class="chips">' + chips(n.s) + '</div>' : '') + '</div></li>'; }).join('') + '</ol>' : '') +
+    ((x.hold || []).length ? '<div class="lab">한국 투자자 보유 상위 종목</div>' + tiles(x.hold, 't3') : '') +
+    ((x.kr || []).length ? '<div class="lab">' + esc(x.krT || '한국장') + '</div>' + tiles(x.kr, 't3') : '') +
+    (x.cmt ? '<div class="lab">오늘의 해설' + (x.cmt.k ? ' <u>' + esc(x.cmt.k) + '</u>' : '') + '</div><div class="cmt"><b>' + esc(x.cmt.t) + '</b>' + (x.cmt.nextK ? '<div><small>다음에 볼 것</small><span>' + esc(x.cmt.nextK) + '</span><em>' + esc(x.cmt.nextV || '') + '</em></div>' : '') + '</div>' : '') +
+    (x.note ? '<p class="note">' + esc(x.note) + '</p>' : '') +
+    ((x.sched || []).length ? '<div class="lab">앞으로의 일정 <u>한국 시간</u></div><ul class="sched">' + x.sched.map(function(r){ return '<li><small>' + esc(r[0]) + '</small><b>' + esc(r[1]) + '</b></li>'; }).join('') + '</ul>' : '') +
+    (x.video ? '<a class="vid" href="https://www.youtube.com/watch?v=' + encodeURIComponent(x.video) + '" target="_blank" rel="noopener" data-ev="video">영상으로 보기 (3분)</a>' : '');
+}
+document.getElementById('days').addEventListener('click', function(e){ var b = e.target.closest('button[data-i]'); if(!b) return; cur = +b.dataset.i; draw(); hit('day'); });
+draw();
+fetch('/media/brief/days.json?t=' + Math.floor(Date.now() / 6e5)).then(function(r){ return r.ok ? r.json() : null; }).then(function(j){ if(j && j.days && j.days.length){ D = j.days; cur = 0; draw(); } }).catch(function(){});
+
+/* 방문 기록 (/start 와 같은 events 표) */
+var EV_URL = 'https://msjbrwyzkiueqnzjeicm.supabase.co/rest/v1/events', once = {};
+var EV_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1zamJyd3l6a2l1ZXFuemplaWNtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTE4NTk0NTcsImV4cCI6MjEwNzQzNTQ1N30.RIq2MRW8bwHQUO_dPeIarujjWcYD_dXn06icr1Mpmuw';
+function sid(){ try{ var v = localStorage.getItem('vn-sid'); if(!v){ v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()).replace(/-/g,'').slice(0,32); localStorage.setItem('vn-sid', v); } return v; }catch(_){ return 'nosid'; } }
+function device(){ var u = navigator.userAgent; var os = /iPhone|iPad|iPod/.test(u) ? 'iOS' : /Android/.test(u) ? 'Android' : /Mac/.test(u) ? 'Mac' : /Windows/.test(u) ? 'Windows' : '기타'; return (/Mobi|iPhone|Android/.test(u) ? '모바일' : 'PC') + ' · ' + os; }
+var SKIP = (function(){ try{ if(localStorage.getItem('vn-staff') === '1') return true; }catch(_){} return /^(localhost|127\.|192\.168\.)/.test(location.hostname) || location.protocol === 'file:' || navigator.webdriver || /bot|crawl|spider|headless|preview|facebookexternalhit/i.test(navigator.userAgent); })();
+var REF = (function(){ var q = new URLSearchParams(location.search); var rh = ''; try{ rh = new URL(document.referrer).hostname; }catch(_){} var r = q.get('utm_source') || q.get('ref') || (/youtube\.com|youtu\.be/.test(rh) ? 'youtube' : /kakao/.test(rh) ? 'kakao' : rh ? rh : /YouTube|com\.google\.ios\.youtube/.test(navigator.userAgent) ? 'youtube' : 'brief'); try{ if(!localStorage.getItem('vn-ref')) localStorage.setItem('vn-ref', r); }catch(_){} return r; })();
+function send(kind, path){ if(SKIP) return; try{ fetch(EV_URL, { method:'POST', keepalive:true, headers:{ 'apikey':EV_KEY, 'Authorization':'Bearer ' + EV_KEY, 'Content-Type':'application/json', 'Prefer':'return=minimal' }, body: JSON.stringify({ kind:kind, sid:sid(), path:path, ref:REF, device:device() }) }).catch(function(){}); }catch(_){} }
+function hit(k){ if(once[k]) return; once[k] = 1; send('engage', '/brief:' + k); }
+send('visit', '/brief');
+document.addEventListener('click', function(e){ var a = e.target.closest && e.target.closest('[data-ev]'); if(a) hit(a.getAttribute('data-ev')); }, true);
+setTimeout(function(){ if(!document.hidden) hit('t15'); }, 15000);
+})();
+</script>
+</body>
+</html>

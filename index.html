@@ -2714,11 +2714,11 @@ document.addEventListener('click', async e => {
   if(pushState === 'on'){ saveProg({ setupPush: true }); document.querySelector('.pn-bar')?.remove(); toastMsg('알림을 켰어요. 의미 있는 날에만 알려 드릴게요.'); setTimeout(installOffer, 3200); } else b.disabled = false;
 });
 /* 알림 종류 고르기 (알림 탭) */
-const PUSH_KINDS = [['semi', '반도체 바닥 계기판', '바닥 신호 5개 중 하나라도 켜지거나 꺼지는 날 (valuenote.co.kr/semi)'], ['gold', '금 바닥 계기판', '금 바닥 신호 5개 중 하나라도 켜지거나 꺼지는 날 (valuenote.co.kr/gold)'], ['interest', '최근 본 회사 소식', '가격이 크게 바뀌거나 저평가 구간에 들어오면'], ['value', '새로 싸진 회사', '적정 주가보다 25% 이상 싸진 좋은 회사가 새로 생기면'], ['column', '새 칼럼', '주간 시장·거장의 투자가 올라오면'], ['vpop', '새 영상 팝업', '유튜브에 새 영상이 올라오면 앱을 열 때 한 번 보여 드려요']];
+const PUSH_KINDS = [['brief', '미국 주식 3분 브리핑', '화~토 아침, 브리핑이 올라오면 (valuenote.co.kr/brief)'], ['semi', '반도체 바닥 계기판', '바닥 신호 5개 중 하나라도 켜지거나 꺼지는 날 (valuenote.co.kr/semi)'], ['gold', '금 바닥 계기판', '금 바닥 신호 5개 중 하나라도 켜지거나 꺼지는 날 (valuenote.co.kr/gold)'], ['interest', '최근 본 회사 소식', '가격이 크게 바뀌거나 저평가 구간에 들어오면'], ['value', '새로 싸진 회사', '적정 주가보다 25% 이상 싸진 좋은 회사가 새로 생기면'], ['column', '새 칼럼', '주간 시장·거장의 투자가 올라오면'], ['vpop', '새 영상 팝업', '유튜브에 새 영상이 올라오면 앱을 열 때 한 번 보여 드려요']];
 /* 금 계기판(2026-11-24): /semi?tab=gold 의 알림 버튼(?alert=gold)으로 온 회원은 semi 대신 gold 를 켠다 */
 const GZ = () => { let k = 'semi'; try{ if(localStorage.getItem('vn-want-gauge') === 'gold') k = 'gold'; }catch(_){} return { [k]: true }; };
 const GZN = () => GZ().gold ? '금' : '반도체';
-const pushPrefs = () => ({ semi: false, gold: false, interest: true, value: true, column: true, vpop: true, ...((S.pushPrefs || []).find(d => d.id === 'main') || {}) });
+const pushPrefs = () => ({ brief: false, semi: false, gold: false, interest: true, value: true, column: true, vpop: true, ...((S.pushPrefs || []).find(d => d.id === 'main') || {}) });
 function pushPrefsHtml(){
   const P = pushPrefs();
   return `<div class="al-kinds"><div class="eyebrow">받을 알림</div>${PUSH_KINDS.map(([k, t, d]) => `<label class="al-kind"><input type="checkbox" data-pk="${k}" ${P[k] ? 'checked' : ''}><span><b>${t}</b><span class="small muted">${d}</span></span></label>`).join('')}<div class="small muted">보유 종목 급등락·적정 매수가 도달 알림은 늘 켜져 있어요. 하루 최대 두 번까지만 보내요.</div></div>`;
@@ -3758,7 +3758,7 @@ function viewBriefing(){
       <span class="br-main"><b>${esc(short(x.name))}</b><span class="small br-one">${esc(x.oneLine||'')}</span></span>
       <span class="small muted">${open?'접기':'뉴스'}</span></button>
       ${open ? `<div class="br-open">${newsHtml(doc, 4)}${c ? `<button class="btn" style="margin-top:8px" data-act="open-co" data-id="${c.id}">종목 분석 보기</button>` : ''}</div>` : ''}`; };
-  return `${radarChip()}${weekly}
+  return `${radarChip()}<a class="br-fx" href="/brief?utm_source=app-briefing" style="text-decoration:none;color:inherit"><span class="small"><b>미국 주식 3분 브리핑</b> 지수·업종·뉴스 3가지 · 화~토 아침</span><span class="small muted">›</span></a>${weekly}
   <div class="row" style="justify-content:space-between;margin-top:20px"><h2 style="margin:0">${!latest ? '개장 브리핑' : latest.kind === 'recap' ? '마감 정리' : latest.kind === 'weekend' ? '주말 브리핑' : latest.id !== today() ? '지난 브리핑' : '개장 브리핑'}</h2>${latest ? `<span class="small muted num">${esc(latest.asOf || latest.id)}</span>` : ''}</div>
   <div class="small muted fresh-line">${latest?.sessions ? esc(Object.values(latest.sessions).join(' · ')) + ' · ' : ''}매일 09:30 무렵 · 다음 브리핑 ${nextRun(SCHED.brief)}</div>
   ${latest ? `<div class="card stack" style="margin-top:10px;gap:10px">
@@ -5430,6 +5430,14 @@ async function videoPop(){
 }
 function wantApply(){
   if(store.isGuest || store.isDemo || !S.loaded.c || !(S2.screen || []).length) return;
+  /* 3분 브리핑 알림(2027-01-01): /brief 에서 알림 받기를 누르고 온 회원은 브리핑 알림을 켜고 이 기기 알림 허용을 묻는다 */
+  { let wb = 0; try{ wb = +localStorage.getItem('vn-want-brief') || 0; }catch(_){}
+    if(wb && Date.now() - wb < 7 * 864e5){ try{ localStorage.removeItem('vn-want-brief'); }catch(_){}
+      store.track('view', 'want-brief-on');
+      const P = { ...pushPrefs(), brief: true }; delete P.id; S.pushPrefs = [{ id: 'main', ...P }]; store.set('push_prefs', 'main', P).catch(() => {});
+      toastMsg('미국 주식 3분 브리핑 알림을 켰어요. 화~토 아침에 알려 드릴게요.');
+      if(typeof enablePush === 'function' && typeof pushState !== 'undefined' && pushState !== 'on') setTimeout(() => enablePush().catch(() => {}), 800);
+      return; } }
   { let ws = 0; try{ ws = +localStorage.getItem('vn-want-semi') || 0; }catch(_){}
     if(ws && Date.now() - ws < 7 * 864e5){ try{ localStorage.removeItem('vn-want-semi'); }catch(_){}
       store.track('view', 'want-semi-on');
@@ -7485,6 +7493,8 @@ function refresh(kind){
     if(vt){ try{ localStorage.setItem('vn-want-tab', JSON.stringify({ m: vt, at: Date.now() })); }catch(_){} } }
   /* 반도체 계기판(/semi)의 알림 버튼(?alert=semi): 가입 뒤 '반도체 바닥 계기판' 알림을 켜도록 기억해 둔다 (2026-11-23) */
   { const u = new URLSearchParams(location.search); if(u.get('alert') === 'semi' || u.get('alert') === 'gold'){ try{ localStorage.setItem('vn-want-semi', String(Date.now())); localStorage.setItem('vn-want-gauge', u.get('alert')); localStorage.setItem('vn-land-gauge', Date.now() + '|' + u.get('alert')); }catch(_){} store.track('view', 'want-' + u.get('alert')); } }
+  /* 3분 브리핑(/brief)의 알림 버튼(?alert=brief): 가입 뒤 '미국 주식 3분 브리핑' 알림을 켜도록 기억해 둔다 (2027-01-01 대표) */
+  { const u = new URLSearchParams(location.search); if(u.get('alert') === 'brief'){ try{ localStorage.setItem('vn-want-brief', String(Date.now())); }catch(_){} store.track('view', 'want-brief'); } }
   /* 기업 공개 페이지의 알림 버튼(?watch=티커): 가입 뒤 그 회사를 관심 종목에 담도록 기억해 둔다 (카카오 왕복으로 주소가 사라져도 남게) */
   { const u = new URLSearchParams(location.search); const w = u.get('watch');
     if(w){ try{ localStorage.setItem('vn-want', JSON.stringify({ t: w, co: u.get('co') || '', q: u.get('q') || '', at: Date.now() })); }catch(_){}
