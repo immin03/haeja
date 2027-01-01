@@ -525,7 +525,7 @@ REDO = {   # 1/1 grid check: glass lanterns in e_04 e_08 e_25 · a lighthouse la
  "enlf03s_53": "a pair of worn ancient Roman leather sandals set neatly side by side on trampled grass in front of the tightly closed leather door flap of a dark brown Roman army tent at night, a thin line of warm firelight showing under the edge of the flap, soft moonlight on the grass, no lamp visible, no lantern, no lampshade" + NOP,
 }
 REDO_T = {}
-FIX = {}
+FIX = {"lf6s_02": "enlf03s_06", "enlf03s_06": "lf6s_02"}   # the first minute shows new images only: the new dusk meadow takes 0:26–1:16, the reused lake comes after it
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 
 
