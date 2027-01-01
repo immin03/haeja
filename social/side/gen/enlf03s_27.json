@@ -1,0 +1,33 @@
+{
+ "id": "enlf03s_27",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a small ancient wooden lyre with gut strings resting on a wool cloth on a wooden stool in a softly lamplit stone room at night, warm light on the curved wood, plain plaster wall behind Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d023-fb4d-7394-9bca-bd59c8bbeab9",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-fb4d-7394-9bca-bd59c8bbeab9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-fb4d-7394-9bca-bd59c8bbeab9/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d023-fb4d-7394-9bca-bd59c8bbeab9",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-fb4d-7394-9bca-bd59c8bbeab9/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-fb4d-7394-9bca-bd59c8bbeab9/cancel",
+  "expires_at": "2027-01-08T07:25:54.896365+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d023-fb4d-7394-9bca-bd59c8bbeab9/42ed7389-cf92-4fe3-aefb-8d7b29219a76.png"
+   }
+  ]
+ },
+ "seconds": 6,
+ "file": "social/side/gen/enlf03s_27.png"
+}

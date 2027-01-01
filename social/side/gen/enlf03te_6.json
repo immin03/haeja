@@ -1,0 +1,36 @@
+{
+ "id": "enlf03te_6",
+ "endpoint": "xai/grok-imagine-image-2.0",
+ "body": {
+  "aspect_ratio": "16:9",
+  "prompt": "The man is exactly the person in the reference image: the same face, the same curly grey hair and grey curly beard, brown tunic and red cloak with a round bronze brooch. Keep his face identical to the reference. He lies back with his head on a cream wool pillow, eyes closed, a serene sleeping face seen from a three-quarter angle, behind him the dark copper-brown inside of a tent with tiny gold points of lamplight. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass. Photorealistic cinematic film still, shallow depth of field. Composition for a horizontal 16:9 frame: the man is on the right side, head and shoulders large, his face filling the right 40 percent of the frame with eyes in the upper third; the left half of the frame is a dark, soft, out-of-focus background with empty space. High contrast, soft warm rim light on his face. No text, no letters, no logos.",
+  "image_urls": [
+   "https://raw.githubusercontent.com/immin03/haeja/main/social/side/gen/ref_emp_face.jpeg"
+  ]
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d023-75cd-7d4a-80fa-226c4ff9097f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-75cd-7d4a-80fa-226c4ff9097f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-75cd-7d4a-80fa-226c4ff9097f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.07,
+ "usd_hf": 0.07,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d023-75cd-7d4a-80fa-226c4ff9097f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-75cd-7d4a-80fa-226c4ff9097f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-75cd-7d4a-80fa-226c4ff9097f/cancel",
+  "expires_at": "2027-01-08T07:25:29.055963+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d023-75cd-7d4a-80fa-226c4ff9097f/99d26b4f-3f21-48b8-966a-f4c4e858e660.jpeg"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/enlf03te_6.jpeg"
+}

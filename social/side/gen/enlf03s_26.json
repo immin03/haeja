@@ -1,0 +1,33 @@
+{
+ "id": "enlf03s_26",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a closed heavy wooden door in a plain stone wall of an ancient Roman house at night, seen from inside a quiet room, a warm line of light along the floor, a folded wool blanket on a wooden stool beside the door Empty scene with no people at all.. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no modern furniture, no glass, no text, no letters, no readable writing, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d023-c5cc-7794-959a-2a5429006b5c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-c5cc-7794-959a-2a5429006b5c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-c5cc-7794-959a-2a5429006b5c/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d023-c5cc-7794-959a-2a5429006b5c",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-c5cc-7794-959a-2a5429006b5c/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-c5cc-7794-959a-2a5429006b5c/cancel",
+  "expires_at": "2027-01-08T07:25:41.700810+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d023-c5cc-7794-959a-2a5429006b5c/697d2e9a-7d04-4b24-b237-3b73142462b6.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf03s_26.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "enlf03s_03",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a white American woman about 58 with shoulder-length grey-blonde hair, in a soft oatmeal-colored sweater sitting on the edge of her bed at night in warm lamplight, her eyes closed, letting out a slow breath, her shoulders lowering, a face beginning to relax. Photorealistic cinematic film still of a peaceful evening or night scene that is still softly bright and warm: glowing amber lamplight and gentle warm moonlight, details clearly visible, honey and cream tones, calm and cozy, not dark, not gloomy, low contrast, shallow depth of field, 35mm film look with subtle grain, horizontal 16:9. Present-day United States, an ordinary comfortable home at night, clear face. No ancient or Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d023-c38b-7723-85ca-f22ebfb84688",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-c38b-7723-85ca-f22ebfb84688/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-c38b-7723-85ca-f22ebfb84688/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d023-c38b-7723-85ca-f22ebfb84688",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d023-c38b-7723-85ca-f22ebfb84688/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d023-c38b-7723-85ca-f22ebfb84688/cancel",
+  "expires_at": "2027-01-08T07:25:41.717479+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d023-c38b-7723-85ca-f22ebfb84688/0221bb89-ff08-4def-bb54-0bf45298cf1f.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/enlf03s_03.png"
+}
