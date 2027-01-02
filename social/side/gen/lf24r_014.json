@@ -1,0 +1,33 @@
+{
+ "id": "lf24r_014",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a dark ancient Roman stone villa seen from a moonlit garden, one small window opening glowing much brighter than the others, small square window openings with open wooden shutters and no glass panes, no wall lamps, no lamp posts, no electric lights, no lanterns, cypress trees, stars Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3dc-c75f-7232-b398-cf7d47e6c8bf",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3dc-c75f-7232-b398-cf7d47e6c8bf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3dc-c75f-7232-b398-cf7d47e6c8bf/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3dc-c75f-7232-b398-cf7d47e6c8bf",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3dc-c75f-7232-b398-cf7d47e6c8bf/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3dc-c75f-7232-b398-cf7d47e6c8bf/cancel",
+  "expires_at": "2027-01-09T00:46:37.741455+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3dc-c75f-7232-b398-cf7d47e6c8bf/377705c1-9f9b-4224-9675-1bbc171e80ca.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24r_014.png"
+}
