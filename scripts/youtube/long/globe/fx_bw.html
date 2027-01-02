@@ -356,6 +356,7 @@ function lchart(C,t){
   const vs=S.map(q=>q[1]).concat((C.hl||[]).map(h=>h.v)), lo=Math.min(...vs)*0.97, hi=Math.max(...vs)*1.02;
   const px=d=>gx0+(Date.parse(d)-d0)/(d1-d0)*(gx1-gx0), py=v=>gy1-(v-lo)/(hi-lo)*(gy1-gyT);
   g.save(); g.globalAlpha=a; g.strokeStyle='rgba(225,225,228,0.10)'; g.lineWidth=1; for(let k=0;k<=3;k++){ const yy=gy0+(gy1-gy0)*k/3; g.beginPath(); g.moveTo(gx0,yy); g.lineTo(gx1,yy); g.stroke(); } g.restore();
+  /* 2027-01-02 spans:[{d0,d1,label,sub,color,at}] — 구간을 띠로 칠하고 위에 이름을 단다 */ (C.spans||[]).forEach(sx=>{ const as=ease(cl((t-(sx.at||2))/0.7)); if(as<=0) return; const xa=px(sx.d0), xb=px(sx.d1), rgb=sx.color==='pink'?'255,77,109':'242,242,242'; g.save(); const g2=g.createLinearGradient(0,gy0,0,gy1); g2.addColorStop(0,`rgba(${rgb},0.30)`); g2.addColorStop(1,`rgba(${rgb},0.04)`); g.fillStyle=g2; g.fillRect(xa,gy0,(xb-xa)*as,gy1-gy0); g.fillStyle=`rgba(${rgb},0.95)`; g.fillRect(xa,gy0-2,(xb-xa)*as,4); g.restore(); const cxs=Math.min(gx1-90,Math.max(gx0+90,(xa+xb)/2)), al=ease(cl((t-(sx.at||2)-0.3)/0.5)); txt(sx.label,cxs,Y0+40,40,sx.color==='pink'?PINK:IVORY,800,'center',al); if(sx.sub) txt(sx.sub,cxs,Y0+84,40,sx.color==='pink'?PINK:'#d8d8dc',800,'center',al); });
   (C.xl||[]).forEach(x=>txt(x[1],px(x[0]),gy1+46,window.TYPE_OFF?28:Math.max(28,TYPE.min),GRAY,700,'center',a)); /* 2026-12-28: 28px 날짜 라벨이 최소 크기 규칙에 걸려 빠지던 것 */
   const pr=ease(cl((t-(C.t0||0.9))/(C.dur||2.4))), m=Math.max(2,Math.round(S.length*pr));
   g.save(); g.globalAlpha=a; const ar=g.createLinearGradient(0,gy0,0,gy1); ar.addColorStop(0,'rgba(242,242,242,0.20)'); ar.addColorStop(1,'rgba(242,242,242,0)');
@@ -382,6 +383,56 @@ function lchart(C,t){
     g.save(); g.globalAlpha=am; g.fillStyle='rgba(18,18,20,0.94)'; g.strokeStyle=col; g.lineWidth=2; g.beginPath(); g.roundRect(lx-lw/2,ly,lw,lh,18); g.fill(); g.stroke(); g.restore();
     txt(mk.label,lx,ly+(mk.sub?36:32),ms_,col===PINK?PINK:IVORY,800,'center',am); if(mk.sub) txt(mk.sub,lx,ly+78,ss_,'#e8e8ea',700,'center',am); });
   if(C.foot){ const af=ease(cl((t-4.0)/0.6)); if(af>0) txtS(C.foot,W/2,Y0+ch+40,24,GRAY,600,'center',af); }
+}
+// ⑯ 그려지는 막대(bars)·폭포(wfall)·분수(frac) — 2027-01-02 대표 "네모칸으로 왔다 갔다 하는 건 투박하다, 그래픽처럼 그려지는 효과로": vs2 카드 대신 쓴다
+function _panel(X0,Y0,X1,ch,a){ g.save(); g.globalAlpha=a; const gr=g.createLinearGradient(0,Y0,0,Y0+ch); gr.addColorStop(0,'rgba(255,255,255,0.06)'); gr.addColorStop(1,'rgba(255,255,255,0.015)'); g.fillStyle=gr; g.beginPath(); g.roundRect(X0,Y0,X1-X0,ch,28); g.fill(); g.lineWidth=1.5; g.strokeStyle='rgba(225,225,228,0.16)'; g.stroke(); g.restore(); }
+function _bar(x,w,yb,yt,col,a){ let top=Math.min(yb,yt), h=Math.abs(yb-yt); if(h<6){ h=6; top=yt<=yb?yb-6:yb; } const pink=col===PINK, up=yt<=yb, c1=pink?'rgba(255,77,109,0.95)':'rgba(242,242,242,0.92)', c0=pink?'rgba(255,77,109,0.16)':'rgba(242,242,242,0.10)';
+  g.save(); g.globalAlpha=a; const gr=g.createLinearGradient(0,top,0,top+h); gr.addColorStop(0,up?c1:c0); gr.addColorStop(1,up?c0:c1); g.fillStyle=gr; g.shadowColor=pink?'rgba(255,77,109,0.45)':'rgba(255,255,255,0.22)'; g.shadowBlur=26; g.beginPath(); g.roundRect(x,top,w,h,8); g.fill(); g.restore();
+  g.save(); g.globalAlpha=a; g.fillStyle=col; g.shadowColor=col; g.shadowBlur=18; g.fillRect(x,(up?top:top+h)-2,w,4); g.restore(); }
+function _axis(X0,X1,base,topY,a){ g.save(); g.globalAlpha=a; g.strokeStyle='rgba(225,225,228,0.10)'; g.lineWidth=1; for(let k=1;k<=3;k++){ const yy=base-(base-topY)*k/3; g.beginPath(); g.moveTo(X0+60,yy); g.lineTo(X1-60,yy); g.stroke(); } g.strokeStyle='rgba(235,235,238,0.5)'; g.lineWidth=2; g.beginPath(); g.moveTo(X0+60,base); g.lineTo(X1-60,base); g.stroke(); g.restore(); }
+// bars cfg: {kicker,title, vmax, bars:[{k,sub,v,txt,color:'pink',at,ts}], bracket:{from,to,label,sub,at}, foot}
+function bars(C,t){
+  bg(); kicker(C,t);
+  const B=C.bars||[], n=B.length, X0=150, X1=W-150, Y0=C.y0||300, ch=C.ch||600, a=ease(cl((t-0.3)/0.5)); _panel(X0,Y0,X1,ch,a);
+  const gx0=X0+130, gx1=X1-(C.bracket?580:130), base=Y0+ch-150, topY=Y0+150, vmax=C.vmax||Math.max(...B.map(b=>b.v));
+  const slot=(gx1-gx0)/n, bw=Math.min(C.bw||230,slot*0.5), Y=v=>base-(base-topY)*v/vmax; _axis(X0,X1,base,topY,a);
+  const tops=[];
+  B.forEach((b,i)=>{ const at=b.at!=null?b.at:0.9+i*1.0, p=ease(cl((t-at)/1.0)), cx=gx0+slot*(i+0.5), col=b.color==='pink'?PINK:IVORY; tops.push([cx,Y(b.v)]);
+    const al=ease(cl((t-at+0.25)/0.4)); txt(b.k,cx,base+52,48,col===PINK?PINK:'#f0f0f2',800,'center',al); if(b.sub) txtS(b.sub,cx,base+106,40,'#d8d8dc',600,'center',al);
+    if(p<=0) return; _bar(cx-bw/2,bw,base,Y(b.v*p),col,1);
+    const av=ease(cl((t-at-0.55)/0.5)); txt(b.txt,cx,Y(b.v)-56,b.ts||76,col,800,'center',av); });
+  if(C.bracket&&tops.length){ const k=C.bracket, at=k.at||4, p=ease(cl((t-at)/0.7)); if(p>0){ const [xa,ya]=tops[k.from], [xb,yb]=tops[k.to], bx=gx1+50, y1=Math.min(ya,yb), y2=Math.max(ya,yb);
+      g.save(); g.globalAlpha=p*0.8; g.strokeStyle=PINK; g.lineWidth=2.5; g.setLineDash([10,8]); g.beginPath(); g.moveTo(xa+bw/2+16,ya); g.lineTo(bx,ya); g.moveTo(xb+bw/2+16,yb); g.lineTo(bx,yb); g.stroke(); g.restore();
+      g.save(); g.globalAlpha=p; g.strokeStyle=PINK; g.lineWidth=6; g.lineCap='round'; g.shadowColor=PINK; g.shadowBlur=16; g.beginPath(); g.moveTo(bx,y1); g.lineTo(bx,y1+(y2-y1)*p); g.stroke(); g.restore();
+      const al=ease(cl((t-at-0.45)/0.5)); txt(k.label,bx+36,(y1+y2)/2-(k.sub?26:0),k.ts||76,PINK,800,'left',al); if(k.sub) txtS(k.sub,bx+36,(y1+y2)/2+44,40,'#e8e8ea',700,'left',al); } }
+  if(C.foot){ const af=ease(cl((t-3.0)/0.6)); if(af>0) txtS(C.foot,W/2,Y0+ch+40,24,GRAY,600,'center',af); }
+}
+// wfall cfg: {kicker,title, vmax, start:{k,sub,v,txt}, steps:[{k,sub,dv,txt,color,at}], end:{k,sub,v,txt,color,at}, foot} — 처음 값에서 단계마다 오르내린 만큼이 떠서 그려지고 마지막 값에 닿는다
+function wfall(C,t){
+  bg(); kicker(C,t);
+  const X0=150, X1=W-150, Y0=C.y0||300, ch=C.ch||600, a=ease(cl((t-0.3)/0.5)); _panel(X0,Y0,X1,ch,a);
+  const cols=[C.start].concat(C.steps||[],[C.end]), n=cols.length, gx0=X0+110, gx1=X1-110, slot=(gx1-gx0)/n, bw=Math.min(240,slot*0.5), base=Y0+ch-150, topY=Y0+160, vmax=C.vmax, Y=v=>base-(base-topY)*v/vmax; _axis(X0,X1,base,topY,a);
+  let run=C.start.v; const lv=[];
+  cols.forEach((c,i)=>{ const at=c.at!=null?c.at:(i===0?0.7:0.9+i*1.2), p=ease(cl((t-at)/0.9)), cx=gx0+slot*(i+0.5), col=c.color==='pink'?PINK:IVORY, edge=(i===0||i===n-1), v0=edge?0:run, v1=edge?c.v:run+c.dv; if(!edge) run=v1; lv.push([cx,v1,at]);
+    const al=ease(cl((t-at+0.25)/0.4)); txt(c.k,cx,base+52,48,col===PINK?PINK:'#f0f0f2',800,'center',al); if(c.sub) txtS(c.sub,cx,base+106,40,'#d8d8dc',600,'center',al);
+    if(i>0){ const [px_,pv,pat]=lv[i-1], pc=ease(cl((t-at+0.5)/0.5)); if(pc>0){ const yy=Y(pv), xa=px_+bw/2+8, xb=cx-bw/2-8; g.save(); g.globalAlpha=0.75; g.strokeStyle='rgba(235,235,238,0.8)'; g.lineWidth=2.5; g.setLineDash([9,8]); g.beginPath(); g.moveTo(xa,yy); g.lineTo(xa+(xb-xa)*pc,yy); g.stroke(); g.restore(); } }
+    if(p<=0) return; _bar(cx-bw/2,bw,Y(v0),Y(v0+(v1-v0)*p),col,1);
+    const av=ease(cl((t-at-0.5)/0.5)), up=v1>=v0; txt(c.txt,cx,up?Y(v1)-56:Y(v1)+58,c.ts||(edge?76:72),col,800,'center',av); });
+  if(C.foot){ const af=ease(cl((t-3.0)/0.6)); if(af>0) txtS(C.foot,W/2,Y0+ch+40,24,GRAY,600,'center',af); }
+}
+// frac cfg: {kicker,title, res, num:{k,sub}, den:{k,sub}, cases:[{which:'top'|'bot',txt,at}], sum:{txt,at}, at:[분자 초, 분모 초]}
+function _arrow(x,y,up,a,t){ const bob=window.MEASURING?0:Math.sin(t*3.2)*7*(up?-1:1), L=92, y0=y+(up?L/2:-L/2)+bob, y1=y+(up?-L/2:L/2)+bob; g.save(); g.globalAlpha=a; g.strokeStyle=PINK; g.fillStyle=PINK; g.lineWidth=10; g.lineCap='round'; g.shadowColor=PINK; g.shadowBlur=20; g.beginPath(); g.moveTo(x,y0); g.lineTo(x,y1+(up?16:-16)); g.stroke(); g.beginPath(); g.moveTo(x,y1+(up?-10:10)); g.lineTo(x-30,y1+(up?32:-32)); g.lineTo(x+30,y1+(up?32:-32)); g.closePath(); g.fill(); g.restore(); }
+function frac(C,t){
+  bg(); kicker(C,t);
+  const X0=150, X1=W-150, Y0=C.y0||300, ch=C.ch||560, a=ease(cl((t-0.3)/0.5)); _panel(X0,Y0,X1,ch,a);
+  const cy=Y0+ch/2-30, lx=X0+90, fx=X0+860, fw=560, T=C.at||[1.2,2.6];
+  txt(C.res||'',lx,cy,84,IVORY,800,'left',a); txt('=',lx+390,cy,84,'#d0d0d4',800,'left',a);
+  const pl=ease(cl((t-0.7)/0.8)), a1=ease(cl((t-T[0])/0.5)), a2=ease(cl((t-T[1])/0.5));
+  g.save(); g.globalAlpha=a; g.strokeStyle=IVORY; g.lineWidth=5; g.lineCap='round'; g.shadowColor=IVORY; g.shadowBlur=10; g.beginPath(); g.moveTo(fx-fw/2,cy); g.lineTo(fx-fw/2+fw*pl,cy); g.stroke(); g.restore();
+  txt(C.num.k,fx,cy-118,76,IVORY,800,'center',a1); txtS(C.num.sub,fx,cy-52,42,'#d8d8dc',600,'center',a1);
+  txt(C.den.k,fx,cy+64,76,IVORY,800,'center',a2); txtS(C.den.sub,fx,cy+130,42,'#d8d8dc',600,'center',a2);
+  (C.cases||[]).forEach(k=>{ const ak=ease(cl((t-k.at)/0.5)); if(ak<=0) return; const top=k.which==='top', y=top?cy-92:cy+92, ax=fx+fw/2+90; _arrow(ax,y,top,ak,t); txt(k.txt,ax+66,y,72,PINK,800,'left',ak); });
+  if(C.sum){ const as=ease(cl((t-C.sum.at)/0.6)); if(as>0){ const yy=Y0+ch-74; g.save(); g.globalAlpha=as*0.6; g.strokeStyle='rgba(235,235,238,0.5)'; g.lineWidth=1.5; g.beginPath(); g.moveTo(X0+90,yy-52); g.lineTo(X0+90+(X1-X0-180)*as,yy-52); g.stroke(); g.restore(); txt(C.sum.txt,W/2,yy,52,IVORY,800,'center',as); } }
 }
 // vs2 cfg: {kicker,title,badge, items:[{k,big,unit,sub,color}], foot}
 function vs2(C,t){
@@ -560,7 +611,7 @@ function ptag(C,t){
   g.restore();
   if(cur.ul&&!window.MEASURING){ g.save(); g.font='800 150px SUIT'; const tw=g.measureText(cur.big||'').width, u=ease(cl((t-cur.at-0.25)/0.45)); g.fillStyle=PINK; g.fillRect(X+56,Y+282,tw*u,8); g.restore(); }
 }
-window.draw=function(mode,t){ const C0=window.CFG||{}; const C=(mode==='scale')?Object.assign({fs:1.4,ky:190,shrink:0.9,top:40,vy:870},C0):C0; /* 2026-11-18 대표: 두 번째 저울만 옛 크기(글자 작고 답답) → 저울은 새 크기를 기본값으로 */ window.FS=C.fs||1; window.FS2=C.fs2||(1+(window.FS-1)*0.4); const fn=({term,swarm,ratio,floor,ripple,chain,corners,histchart,flow,scale,timeline,stake,race,docs,intraday,board,gauge,gauge5,btest,lchart,vs2,ptag})[mode];
+window.draw=function(mode,t){ const C0=window.CFG||{}; const C=(mode==='scale')?Object.assign({fs:1.4,ky:190,shrink:0.9,top:40,vy:870},C0):C0; /* 2026-11-18 대표: 두 번째 저울만 옛 크기(글자 작고 답답) → 저울은 새 크기를 기본값으로 */ window.FS=C.fs||1; window.FS2=C.fs2||(1+(window.FS-1)*0.4); const fn=({term,swarm,ratio,floor,ripple,chain,corners,histchart,flow,scale,timeline,stake,race,docs,intraday,board,gauge,gauge5,btest,lchart,vs2,ptag,bars,wfall,frac})[mode];
   if(C0.safe===false){   // 예전 배치 (r180 이전 영상 다시 뽑을 때만)
     if(C.shrink){ bg(); g.save(); g.translate(W*(1-C.shrink)/2,C.top!=null?C.top:6); g.scale(C.shrink,C.shrink); fn(C,t); g.restore(); } else fn(C,t); return; }
   safeDraw(C,fn,t); };   // 2026-11-14: fs(글자 배율)·shrink(자막 위로 축소)
