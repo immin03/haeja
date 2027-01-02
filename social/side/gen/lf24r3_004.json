@@ -1,0 +1,33 @@
+{
+ "id": "lf24r3_004",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Roman stone farmhouse at night seen from the garden, a few tiny square holes high in the thick stone wall half closed by solid plank shutters, warm amber glow from only one of them, soft moonlight on the walls, cypress trees Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3f3-1876-7144-8b83-eec6d3d80d7f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3f3-1876-7144-8b83-eec6d3d80d7f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3f3-1876-7144-8b83-eec6d3d80d7f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3f3-1876-7144-8b83-eec6d3d80d7f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3f3-1876-7144-8b83-eec6d3d80d7f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3f3-1876-7144-8b83-eec6d3d80d7f/cancel",
+  "expires_at": "2027-01-09T01:11:26.837252+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3f3-1876-7144-8b83-eec6d3d80d7f/4781574b-7148-4a53-aed2-0e4d64c9d703.png"
+   }
+  ]
+ },
+ "seconds": 38,
+ "file": "social/side/gen/lf24r3_004.png"
+}
