@@ -7,9 +7,9 @@ sp = importlib.util.spec_from_file_location("g27", os.path.join(HERE, "L261228-g
 CHIP = "투자의 전설"
 PH = "th_L270103p_lynch.png"
 SETS = [
-    dict(file="thumb_a.jpg", g2=True, photo=PH, fx=.5, dim=.92, chip=CHIP, top="13년 연 29%", l1="피터 린치", l2="46세에 은퇴한 이유"),
-    dict(file="thumb_b.jpg", g2=True, photo=PH, fx=.5, dim=.92, chip=CHIP, top="월가의 영웅", l1="피터 린치", l2="AI 주식 0주"),
-    dict(file="thumb_c.jpg", g2=True, photo=PH, fx=.5, dim=.92, chip=CHIP, top="1억원 → 28억원", l1="피터 린치", l2="캐디 소년의 13년"),
+    dict(file="thumb_a.jpg", g2=True, photo=PH, fx=.5, dim=.92, chip=CHIP, top="13년 연 29% 펀드", l1="피터 린치", l2="가입자는 덜 벌었다"),
+    dict(file="thumb_b.jpg", g2=True, photo=PH, fx=.5, dim=.92, chip=CHIP, top="월가의 영웅", l1="피터 린치", l2="46세에 은퇴한 이유"),
+    dict(file="thumb_c.jpg", g2=True, photo=PH, fx=.5, dim=.92, chip=CHIP, top="81세의 한마디", l1="피터 린치", l2="AI 주식 0주"),
 ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
