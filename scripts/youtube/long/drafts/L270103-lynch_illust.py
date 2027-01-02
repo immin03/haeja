@@ -65,6 +65,30 @@ P = {
  "e_list": "A person seen from behind at a home desk looking at a short handwritten list on paper, fully blurred, a pen in hand.",
  # 썸네일 예비
  "th_golf_bag": "A vintage leather golf bag on the right side of the frame on a fairway at dusk, dramatic sky, dark empty space on the left.",
+ # 2차(1/2): 글자·얼굴이 나온 7장 교체 + 추가
+ "c1_golfers2": "Four businessmen in 1950s golf clothes all seen strictly from behind walking down a fairway, a young caddie boy following behind them carrying a leather bag, morning light.",
+ "c2_factory2": "Two men in suits seen strictly from behind walking away down a long factory floor between machines, 1980s, soft daylight from high windows.",
+ "c3_floor2": "A 1987 stock exchange trading floor seen from a high balcony, a dense crowd of traders in colored jackets seen from above and behind, paper slips covering the floor, no screens or boards in frame.",
+ "c2_reports2": "Towering stacks of plain white paper documents on an office floor and desk, a man in shirtsleeves seen from behind reading by a window, 1980s.",
+ "c4_frame2": "A desk calendar with blank pages, a fountain pen and a stack of plain paper on a dark office desk, soft window light, an empty chair behind.",
+ "c3_newsstand2": "People in coats seen strictly from behind walking quickly down a rainy New York street in October 1987, yellow taxis, steam rising from the pavement.",
+ "c1_office2": "An empty 1960s Boston investment office early in the morning, rows of wooden desks with paper ledgers and black rotary phones, sunlight through tall windows.",
+ "c1_waiting": "Young men in 1960s suits seen strictly from behind sitting on a row of chairs in a marble office corridor waiting for an interview.",
+ "c1_army_kit": "A folded olive army uniform, an officer's cap and a duffel bag on a neatly made bunk in a 1960s barracks, window light.",
+ "c2_boston_1977": "A Boston downtown street in 1977 with boxy cars and brick buildings, pedestrians seen from far, overcast light.",
+ "c2_houses": "A row of modest American suburban houses with lawns in the 1980s on a sunny day, a for-sale post with a blank board in one yard.",
+ "c2_plane_read": "A man in a suit seen from behind in an airplane window seat in the 1980s reading a stack of plain paper documents, clouds outside.",
+ "c2_big_office": "A large busy 1989 investment office floor seen from behind the last row, many analysts at desks with phones, all seen from behind.",
+ "c3_airport": "A couple with suitcases seen from behind walking through a small Irish airport terminal at dawn in 1987, grey light.",
+ "c3_calendar": "A wall calendar with blank boxes and a cup of coffee on a desk, a hand crossing out one box with a red pencil.",
+ "c4_crowd": "A huge crowd of ordinary Americans seen from behind on a town main street during a 1980s parade, warm afternoon light.",
+ "c4_couple_letter": "An elderly couple seen from behind at a kitchen table opening an envelope together, 1980s, morning light.",
+ "c4_bookshelf": "A well-worn hardcover book with a blank cover lying on a wooden table beside reading glasses and a cup of tea, bookshelf behind.",
+ "c5_phone_chart": "A smartphone lying on a wooden table showing a fully blurred red line chart, a cup of coffee beside it, dim evening light.",
+ "c5_old_hands": "Close-up of an elderly man's hands holding a yellow legal pad and a pen beside an old desk telephone, warm lamp light.",
+ "c5_half": "A tall glass jar of coins on a table, exactly half empty, with a few coins scattered beside it, soft side light.",
+ "e_caddie_sunset": "Silhouette of a boy seen from behind carrying a golf bag over his shoulder walking toward a low sun on a fairway.",
+ "e_boston_morning": "The Boston skyline across the river on a clear winter morning, bright sunlight on the towers, calm water.",
 }
 jobs = [{"id": f"il_L270103p_{k}", "raw_prompt": True, "space": False, "hero": False, "body": {"prompt": ST + v}} for k, v in P.items()]
 json.dump(jobs, open(HJ + '/scripts/youtube/long/illust/L270103p-real.json', 'w'), ensure_ascii=False, indent=1)
