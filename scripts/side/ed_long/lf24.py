@@ -639,7 +639,11 @@ REDO.update({   # 1/2 2차 격자: 벽등·랜턴·가로등(s_071·075·080·08
  "lf24s_047": "close-up of an older person's open relaxed empty hand resting palm up on a soft cream quilt in a dim bedroom at night, soft blue shadows, calm",
  "lf24s_072": f"{M} lying on his back in bed at night with one forearm resting across his eyes, a regretful, self-reproaching face, a dim blue bedroom",
 })
-CROP = {}
+REDO.update({   # 1/2 3차: r_004·r_014 창이 격자 유리창처럼 나옴 → 창을 '나무 덧문이 반쯤 열린 작은 네모 구멍'으로만 묘사
+ "lf24s_004": "an ancient Roman stone farmhouse at night seen from the garden, a few tiny square holes high in the thick stone wall half closed by solid plank shutters, warm amber glow from only one of them, soft moonlight on the walls, cypress trees" + NOP,
+ "lf24s_014": "a dark ancient Roman stone farmhouse seen from a moonlit garden, tiny square holes in the thick stone wall closed by solid plank shutters, one hole much brighter with warm amber glow, cypress trees, stars" + NOP,
+})
+CROP = {"lf24r_004": "lf24r3_004", "lf24r_014": "lf24r3_014"}   # 3차 다시 만든 그림 파일 이름
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 NIGHT_S = ("Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, "
            "details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9.")
