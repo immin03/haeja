@@ -1,0 +1,178 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>블로그 붙여넣기 · 백종원 빽다방은 메가커피와 커피값이 같은데 왜 혼자 매출이 줄었을까</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2.0.5/fonts/variable/woff2/SUIT-Variable.css">
+<style>
+:root{--navy:#0E1A2B;--gold:#C9AF7A;--line:#E7E2D8;--bg:#F6F3EC;--muted:#6B7584}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#1B2433;font:16px/1.7 "SUIT Variable",SUIT,Pretendard,-apple-system,"Malgun Gothic",sans-serif;word-break:keep-all}
+.top{background:var(--navy);color:#F3EEE3;padding:14px 16px;font-weight:800;display:flex;align-items:center;gap:12px}.top span{color:#EADBB9}.bk{color:#F3EEE3;text-decoration:none;font-size:14px;font-weight:700;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:5px 10px}.bk:hover{border-color:#EADBB9}
+.cat{display:inline-block;background:#FBF5EA;border:1px solid #EADBB9;color:#7A6947;font-weight:800;border-radius:10px;padding:6px 12px}
+main{max-width:760px;margin:0 auto;padding:16px 16px 60px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+h2{font-size:15px;color:var(--muted);margin:0 0 8px;font-weight:700}
+.row{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.btn{font:inherit;font-weight:800;font-size:15px;border:0;border-radius:12px;padding:11px 16px;background:var(--navy);color:#fff;cursor:pointer;white-space:nowrap}
+.btn.gold{background:linear-gradient(90deg,#C9AF7A,#EADBB9);color:#0A1322}
+.btn.ok{background:#2E8B62}
+.ttl{font-size:20px;font-weight:800}
+.steps{margin:0;padding-left:20px;color:#3A4352}.steps li{margin:4px 0}
+#art{border:1px dashed var(--line);border-radius:12px;padding:20px 22px;font-size:16px;line-height:1.8;color:#222}#art img{max-width:100%;height:auto;border-radius:8px;display:block}
+#art p{margin:0}
+#art blockquote{margin:0;padding:12px 16px;border-left:3px solid var(--gold);background:#FBF5EA}#art blockquote p{margin:2px 0}#art table{font-size:14px}#art th,#art td{border:1px solid var(--line);text-align:left}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.ph a{display:block}.ph img{width:100%;border-radius:8px;display:block}
+.small{font-size:13px;color:var(--muted)}
+.fin{border:2px solid #2E8B62;text-align:center}.fin .btn{font-size:17px;padding:14px 28px;background:#2E8B62}.fin.posted{background:#F1EEE6;border-color:#E7E2D8}.fin.posted .btn{background:#fff;color:#2E8B62;border:1px solid #2E8B62}
+</style></head><body><div class="top"><a class="bk" href="/naver/">‹ 글 목록</a><b>Value<span>Note</span> · 네이버 블로그 붙여넣기</b></div><main>
+<section class="card"><h2>올리는 순서 (PC 권장)</h2><ol class="steps">
+<li>네이버 블로그 <b>글쓰기</b>를 연다.</li>
+<li>아래 <b>제목 복사</b> → 제목 칸에 붙여넣기.</li>
+<li><b>본문 복사</b> → 본문 칸을 한 번 누르고 붙여넣기 (Ctrl+V). 사진도 함께 들어간다.</li>
+<li>사진이 빠졌으면 <b>사진 모두 받기</b>로 받아서 [사진] 위치에 넣는다.</li>
+
+
+<li>발행 화면에서 <b>카테고리</b>를 아래 이름으로 고른다.</li>
+<li>발행. (태그는 본문 끝에 #으로 들어 있어 따로 붙일 필요가 없다)</li></ol></section>
+<section class="card"><h2>올릴 시각</h2><div class="ttl" style="color:#2E8B62">점심 12:00</div></section>
+<section class="card"><h2>카테고리</h2><div class="row"><span class="cat" id="catv">기업 분석</span><button class="btn" data-copy="catv">카테고리 복사</button></div></section>
+<section class="card"><h2>제목</h2><div class="row"><div class="ttl" id="ttl">백종원 빽다방은 메가커피와 커피값이 같은데 왜 혼자 매출이 줄었을까</div><button class="btn" data-copy="ttl">제목 복사</button></div></section>
+<section class="card"><div class="row" style="margin-bottom:12px"><h2 style="margin:0">본문 (사진 2장 포함)</h2><button class="btn gold" id="cpBody">본문 복사</button></div>
+<div id="art"><p><img src="https://www.valuenote.co.kr/naver/b270102w/01.jpg" alt="커피 머신에서 잔으로 에스프레소가 떨어지는 모습" width="720"></p>
+<p><br></p>
+<p><span style="color:#000000">빽다방과 메가커피에서 뜨거운 아메리카노는 둘 다 1,700원입니다. 값도 같고 골목마다 붙어 있는 것도 같아요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그런데 2026년 11월 빽다방의 카드 결제액은 2년 전보다 20% 넘게 줄었습니다. 한국경제TV가 비교한 저가 커피 세 곳 가운데 줄어든 곳은 빽다방 하나였어요.</span></p>
+<p><br></p>
+<p><img src="https://www.valuenote.co.kr/naver/b270102w/02.png" alt="빽다방 11월 카드 결제액" width="720"></p><p><span style="color:#555555;font-size:14px">빽다방 11월 카드 결제액</span></p>
+<p><br></p>
+<p><span style="color:#000000">메가커피와 컴포즈커피는 2026년 11월까지만 모아도 결제액이 2025년 한 해 치를 넘었습니다. 같은 값의 커피를 파는데 한쪽만 뒷걸음친 거죠. 저는 그 이유가 커피보다 간판에 있다고 봅니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">빽다방의 시작은 2006년 서울 논현동 먹자골목의 쌈밥집 입구였습니다. 쌈밥집 주인이 맡아 달라고 부탁한 작은 커피집을 같은 골목에서 식당을 하던 백종원 대표가 넘겨받았어요. 그때 간판 이름은 원조벅스였습니다. 어디서 따온 이름인지는 굳이 설명하지 않아도 될 것 같아요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">간판은 2008년 빽다방으로 바뀌었습니다. 빽은 백종원 대표의 성에서 나온 말이에요. 창업자 이름이 그대로 브랜드가 된 겁니다. 창업자 이름을 건 회사에서 비슷한 일은 이미 두 번 있었습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">창업자 얼굴을 광고에서 지운 피자 회사</span></b></span></p>
+
+<p><span style="color:#000000">첫 번째는 2018년 미국 피자 체인 파파존스입니다. 회사 이름에 들어 있는 존이 창업자 존 슈내터예요. 그해 5월 회의 전화에서 인종을 비하하는 말을 썼다는 보도가 나왔고 존 슈내터는 회장 자리에서 물러났습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">7월 회사는 광고와 홍보물에서 그의 얼굴을 빼겠다고 발표했어요. 이름은 못 바꾸니 얼굴부터 지운 겁니다. 그달 북미 기존 점포 매출은 10.5% 줄었습니다. 존 슈내터는 자기가 있을 때 회사가 더 잘됐다는 성명을 냈어요. 아주 틀린 말은 아니었습니다. 얼굴이 브랜드인 회사는 그 얼굴이 흔들리면 같이 흔들리니까요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">잡지 표지에서 작아진 마사 스튜어트의 이름</span></b></span></p>
+
+<p><span style="color:#000000">두 번째는 2004년입니다. 미국 살림 전문가 마사 스튜어트는 자기 이름을 건 잡지와 방송에 냄비까지 팔던 사람이에요. 주식을 판 일을 두고 수사관에게 거짓말을 한 혐의로 유죄 평결을 받았습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그해 1월부터 3월까지 잡지 광고 지면은 35% 줄었습니다. 회사는 잡지 표지에서 마사 스튜어트보다 리빙이라는 글자를 키웠어요. 창업자 이름을 조금씩 흐리게 만드는 길을 고른 겁니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">두 회사가 보여 주는 건 같습니다. 사람 이름을 브랜드로 쓰면 처음에는 광고비가 덜 듭니다. 대신 그 사람에게 생긴 일이 그대로 회사에 생긴 일이 돼요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">원두값이 오르자 저가 커피 값이 비슷해졌다</span></b></span></p>
+
+<p><span style="color:#000000">이제 커피 쪽 큰 흐름을 보겠습니다. 2025년 1월 말 국제 아라비카 원두값은 기록을 새로 썼어요. 원두값이 뛰자 한국의 1천 원대 커피가 먼저 버티기 어려워졌습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">오랫동안 값을 묶어 두던 저가 커피 브랜드들은 2025년 봄 차례로 값을 올렸습니다. 메가커피와 빽다방의 뜨거운 아메리카노가 둘 다 1,700원이 된 게 그때예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">값이 같아지면 고객은 다른 걸 봅니다. 회사 앞에 메가커피와 빽다방이 나란히 있다면 어디로 들어갈지 떠올려 보세요. 가까운 곳, 늘 먹던 맛, 그리고 믿을 만한 곳이겠죠.</span></p>
+<p><br></p>
+<p><span style="color:#000000">저가 커피 매장은 2026년에도 한 해 사이 13% 넘게 늘었습니다. 골목마다 비슷한 값의 커피 매장이 두세 곳씩 생기면 마지막에 고르는 이유는 브랜드에 남은 믿음이에요. 빽다방은 그 믿음을 창업자 한 사람에게 가장 많이 기대 온 곳이었습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">백종원 이름이 가장 잘 팔리던 때</span></b></span></p>
+
+<p><span style="color:#000000">더본코리아는 2024년 11월 유가증권시장에 상장했습니다. 공모가는 3만 4천 원이었어요. 넷플릭스 흑백요리사로 백종원 대표의 인기가 가장 높던 무렵이었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2025년 들어 원산지 표시와 농지법 위반 논란이 잇따랐습니다. 그해 5월 백종원 대표는 찍고 있던 프로그램을 빼고 모든 방송 활동을 그만두겠다고 밝혔어요. 같은 날 경찰은 식품표시광고법 위반 혐의로 사건을 검찰에 넘겼습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더본코리아 주가는 2026년 10월 공모가의 절반 아래로 내려왔습니다. 브랜드 전체 매장도 2026년 6월 말 3천 곳 아래로 줄었어요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">흥미로운 건 그 와중에 매장이 늘어난 브랜드가 빽다방 하나였다는 점입니다. 홍콩반점과 빽보이피자, 새마을식당 매장이 줄어드는 동안 빽다방은 2026년 9월 말 1,831곳으로 조금 늘었어요. 회사도 한국경제TV에 빽다방 의존도가 절대적이라고 말했습니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">회사가 내놓는 설명</span></b></span></p>
+
+<p><span style="color:#000000">더본코리아의 설명도 들어 봐야 합니다. 회사는 결제액이 준 이유를 가맹점 근무 환경을 위해 영업시간을 탄력적으로 운영하도록 도왔기 때문이라고 했어요. 문을 덜 열면 파는 잔 수도 줄어드는 건 맞습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">문 닫는 가맹점도 적은 편입니다. 회사가 밝힌 빽다방의 폐점률은 공정거래위원회 통계로 본 업계 평균의 절반 정도예요. 일본 도쿄에 매장 두 곳을 열었고 대만 진출 계약도 맺었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 저는 빽다방이 무너지고 있다고 보지 않습니다. 다만 영업시간만으로는 메가커피와 벌어진 차이가 다 설명되지 않아요. 제가 보기에 그 차이의 큰 몫은 백종원이라는 이름값이 예전만 못해진 데 있습니다. 그게 보이는 숫자가 하나 있어요.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">조금만 더 들어가 보면, 매장 한 곳이 파는 돈</span></b></span></p>
+
+<p><span style="color:#000000">프랜차이즈 회사를 볼 때 전체 매출보다 먼저 볼 숫자가 있습니다. 가맹점 한 곳이 한 해에 파는 돈, 점포당 매출이에요. 전체 매출은 매장 수만 늘려도 커지지만 점포당 매출은 고객이 실제로 늘어야 커집니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">메가커피 매장 한 곳은 빽다방 매장 한 곳보다 아메리카노로 치면 하루 190잔쯤을 더 팝니다. 2025년 점포당 매출 차이 1억 원 남짓을 한 잔 값으로 나누고 다시 한 해 날수로 나눈 숫자예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">정보공개서로 본 그해 점포당 매출은 메가커피가 약 4억 1천만 원, 빽다방이 약 2억 9천만 원입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더 눈여겨볼 건 방향이에요. 메가커피는 한 해 전보다 6.3% 늘었고 빽다방은 9.1% 줄었습니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">이 두 숫자로 거꾸로 계산해 보면 두 브랜드 매장 한 곳의 매출 차이가 한 해 만에 두 배 가까이 벌어졌어요. 논란이 이어진 바로 그해입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">그래서 저는 매장을 늘려 크는 회사를 볼 때 질문 하나를 먼저 던집니다. 매장이 늘어서 매출이 느는 걸까, 매장마다 고객이 늘어서 느는 걸까. 오래가는 쪽은 뒤쪽이에요. 편의점이든 치킨집이든 그대로 써먹을 수 있는 질문입니다.</span></p>
+<p><br></p><p><br></p>
+<p><span style="font-size:19px"><b><span style="color:#C9AF7A">■</span> <span style="color:#000000">새해 빽다방에서 볼 숫자 두 가지</span></b></span></p>
+
+<p><span style="color:#000000">2027년에 제가 볼 숫자는 두 가지입니다. 하나는 빽다방의 점포당 매출이에요. 매장이 늘어나는 동안 이 숫자도 같이 돌아서는지가 가장 먼저입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">다른 하나는 문 닫는 매장 수입니다. 2026년 1월부터 9월까지 빽다방은 58곳을 열고 46곳을 닫았어요. 닫는 쪽이 여는 쪽을 따라잡으면 그때는 매장 숫자마저 꺾입니다.</span></p>
+<p><br></p>
+<p><span style="color:#000000">2006년 논현동 쌈밥집 입구의 원조벅스는 빽다방으로 간판을 바꾸며 창업자 이름을 맨 앞에 걸었습니다. 그 이름 덕분에 빽다방은 전국 1,800곳 넘게 퍼졌어요. 이제 커피값이 같아진 골목에서 빽다방이 보여 줘야 하는 건 하나입니다. 백종원이라는 이름을 빼고도 고객이 이 문을 열 이유예요.</span></p>
+<p><br></p>
+<p><span style="color:#000000">더본코리아 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.</span></p>
+<p><br></p>
+<p><a href="https://www.valuenote.co.kr/?utm_source=naver&amp;utm_campaign=b270102w">더본코리아 더 보기</a></p>
+<p><br></p>
+<p><span style="color:#000000">#백종원 #빽다방 #더본코리아 #메가커피 #컴포즈커피 #저가커피 #아메리카노 #파파존스 #마사스튜어트 #흑백요리사 #프랜차이즈</span></p>
+<p><br></p>
+<p><span style="color:#444444;font-size:14px">이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 빽다방의 시작과 옛 이름은 뉴시스(2022년 1월 23일), 11월 카드 결제액과 회사 설명은 한국경제TV(2026년 12월 30일), 파파존스는 포춘(2018년 7월 13일)·CBS 뉴스(2018년 8월 7일), 마사 스튜어트는 CNN머니(2004년 5월 7일), 원두값과 커피값 인상은 SBS Biz(2025년 2월 3일·3월 31일)·디지털데일리(2025년 5월 15일), 저가 커피 매장 수와 점포당 매출은 매일일보(2026년 12월 22일), 방송 중단과 공모가는 서울신문(2025년 5월 6일)·MTN(2025년 5월 7일), 주가와 브랜드 매장 수는 헤럴드경제(2026년 10월 2일), 빽다방 개점·폐점과 폐점률은 더팩트(2026년 12월 8일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.</span></p></div></section>
+<section class="card"><div class="row" style="margin-bottom:10px"><h2 style="margin:0">사진</h2><a class="btn" href="/naver/b270102w/photos.zip" download>사진 모두 받기</a></div>
+<div class="ph"><a href="https://www.valuenote.co.kr/naver/b270102w/01.jpg" download="valuenote-b270102w-1.jpg"><img src="https://www.valuenote.co.kr/naver/b270102w/01.jpg" alt="사진 1" loading="lazy"></a><a href="https://www.valuenote.co.kr/naver/b270102w/02.png" download="valuenote-b270102w-2.png"><img src="https://www.valuenote.co.kr/naver/b270102w/02.png" alt="사진 2" loading="lazy"></a></div>
+<p class="small" style="margin:10px 0 0">휴대폰에서는 사진을 길게 눌러 저장할 수 있습니다.</p></section>
+
+<section class="card"><h2>작성·수정 기록</h2><div class="small" style="margin:4px 0"><b>2027-01-02 09:58</b> · 작성</div><div class="small" style="margin:4px 0"><b>2027-01-02 09:58</b> · 새 글 (v9)</div><div class="small" style="margin:4px 0"><b>2027-01-02 10:02</b> · 수정: 검토 3차 반영·review 기록</div></section>
+<section class="card fin" id="fin"><h2>마지막 단계</h2><p style="margin:0 0 12px">블로그에 발행했다면 눌러 주세요. 글 목록에서 '올린 글'로 옮겨집니다.</p><button class="btn" id="posted" type="button">올렸어요</button><p class="small" id="pmsg" style="margin:10px 0 0"></p></section>
+</main>
+<script>
+const PLAIN = "[사진: 커피 머신에서 잔으로 에스프레소가 떨어지는 모습]\n\n빽다방과 메가커피에서 뜨거운 아메리카노는 둘 다 1,700원입니다. 값도 같고 골목마다 붙어 있는 것도 같아요.\n\n그런데 2026년 11월 빽다방의 카드 결제액은 2년 전보다 20% 넘게 줄었습니다. 한국경제TV가 비교한 저가 커피 세 곳 가운데 줄어든 곳은 빽다방 하나였어요.\n\n[사진: 빽다방 11월 카드 결제액]\n\n메가커피와 컴포즈커피는 2026년 11월까지만 모아도 결제액이 2025년 한 해 치를 넘었습니다. 같은 값의 커피를 파는데 한쪽만 뒷걸음친 거죠. 저는 그 이유가 커피보다 간판에 있다고 봅니다.\n\n빽다방의 시작은 2006년 서울 논현동 먹자골목의 쌈밥집 입구였습니다. 쌈밥집 주인이 맡아 달라고 부탁한 작은 커피집을 같은 골목에서 식당을 하던 백종원 대표가 넘겨받았어요. 그때 간판 이름은 원조벅스였습니다. 어디서 따온 이름인지는 굳이 설명하지 않아도 될 것 같아요.\n\n간판은 2008년 빽다방으로 바뀌었습니다. 빽은 백종원 대표의 성에서 나온 말이에요. 창업자 이름이 그대로 브랜드가 된 겁니다. 창업자 이름을 건 회사에서 비슷한 일은 이미 두 번 있었습니다.\n\n■ 창업자 얼굴을 광고에서 지운 피자 회사\n\n첫 번째는 2018년 미국 피자 체인 파파존스입니다. 회사 이름에 들어 있는 존이 창업자 존 슈내터예요. 그해 5월 회의 전화에서 인종을 비하하는 말을 썼다는 보도가 나왔고 존 슈내터는 회장 자리에서 물러났습니다.\n\n7월 회사는 광고와 홍보물에서 그의 얼굴을 빼겠다고 발표했어요. 이름은 못 바꾸니 얼굴부터 지운 겁니다. 그달 북미 기존 점포 매출은 10.5% 줄었습니다. 존 슈내터는 자기가 있을 때 회사가 더 잘됐다는 성명을 냈어요. 아주 틀린 말은 아니었습니다. 얼굴이 브랜드인 회사는 그 얼굴이 흔들리면 같이 흔들리니까요.\n\n■ 잡지 표지에서 작아진 마사 스튜어트의 이름\n\n두 번째는 2004년입니다. 미국 살림 전문가 마사 스튜어트는 자기 이름을 건 잡지와 방송에 냄비까지 팔던 사람이에요. 주식을 판 일을 두고 수사관에게 거짓말을 한 혐의로 유죄 평결을 받았습니다.\n\n그해 1월부터 3월까지 잡지 광고 지면은 35% 줄었습니다. 회사는 잡지 표지에서 마사 스튜어트보다 리빙이라는 글자를 키웠어요. 창업자 이름을 조금씩 흐리게 만드는 길을 고른 겁니다.\n\n두 회사가 보여 주는 건 같습니다. 사람 이름을 브랜드로 쓰면 처음에는 광고비가 덜 듭니다. 대신 그 사람에게 생긴 일이 그대로 회사에 생긴 일이 돼요.\n\n■ 원두값이 오르자 저가 커피 값이 비슷해졌다\n\n이제 커피 쪽 큰 흐름을 보겠습니다. 2025년 1월 말 국제 아라비카 원두값은 기록을 새로 썼어요. 원두값이 뛰자 한국의 1천 원대 커피가 먼저 버티기 어려워졌습니다.\n\n오랫동안 값을 묶어 두던 저가 커피 브랜드들은 2025년 봄 차례로 값을 올렸습니다. 메가커피와 빽다방의 뜨거운 아메리카노가 둘 다 1,700원이 된 게 그때예요.\n\n값이 같아지면 고객은 다른 걸 봅니다. 회사 앞에 메가커피와 빽다방이 나란히 있다면 어디로 들어갈지 떠올려 보세요. 가까운 곳, 늘 먹던 맛, 그리고 믿을 만한 곳이겠죠.\n\n저가 커피 매장은 2026년에도 한 해 사이 13% 넘게 늘었습니다. 골목마다 비슷한 값의 커피 매장이 두세 곳씩 생기면 마지막에 고르는 이유는 브랜드에 남은 믿음이에요. 빽다방은 그 믿음을 창업자 한 사람에게 가장 많이 기대 온 곳이었습니다.\n\n■ 백종원 이름이 가장 잘 팔리던 때\n\n더본코리아는 2024년 11월 유가증권시장에 상장했습니다. 공모가는 3만 4천 원이었어요. 넷플릭스 흑백요리사로 백종원 대표의 인기가 가장 높던 무렵이었습니다.\n\n2025년 들어 원산지 표시와 농지법 위반 논란이 잇따랐습니다. 그해 5월 백종원 대표는 찍고 있던 프로그램을 빼고 모든 방송 활동을 그만두겠다고 밝혔어요. 같은 날 경찰은 식품표시광고법 위반 혐의로 사건을 검찰에 넘겼습니다.\n\n더본코리아 주가는 2026년 10월 공모가의 절반 아래로 내려왔습니다. 브랜드 전체 매장도 2026년 6월 말 3천 곳 아래로 줄었어요.\n\n흥미로운 건 그 와중에 매장이 늘어난 브랜드가 빽다방 하나였다는 점입니다. 홍콩반점과 빽보이피자, 새마을식당 매장이 줄어드는 동안 빽다방은 2026년 9월 말 1,831곳으로 조금 늘었어요. 회사도 한국경제TV에 빽다방 의존도가 절대적이라고 말했습니다.\n\n■ 회사가 내놓는 설명\n\n더본코리아의 설명도 들어 봐야 합니다. 회사는 결제액이 준 이유를 가맹점 근무 환경을 위해 영업시간을 탄력적으로 운영하도록 도왔기 때문이라고 했어요. 문을 덜 열면 파는 잔 수도 줄어드는 건 맞습니다.\n\n문 닫는 가맹점도 적은 편입니다. 회사가 밝힌 빽다방의 폐점률은 공정거래위원회 통계로 본 업계 평균의 절반 정도예요. 일본 도쿄에 매장 두 곳을 열었고 대만 진출 계약도 맺었습니다.\n\n그래서 저는 빽다방이 무너지고 있다고 보지 않습니다. 다만 영업시간만으로는 메가커피와 벌어진 차이가 다 설명되지 않아요. 제가 보기에 그 차이의 큰 몫은 백종원이라는 이름값이 예전만 못해진 데 있습니다. 그게 보이는 숫자가 하나 있어요.\n\n■ 조금만 더 들어가 보면, 매장 한 곳이 파는 돈\n\n프랜차이즈 회사를 볼 때 전체 매출보다 먼저 볼 숫자가 있습니다. 가맹점 한 곳이 한 해에 파는 돈, 점포당 매출이에요. 전체 매출은 매장 수만 늘려도 커지지만 점포당 매출은 고객이 실제로 늘어야 커집니다.\n\n메가커피 매장 한 곳은 빽다방 매장 한 곳보다 아메리카노로 치면 하루 190잔쯤을 더 팝니다. 2025년 점포당 매출 차이 1억 원 남짓을 한 잔 값으로 나누고 다시 한 해 날수로 나눈 숫자예요.\n\n정보공개서로 본 그해 점포당 매출은 메가커피가 약 4억 1천만 원, 빽다방이 약 2억 9천만 원입니다.\n\n더 눈여겨볼 건 방향이에요. 메가커피는 한 해 전보다 6.3% 늘었고 빽다방은 9.1% 줄었습니다.\n\n이 두 숫자로 거꾸로 계산해 보면 두 브랜드 매장 한 곳의 매출 차이가 한 해 만에 두 배 가까이 벌어졌어요. 논란이 이어진 바로 그해입니다.\n\n그래서 저는 매장을 늘려 크는 회사를 볼 때 질문 하나를 먼저 던집니다. 매장이 늘어서 매출이 느는 걸까, 매장마다 고객이 늘어서 느는 걸까. 오래가는 쪽은 뒤쪽이에요. 편의점이든 치킨집이든 그대로 써먹을 수 있는 질문입니다.\n\n■ 새해 빽다방에서 볼 숫자 두 가지\n\n2027년에 제가 볼 숫자는 두 가지입니다. 하나는 빽다방의 점포당 매출이에요. 매장이 늘어나는 동안 이 숫자도 같이 돌아서는지가 가장 먼저입니다.\n\n다른 하나는 문 닫는 매장 수입니다. 2026년 1월부터 9월까지 빽다방은 58곳을 열고 46곳을 닫았어요. 닫는 쪽이 여는 쪽을 따라잡으면 그때는 매장 숫자마저 꺾입니다.\n\n2006년 논현동 쌈밥집 입구의 원조벅스는 빽다방으로 간판을 바꾸며 창업자 이름을 맨 앞에 걸었습니다. 그 이름 덕분에 빽다방은 전국 1,800곳 넘게 퍼졌어요. 이제 커피값이 같아진 골목에서 빽다방이 보여 줘야 하는 건 하나입니다. 백종원이라는 이름을 빼고도 고객이 이 문을 열 이유예요.\n\n더본코리아 숫자가 더 궁금한 분은 아래에 정리해 뒀어요.\n\n더본코리아 더 보기 https://www.valuenote.co.kr/?utm_source=naver&utm_campaign=b270102w\n\n이 글은 투자 교육용 정보이며 특정 종목의 매수·매도 권유가 아닙니다. 빽다방의 시작과 옛 이름은 뉴시스(2022년 1월 23일), 11월 카드 결제액과 회사 설명은 한국경제TV(2026년 12월 30일), 파파존스는 포춘(2018년 7월 13일)·CBS 뉴스(2018년 8월 7일), 마사 스튜어트는 CNN머니(2004년 5월 7일), 원두값과 커피값 인상은 SBS Biz(2025년 2월 3일·3월 31일)·디지털데일리(2025년 5월 15일), 저가 커피 매장 수와 점포당 매출은 매일일보(2026년 12월 22일), 방송 중단과 공모가는 서울신문(2025년 5월 6일)·MTN(2025년 5월 7일), 주가와 브랜드 매장 수는 헤럴드경제(2026년 10월 2일), 빽다방 개점·폐점과 폐점률은 더팩트(2026년 12월 8일)를 참고했습니다. 이 글은 밸류노트 에디터 Luciano가 작성했습니다.\n\n#백종원 #빽다방 #더본코리아 #메가커피 #컴포즈커피 #저가커피 #아메리카노 #파파존스 #마사스튜어트 #흑백요리사 #프랜차이즈";
+function done(b, t){ const o = b.textContent; b.textContent = t; b.classList.add('ok'); setTimeout(() => { b.textContent = o; b.classList.remove('ok'); }, 1800); }
+function selectCopy(el){ const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); const ok = document.execCommand('copy'); s.removeAllRanges(); return ok; }
+document.querySelectorAll('[data-copy]').forEach(b => b.onclick = async () => { const t = document.getElementById(b.dataset.copy).textContent; try { await navigator.clipboard.writeText(t); } catch(e) { selectCopy(document.getElementById(b.dataset.copy)); } done(b, '복사했어요'); });
+document.getElementById('cpBody').onclick = async (ev) => { const b = ev.currentTarget, art = document.getElementById('art');
+  const cl = art.cloneNode(true); cl.querySelectorAll('[data-skip]').forEach((x) => x.remove());
+  // 2026-11-01: 관리자 화면(iframe)에서는 clipboard.write 가 막혀, 화면 글꼴(SUIT)·글자색(#1B2433)이 묻은 채 복사돼 네이버에서 회색·다른 글꼴로 들어갔다.
+  // 그래서 copy 이벤트로 깨끗한 HTML(인라인 스타일만)을 직접 넣는 방식을 먼저 쓰고, 안 되면 clipboard.write 를 쓴다.
+  const html = cl.innerHTML;
+  const viaEvent = () => { let ok = false; const h = (e) => { e.preventDefault(); e.clipboardData.setData('text/html', html); e.clipboardData.setData('text/plain', PLAIN); ok = true; };
+    document.addEventListener('copy', h, true); try { document.execCommand('copy'); } finally { document.removeEventListener('copy', h, true); } return ok; };
+  let ok = false; try { ok = viaEvent(); } catch(e) {}
+  if (!ok) { try { await navigator.clipboard.write([new ClipboardItem({ 'text/html': new Blob([html], { type: 'text/html' }), 'text/plain': new Blob([PLAIN], { type: 'text/plain' }) })]); ok = true; } catch(e) {} }
+  if (!ok) { const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:-9999px;top:0;color:#000;font:initial;background:#fff'; box.innerHTML = html; document.body.appendChild(box); selectCopy(box); box.remove(); }
+  done(b, '복사했어요 · 붙여넣기 하세요'); };
+// 올렸어요: 글 목록과 같은 표시(docs collection=naver id=posted)를 이 페이지 맨 아래에서 바로 저장한다 (2026-10-27)
+(() => {
+  const ID = "b270102w", BAKED = "";
+  const btn = document.getElementById('posted'), msg = document.getElementById('pmsg'), box = document.getElementById('fin');
+  const kst = () => new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+  let sb = null, uid = null;
+  const show = (at) => { box.classList.toggle('posted', !!at); btn.textContent = at ? '✓ 올림 · ' + at.slice(5).replace('-', '.') + ' (다시 누르면 취소)' : '올렸어요'; };
+  const load = async () => { const { data } = await sb.from('docs').select('data').eq('collection', 'naver').eq('id', 'posted').maybeSingle(); return data?.data || {}; };
+  const stateOf = (doc) => (doc.cleared || []).includes(ID) ? '' : ((doc.posted || {})[ID] || BAKED);
+  show(BAKED);
+  (async () => {
+    try {
+      const C = window.HAEJA_CONFIG || {}; sb = window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY);
+      const { data: { session } } = await sb.auth.getSession(); uid = session?.user?.id || null;
+      if (!uid) { msg.textContent = '로그인하지 않은 상태입니다. 밸류노트 앱에서 관리자 계정으로 로그인한 뒤 눌러 주세요.'; return; }
+      show(stateOf(await load()));
+    } catch (e) { console.warn(e); }
+  })();
+  btn.onclick = async () => {
+    if (!uid) { alert('관리자 계정으로 로그인한 뒤 눌러 주세요. (밸류노트 앱에서 로그인 → 관리자 → 블로그 글)'); return; }
+    btn.disabled = true;
+    try {
+      const doc = await load(), P = { ...(doc.posted || {}) }; const cleared = (doc.cleared || []).filter((k) => k !== ID);
+      if (stateOf(doc)) { if (!confirm('올림 표시를 지울까요?')) return; delete P[ID]; if (BAKED) cleared.push(ID); } else P[ID] = kst();
+      const { error } = await sb.from('docs').upsert({ owner: uid, collection: 'naver', id: 'posted', data: { ...doc, posted: P, cleared, at: new Date().toISOString() }, updated_at: new Date().toISOString() }, { onConflict: 'owner,collection,id' });
+      if (error) { msg.textContent = '저장하지 못했습니다: ' + error.message; return; }
+      show(P[ID] || ''); msg.textContent = P[ID] ? '저장했습니다. 글 목록으로 돌아가도 됩니다.' : '올림 표시를 지웠습니다.';
+    } finally { btn.disabled = false; }
+  };
+})();
+</script></body></html>
