@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_002",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 62 with a short grey bob sitting on a sofa in a modern Korean living room in the evening with her hands in her lap, the TV screen dark, her eyes far away and troubled, a warm small lamp. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3ba-9aa0-7e85-b432-a885755b7561",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3ba-9aa0-7e85-b432-a885755b7561/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3ba-9aa0-7e85-b432-a885755b7561/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3ba-9aa0-7e85-b432-a885755b7561",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3ba-9aa0-7e85-b432-a885755b7561/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3ba-9aa0-7e85-b432-a885755b7561/cancel",
+  "expires_at": "2027-01-09T00:09:20.780810+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3ba-9aa0-7e85-b432-a885755b7561/eb514492-69aa-43eb-9d8e-40c9f70b5470.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24s_002.png"
+}

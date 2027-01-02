@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_028",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a Korean woman about 62 with a short grey bob lying on her side in bed at night, eyes open, a faint frown as she remembers something said to her, soft silver moonlight across the quilt. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd/cancel",
+  "expires_at": "2027-01-09T00:10:36.854913+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3bb-cd9d-7ae7-87ce-32f863ff49fd/5a59afd9-293e-4556-9e67-f388d2aec4b9.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24s_028.png"
+}
