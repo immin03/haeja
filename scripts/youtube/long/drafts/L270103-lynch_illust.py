@@ -89,6 +89,17 @@ P = {
  "c5_half": "A tall glass jar of coins on a table, exactly half empty, with a few coins scattered beside it, soft side light.",
  "e_caddie_sunset": "Silhouette of a boy seen from behind carrying a golf bag over his shoulder walking toward a low sun on a fairway.",
  "e_boston_morning": "The Boston skyline across the river on a clear winter morning, bright sunlight on the towers, calm water.",
+ # 3차(1/2): 사진 한 장 7초 넘김 방지용 추가
+ "c2_podium": "An empty wooden podium with several microphones in a 1990s press club room, rows of empty chairs, a dark blue curtain behind.",
+ "c2_houses2": "A row of modest American suburban houses with lawns and mailboxes in the 1980s on a sunny day, no signs anywhere.",
+ "c2_plane2": "View from directly behind an airplane seat in the 1980s, only the back of a man's head by the window, clouds outside, a stack of plain papers on the tray table.",
+ "c3_floor3": "Paper slips and torn tickets covering the floor of an empty stock exchange at night in 1987, a lone janitor seen from behind sweeping, no screens in frame.",
+ "hk_revolving": "A man in a dark suit seen strictly from behind walking out through glass doors into bright daylight from a quiet marble office lobby, 1990.",
+ "c4_letters2": "Close-up of an elderly person's hands opening a plain envelope at a kitchen table, a cup of coffee, morning light, 1980s.",
+ "c2_mainstreet": "A busy small-town American main street in the early 1980s with shoppers seen strictly from behind, plain shop awnings with no lettering.",
+ "c1_intern_desk": "A young man in a 1966 summer suit seen strictly from behind sitting at a small wooden desk with a rotary phone and paper ledgers, tall window light.",
+ "c1_paperboy": "A boy on a bicycle seen from behind delivering rolled newspapers on a dark suburban street before dawn in the 1950s, a streetlamp glowing.",
+ "c3_plane_home": "A 1980s jet airliner taking off from a small airport on a grey rainy morning, green hills behind.",
 }
 jobs = [{"id": f"il_L270103p_{k}", "raw_prompt": True, "space": False, "hero": False, "body": {"prompt": ST + v}} for k, v in P.items()]
 json.dump(jobs, open(HJ + '/scripts/youtube/long/illust/L270103p-real.json', 'w'), ensure_ascii=False, indent=1)
