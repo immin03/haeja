@@ -29,7 +29,7 @@ EMPV = "tc_62d66c2d1523be99355fda02"   # 명일(황제)
 TEMPO = 0.82
 GAP = 2.0
 OPEN_N, OPEN_TEMPO, OPEN_GAP = 8, 0.95, 0.6   # 12/13 점검: 첫 30초에 절반이 나감 → 첫 8줄은 빠르고 촘촘하게
-RETAKE = {"z201": 2, "z203": 2, "z288": 2}   # 1/2 조각 검사: 말 속도 4.00·4.04·4.14자/초(기준 4.2) → take 2 · 0.9
+RETAKE = {"z201": 2, "z203": 2, "z288": 3}   # 1/2 음성 관문: z201·z288 이 같은 문장·같은 take 라 파형이 똑같아 관문이 자리를 혼동 → z288 문장 바꿔 take 3. 조각 검사: 말 속도 4.00·4.04·4.14자/초(기준 4.2) → take 2 · 0.9
 TITLE = "쉬어도 쉬어지지 않는 머리, 생각을 하나씩 끄는 명상록 1시간 | 명상록"
 THESIS = "몸은 누워도 마음이 방마다 켜 둔 판단의 불이 머리를 깨워 두니, 방의 이름을 불러 주고 하나씩 끄면 모든 방을 고루 비추는 하나의 고요한 빛만 남는다"
 
@@ -454,7 +454,7 @@ G = [
  (HALL.format("every doorway now dark, the whole corridor quiet and lit only by soft moonlight"), "r", [
   "이제 내일의 방, 마지막 그 불을 끕니다.",
   "그 방의 문에는, 내일 아침에 열겠습니다, 하고 적어 둡니다.",
-  "숨을 한 번, 길게 내쉽니다."]),
+  "이제 숨을 한 번 더, 아주 길게 내쉽니다."]),
 
  # ── 잎 [10.34]
  ("autumn leaves drifting slowly down from a great old tree onto a quiet path under moonlight, a soft breeze" + NOP, "n", [
@@ -712,7 +712,7 @@ def gen():
             rt = r["k"] in RETAKE
             V.append({"name": r["k"], "id": EMPV, "line": r["text"], "emotion": "tonedown",
                       "tempo": 0.9 if rt else (OPEN_TEMPO if r["n"] <= OPEN_N else TEMPO), **({"take": RETAKE[r["k"]]} if rt else {})})
-        json.dump({"requested": "2027-01-02T09:50", "note": "lf24 쉬어도 쉬어지지 않는 머리 — 생각을 하나씩 끄는 1시간 · 황제 명일 첫 8줄 0.95 뒤 0.82", "tag": TAG, "keep": True,
+        json.dump({"requested": "2027-01-02T11:50", "note": "lf24 쉬어도 쉬어지지 않는 머리 — 생각을 하나씩 끄는 1시간 · 황제 명일 첫 8줄 0.95 뒤 0.82", "tag": TAG, "keep": True,
                    "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in V if not RETAKE or v["name"] in RETAKE]},
                   open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(E_)}장 · 배경 {len(S_)}장 · 썸네일 {len(T_)}장 · 녹음 {len(R_)}줄 · 글자 {sum(len(r['text']) for r in R_)}")
