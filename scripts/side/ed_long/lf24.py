@@ -626,6 +626,19 @@ REDO = {   # 1/2 격자: 유리 랜턴(e_031·e_045) · 유리창·벽등·가�
  "lf24s_015": "a quiet garden of an ancient Roman villa at night with a stone bench under a laurel tree, moonlight on the gravel path, the villa dark in the background, small square window openings with open wooden shutters and no glass panes, no wall lamps, no lamp posts, no electric lights, no lanterns" + NOP,
  "lf24s_016": "a small natural pond in a wild night garden with rough stones and reeds at the edge, reflecting the stars, a few floating petals, soft silver mist, no tiles, no pool edge" + NOP,
 }
+
+REDO.update({   # 1/2 2차 격자: 벽등·랜턴·가로등(s_071·075·080·084·086·095·096·102), 손바닥·베개 위 빛 구슬(s_047·072) — 부정어가 오히려 등을 불러와 묘사에서 빛 낱말을 뺌
+ "lf24s_071": "a long quiet ancient Roman villa corridor at night, bare plastered walls with nothing mounted on them, a row of plain wooden doors all closed and dark except a faint warm glow under the very last door, pale moonlight on the stone floor" + NOP,
+ "lf24s_075": "a long quiet ancient Roman villa corridor at night, bare plastered walls with nothing mounted on them, a row of plain wooden doors, the last door ajar with a faint warm glow, pale moonlight on the stone floor" + NOP,
+ "lf24s_080": "a long quiet ancient Roman villa corridor at night, bare plastered walls with nothing mounted on them, a row of plain closed wooden doors, everything dark and calm, only pale blue moonlight on the stone floor" + NOP,
+ "lf24s_084": "a large quiet ancient Roman villa atrium at night, bare plastered walls and closed wooden doors, pale moonlight pouring through the square roof opening onto a still rain pool, deep blue calm shadows" + NOP,
+ "lf24s_086": "a dark ancient Roman bedroom at night, a low wooden bed with a wool blanket, a bare plastered wall, a patch of pale moonlight on the stone floor from an open square wall opening" + NOP,
+ "lf24s_095": "soft rain falling at night on the clay roof tiles of a quiet ancient Roman farmhouse, water dripping from the eaves into a stone basin, bare walls, pale moonlight through thin clouds" + NOP,
+ "lf24s_096": "gentle night rain over a wild dark garden, raindrops on broad green leaves and ferns, a wet mossy rock, pale moonlight through clouds" + NOP,
+ "lf24s_102": "a quiet ancient Roman villa atrium at night seen from a corner, bare plastered walls, closed wooden doors, pale moonlight on a still rain pool and on the stone floor, calm blue shadows" + NOP,
+ "lf24s_047": "close-up of an older person's open relaxed empty hand resting palm up on a soft cream quilt in a dim bedroom at night, soft blue shadows, calm",
+ "lf24s_072": f"{M} lying on his back in bed at night with one forearm resting across his eyes, a regretful, self-reproaching face, a dim blue bedroom",
+})
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 NIGHT_S = ("Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, "
