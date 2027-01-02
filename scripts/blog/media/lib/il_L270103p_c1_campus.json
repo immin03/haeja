@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c1_campus",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An ivy-covered stone university building in autumn in the 1960s, students with books seen from behind walking up the steps.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d427-f6e1-771c-8d11-ee374dfe75ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-f6e1-771c-8d11-ee374dfe75ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-f6e1-771c-8d11-ee374dfe75ad/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d427-f6e1-771c-8d11-ee374dfe75ad",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-f6e1-771c-8d11-ee374dfe75ad/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-f6e1-771c-8d11-ee374dfe75ad/cancel",
+  "expires_at": "2027-01-09T02:08:46.064472+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d427-f6e1-771c-8d11-ee374dfe75ad/598876d9-d768-4abf-ae54-e0b6187ea0f3.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c1_campus.png"
+}

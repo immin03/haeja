@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_hk_pad_phone",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A yellow legal pad, a black landline telephone and a stack of annual reports with blank covers on a dark wooden desk under a warm lamp.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d427-5df3-78fb-8287-3ad469e47b34",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-5df3-78fb-8287-3ad469e47b34/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-5df3-78fb-8287-3ad469e47b34/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d427-5df3-78fb-8287-3ad469e47b34",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-5df3-78fb-8287-3ad469e47b34/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-5df3-78fb-8287-3ad469e47b34/cancel",
+  "expires_at": "2027-01-09T02:08:06.307970+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d427-5df3-78fb-8287-3ad469e47b34/c648de8a-f3a9-4f6d-98da-c825b2d0a96f.png"
+   }
+  ]
+ },
+ "seconds": 15,
+ "file": "scripts/blog/media/lib/il_L270103p_hk_pad_phone.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c4_saturday",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A dark empty office floor early on a Saturday morning in 1989 with one desk lamp on, a man seen from behind working alone.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d429-251e-7572-8a73-35fb8a4a437d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d429-251e-7572-8a73-35fb8a4a437d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d429-251e-7572-8a73-35fb8a4a437d/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d429-251e-7572-8a73-35fb8a4a437d",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d429-251e-7572-8a73-35fb8a4a437d/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d429-251e-7572-8a73-35fb8a4a437d/cancel",
+  "expires_at": "2027-01-09T02:10:04.756617+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d429-251e-7572-8a73-35fb8a4a437d/cf3f6003-da6f-4874-9d70-7fa0ba8f43fc.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c4_saturday.png"
+}

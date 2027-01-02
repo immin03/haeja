@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c1_caddie_boy",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An eleven-year-old boy seen from behind carrying a heavy leather golf bag across a dewy fairway at sunrise in the 1950s.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d427-9476-7238-9e58-947c4c0edc4e",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-9476-7238-9e58-947c4c0edc4e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-9476-7238-9e58-947c4c0edc4e/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d427-9476-7238-9e58-947c4c0edc4e",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-9476-7238-9e58-947c4c0edc4e/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-9476-7238-9e58-947c4c0edc4e/cancel",
+  "expires_at": "2027-01-09T02:08:19.839619+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d427-9476-7238-9e58-947c4c0edc4e/e3ebca7d-5c3d-4b2c-9666-1cccaff71daa.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c1_caddie_boy.png"
+}

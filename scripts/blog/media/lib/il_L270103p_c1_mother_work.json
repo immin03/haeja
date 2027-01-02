@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c1_mother_work",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A woman in a 1950s coat seen from behind walking to work on an early morning suburban street, breath visible in the cold.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d427-8ae7-78ff-93b0-76e0a7514aea",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-8ae7-78ff-93b0-76e0a7514aea/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-8ae7-78ff-93b0-76e0a7514aea/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d427-8ae7-78ff-93b0-76e0a7514aea",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d427-8ae7-78ff-93b0-76e0a7514aea/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d427-8ae7-78ff-93b0-76e0a7514aea/cancel",
+  "expires_at": "2027-01-09T02:08:17.819311+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d427-8ae7-78ff-93b0-76e0a7514aea/1f2898e3-60f9-4daa-a568-d2599db81337.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c1_mother_work.png"
+}

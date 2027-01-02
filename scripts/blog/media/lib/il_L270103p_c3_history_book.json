@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c3_history_book",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An old thick book of hand-drawn market charts, fully blurred, open on a desk beside a cup of coffee, calm morning light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d428-eed8-7ddb-845a-4c1931824697",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d428-eed8-7ddb-845a-4c1931824697/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d428-eed8-7ddb-845a-4c1931824697/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d428-eed8-7ddb-845a-4c1931824697",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d428-eed8-7ddb-845a-4c1931824697/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d428-eed8-7ddb-845a-4c1931824697/cancel",
+  "expires_at": "2027-01-09T02:09:54.126785+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d428-eed8-7ddb-845a-4c1931824697/dbe1ceed-0b04-4231-8180-be2bd055fa1b.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c3_history_book.png"
+}
