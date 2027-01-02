@@ -5,9 +5,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sp = importlib.util.spec_from_file_location("g27", os.path.join(HERE, "L261228-gold-2027_thumbs.py")); G = importlib.util.module_from_spec(sp); sp.loader.exec_module(G)
 CHIP = "19년 만의 최저"
 SETS = [
-    dict(file="thumb_a.jpg", g2=True, photo="il_L261229y_th_yen_stack.png", fx=.6, dim=.8, chip=CHIP, top="100엔 816원", l1="엔화 전망", l2="지금 사도 될까?"),
-    dict(file="thumb_b.jpg", g2=True, photo="il_L261229y_th_hands2.png", fx=.6, dim=.8, chip=CHIP, top="19년 전 이 값, 14개월 뒤", l1="엔화 전망", l2="816원 → 1,600원?"),
-    dict(file="thumb_c.jpg", g2=True, photo="il_L261229y_th_boj_dark.png", fx=.6, dim=.95, chip=CHIP, top="엔화 예금 11조원", l1="엔화 전망", l2="왜 안 오를까?"),
+    dict(file="thumb_a.jpg", g2=True, photo="il_L261229y_th_yen_stack.png", fx=.6, dim=.8, chip=CHIP, top="100엔 816원", l1="2027년 엔화 전망", l2="지금 사야 하나?"),
+    dict(file="thumb_b.jpg", g2=True, photo="il_L261229y_th_hands2.png", fx=.6, dim=.8, chip=CHIP, top="19년 전 이 값, 14개월 뒤 1,600원", l1="2027년 엔화 전망", l2="이번에도 오를까?"),
+    dict(file="thumb_c.jpg", g2=True, photo="il_L261229y_th_boj_dark.png", fx=.6, dim=.95, chip=CHIP, top="엔화 예금 11조원", l1="2027년 엔화 전망", l2="왜 안 오를까?"),
 ]
 if __name__ == "__main__":
     o = sys.argv[1]; os.makedirs(o, exist_ok=True)
