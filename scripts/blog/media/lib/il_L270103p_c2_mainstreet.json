@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c2_mainstreet",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A busy small-town American main street in the early 1980s with shoppers seen strictly from behind, plain shop awnings with no lettering.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d439-3ae6-7d6c-b155-18b56ba3254f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d439-3ae6-7d6c-b155-18b56ba3254f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d439-3ae6-7d6c-b155-18b56ba3254f/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d439-3ae6-7d6c-b155-18b56ba3254f",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d439-3ae6-7d6c-b155-18b56ba3254f/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d439-3ae6-7d6c-b155-18b56ba3254f/cancel",
+  "expires_at": "2027-01-09T02:27:37.004817+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d439-3ae6-7d6c-b155-18b56ba3254f/7b48fddc-4194-46bd-903d-784ac897efa8.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c2_mainstreet.png"
+}
