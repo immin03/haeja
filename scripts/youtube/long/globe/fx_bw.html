@@ -394,8 +394,8 @@ function _axis(X0,X1,base,topY,a){ g.save(); g.globalAlpha=a; g.strokeStyle='rgb
 function bars(C,t){
   bg(); kicker(C,t);
   const B=C.bars||[], n=B.length, X0=150, X1=W-150, Y0=C.y0||300, ch=C.ch||600, a=ease(cl((t-0.3)/0.5)); _panel(X0,Y0,X1,ch,a);
-  const gx0=X0+130, gx1=X1-(C.bracket?580:130), base=Y0+ch-150, topY=Y0+150, vmax=C.vmax||Math.max(...B.map(b=>b.v));
-  const slot=(gx1-gx0)/n, bw=Math.min(C.bw||230,slot*0.5), Y=v=>base-(base-topY)*v/vmax; _axis(X0,X1,base,topY,a);
+  const gx0=X0+130, gx1=X1-(C.bracket?540:130), base=Y0+ch-150, topY=Y0+118, vmax=C.vmax||Math.max(...B.map(b=>b.v));
+  const slot=(gx1-gx0)/n, bw=Math.min(C.bw||270,slot*0.56), Y=v=>base-(base-topY)*v/vmax; _axis(X0,X1,base,topY,a);
   const tops=[];
   B.forEach((b,i)=>{ const at=b.at!=null?b.at:0.9+i*1.0, p=ease(cl((t-at)/1.0)), cx=gx0+slot*(i+0.5), col=b.color==='pink'?PINK:IVORY; tops.push([cx,Y(b.v)]);
     const al=ease(cl((t-at+0.25)/0.4)); txt(b.k,cx,base+52,48,col===PINK?PINK:'#f0f0f2',800,'center',al); if(b.sub) txtS(b.sub,cx,base+106,40,'#d8d8dc',600,'center',al);
@@ -411,7 +411,7 @@ function bars(C,t){
 function wfall(C,t){
   bg(); kicker(C,t);
   const X0=150, X1=W-150, Y0=C.y0||300, ch=C.ch||600, a=ease(cl((t-0.3)/0.5)); _panel(X0,Y0,X1,ch,a);
-  const cols=[C.start].concat(C.steps||[],[C.end]), n=cols.length, gx0=X0+110, gx1=X1-110, slot=(gx1-gx0)/n, bw=Math.min(240,slot*0.5), base=Y0+ch-150, topY=Y0+160, vmax=C.vmax, Y=v=>base-(base-topY)*v/vmax; _axis(X0,X1,base,topY,a);
+  const cols=[C.start].concat(C.steps||[],[C.end]), n=cols.length, gx0=X0+110, gx1=X1-110, slot=(gx1-gx0)/n, bw=Math.min(270,slot*0.56), base=Y0+ch-150, topY=Y0+125, vmax=C.vmax, Y=v=>base-(base-topY)*v/vmax; _axis(X0,X1,base,topY,a);
   let run=C.start.v; const lv=[];
   cols.forEach((c,i)=>{ const at=c.at!=null?c.at:(i===0?0.7:0.9+i*1.2), p=ease(cl((t-at)/0.9)), cx=gx0+slot*(i+0.5), col=c.color==='pink'?PINK:IVORY, edge=(i===0||i===n-1), v0=edge?0:run, v1=edge?c.v:run+c.dv; if(!edge) run=v1; lv.push([cx,v1,at]);
     const al=ease(cl((t-at+0.25)/0.4)); txt(c.k,cx,base+52,48,col===PINK?PINK:'#f0f0f2',800,'center',al); if(c.sub) txtS(c.sub,cx,base+106,40,'#d8d8dc',600,'center',al);
