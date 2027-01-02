@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_049",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "an ancient Roman country villa garden in soft early morning light, a gravel walking path between tall cypress trees and low box hedges, dew on the grass Empty scene with no people at all.. Photorealistic cinematic film still, warm soft daylight, amber and cream tones, bright and calm, shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c9-8018-7d4a-96e7-9e689cc8280b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c9-8018-7d4a-96e7-9e689cc8280b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c9-8018-7d4a-96e7-9e689cc8280b/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c9-8018-7d4a-96e7-9e689cc8280b",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c9-8018-7d4a-96e7-9e689cc8280b/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c9-8018-7d4a-96e7-9e689cc8280b/cancel",
+  "expires_at": "2027-01-09T00:25:34.555898+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c9-8018-7d4a-96e7-9e689cc8280b/f71e19fc-e5e7-437a-81bc-c42dd04a8afa.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24s_049.png"
+}

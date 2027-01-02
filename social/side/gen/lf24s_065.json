@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_065",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a long quiet ancient Roman villa corridor at night with plastered walls and a row of wooden doorways, eight doorways on the left now dark and only two doorways further along still softly glowing from small clay oil lamps inside, moonlight on the stone floor. No lanterns, no glass. Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Ancient Roman setting only: stone, wood, clay, bronze, wool. No modern objects, no glass, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8/cancel",
+  "expires_at": "2027-01-09T00:22:47.354985+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c6-d5ea-7a9c-adf8-9ed746f2e6a8/7e98b21d-a6da-4fae-85fb-85b7fb159375.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf24s_065.png"
+}

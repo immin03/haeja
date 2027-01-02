@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_088",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a full moon rising slowly over a dark line of hills at night, a silver glow spreading across the sky, quiet fields below Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c7-f78b-782d-af7a-48d50a424818",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c7-f78b-782d-af7a-48d50a424818/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c7-f78b-782d-af7a-48d50a424818/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c7-f78b-782d-af7a-48d50a424818",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c7-f78b-782d-af7a-48d50a424818/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c7-f78b-782d-af7a-48d50a424818/cancel",
+  "expires_at": "2027-01-09T00:24:01.426946+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c7-f78b-782d-af7a-48d50a424818/38c3045b-a50d-4f7d-ab58-e6be6ace19fa.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf24s_088.png"
+}

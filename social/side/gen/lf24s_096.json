@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_096",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "gentle night rain over a dark garden, raindrops on broad leaves, a small stone path shining wet under soft moonlight Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c6-2fe6-7545-a394-d0220f525786",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-2fe6-7545-a394-d0220f525786/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-2fe6-7545-a394-d0220f525786/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c6-2fe6-7545-a394-d0220f525786",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-2fe6-7545-a394-d0220f525786/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-2fe6-7545-a394-d0220f525786/cancel",
+  "expires_at": "2027-01-09T00:22:03.442992+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c6-2fe6-7545-a394-d0220f525786/df85a258-5bb3-4987-9419-346203239c5a.png"
+   }
+  ]
+ },
+ "seconds": 19,
+ "file": "social/side/gen/lf24s_096.png"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_054",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a modern Korean living room at night with a switched-off dark TV and a smartphone lying face down on a sofa cushion, a small warm lamp, a folded newspaper with no readable text Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c9-efb5-7d32-9f4e-e208096a63d7",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c9-efb5-7d32-9f4e-e208096a63d7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c9-efb5-7d32-9f4e-e208096a63d7/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c9-efb5-7d32-9f4e-e208096a63d7",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c9-efb5-7d32-9f4e-e208096a63d7/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c9-efb5-7d32-9f4e-e208096a63d7/cancel",
+  "expires_at": "2027-01-09T00:26:02.687834+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c9-efb5-7d32-9f4e-e208096a63d7/64562ba3-1b7e-4c16-b568-f5ea17cc5b12.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24s_054.png"
+}

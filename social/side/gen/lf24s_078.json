@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_078",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a view from high above a valley at night, a small village far below with a few tiny warm window lights going out one by one, soft silver clouds drifting below Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Timeless nature. No buildings, no people, no text, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c7-7706-7a18-9761-a01e9a44edec",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c7-7706-7a18-9761-a01e9a44edec/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c7-7706-7a18-9761-a01e9a44edec/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c7-7706-7a18-9761-a01e9a44edec",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c7-7706-7a18-9761-a01e9a44edec/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c7-7706-7a18-9761-a01e9a44edec/cancel",
+  "expires_at": "2027-01-09T00:23:44.797710+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c7-7706-7a18-9761-a01e9a44edec/1f4ad512-7b76-42cd-9b9c-580e7c996db6.png"
+   }
+  ]
+ },
+ "seconds": 31,
+ "file": "social/side/gen/lf24s_078.png"
+}

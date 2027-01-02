@@ -1,0 +1,33 @@
+{
+ "id": "lf24tm_1",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "A Korean man about 64 with short neatly combed grey hair, clean-shaven, lying in bed at night with his eyes wide open and one hand on his forehead, a weary, sleepless, restless face, deep blue-teal night light with a soft warm accent. Photorealistic cinematic portrait photo, present-day Korea. Composition for a horizontal 16:9 frame: the person is on the right side, head and shoulders large, the face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus dark background with no objects and no people. Crisp sharp detail on the skin and eyes, strong readable emotion. No text, no letters, no logos, no phone, no money.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c6-9f5e-772f-88fc-639d354eca47",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-9f5e-772f-88fc-639d354eca47/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-9f5e-772f-88fc-639d354eca47/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c6-9f5e-772f-88fc-639d354eca47",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-9f5e-772f-88fc-639d354eca47/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-9f5e-772f-88fc-639d354eca47/cancel",
+  "expires_at": "2027-01-09T00:22:28.126158+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c6-9f5e-772f-88fc-639d354eca47/bfce9510-3752-4d91-b375-50c9886bf84c.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24tm_1.png"
+}

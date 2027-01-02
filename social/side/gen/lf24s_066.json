@@ -1,0 +1,33 @@
+{
+ "id": "lf24s_066",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "a bed in a modern Korean bedroom at night seen from the foot, a soft quilt over the shape of the bed, a pillow, gentle silver moonlight, a folded cardigan on a chair Empty scene with no people at all.. Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9. Present-day Korea, ordinary real life. No Roman elements, no text, no readable screens, no logos.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c6-d85c-7579-911a-745f8f1dde75",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-d85c-7579-911a-745f8f1dde75/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-d85c-7579-911a-745f8f1dde75/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c6-d85c-7579-911a-745f8f1dde75",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-d85c-7579-911a-745f8f1dde75/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-d85c-7579-911a-745f8f1dde75/cancel",
+  "expires_at": "2027-01-09T00:22:40.207842+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c6-d85c-7579-911a-745f8f1dde75/a106732e-b6ae-414b-bead-6e8a83d5d37d.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24s_066.png"
+}

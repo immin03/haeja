@@ -1,0 +1,33 @@
+{
+ "id": "lf24tm_2",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "A Korean woman about 62 with a short grey permed bob in a cream cardigan, sitting up in bed at night pressing her fingertips to her temples, eyes closed tight, a tired face of a mind that will not stop, soft warm bedside light. Photorealistic cinematic portrait photo, present-day Korea. Composition for a horizontal 16:9 frame: the person is on the right side, head and shoulders large, the face filling the right 40 percent of the frame with eyes in the upper third; the left 55 percent of the frame is a soft out-of-focus dark background with no objects and no people. Crisp sharp detail on the skin and eyes, strong readable emotion. No text, no letters, no logos, no phone, no money.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d3c6-b6fb-76ed-9b3a-429af59487e6",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-b6fb-76ed-9b3a-429af59487e6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-b6fb-76ed-9b3a-429af59487e6/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d3c6-b6fb-76ed-9b3a-429af59487e6",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d3c6-b6fb-76ed-9b3a-429af59487e6/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d3c6-b6fb-76ed-9b3a-429af59487e6/cancel",
+  "expires_at": "2027-01-09T00:22:31.922752+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d3c6-b6fb-76ed-9b3a-429af59487e6/fa051dcb-a968-4608-8cdd-db61981ff659.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "social/side/gen/lf24tm_2.png"
+}
