@@ -643,7 +643,7 @@ REDO.update({   # 1/2 3차: r_004·r_014 창이 격자 유리창처럼 나옴 �
  "lf24s_004": "an ancient Roman stone farmhouse at night seen from the garden, a few tiny square holes high in the thick stone wall half closed by solid plank shutters, warm amber glow from only one of them, soft moonlight on the walls, cypress trees" + NOP,
  "lf24s_014": "a dark ancient Roman stone farmhouse seen from a moonlit garden, tiny square holes in the thick stone wall closed by solid plank shutters, one hole much brighter with warm amber glow, cypress trees, stars" + NOP,
 })
-CROP = {"lf24r_004": "lf24r3_004", "lf24r_014": "lf24r3_014"}   # 3차 다시 만든 그림 파일 이름
+CROP = {"lf24r_004": "lf24r3_004", "lf24r_014": "lf24r3_014", "lf24r_080": "lf24c_080"}   # 3차 다시 만든 그림 파일 이름
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 NIGHT_S = ("Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, "
            "details visible, calm and cozy, not dark, low contrast, shallow depth of field, 35mm film grain, horizontal 16:9.")
