@@ -617,7 +617,15 @@ THUMBS_M = {   # t2 후보 — 현대 인물
  f"{PFX}tm_2": "A Korean woman about 62 with a short grey permed bob in a cream cardigan, sitting up in bed at night pressing her fingertips to her temples, eyes closed tight, a tired face of a mind that will not stop, soft warm bedside light." + TM_TAIL,
  f"{PFX}tm_3": "A Korean man about 64 with short grey hair in a beige knit sweater, lying back on a sofa with his eyes finally closed and a long exhale, a relieved, resting face, soft golden evening light." + TM_TAIL,
 }
-REDO = {}
+REDO = {   # 1/2 격자: 유리 랜턴(e_031·e_045) · 유리창·벽등·가로등(s_003·004·014·015) · 현대식 수영장(s_016)
+ "lf24e_031": f"{EMP} standing at a bare stone window opening at night looking out at the stars with a steady, quiet face, his hands on the stone sill, soft moonlight on his face. No lanterns, no glass, no lamps on the walls",
+ "lf24e_045": f"{EMP} standing before a faded painted fresco on a plastered villa wall at night, holding a {LAMP} close to it, a wistful, remembering face. No lanterns, no glass, no other lamps",
+ "lf24s_003": "an ancient Roman stone villa at night seen from a dark garden, several WINDOWS glowing warm amber from oil lamps inside, cypress trees, a starry sky".replace("WINDOWS", "small square window openings with open wooden shutters and no glass panes, no wall lamps, no lamp posts, no electric lights, no lanterns , several of them") + NOP,
+ "lf24s_004": "the same ancient Roman stone villa at night seen from the garden, only one small window opening glowing warm amber and the others dark, small square window openings with open wooden shutters and no glass panes, no wall lamps, no lamp posts, no electric lights, no lanterns, soft moonlight on the walls, cypress trees" + NOP,
+ "lf24s_014": "a dark ancient Roman stone villa seen from a moonlit garden, one small window opening glowing much brighter than the others, small square window openings with open wooden shutters and no glass panes, no wall lamps, no lamp posts, no electric lights, no lanterns, cypress trees, stars" + NOP,
+ "lf24s_015": "a quiet garden of an ancient Roman villa at night with a stone bench under a laurel tree, moonlight on the gravel path, the villa dark in the background, small square window openings with open wooden shutters and no glass panes, no wall lamps, no lamp posts, no electric lights, no lanterns" + NOP,
+ "lf24s_016": "a small natural pond in a wild night garden with rough stones and reeds at the edge, reflecting the stars, a few floating petals, soft silver mist, no tiles, no pool edge" + NOP,
+}
 CROP = {}
 SRC_RE = re.compile(r"\s*\[([^\]]+)\]\s*$")
 NIGHT_S = ("Photorealistic cinematic film still, peaceful night that is still softly bright and warm: amber lamplight and gentle silver-blue moonlight, "
@@ -687,7 +695,7 @@ def gen():
             rt = r["k"] in RETAKE
             V.append({"name": r["k"], "id": EMPV, "line": r["text"], "emotion": "tonedown",
                       "tempo": 0.9 if rt else (OPEN_TEMPO if r["n"] <= OPEN_N else TEMPO), **({"take": RETAKE[r["k"]]} if rt else {})})
-        json.dump({"requested": "2027-01-02T09:40", "note": "lf24 쉬어도 쉬어지지 않는 머리 — 생각을 하나씩 끄는 1시간 · 황제 명일 첫 8줄 0.95 뒤 0.82", "tag": TAG, "keep": True,
+        json.dump({"requested": "2027-01-02T09:50", "note": "lf24 쉬어도 쉬어지지 않는 머리 — 생각을 하나씩 끄는 1시간 · 황제 명일 첫 8줄 0.95 뒤 0.82", "tag": TAG, "keep": True,
                    "lang": "kor", "model": "ssfm-v30", "emotion": "tonedown", "tempo": 1.0, "voices": [v for v in V if not RETAKE or v["name"] in RETAKE]},
                   open(os.path.join(ROOT, "scripts/side/voices_req.json"), "w"), ensure_ascii=False, indent=1)
     print(f"그림 황제 {len(E_)}장 · 배경 {len(S_)}장 · 썸네일 {len(T_)}장 · 녹음 {len(R_)}줄 · 글자 {sum(len(r['text']) for r in R_)}")
