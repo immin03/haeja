@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c4_couple_letter",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: An elderly couple seen from behind at a kitchen table opening an envelope together, 1980s, morning light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d434-ba8a-7e3d-b400-d3fea7f48144",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d434-ba8a-7e3d-b400-d3fea7f48144/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d434-ba8a-7e3d-b400-d3fea7f48144/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d434-ba8a-7e3d-b400-d3fea7f48144",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d434-ba8a-7e3d-b400-d3fea7f48144/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d434-ba8a-7e3d-b400-d3fea7f48144/cancel",
+  "expires_at": "2027-01-09T02:22:43.723060+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d434-ba8a-7e3d-b400-d3fea7f48144/c49d9c1a-d673-4a1e-a5f5-5e31e7678487.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c4_couple_letter.png"
+}

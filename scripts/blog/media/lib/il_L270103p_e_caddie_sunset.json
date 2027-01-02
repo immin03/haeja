@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_e_caddie_sunset",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: Silhouette of a boy seen from behind carrying a golf bag over his shoulder walking toward a low sun on a fairway.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d434-f327-7c78-a984-becd1af61dc5",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d434-f327-7c78-a984-becd1af61dc5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d434-f327-7c78-a984-becd1af61dc5/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d434-f327-7c78-a984-becd1af61dc5",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d434-f327-7c78-a984-becd1af61dc5/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d434-f327-7c78-a984-becd1af61dc5/cancel",
+  "expires_at": "2027-01-09T02:22:56.060742+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d434-f327-7c78-a984-becd1af61dc5/5bb3bfd6-e3ef-4722-af27-f0ed919d09e5.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_e_caddie_sunset.png"
+}

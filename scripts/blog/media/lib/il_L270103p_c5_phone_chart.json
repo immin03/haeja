@@ -1,0 +1,33 @@
+{
+ "id": "il_L270103p_c5_phone_chart",
+ "endpoint": "z-image/turbo",
+ "body": {
+  "prompt": "Cinematic film still, photorealistic documentary photography, anamorphic widescreen, warm amber and deep forest green color grade, well exposed and slightly bright, shallow depth of field, fine film grain. Absolutely no text, no letters, no numbers, no logos, no readable signs or screens, no watermark, no recognizable faces. Scene: A smartphone lying on a wooden table showing a fully blurred red line chart, a cup of coffee beside it, dim evening light.",
+  "aspect_ratio": "16:9"
+ },
+ "submit_http": 200,
+ "submit": {
+  "status": "queued",
+  "request_id": "01a2d434-bdaf-7958-adc3-40a81380dd95",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d434-bdaf-7958-adc3-40a81380dd95/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d434-bdaf-7958-adc3-40a81380dd95/cancel",
+  "expires_after": 604800
+ },
+ "est_usd": 0.015,
+ "usd_hf": 0.015,
+ "status": "completed",
+ "result": {
+  "status": "completed",
+  "request_id": "01a2d434-bdaf-7958-adc3-40a81380dd95",
+  "status_url": "https://api.higgsfield.ai/requests/01a2d434-bdaf-7958-adc3-40a81380dd95/status",
+  "cancel_url": "https://api.higgsfield.ai/requests/01a2d434-bdaf-7958-adc3-40a81380dd95/cancel",
+  "expires_at": "2027-01-09T02:22:42.707231+00:00",
+  "images": [
+   {
+    "url": "https://d3u0tzju9qaucj.cloudfront.net/4b576bc8-097f-447e-b568-d47d21676f5c/01a2d434-bdaf-7958-adc3-40a81380dd95/4ae79836-d88e-4942-a051-d33195e488c5.png"
+   }
+  ]
+ },
+ "seconds": 13,
+ "file": "scripts/blog/media/lib/il_L270103p_c5_phone_chart.png"
+}
